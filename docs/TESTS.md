@@ -3323,6 +3323,14 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Les deux modes, `/wikispawn The Hive Mind` : en phase 2, une ruée fait environ 35 dégâts en Normal, 63 en Expert, 81 en Revengeance, 90 en Death (avant
       la défense). En phase 1, toucher le boss ne fait rien.
 
+## 291. Contact, vie et défense des boss de Calamity (Full Fandom)
+
+- [ ] Full Fandom, `/wikispawn The Devourer of Gods` puis `/wikispawn Storm Weaver` : le contact de la tête fait plus mal dans la dernière phase (300 puis 350, 140 puis
+      180 en Normal, avant la défense).
+- [ ] Full Fandom, `/wikispawn The Slime God` : le cœur blesse au contact (40 en Normal) ; en Calamity++ il ne blesse pas.
+- [ ] Les deux modes, `/wikispawn Polterghast` : son clone de la dernière phase a 35 000 PV en Full Fandom et 62 500 en Calamity++ (350 000 avant).
+- [ ] Calamity++, Boss Rush : le Desert Scourge n'a plus une vie démesurée.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

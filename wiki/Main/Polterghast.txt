@@ -15,8 +15,8 @@ Green=[[File:Polterghast (green).png]]
 | type = Boss
 | ai = Polterghast AI
 | environment = Dungeon
-| damage = {{dv|150|240|264|280}} (Contact)<br/>{{dv|120|192|212|224}} (Blue Phantom Shot)<br/>{{dv|140|240|264|280}} (Blue Phantom Blast)
-| life = {{dv|350,000|560,000|672,000|break=yes}}
+| damage = {{mode|{{dv|150|240|264|280}}|{{dv|120|240}}}} (Contact)<br/>{{dv|120|192|212|224}} (Blue Phantom Shot)<br/>{{dv|140|240|264|280}} (Blue Phantom Blast)
+| life = {{mode|{{dv|350,000|560,000|672,000|break=yes}}|{{dv|280,000|448,000|672,000}}}}
 | defense = 90
 | dr = 15
 | knockback = 100
@@ -64,7 +64,7 @@ Green=[[File:Necroghast (green).png]]
 </Tabber> 
 | ai = Polterghast AI
 | environment = Dungeon
-| damage = {{dv|180|288|316|336}} (Contact)<br/>{{dv|130|212|236|248}} (Red Phantom Shot)<br/>{{dv|150|260|288|304}} (Red Phantom Blast)
+| damage = {{mode|{{dv|180|288|316|336}}|{{dv|150|300}}}} (Contact)<br/>{{dv|130|212|236|248}} (Red Phantom Shot)<br/>{{dv|150|260|288|304}} (Red Phantom Blast)
 | life = 175,000 / 350,000<br/>{{expert|364,000 / 560,000}}<br/>{{revengeance|537,600 / 672,000}}<br/>{{death|604,800 / 672,000}}
 | defense = 72
 | dr = 20
@@ -102,7 +102,7 @@ Green=[[File:Necroghast (green).png]]
 | type = Boss
 | ai = Polterghast AI
 | environment = Dungeon
-| damage = {{dv|210|336|369|392}} (Contact)
+| damage = {{mode|{{dv|210|336|369|392}}|{{dv|180|360}}}} (Contact)
 | life =  70,000 / 350,000<br/>{{expert|196,000 / 560,000}}<br/>{{revengeance|336,000 / 672,000}}<br/>{{death|403,200 / 672,000}}
 | defense = 45
 | dr = 50
@@ -223,8 +223,8 @@ If the player travels to the [[Surface]], Polterghast will enrage, gaining a spe
 | ai = Polterghast Hook AI
 | environment = Dungeon
 | damage = 0 (Contact)<br/>{{dv|120|192|212|224}} (Phantom Shot)
-| life = {{dv|50,000||60,000}}
-| defense = 50
+| life = {{mode|{{dv|50,000||60,000}}|50,000}}
+| defense = {{mode|50|0}}
 | knockback = 0% / {{expert|10}}
 | debuff2 = Moon Burnt
 | debuffchance2 = 100%
@@ -247,8 +247,8 @@ If the player travels to the [[Surface]], Polterghast will enrage, gaining a spe
 | image = Polterghast (Clone).png
 | ai = Polterghast (Clone) AI
 | environment = Dungeon
-| damage = {{dv|210|336|360|392}}
-| life = {{dv|35,000|72,000|120,000|144,000|break=yes}}
+| damage = {{mode|{{dv|210|336|360|392}}|{{dv|180|360}}}}
+| life = {{mode|{{dv|35,000|72,000|120,000|144,000|break=yes}}|{{dv|62,500|100,000|120,000}}}}
 | defense = 45
 | dr = 10
 | knockback = 100

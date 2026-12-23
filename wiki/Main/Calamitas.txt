@@ -3,7 +3,7 @@
 | name = Calamitas
 | type = Boss
 | ai = Retinazer AI
-| life = {{dv|55,500|75,000|90,000}} (pre-Providence)<br/>{{dv|150,000|190,000|220,000}} (post-Providence)
+| life = {{mode|{{dv|55,500|75,000|90,000}}|{{dv|30,000|48,000|75,000}}}} (pre-Providence)<br/>{{dv|150,000|190,000|220,000}} (post-Providence)
 | knockback = 100
 | debuff = Brimstone Flames
 | debuffchance = 100%
@@ -13,7 +13,7 @@
 | immune2 = Pearl Aura
 | immune3 = Abyssal Flames
 | immune4 = Brimstone Flames
-| damage = '''{{element|Dark}} Contact:'''<br/>{{dv|70|112|128|136}} (pre-[[Providence]])<br/>{{dv|240|336|384|408}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellblast:'''<br/>{{dv|70|112|128|140}} (pre-Providence)<br/>{{dv|130|232|290|333}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellfireball:'''<br/>{{dv|84|136|170|195}} (pre-Providence)<br/>{{dv|144|256|320|368}} (post-Providence)
+| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|70|112|128|136}}|{{dv|70|140}}}} (pre-[[Providence]])<br/>{{dv|240|336|384|408}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellblast:'''<br/>{{dv|70|112|128|140}} (pre-Providence)<br/>{{dv|130|232|290|333}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellfireball:'''<br/>{{dv|84|136|170|195}} (pre-Providence)<br/>{{dv|144|256|320|368}} (post-Providence)
 | defense = 25 (pre-Providence)<br/>75 (post-Providence)<br/>
 | dr = 15%
 | money = {{value|0|15}}
@@ -113,7 +113,7 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 | type = Flying Enemy
 | image = Catastrophe.png
 | ai = Catastrophe AI
-| life = {{dv|9,200|18,400|22,050}} (pre-Providence)<br/>{{dv|18,400|36,800|44,100}} (post-Providence) <!-- 2x Post-Providence -->
+| life = {{mode|{{dv|9,200|18,400|22,050}}|{{dv|7,000|14,000|20,000}}}} (pre-Providence)<br/>{{dv|18,400|36,800|44,100}} (post-Providence) <!-- 2x Post-Providence -->
 | knockback = 100
 | debuff = Brimstone Flames
 | debuffchance = 100%
@@ -123,7 +123,7 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 | immune2 = Pearl Aura
 | immune3 = Abyssal Flames
 | immune4 = Brimstone Flames
-| damage = '''{{element|Dark}} Contact:'''<br/>{{dv|65|130|150|162}} (pre-[[Providence]])<br/>{{dv|195|boost=0.15}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Fireball:'''<br/>{{dv|72|116|136|144}} (pre-Providence)<br/> {{dv|132|236|295|339}} (post-Providence)
+| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|65|130|150|162}}|{{dv|54|108}}}} (pre-[[Providence]])<br/>{{dv|195|boost=0.15}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Fireball:'''<br/>{{dv|72|116|136|144}} (pre-Providence)<br/> {{dv|132|236|295|339}} (post-Providence)
 | defense = 10 (pre-Providence)<br/>30 (post-Providence)<br/>
 | dr = 15%
 | Crushsaw Crasher|1|{{dv|8.33%|10%}} | Catastrophe Trophy|1|10%
@@ -152,7 +152,7 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 | type = Flying Enemy
 | image = Cataclysm.png
 | ai = Cataclysm AI
-| life = {{dv|11,000|22,000|26,400}} (pre-Providence)<br/>{{dv|22,000|44,000|52,800}} (post-Providence) <!-- 2x Post-Providence -->
+| life = {{mode|{{dv|11,000|22,000|26,400}}|{{dv|7,000|14,000|20,000}}}} (pre-Providence)<br/>{{dv|22,000|44,000|52,800}} (post-Providence) <!-- 2x Post-Providence -->
 | debuff = Brimstone Flames
 | debuffchance = 100%
 | duration = 3 seconds (Brimstone Flamethrower)<br/>3 seconds (Contact)
@@ -161,7 +161,7 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 | immune2 = Pearl Aura
 | immune3 = Abyssal Flames
 | immune4 = Brimstone Flames
-| damage = '''{{element|Dark}} Contact:'''<br/>{{dv|60|120|138|148}} (pre-[[Providence]])<br/>{{dv|170|boost=0.15}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Flamethrower:'''<br/>{{dv|76|120|140|152}} (pre-Providence)<br/>{{dv|136|240|300|345}} (post-Providence)
+| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|60|120|138|148}}|{{dv|54|108}}}} (pre-[[Providence]])<br/>{{dv|170|boost=0.15}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Flamethrower:'''<br/>{{dv|76|120|140|152}} (pre-Providence)<br/>{{dv|136|240|300|345}} (post-Providence)
 | defense = 10 (pre-[[Providence]])<br/>80 (post-Providence)<br/>
 | dr = 15%
 | Havoc's Breath|1|{{dv|8.33%|10%}}

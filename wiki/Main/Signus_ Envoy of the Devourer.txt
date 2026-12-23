@@ -65,7 +65,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | image = signusPG.png
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
-| damage = {{dv|175|315|351|369}} (Contact)
+| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)
 | life = {{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
@@ -76,7 +76,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | image = Signus, Envoy of the Devourer (Phase 2).png
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
-| damage = {{dv|175|315|351|369}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)<br/>{{dv|120|192|212|224}} (Homing Scythe)
+| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)<br/>{{dv|120|192|212|224}} (Homing Scythe)
 | life ={{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
@@ -95,7 +95,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | image = Signus, Envoy of the Devourer (Phase 3).png
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
-| damage = {{dv|175|315|351|369}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)
+| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)
 | life = {{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
@@ -142,10 +142,10 @@ Throughout the fight, it summons Cosmic Lantern [[enemies]] that chase the playe
 | type = Flying Enemy
 | image = Cosmic_Lantern.png
 | environment = The Underworld
-| damage = {{dv|110|220|242|256}}
+| damage = {{mode|{{dv|110|220|242|256}}|{{dv|120|240}}}}
 | ai = Cosmic Lantern AI
-| life = 25 / {{expert|50}}
-| defense = 85
+| life = {{mode|25 / {{expert|50}}|3}}
+| defense = {{mode|85|9,999}}
 | knockback = {{dv|15|23}}
 | immuneall = yes
 | hardmode = yes
@@ -163,8 +163,8 @@ Throughout the fight, it summons Cosmic Lantern [[enemies]] that chase the playe
 | image = Cosmic_Mine.png
 | environment = The Underworld
 | ai = Cosmic Mine AI
-| life = 3900
-| damage = {{dv|||300|320}}
+| life = {{mode|3900|{{dv|4,800|9,600}}}}
+| damage = {{mode|{{dv|||300|320}}|{{dv|140|280}}}}
 | defense = 0
 | knockback = 100
 | immuneall = yes

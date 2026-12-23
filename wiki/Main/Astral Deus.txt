@@ -71,7 +71,7 @@ Astral Deus does not spawn on its own and can be summoned by using the [[Astral 
 | type = Boss
 | type2 = Burrowing Enemy
 | ai = Astral Deus AI
-| damage = {{dv|120|240|268|280}}
+| damage = {{mode|{{dv|120|240|268|280}}|{{dv|120|240}}}}
 | resistant1 = Poison
 | resistant2 = Magic
 | resistant3 = Dark
@@ -80,8 +80,8 @@ Astral Deus does not spawn on its own and can be summoned by using the [[Astral 
 | vulnerable2 = Unholy
 | vulnerable3 = Slash
 | vulnerable4 = Stab
-| life = {{dv|200,000|320,000|384,000|break=yes}}
-| defense = 35
+| life = {{mode|{{dv|200,000|320,000|384,000|break=yes}}|{{dv|150,000|240,000|384,000}}}}
+| defense = {{mode|35|20}}
 | dr = 20
 | knockback = 100
 | hardmode = yes
@@ -95,9 +95,9 @@ Astral Deus does not spawn on its own and can be summoned by using the [[Astral 
 | type = Boss
 | type2 = Burrowing Enemy
 | ai = Astral Deus AI
-| damage = {{dv|100|160|192|200}} (Contact)<br/>{{dv|90|152|176|188}} (Astral Laser)<br/>{{dv|120|180|208|224}} (Astral Mine)
+| damage = {{mode|{{dv|100|160|192|200}}|{{dv|70|140}}}} (Contact)<br/>{{dv|90|152|176|188}} (Astral Laser)<br/>{{dv|120|180|208|224}} (Astral Mine)
 | life = {{dv|200,000|320,000|384,000|break=yes}}
-| defense = 20
+| defense = {{mode|20|35}}
 | dr = 10
 | knockback = 100
 | resistant1 = Poison
@@ -116,7 +116,7 @@ Astral Deus does not spawn on its own and can be summoned by using the [[Astral 
 }}
 |{{npc infobox
 | name = Astral Deus Tail
-| damage = {{dv|80|128|160|168}}
+| damage = {{mode|{{dv|80|128|160|168}}|{{dv|60|120}}}}
 | defense = 50
 | dr = 30
 | knockback = 100

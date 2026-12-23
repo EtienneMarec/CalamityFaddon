@@ -49,8 +49,8 @@ To begin the boss fight, the player has to kill any [[Ocean]] enemy with a [[Wak
 | environment = Ocean
 | imagealt = [[File:Leviathan.png|356px]]
 | ai = The Leviathan AI
-| life = {{dv|60,560|96,800|116,096}}
-| damage = {{dv|90|216|240|252}} (Contact)<br/>{{dv|88|140|160|172}} (Meteor)
+| life = {{mode|{{dv|60,560|96,800|116,096}}|{{dv|50,000|80,000|108,000}}}}
+| damage = {{mode|{{dv|90|216|240|252}}|{{dv|100|200}}}} (Contact)<br/>{{dv|88|140|160|172}} (Meteor)
 | defense = 40<br/>80 (when enraged)<br/>
 | dr = 35%
 | knockback = 100
@@ -91,9 +91,9 @@ To begin the boss fight, the player has to kill any [[Ocean]] enemy with a [[Wak
 | type2 = Aquatic
 | environment = Ocean
 | ai = Anahita AI
-| life = {{dv|34,700|55,520|66,560}}
-| damage = {{dv|70|112|136|144}} (Contact)<br/>{{dv|105|168|204|216}} (Charging contact)<br/>{{dv|72|116|136|144}} (Ice mist, Water spears & Treble clefs)
-| defense = 25<br/>37 (when enraged above half health)<br/>50 (when enraged below half health)<br/>
+| life = {{mode|{{dv|34,700|55,520|66,560}}|{{dv|25,000|40,000|67,200}}}}
+| damage = {{mode|{{dv|70|112|136|144}}|{{dv|50|100}}}} (Contact)<br/>{{mode|{{dv|105|168|204|216}}|{{dv|75|150}}}} (Charging contact)<br/>{{dv|72|116|136|144}} (Ice mist, Water spears & Treble clefs)
+| defense = {{mode|25|20}}<br/>37 (when enraged above half health)<br/>50 (when enraged below half health)<br/>
 | dr = 20%
 | knockback = 100
 | immune1 = Confused
@@ -167,8 +167,8 @@ This boss encounter is made up of two individual bosses: Anahita and The Leviath
 | type = Flying Enemy
 | ai = Ice Shield AI
 | environment = Ocean
-| life = {{dv|650|1300}}
-| damage = {{dv|55|boost=0.15}}
+| life = {{mode|{{dv|650|1300}}|{{dv|750|1,500}}}}
+| damage = {{mode|{{dv|55|boost=0.15}}|{{dv|50|100}}}}
 | defense = 10
 | dr = 50%
 | knockback = 10

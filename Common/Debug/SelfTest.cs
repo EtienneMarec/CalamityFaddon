@@ -695,9 +695,9 @@ namespace CalamityFandom.Common.Debug
         {
             bool full = FandomMode.IsFull;
             // Extreme gap validated by the user: in all modes
-            WikiStats.NPCs.TryGetValue("DesertScourgeHead", out var scourge);
+            int scourge = ModContent.TryFind("CalamityMod/DesertScourgeHead", out ModNPC scourgeHead) ? ContentSamples.NpcsByNetId[scourgeHead.Type].lifeMax : 0;
             Expect(WikiStats.LifeByDifficulty.ContainsKey("GreatSandShark") == Config.FandomMode.IsFull, "vie par difficulté : Full Fandom seulement");
-            Expect(scourge?.LifeRatio == 87.5f, $"vie du Desert Scourge (x87,5 dans tous les modes) : {scourge?.LifeRatio}");
+            Expect(scourge == 350000, $"Desert Scourge: 350,000 life in all modes ({scourge})");
             // Value that is only Calamity 2.0.1.005's: Full Fandom only
             WikiStats.Items.TryGetValue("Starfleet", out var starfleet);
             Expect((starfleet?.Damage == 68) == full, $"Starfleet à 68 dégâts (valeur 2022, Full seulement) : {starfleet?.Damage}");
@@ -2953,9 +2953,12 @@ namespace CalamityFandom.Common.Debug
             }
             foreach (var (bagType, rule, what) in WikiLoot.AddedToBags)
                 Expect(Main.ItemDropsDB.GetRulesForItemID(bagType).Contains(rule), $"contenu de {Lang.GetItemNameValue(bagType)} absent : {what}");
-            // Worm segments: same life ratio as the head (otherwise the head aligns with the body's life)
+            // Worm segments: same life as the head (otherwise the head aligns with the body's life)
             foreach (string segment in new[] { "DesertScourgeBody", "DesertScourgeTail" })
-                Expect(WikiStats.NPCs.TryGetValue(segment, out var st) && st.LifeRatio == 87.5f, $"ratio de vie de {segment} : {st?.LifeRatio}");
+            {
+                int life = ModContent.TryFind("CalamityMod", segment, out ModNPC part) ? ContentSamples.NpcsByNetId[part.Type].lifeMax : 0;
+                Expect(life == 350000, $"{segment}: 350,000 life like its head ({life})");
+            }
             string reports = ReportsFolder;
             if (!string.IsNullOrEmpty(reports))
                 WikiLoot.WriteReport(reports);

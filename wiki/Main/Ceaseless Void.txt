@@ -4,7 +4,7 @@
 | type = Boss
 | environment = Dungeon
 | ai = Ceaseless Void AI
-| damage = {{dv|150|300|330|348}} (Contact)<br/>{{dv|120|200|232|248}} (Laser Portal, Dark Energy Ball)
+| damage = {{mode|{{dv|150|300|330|348}}|{{dv|180|360}}}} (Contact)<br/>{{dv|120|200|232|248}} (Laser Portal, Dark Energy Ball)
 | life = {{mode|{{dv|64,400|103,040|123,648}}|{{dv|50,000|80,000|124,800}}}}
 | defense = 0
 | dr = 50
@@ -93,8 +93,8 @@ When the last group of Dark Energies is defeated and the Ceaseless Void uses its
 | type = Flying Enemy
 | ai = Dark Energy AI
 | environment = Dungeon
-| life = {{dv|6,000|12,000}}
-| damage = {{dv|120|240|264|278}}
+| life = {{mode|{{dv|6,000|12,000}}|12,000}}
+| damage = {{mode|{{dv|120|240|264|278}}|{{dv|120|240}}}}
 | defense = 50
 | hurt = NPC_Hit_53.wav
 | killed = NPC_Killed_44.wav

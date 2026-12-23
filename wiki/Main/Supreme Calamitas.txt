@@ -13,7 +13,7 @@ Unhooded=[[File:Supreme_Calamitas.png]]
 </Tabber>
 | ai = Supreme Calamitas AI
 | life = {{mode|{{dv|900,000|1,600,000|1,840,000}}|{{dv|900,000|1,440,000|2,208,000}}}}
-| damage = {{dv|350|560|592|608}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Gigablast, Hellblast)<br/>{{dv|500|750|790|810}} (Bullet Hell 1)
+| damage = {{mode|{{dv|350|560|592|608}}|{{dv|210|420}}}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Gigablast, Hellblast)<br/>{{dv|500|750|790|810}} (Bullet Hell 1)
 | defense = 100
 | dr = 25
 | knockback = 100
@@ -57,7 +57,7 @@ Unhooded=[[File:Supreme Calamitas (Phase 2).png]]
 </Tabber>
 | ai = Supreme Calamitas AI
 | life = 400,000 / 1,000,000<br/>{{expert|640,000 / 1,600,000}}<br/>{{revengeance|736,000 / 1,840,000}}
-| damage = {{dv|350|560|592|608}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Flame Skull, Gigablast, Hellblast)<br/>{{dv|500|752|788|808}} (Brimstone Monster)
+| damage = {{mode|{{dv|350|560|592|608}}|{{dv|210|420}}}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Flame Skull, Gigablast, Hellblast)<br/>{{dv|500|752|788|808}} (Brimstone Monster)
 | defense = 100
 | dr = 25
 | knockback = 100
@@ -249,7 +249,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 | type = Flying Enemy
 | image = Supreme_Catastrophe.png
 | ai = Supreme Catastrophe AI
-| life = {{dv|240,000||276,000}}
+| life = {{mode|{{dv|240,000||276,000}}|{{dv|138,000|276,000}}}}
 | dr = 25
 | debuff = Abyssal Flames
 | debuffchance = 100%
@@ -291,7 +291,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 | type = Flying Enemy
 | image = Supreme_Cataclysm.png
 | ai = Supreme Cataclysm AI
-| life = {{dv|240,000||276,000}}
+| life = {{mode|{{dv|240,000||276,000}}|{{dv|138,000|276,000}}}}
 | dr = 25
 | debuff = Abyssal Flames
 | debuffchance = 100%

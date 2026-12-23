@@ -27,9 +27,9 @@
 | image = Corrupt_Slime_Spawn_(Without_Wings).png
 | type = Slime
 | ai = Slime AI
-| damage = {{element|Unholy}} {{dv|30|60}}
-| life = {{dv|90|180}}
-| defense = 10
+| damage = {{element|Unholy}} {{mode|{{dv|30|60}}|{{dv|20|40}}}}
+| life = {{mode|{{dv|90|180}}|{{dv|80|160}}}}
+| defense = {{mode|10|4}}
 | knockback = 100
 | immune1 = Poisoned
 | immune2 = Confused

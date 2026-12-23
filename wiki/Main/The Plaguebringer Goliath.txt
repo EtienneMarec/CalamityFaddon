@@ -11,7 +11,7 @@ Mucormycotic =[[File:The Plaguebringer Goliath (Mucormycotic).png|300px]] {{fant
 </Tabber> 
 | environment = Jungle
 | ai = The Plaguebringer Goliath AI
-| damage = {{dv|100|180|226|234}} (Contact)<br/>{{dv|80|136|160|180}} (Plague Stinger)<br/>{{dv|100|180|216|234}} (Plague Missile)<br/>{{dv|120|192|220|240}} (Plague Nuke Barrage)
+| damage = {{mode|{{dv|100|180|226|234}}|{{dv|75|150}}}} (Contact)<br/>{{dv|80|136|160|180}} (Plague Stinger)<br/>{{dv|100|180|216|234}} (Plague Missile)<br/>{{dv|120|192|220|240}} (Plague Nuke Barrage)
 | life = {{mode|{{dv|88,750|142,000|170,400}}|{{dv|70,000|112,000|168,000}}}}
 | defense = {{dv|40|40-60}}
 | dr = 30
@@ -178,10 +178,10 @@ The Plaguebringer Goliath behaves quickly and erratically, using a large and dea
 | name = Plague Homing Missile
 | type = Flying Enemy
 | environment = Jungle
-| damage = {{dv|90|180|210|224}}
+| damage = {{mode|{{dv|90|180|210|224}}|{{dv|60|120}}}}
 | ai = Plague Homing Missile AI
-| life = 1000
-| defense = 10
+| life = {{mode|1000|{{dv|500|1,000}}}}
+| defense = {{mode|10|20}}
 | knockback = 100
 | debuff = Plague
 | debufftip = Rotting from the inside
@@ -206,9 +206,9 @@ The Plaguebringer Goliath behaves quickly and erratically, using a large and dea
 | type = Flying Enemy
 | environment = Jungle
 | ai = Plague Mine AI
-| damage = {{dv|0|200|240|260}}
-| life = 100
-| defense = 0
+| damage = {{mode|{{dv|0|200|240|260}}|{{dv|70|140}}}}
+| life = {{mode|100|{{dv|1,000|2,000}}}}
+| defense = {{mode|0|20}}
 | knockback = 100
 | immune1 = Confused
 | immune2 = Pearl Aura

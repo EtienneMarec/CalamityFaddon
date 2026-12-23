@@ -2,7 +2,7 @@
 | type = Enemy
 | ai = Nuclear Terror AI
 | environment = Acid Rain
-| damage = {{element|Radioactive}} 229 (Contact)<br/>{{element|Radioactive}} {{dv|96|192||220}} (Bullet, Mist)
+| damage = {{element|Radioactive}} {{mode|229|{{dv|135|229}}}} (Contact)<br/>{{element|Radioactive}} {{dv|96|192||220}} (Bullet, Mist)
 | life = 198,230
 | defense = 50
 | dr = 30

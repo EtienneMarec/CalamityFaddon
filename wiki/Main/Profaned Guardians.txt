@@ -38,8 +38,8 @@ The Profaned Guardians will not spawn on their own and must be summoned by using
 | ai = Profaned Guardian (Main) AI
 | environment = The Hallow
 | environment2 = The Underworld
-| life = {{dv|20,000|40,000|50,000}}
-| damage = {{dv|140|240|268|280}} (Contact)<br/>{{dv|120|200|boost=0.1}} (Profaned Spear)<br/>{{dv|140|220|244|256}} (Flare Dust)
+| life = {{mode|{{dv|20,000|40,000|50,000}}|{{dv|80,000|128,000|192,000}}}}
+| damage = {{mode|{{dv|140|240|268|280}}|{{dv|120|240}}}} (Contact)<br/>{{dv|120|200|boost=0.1}} (Profaned Spear)<br/>{{dv|140|220|244|256}} (Flare Dust)
 | defense = 40
 | dr = 30%
 | vulnerable1 = Magic
@@ -104,8 +104,8 @@ The Profaned Guardians will not spawn on their own and must be summoned by using
 | ai = Profaned Guardian (Rock) AI
 | environment = The Hallow
 | environment2 = The Underworld
-| life = {{dv|20,000|40,000|69,000}}
-| damage = {{dv|110|176|200|216}} Contact)<br/>{{dv|120|200|boost=0.1}} (Profaned Spear)
+| life = {{mode|{{dv|20,000|40,000|69,000}}|{{dv|32,000|64,000|96,000}}}}
+| damage = {{mode|{{dv|110|176|200|216}}|{{dv|108|216}}}} Contact)<br/>{{dv|120|200|boost=0.1}} (Profaned Spear)
 | defense = 50
 | dr = 40%
 | knockback = 100
@@ -136,8 +136,8 @@ The Profaned Guardians will not spawn on their own and must be summoned by using
 | ai = Profaned Guardian (Crystal) AI
 | environment = The Hallow
 | environment2 = The Underworld
-| life = {{dv|20,000|40,000|50,000}}
-| damage = {{dv|90|144|168|184}} (Contact)<br/>32 (Fire Orb)
+| life = {{mode|{{dv|20,000|40,000|50,000}}|{{dv|48,000|96,000|144,000}}}}
+| damage = {{mode|{{dv|90|144|168|184}}|0}} (Contact)<br/>32 (Fire Orb)
 | defense = 30
 | dr = 20%
 | knockback = 100

@@ -7237,11 +7237,6 @@
    "page": "Nuclear Terror.txt",
    "lifeRatio": 2.2026
   },
-  "PolterPhantom": {
-   "page": "Polterghast.txt",
-   "lifeRatio": 5.6,
-   "defense": 90
-  },
   "ReaperShark": {
    "page": "Reaper Shark.txt",
    "lifeRatio": 1.9
@@ -9887,7 +9882,8 @@
   },
   "AquaticScourgeHead": {
    "page": "Aquatic Scourge.txt",
-   "lifeRatio": 0.9625
+   "lifeRatio": 0.9625,
+   "defense": 20
   },
   "AquaticUrchin": {
    "page": "Aquatic Urchin.txt",
@@ -10098,15 +10094,162 @@
   },
   "AquaticScourgeBody": {
    "page": "Aquatic Scourge.txt",
+   "defense": 35,
    "lifeRatio": 0.9625
   },
   "AquaticScourgeBodyAlt": {
    "page": "Aquatic Scourge.txt",
+   "defense": 35,
    "lifeRatio": 0.9625
   },
   "AquaticScourgeTail": {
    "page": "Aquatic Scourge.txt",
+   "defense": 45,
    "lifeRatio": 0.9625
+  },
+  "AstrumDeusHead": {
+   "page": "Astral Deus.txt",
+   "defense": 35
+  },
+  "AstrumDeusBody": {
+   "page": "Astral Deus.txt",
+   "defense": 20
+  },
+  "CorruptSlimeSpawn2": {
+   "page": "Corrupt Slime Spawn.txt",
+   "defense": 10
+  },
+  "CrabShroom": {
+   "page": "Crabulon.txt",
+   "defense": 0
+  },
+  "CryogenShield": {
+   "page": "Cryogen.txt",
+   "defense": 0
+  },
+  "DesertScourgeHead": {
+   "page": "Desert Scourge.txt",
+   "defense": 0
+  },
+  "DesertScourgeBody": {
+   "page": "Desert Scourge.txt",
+   "defense": 8
+  },
+  "DesertScourgeTail": {
+   "page": "Desert Scourge.txt",
+   "defense": 18
+  },
+  "DesertNuisanceHead": {
+   "page": "Desert Scourge.txt",
+   "defense": 0
+  },
+  "DesertNuisanceBody": {
+   "page": "Desert Scourge.txt",
+   "defense": 4
+  },
+  "DesertNuisanceTail": {
+   "page": "Desert Scourge.txt",
+   "defense": 7
+  },
+  "Anahita": {
+   "page": "Leviathan and Anahita.txt",
+   "defense": 25
+  },
+  "PolterghastHook": {
+   "page": "Polterghast.txt",
+   "defense": 50
+  },
+  "CosmicLantern": {
+   "page": "Signus_ Envoy of the Devourer.txt",
+   "defense": 85
+  },
+  "CosmicMine": {
+   "page": "Signus_ Envoy of the Devourer.txt",
+   "defense": 0
+  },
+  "AresGaussNuke": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "AresLaserCannon": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "AresPlasmaFlamethrower": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "AresTeslaCannon": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "Artemis": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "Apollo": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "ThanatosHead": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 80
+  },
+  "ThanatosTail": {
+   "page": "The Fabricational Quartet.txt",
+   "defense": 120
+  },
+  "HiveBlob": {
+   "page": "The Hive Mind.txt",
+   "defense": 0
+  },
+  "PerforatorHive": {
+   "page": "The Perforators.txt",
+   "defense": 0
+  },
+  "PerforatorHeadSmall": {
+   "page": "The Perforators.txt",
+   "defense": 0
+  },
+  "PerforatorBodySmall": {
+   "page": "The Perforators.txt",
+   "defense": 8
+  },
+  "PerforatorTailSmall": {
+   "page": "The Perforators.txt",
+   "defense": 18
+  },
+  "PerforatorHeadMedium": {
+   "page": "The Perforators.txt",
+   "defense": 0
+  },
+  "PerforatorBodyMedium": {
+   "page": "The Perforators.txt",
+   "defense": 10
+  },
+  "PerforatorTailMedium": {
+   "page": "The Perforators.txt",
+   "defense": 22
+  },
+  "PerforatorHeadLarge": {
+   "page": "The Perforators.txt",
+   "defense": 0
+  },
+  "PerforatorBodyLarge": {
+   "page": "The Perforators.txt",
+   "defense": 12
+  },
+  "PerforatorTailLarge": {
+   "page": "The Perforators.txt",
+   "defense": 25
+  },
+  "PlagueHomingMissile": {
+   "page": "The Plaguebringer Goliath.txt",
+   "defense": 10
+  },
+  "PlagueMine": {
+   "page": "The Plaguebringer Goliath.txt",
+   "defense": 0
   },
   "DevourerofGodsBody": {
    "page": "The Devourer of Gods.txt",
@@ -10555,6 +10698,306 @@
    64,
    64
   ],
+  "AstrumDeusHead": [
+   200000,
+   320000,
+   384000
+  ],
+  "AstrumDeusBody": [
+   200000,
+   320000,
+   384000
+  ],
+  "AstrumDeusTail": [
+   200000,
+   320000,
+   384000
+  ],
+  "AstrumAureus": [
+   89200,
+   142720,
+   171200
+  ],
+  "BrimstoneElemental": [
+   41000,
+   65600,
+   78720
+  ],
+  "CalamitasClone": [
+   55500,
+   75000,
+   90000
+  ],
+  "Catastrophe": [
+   9200,
+   18400,
+   22050
+  ],
+  "Cataclysm": [
+   11000,
+   22000,
+   26400
+  ],
+  "DarkEnergy": [
+   6000,
+   12000,
+   12000
+  ],
+  "CorruptSlimeSpawn2": [
+   90,
+   180,
+   180
+  ],
+  "CrabShroom": [
+   25,
+   50,
+   50
+  ],
+  "CryogenShield": [
+   1400,
+   1400,
+   1400
+  ],
+  "DesertNuisanceHead": [
+   560,
+   1120,
+   1120
+  ],
+  "DesertNuisanceBody": [
+   560,
+   1120,
+   1120
+  ],
+  "DesertNuisanceTail": [
+   560,
+   1120,
+   1120
+  ],
+  "Leviathan": [
+   60560,
+   96800,
+   116096
+  ],
+  "Anahita": [
+   34700,
+   55520,
+   66560
+  ],
+  "AnahitasIceShield": [
+   650,
+   1300,
+   1300
+  ],
+  "Polterghast": [
+   350000,
+   560000,
+   672000
+  ],
+  "PolterghastHook": [
+   50000,
+   50000,
+   60000
+  ],
+  "PolterPhantom": [
+   35000,
+   72000,
+   120000
+  ],
+  "ProfanedGuardianCommander": [
+   20000,
+   40000,
+   50000
+  ],
+  "ProfanedGuardianDefender": [
+   20000,
+   40000,
+   69000
+  ],
+  "ProfanedGuardianHealer": [
+   20000,
+   40000,
+   50000
+  ],
+  "ProvSpawnOffense": [
+   31875,
+   63750,
+   63750
+  ],
+  "ProvSpawnDefense": [
+   18750,
+   37500,
+   37500
+  ],
+  "ProvSpawnHealer": [
+   30000,
+   30000,
+   30000
+  ],
+  "CosmicLantern": [
+   25,
+   50,
+   50
+  ],
+  "CosmicMine": [
+   3900,
+   3900,
+   3900
+  ],
+  "SupremeCatastrophe": [
+   240000,
+   240000,
+   276000
+  ],
+  "SupremeCataclysm": [
+   240000,
+   240000,
+   276000
+  ],
+  "BrimstoneHeart": [
+   24550,
+   24550,
+   29440
+  ],
+  "AresBody": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "AresGaussNuke": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "AresLaserCannon": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "AresPlasmaFlamethrower": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "AresTeslaCannon": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "Artemis": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "Apollo": [
+   1250000,
+   2000000,
+   2392000
+  ],
+  "ThanatosHead": [
+   960000,
+   1536000,
+   1840000
+  ],
+  "ThanatosBody1": [
+   960000,
+   1536000,
+   1840000
+  ],
+  "ThanatosBody2": [
+   960000,
+   1536000,
+   1840000
+  ],
+  "ThanatosTail": [
+   960000,
+   1536000,
+   1840000
+  ],
+  "HiveBlob": [
+   100,
+   100,
+   100
+  ],
+  "DankCreeper": [
+   90,
+   180,
+   180
+  ],
+  "SulphurousSharkron": [
+   8000,
+   16000,
+   16000
+  ],
+  "OldDukeToothBall": [
+   5000,
+   10000,
+   10000
+  ],
+  "PerforatorHive": [
+   4500,
+   7200,
+   8640
+  ],
+  "PerforatorHeadSmall": [
+   1000,
+   2000,
+   2400
+  ],
+  "PerforatorBodySmall": [
+   1000,
+   2000,
+   2400
+  ],
+  "PerforatorTailSmall": [
+   1000,
+   2000,
+   2400
+  ],
+  "PerforatorHeadLarge": [
+   2250,
+   4500,
+   5400
+  ],
+  "PerforatorBodyLarge": [
+   2250,
+   4500,
+   5400
+  ],
+  "PerforatorTailLarge": [
+   2250,
+   4500,
+   5400
+  ],
+  "PlagueHomingMissile": [
+   1000,
+   1000,
+   1000
+  ],
+  "PlagueMine": [
+   100,
+   100,
+   100
+  ],
+  "CrimulanPaladin": [
+   4750,
+   7600,
+   9120
+  ],
+  "SplitCrimulanPaladin": [
+   804,
+   1608,
+   1928
+  ],
+  "EbonianPaladin": [
+   5350,
+   8560,
+   10240
+  ],
+  "SplitEbonianPaladin": [
+   1200,
+   2400,
+   2880
+  ],
   "EidolonWyrmBody": [
    160000,
    320000,
@@ -10694,6 +11137,520 @@
    300000,
    300000,
    345000
+  ]
+ },
+ "fullDamage": {
+  "AquaticScourgeHead": [
+   80,
+   176,
+   187,
+   198
+  ],
+  "AquaticScourgeBody": [
+   65,
+   104,
+   128,
+   136
+  ],
+  "AquaticScourgeBodyAlt": [
+   65,
+   104,
+   128,
+   136
+  ],
+  "AquaticScourgeTail": [
+   45,
+   72,
+   96,
+   104
+  ],
+  "AstrumDeusHead": [
+   120,
+   240,
+   268,
+   280
+  ],
+  "AstrumDeusBody": [
+   100,
+   160,
+   192,
+   200
+  ],
+  "AstrumDeusTail": [
+   80,
+   128,
+   160,
+   168
+  ],
+  "AstrumAureus": [
+   80,
+   176,
+   198,
+   209
+  ],
+  "BrimstoneElemental": [
+   60,
+   96,
+   120,
+   136
+  ],
+  "CalamitasClone": [
+   70,
+   112,
+   128,
+   136
+  ],
+  "Catastrophe": [
+   65,
+   130,
+   150,
+   162
+  ],
+  "Cataclysm": [
+   60,
+   120,
+   138,
+   148
+  ],
+  "CeaselessVoid": [
+   150,
+   300,
+   330,
+   348
+  ],
+  "DarkEnergy": [
+   120,
+   240,
+   264,
+   278
+  ],
+  "CorruptSlimeSpawn2": [
+   30,
+   60,
+   60,
+   60
+  ],
+  "Crabulon": [
+   40,
+   64,
+   80,
+   88
+  ],
+  "CrabShroom": [
+   25,
+   50,
+   62,
+   70
+  ],
+  "Cryogen": [
+   50,
+   115,
+   138,
+   161
+  ],
+  "CryogenShield": [
+   50,
+   100,
+   120,
+   134
+  ],
+  "DesertScourgeHead": [
+   300,
+   660,
+   840,
+   990
+  ],
+  "DesertScourgeBody": [
+   160,
+   320,
+   400,
+   440
+  ],
+  "DesertScourgeTail": [
+   12,
+   24,
+   30,
+   32
+  ],
+  "DesertNuisanceHead": [
+   30,
+   60,
+   60,
+   70
+  ],
+  "DesertNuisanceBody": [
+   16,
+   32,
+   32,
+   36
+  ],
+  "DesertNuisanceTail": [
+   10,
+   20,
+   20,
+   24
+  ],
+  "Yharon": [
+   330,
+   528,
+   660,
+   759
+  ],
+  "Leviathan": [
+   90,
+   216,
+   240,
+   252
+  ],
+  "Anahita": [
+   70,
+   112,
+   136,
+   144
+  ],
+  "AnahitasIceShield": [
+   55,
+   110,
+   126,
+   136
+  ],
+  "Polterghast": [
+   150,
+   240,
+   264,
+   280
+  ],
+  "PolterPhantom": [
+   210,
+   336,
+   360,
+   392
+  ],
+  "ProfanedGuardianCommander": [
+   140,
+   240,
+   268,
+   280
+  ],
+  "ProfanedGuardianDefender": [
+   110,
+   176,
+   200,
+   216
+  ],
+  "ProfanedGuardianHealer": [
+   90,
+   144,
+   168,
+   184
+  ],
+  "ProvSpawnOffense": [
+   120,
+   240,
+   264,
+   278
+  ],
+  "ProvSpawnDefense": [
+   100,
+   200,
+   220,
+   232
+  ],
+  "Signus": [
+   175,
+   315,
+   351,
+   369
+  ],
+  "CosmicLantern": [
+   110,
+   220,
+   242,
+   256
+  ],
+  "CosmicMine": [
+   150,
+   300,
+   300,
+   320
+  ],
+  "StormWeaverHead": [
+   140,
+   280,
+   308,
+   324
+  ],
+  "StormWeaverBody": [
+   100,
+   160,
+   192,
+   208
+  ],
+  "StormWeaverTail": [
+   80,
+   128,
+   160,
+   176
+  ],
+  "SupremeCalamitas": [
+   350,
+   560,
+   592,
+   608
+  ],
+  "DevourerofGodsHead": [
+   300,
+   600,
+   650,
+   680
+  ],
+  "DevourerofGodsBody": [
+   180,
+   306,
+   340,
+   357
+  ],
+  "DevourerofGodsTail": [
+   150,
+   225,
+   289,
+   306
+  ],
+  "Artemis": [
+   300,
+   480,
+   512,
+   528
+  ],
+  "Apollo": [
+   320,
+   512,
+   544,
+   560
+  ],
+  "ThanatosHead": [
+   350,
+   560,
+   592,
+   608
+  ],
+  "ThanatosBody1": [
+   300,
+   480,
+   512,
+   528
+  ],
+  "ThanatosBody2": [
+   300,
+   480,
+   512,
+   528
+  ],
+  "ThanatosTail": [
+   250,
+   400,
+   424,
+   440
+  ],
+  "DankCreeper": [
+   25,
+   50,
+   62,
+   68
+  ],
+  "Dragonfolly": [
+   160,
+   256,
+   288,
+   304
+  ],
+  "WildBumblebirb": [
+   60,
+   100,
+   110,
+   116
+  ],
+  "OldDuke": [
+   200,
+   224,
+   280,
+   294
+  ],
+  "SulphurousSharkron": [
+   180,
+   270,
+   300,
+   315
+  ],
+  "OldDukeToothBall": [
+   180,
+   270,
+   300,
+   315
+  ],
+  "PerforatorHive": [
+   30,
+   54,
+   63,
+   72
+  ],
+  "PerforatorHeadSmall": [
+   30,
+   60,
+   72,
+   80
+  ],
+  "PerforatorBodySmall": [
+   18,
+   36,
+   42,
+   46
+  ],
+  "PerforatorTailSmall": [
+   10,
+   20,
+   26,
+   30
+  ],
+  "PerforatorHeadMedium": [
+   35,
+   70,
+   84,
+   92
+  ],
+  "PerforatorBodyMedium": [
+   21,
+   42,
+   50,
+   54
+  ],
+  "PerforatorTailMedium": [
+   14,
+   28,
+   34,
+   38
+  ],
+  "PerforatorHeadLarge": [
+   45,
+   90,
+   108,
+   118
+  ],
+  "PerforatorBodyLarge": [
+   24,
+   48,
+   54,
+   60
+  ],
+  "PerforatorTailLarge": [
+   18,
+   36,
+   42,
+   46
+  ],
+  "PlaguebringerGoliath": [
+   100,
+   180,
+   226,
+   234
+  ],
+  "PlagueHomingMissile": [
+   90,
+   180,
+   210,
+   224
+  ],
+  "PlagueMine": [
+   0,
+   200,
+   240,
+   260
+  ],
+  "CrimulanPaladin": [
+   50,
+   100,
+   120,
+   130
+  ],
+  "SplitCrimulanPaladin": [
+   45,
+   90,
+   108,
+   118
+  ],
+  "EbonianPaladin": [
+   45,
+   90,
+   108,
+   118
+  ],
+  "SplitEbonianPaladin": [
+   40,
+   80,
+   96,
+   104
+  ],
+  "SlimeGodCore": [
+   40,
+   80,
+   96,
+   104
+  ],
+  "GreatSandShark": [
+   90,
+   140,
+   190,
+   210
+  ],
+  "NuclearTerror": [
+   229,
+   229,
+   229,
+   229
+  ],
+  "CannonballJellyfish": [
+   300,
+   400,
+   400,
+   400
+  ]
+ },
+ "fullDamagePhase2": {
+  "StormWeaverHead": [
+   180,
+   360,
+   396,
+   418
+  ],
+  "StormWeaverBody": [
+   120,
+   192,
+   224,
+   250
+  ],
+  "StormWeaverTail": [
+   100,
+   160,
+   192,
+   210
+  ],
+  "DevourerofGodsHead": [
+   350,
+   700,
+   750,
+   780
+  ],
+  "DevourerofGodsBody": [
+   220,
+   374,
+   425,
+   442
+  ],
+  "DevourerofGodsTail": [
+   180,
+   306,
+   340,
+   357
   ]
  }
 }

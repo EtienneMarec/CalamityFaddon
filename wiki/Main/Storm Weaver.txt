@@ -83,7 +83,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | namesub = Armored
 | ai = Storm Weaver AI
 | life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
-| damage = {{dv|140|boost=0.1}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
+| damage = {{mode|{{dv|140|boost=0.1}}|{{dv|180|360}}}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
 | defense = 0
 | dr = 99.99%
 | knockback = 100
@@ -101,7 +101,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | namesub = Armored
 | ai = Storm Weaver AI
 | life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
-| damage = {{dv|100|160|192|208}}
+| damage = {{mode|{{dv|100|160|192|208}}|{{dv|90|180}}}}
 | defense = 0
 | dr = 99.99%
 | knockback = 100
@@ -115,7 +115,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | namesub = Armored
 | ai = Storm Weaver AI
 | life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
-| damage = {{dv|80|128|160|176}}
+| damage = {{mode|{{dv|80|128|160|176}}|{{dv|80|160}}}}
 | defense = 0
 | knockback = 100
 | type = Boss
@@ -133,7 +133,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | ai = Storm Weaver AI
 | life = 742,500 / 825,500<br/>
 {{expert|1,188,720 / 1,320,800}}
-| damage = {{dv|180|360|396|418}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
+| damage = {{mode|{{dv|180|360|396|418}}|{{dv|180|360}}}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
 | defense = 0
 | knockback = 100
 | type = Boss
@@ -152,7 +152,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | ai = Storm Weaver AI
 | life = 742,500 / 825,500<br/>
 {{expert|1,188,720 / 1,320,800}}
-| damage = {{dv|120|192|224|250}}
+| damage = {{mode|{{dv|120|192|224|250}}|{{dv|90|180}}}}
 | defense = 0
 | knockback = 100
 | type = Boss
@@ -167,7 +167,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | ai = Storm Weaver AI
 | life = 742,500 / 825,500<br/>
 {{expert|1,188,720 / 1,320,800}}
-| damage = {{dv|100|160|192|210}}
+| damage = {{mode|{{dv|100|160|192|210}}|{{dv|80|160}}}}
 | defense = 0
 | knockback = 100
 | type = Boss

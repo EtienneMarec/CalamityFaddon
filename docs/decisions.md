@@ -7999,3 +7999,20 @@ Dans les deux modes. La page donne 20/36/45/54 en phase 1 et 35/63/81/90 en phas
 Or Calamity n'inflige des dégâts de contact qu'en phase 2 : le boss faisait 20 au lieu de 35 (32 partout en Expert et au-delà).
 - **[technique]** Les valeurs de la phase 2 sont écrites dans la classe, `gen_stats.py` saute ce boss. Master : 1,5 fois la difficulté en cours.
 - **[choix]** La phase 1 reste sans dégât de contact, comme dans Calamity, bien que la page donne 20/36/45/54 (à trancher).
+
+### Boss de Calamity et leurs serviteurs : dégâts de contact, vie, défense (`tools/npc_boxes.json`, `Common/NPCs/WikiContactDamage.cs`, 24/12)
+
+Full Fandom seulement. `gen_stats.py` ne lisait que la première infobox d'une page, et jamais une ligne « X (Contact) » : aucun boss n'avait les dégâts de contact de
+sa page, et leurs serviteurs n'avaient rien. `npc_boxes.json` dit quelle infobox décrit quelle classe.
+- **[choix]** Toutes ces valeurs restent en Full Fandom, même celles qui ne sont pas de 2022 (à trancher) : Calamity a baissé le contact en refaisant les
+  attaques de ses boss. Calamity++ garde celles de Calamity. Les pages donnent les deux avec `{{mode}}`.
+- Une valeur par difficulté, exactement celle de la page. Master : 1,5 fois la difficulté en cours.
+- Phases : Storm Weaver sans armure et dernière phase du Devourer of Gods ont leurs propres valeurs ; Old Duke x1,2 et x1,3, Polterghast x1,2 et x1,4, charge du
+  Dragonfolly x1,17 (multiplicateurs de Calamity réglés d'après la page).
+- **[choix]** Une valeur unique sur la page (Cryogen's Shield : 1400 de vie) vaut dans toutes les difficultés. Une valeur absente en Normal (Cosmic Mine) : la moitié
+  de la première donnée.
+- **[choix]** Brimstone Elemental, Calamitas, Astrum Aureus : valeurs d'avant Providence ou Moon Lord, Calamity n'ayant plus de second palier.
+- **[technique]** Pas repris : la vie du cœur du Slime God (intouchable), celle des morceaux du Perforator moyen (la page donne le total), Dark Heart (blague), le Ravager.
+- **Boss Rush** (tous les modes) : la vie de la page ne s'y applique plus. Calamity y donne une autre vie à ses boss, et le ratio de la page la multipliait (87,5 fois
+  pour le Desert Scourge).
+- **Clone du Polterghast** (tous les modes) : il recevait la vie du boss entier (x5,6) parce qu'il porte son nom. Calamity++ : 62 500 comme Calamity ; Full : 35 000.

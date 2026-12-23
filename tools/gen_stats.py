@@ -28,6 +28,7 @@ from calamity_renames import load as load_renames  # noqa: E402
 OUT = os.path.join(ROOT, "WikiData", "stats.json")
 REPORT = os.path.join(ROOT, "reports", "stats.md")
 DECISIONS = os.path.join(ROOT, "tools", "stats_decisions.json")
+BOXES = os.path.join(ROOT, "tools", "npc_boxes.json")
 MAX_RATIO = 5.0
 
 PLAIN = re.compile(r"^-?[\d,]+(?:\.\d+)?%?$")
@@ -53,6 +54,127 @@ def life_levels(raw):
     if len(out) < 2 or None in out:
         return None
     return [int(v) for v in (out + [out[-1]] * 2)[:3]]
+
+
+def npc_boxes(text):
+    """Toutes les infobox de PNJ d'une page : liste de {champ: texte}."""
+    out = []
+    for m in re.finditer(r"\{\{\s*(?:npc|enemy|boss) infobox", text, re.I):
+        depth, i = 0, m.start()
+        while i < len(text):
+            if text.startswith("{{", i):
+                depth, i = depth + 1, i + 2
+            elif text.startswith("}}", i):
+                depth, i = depth - 1, i + 2
+                if not depth:
+                    break
+            else:
+                i += 1
+        out.append(parse_fields(text[m.start():i]))
+    return out
+
+
+def parse_fields(box):
+    """Champs d'une infobox ; les « | » des modeles et des liens imbriques ne separent rien."""
+    inner, parts, depth, last = box[2:-2], [], 0, 0
+    for m in re.finditer(r"\{\{|\}\}|\[\[|\]\]|\|", inner):
+        if m.group() == "|":
+            if depth == 0:
+                parts.append(inner[last:m.start()])
+                last = m.end()
+        else:
+            depth += 1 if m.group() in ("{{", "[[") else -1
+    parts.append(inner[last:])
+    fields = {}
+    for part in parts[1:]:
+        key, sep, value = part.partition("=")
+        if sep:
+            fields.setdefault(key.strip().lower(), value.strip())
+    return fields
+
+
+def dv_levels(raw):
+    """{{dv|normal|expert|rev|death}} ou nombre simple -> quatre valeurs (boost : voir Template:Difficulty value)."""
+    m = re.match(r"\{\{\s*dv\s*\|([^{}]*)\}\}", raw, re.I)
+    if not m:
+        return [int(raw.replace(",", ""))] * 4
+    parts = [p.strip() for p in m.group(1).split("|")]
+    boost = next((float(p.split("=")[1]) for p in parts if p.startswith("boost")), None)
+    v = [int(p.replace(",", "")) if p else None for p in parts if "=" not in p][:4]
+    if boost is not None:
+        expert = v[1] if len(v) > 1 and v[1] is not None else v[0] * 2
+        return [v[0], expert, int(expert * (1 + boost) + 1e-6), int(expert * (1 + boost * 1.6) + 1e-6)]
+    v += [None] * (4 - len(v))
+    if v[0] is None:  # n'existe pas en Normal d'apres la page (Cosmic Mine) : moitie de la premiere valeur, comme en Expert
+        first = next(x for x in v if x is not None)
+        v[0], v[1] = first // 2, v[1] if v[1] is not None else first
+    out = []
+    for x in v:
+        out.append(x if x is not None else out[-1])
+    return out
+
+
+def rows(raw):
+    """Lignes d'un champ : [(valeur brute, etiquette)]. L'etiquette suit la valeur, ou la precede en gras (« '''Contact:''' »)."""
+    v = re.sub(r"\{\{\s*(?:element|defense damage)[^{}]*\}\}", " ", clean(raw), flags=re.I)
+    v = re.sub(r"\}\}\s*/\s*\{\{\s*death\s*\|", "|", v, flags=re.I)  # « {{dv|300|600|650}} / {{death|680}} »
+    v = re.sub(r"(\d)\s*/\s*\{\{\s*expert\s*\|([\d,]+)\}\}", r"\1|\2", v, flags=re.I)  # « 25 / {{expert|50}} »
+    v = re.sub(r"^([\d,]+)\|([\d,]+)$", r"{{dv|\1|\2}}", v.strip())
+    v = re.sub(r"\{\{\s*revengeance\s*\|([\d,]+)\}\}", r"{{dv|||\1}}", v, flags=re.I)
+    out, title = [], ""
+    for line in re.split(r"<br\s*/?>", v):
+        line = line.strip()
+        m = re.fullmatch(r"'''\s*(.*?)\s*:?\s*'''", line)
+        if m:
+            title = m.group(1)
+            continue
+        m = re.match(r"(\{\{\s*dv\s*\|[^{}]*\}\}|\d[\d,]*)\s*(.*)$", line, re.I | re.S)
+        if m:
+            out.append((m.group(1), (title + " " + m.group(2)).strip()))
+    return out
+
+
+def pick_row(raw, label, contact):
+    """Valeur d'une ligne : celle qui porte l'etiquette demandee, le contact pour les degats, sinon la premiere."""
+    found = rows(raw)
+    if label:
+        found = [r for r in found if re.search(rf"\b{label}\b", r[1], re.I) and (not contact or label != "Split" or "Contact" in r[1])]
+    elif contact:
+        found = [r for r in found if re.search(r"contact|charge", r[1], re.I)] or (found if len(found) == 1 and not found[0][1] else [])
+    return dv_levels(found[0][0]) if found else None
+
+
+def read_boxes(classes, npcs, full_npcs, full_life, full_damage, full_damage2):
+    """Boss et serviteurs decrits par les autres infobox d'une page, ou dont les degats ont une ligne par attaque."""
+    todo = {k: v for k, v in json.load(open(BOXES, encoding="utf-8")).items() if not k.startswith("_")}
+    for title, boxes in todo.items():
+        file = re.sub(r"[:/]", "_", title.replace("'", "_s")).replace(", ", "_ ") + ".txt"
+        with open(os.path.join(ROOT, "wiki", "Main", file), encoding="utf-8") as fh:
+            found = npc_boxes(fh.read())
+        for index, targets in boxes.items():
+            fields = {k: pick_mode(v, "fandom") for k, v in found[int(index)].items()}
+            for target in targets:
+                cls, _, label = target.partition("@")
+                skip = set(re.findall(r"-(\w+)", cls))
+                second = "+phase2" in cls
+                cls = re.match(r"\w+", cls).group()
+                assert cls in classes, f"npc_boxes.json : classe inconnue {cls} ({title})"
+                damage = pick_row(fields.get("damage"), label, True)
+                if damage and any(damage):
+                    (full_damage2 if second else full_damage)[cls] = damage
+                if second:
+                    continue
+                text = open(os.path.join(ROOT, classes[cls][0]), encoding="utf-8-sig", errors="replace").read()
+                code = npc_code(text)
+                if "life" not in skip and "life" in fields:
+                    row = next((r for r in rows(fields["life"]) if not label or label != "Split" or "Split" in r[1]), None)
+                    if row:
+                        full_life[cls] = dv_levels(row[0])[:3]
+                if "defense" not in skip and "defense" in fields:
+                    raw = re.sub(r"\{\{\s*expert\s*\|\s*(\d+)([^{}]*)\}\}", r"\1\2", fields["defense"])
+                    defense = pick_row(raw, label, False)
+                    if defense and defense[0] != npcs.get(cls, {}).get("defense", code["defense"]):
+                        full_npcs.setdefault(cls, {"page": file})["defense"] = defense[0]
 
 
 def number(raw):
@@ -188,7 +310,7 @@ def main():
         f = {k: pick_mode(v, "plus") for k, v in raw_fields.items()}
         for match in page.get("calamity", []):
             cls = match["class"]
-            if cls not in classes:
+            if cls not in classes or cls == "PolterPhantom":  # clone du Polterghast : sa propre infobox (npc_boxes.json)
                 continue
             path, kind = classes[cls]
             # Une infobox de PNJ ne s'applique qu'à un ModNPC, une infobox d'objet qu'à un ModItem
@@ -301,6 +423,9 @@ def main():
                 elif w is not None and (c is None or abs(w - c) > 1e-6):
                     place(cls, page, "defense", int(w), target_for("defense", w, c, old.get("defense")), npcs, full_npcs)
 
+    full_damage, full_damage2 = {}, {}
+    read_boxes(classes, npcs, full_npcs, full_life, full_damage, full_damage2)
+
     # Segments de ver (et variantes) qui reprennent le nom d'un autre PNJ (GetText("NPCs.XHead.DisplayName")) : même
     # ratio de vie que lui. Sinon le corps garde sa vie d'origine et la tête, qui s'aligne sur le segment suivant,
     # apparaît avec 5 000 PV sur 350 000 (Desert Scourge, passe 1.6).
@@ -334,7 +459,8 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump({"_generated_by": "tools/gen_stats.py", "items": items, "npcs": npcs,
-                   "fullItems": full_items, "fullNpcs": full_npcs, "fullLife": full_life}, fh, indent=1, ensure_ascii=False)
+                   "fullItems": full_items, "fullNpcs": full_npcs, "fullLife": full_life,
+                   "fullDamage": full_damage, "fullDamagePhase2": full_damage2}, fh, indent=1, ensure_ascii=False)
 
     def fmt(v):
         return "-" if v is None else f"{v:g}"

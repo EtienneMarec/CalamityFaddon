@@ -4,7 +4,7 @@
 | environment = Sulphurous Sea
 | ai = The Old Duke AI
 | life = {{mode|{{dv|412,500|660,000|792,000}}|{{dv|412,500|660,000|989,952}}}}
-| damage = {{dv|200|224|280|294}} (Contact in Phase 1)<br/>{{dv|192|268|336|352}} (Contact in Phase 2)<br/>{{dv|208|291|364|382}} (Contact in Phase 3)<br/>{{dv|150|240|264|276}} (Gore vomit)<br/>{{dv|280|400|boost=0.1}} (Vortex)
+| damage = {{mode|{{dv|200|224|280|294}}|{{dv|140|280}}}} (Contact in Phase 1)<br/>{{mode|{{dv|192|268|336|352}}|{{dv|154|308}}}} (Contact in Phase 2)<br/>{{mode|{{dv|208|291|364|382}}|{{dv|168|336}}}} (Contact in Phase 3)<br/>{{dv|150|240|264|276}} (Gore vomit)<br/>{{dv|280|400|boost=0.1}} (Vortex)
 | knockback = 100
 | defense = 100 (attacking)<br/>0 (exhausted)
 | dr = 50% / 0
@@ -99,8 +99,8 @@ Its attack cycle during Phase 3 was the same as Phase 2, though its charges and 
 | type = Enemy
 | ai = Sulphurous Sharkron AI
 | environment = Sulphurous Sea
-| life = {{dv|8,000|16,000}}
-| damage = {{dv|180|270|300|315}} (Contact)<br/>{{dv|150|240|264|276}} (Gore)
+| life = {{mode|{{dv|8,000|16,000}}|{{dv|6,000|12,000}}}}
+| damage = {{mode|{{dv|180|270|300|315}}|{{dv|120|240}}}} (Contact)<br/>{{dv|150|240|264|276}} (Gore)
 | defense = 100
 | knockback = 100
 | debuff  = Irradiated
@@ -127,8 +127,8 @@ Its attack cycle during Phase 3 was the same as Phase 2, though its charges and 
 | type = Enemy
 | ai = Tooth Ball AI
 | environment = Sulphurous Sea
-| life = {{dv|5,000|10,000}}
-| damage = {{dv|180|270|300|315}} (Contact)<br/>{{dv|150|240|264|276}} (Homing tooth)<br/>{{dv|180|288|316|332}} (Sulphur cloud)
+| life = {{mode|{{dv|5,000|10,000}}|{{dv|8,000|16,000}}}}
+| damage = {{mode|{{dv|180|270|300|315}}|{{dv|120|240}}}} (Contact)<br/>{{dv|150|240|264|276}} (Homing tooth)<br/>{{dv|180|288|316|332}} (Sulphur cloud)
 | defense = 0
 | knockback = 100
 | immune1 = Confused

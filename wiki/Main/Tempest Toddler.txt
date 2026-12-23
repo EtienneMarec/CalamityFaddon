@@ -25,7 +25,7 @@
 | namesub = Boss Servant
 | knockback = 100
 | life = {{mode|{{dv|3,375|6,750|9,500}}|{{dv|3,375|6,750|8,100}}}}
-| damage = {{element|Unholy}} {{dv|60|100|110|116}}
+| damage = {{element|Unholy}} {{mode|{{dv|60|100|110|116}}|{{dv|90|180}}}}
 | defense = 20
 | hardmode = yes
 | postml = yes

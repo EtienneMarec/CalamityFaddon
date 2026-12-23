@@ -97,7 +97,7 @@ When summoned, he will make a {{sound|loud cosmic screech|DevourerSpawn.wav}} in
 | name = The Devourer of Gods Head
 | ai = Torch God AI
 | life = {{mode|{{dv|888,750|1,422,000|1,706,400}}|{{dv|750,000|1,200,000|1,440,000}}}}
-| damage = {{dv|300|600|650}} / {{death|680}}
+| damage = {{mode|{{dv|300|600|650}} / {{death|680}}|{{dv|235|470}}}}
 | defense = 50
 | vulnerable1 = Slash
 | resistant1 = Magic
@@ -125,7 +125,7 @@ When summoned, he will make a {{sound|loud cosmic screech|DevourerSpawn.wav}} in
 | name = The Devourer of Gods Body
 | ai = Torch God AI
 | life = {{mode|{{dv|888,750|1,422,000|1,706,400}}|{{dv|750,000|1,200,000|1,440,000}}}}
-| damage = {{dv|180|306|340|357}} (Contact)<br/>{{dv|160|276|304|320}} (Laser)
+| damage = {{mode|{{dv|180|306|340|357}}|{{dv|120|240}}}} (Contact)<br/>{{dv|160|276|304|320}} (Laser)
 | defense = 70
 | dr = 92.5
 | vulnerable1 = Slash
@@ -152,7 +152,7 @@ When summoned, he will make a {{sound|loud cosmic screech|DevourerSpawn.wav}} in
 | name = The Devourer of Gods Tail
 | ai = Torch God AI
 | life = {{mode|{{dv|888,750|1,422,000|1,706,400}}|{{dv|750,000|1,200,000|1,440,000}}}}
-| damage = {{dv|150|225|289|306}}
+| damage = {{mode|{{dv|150|225|289|306}}|{{dv|100|200}}}}
 | defense = 50
 | vulnerable1 = Slash
 | resistant1 = Magic
@@ -220,7 +220,7 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 | namesub = Final Phase
 | image = The Devourer of Gods Final Phase Head.png
 | life = {{mode|533,250 / 888,750<br/>{{expert|853,200 / 1,422,000}}<br/>{{revengeance|1,023,840 / 1,706,400}}|450,000 / 750,000<br/>{{expert|720,000 / 1,200,000}}<br/>{{revengeance|864,000 / 1,440,000}}}}
-| damage = {{dv|350|700|750}} / {{death|780}} (Contact)<br/>{{dv|160|276|304|320}} (Laser Wall)<br/>{{dv|180|300|332|348}} (God Slayer Fireball)
+| damage = {{mode|{{dv|350|700|750}} / {{death|780}}|{{dv|235|470}}}} (Contact)<br/>{{dv|160|276|304|320}} (Laser Wall)<br/>{{dv|180|300|332|348}} (God Slayer Fireball)
 | defense = 50
 | resistant1 = Magic
 | resistant2 = Poison
@@ -248,7 +248,7 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 | namesub = Final Phase
 | image = The Devourer of Gods Final Phase Body.png
 | life = {{mode|533,250 / 888,750<br/>{{expert|853,200 / 1,422,000}}<br/>{{revengeance|1,023,840 / 1,706,400}}|450,000 / 750,000<br/>{{expert|720,000 / 1,200,000}}<br/>{{revengeance|864,000 / 1,440,000}}}}
-| damage = {{dv|220|374|425|442}} (Contact)
+| damage = {{mode|{{dv|220|374|425|442}}|{{dv|120|240}}}} (Contact)
 | defense = 70
 | dr = 92.5
 | resistant1 = Magic
@@ -277,7 +277,7 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 | namesub = Final Phase
 | image = The Devourer of Gods Final Phase Tail.png
 | life = {{mode|533,250 / 888,750<br/>{{expert|853,200 / 1,422,000}}<br/>{{revengeance|1,023,840 / 1,706,400}}|450,000 / 750,000<br/>{{expert|720,000 / 1,200,000}}<br/>{{revengeance|864,000 / 1,440,000}}}}
-| damage = {{dv|180|306|340|357}} (Contact)
+| damage = {{mode|{{dv|180|306|340|357}}|{{dv|100|200}}}} (Contact)
 | defense = 50
 | resistant1 = Magic
 | resistant2 = Poison

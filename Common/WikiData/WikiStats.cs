@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Text.Json;
 using CalamityFandom.Common.Config;
+using CalamityMod.Events;
 using CalamityMod.Systems.Collections;
 using CalamityMod.Rarities;
 using Terraria;
@@ -49,11 +50,17 @@ namespace CalamityFandom.Common.WikiData
             public Dictionary<string, NPCStats> FullNpcs { get; set; } = new();
             /// <summary>Life in Normal, Expert and Revengeance, for the pages that give it: applied only in Full Fandom mode.</summary>
             public Dictionary<string, int[]> FullLife { get; set; } = new();
+            /// <summary>Contact damage in Normal, Expert, Revengeance and Death: applied only in Full Fandom mode.</summary>
+            public Dictionary<string, int[]> FullDamage { get; set; } = new();
+            /// <summary>Contact damage of the second phase (Storm Weaver without armor, last phase of the Devourer of Gods).</summary>
+            public Dictionary<string, int[]> FullDamagePhase2 { get; set; } = new();
         }
 
         public static Dictionary<string, ItemStats> Items { get; private set; } = new();
         public static Dictionary<string, NPCStats> NPCs { get; private set; } = new();
         public static Dictionary<string, int[]> LifeByDifficulty { get; private set; } = new();
+        public static Dictionary<string, int[]> DamageByDifficulty { get; private set; } = new();
+        public static Dictionary<string, int[]> DamagePhase2 { get; private set; } = new();
 
         /// <summary>
         /// Layers by mode: wiki stats, then extreme gaps (Full Fandom) or manual balancing from
@@ -66,6 +73,8 @@ namespace CalamityFandom.Common.WikiData
             Items = file.Items;
             NPCs = file.Npcs;
             LifeByDifficulty = FandomMode.IsFull ? file.FullLife : new();
+            DamageByDifficulty = FandomMode.IsFull ? file.FullDamage : new();
+            DamagePhase2 = FandomMode.IsFull ? file.FullDamagePhase2 : new();
             if (FandomMode.IsFull)
                 Overlay(file.FullItems, file.FullNpcs);
             if (FandomMode.IsPlus && Mod.FileExists("Balance/stats.json"))
@@ -73,6 +82,10 @@ namespace CalamityFandom.Common.WikiData
                 var balance = JsonSerializer.Deserialize<StatsFile>(Mod.GetFileBytes("Balance/stats.json"), options);
                 Overlay(balance.Items, balance.Npcs);
             }
+            // The life by difficulty is an exact value: the ratio would multiply it a second time
+            foreach (string name in LifeByDifficulty.Keys)
+                if (NPCs.TryGetValue(name, out var npc))
+                    npc.LifeRatio = null;
         }
 
         private static void Overlay(Dictionary<string, ItemStats> items, Dictionary<string, NPCStats> npcs)
@@ -109,6 +122,8 @@ namespace CalamityFandom.Common.WikiData
             Items = new();
             NPCs = new();
             LifeByDifficulty = new();
+            DamageByDifficulty = new();
+            DamagePhase2 = new();
         }
 
         /// <summary>Wiki rarity (Terraria numbering extended by Calamity) to the in-game identifier.</summary>
@@ -163,7 +178,8 @@ namespace CalamityFandom.Common.WikiData
 
         public static void Apply(NPC npc, NPCStats stats)
         {
-            if (stats.LifeRatio is float lifeRatio)
+            // Calamity gives its bosses another life during the Boss Rush: the ratio of the page would multiply that one
+            if (stats.LifeRatio is float lifeRatio && !BossRushEvent.BossRushActive)
                 npc.lifeMax = Math.Max(1, (int)Math.Round(npc.lifeMax * lifeRatio));
             if (stats.DamageRatio is float damageRatio)
                 npc.damage = Math.Max(0, (int)Math.Round(npc.damage * damageRatio));
@@ -198,9 +214,15 @@ namespace CalamityFandom.Common.WikiData
                     NPCID.Sets.NeedsExpertScaling[npc.Type] = true;
         }
 
+        public override void SetDefaults(NPC npc)
+        {
+            if (!BossRushEvent.BossRushActive)
+                npc.lifeMax = WikiStats.LifeByDifficulty[npc.ModNPC.Name][0];
+        }
+
         public override void ApplyDifficultyAndPlayerScaling(NPC npc, int numPlayers, float balance, float bossAdjustment)
         {
-            if (!Main.expertMode)
+            if (!Main.expertMode || BossRushEvent.BossRushActive)
                 return;
             int[] life = WikiStats.LifeByDifficulty[npc.ModNPC.Name];
             double value = CalamityMod.World.CalamityWorld.revenge ? life[2] : life[1];

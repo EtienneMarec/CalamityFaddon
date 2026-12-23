@@ -21,7 +21,7 @@
 | buff = Mushy | bufflink = yes
 | bufftip = Increased defense and life regen
 | buffduration= Infinite (while passive)
-| damage = 0 (Passive)<br/>{{defense damage}} {{dv|40|64|80|88||120}} (Contact)<br/>{{dv|32|48|60|68||90}} (Mushroom)
+| damage = 0 (Passive)<br/>{{defense damage}} {{mode|{{dv|40|64|80|88||120}}|{{dv|40|64}}}} (Contact)<br/>{{dv|32|48|60|68||90}} (Mushroom)
 | money = {{value|0|10}}
 | Glowing Mushroom|{{dv|20-30|25-35}}|100%
 | Mushroom Grass Seeds|{{dv|3-6|5-10}}|100%
@@ -156,8 +156,8 @@ Crabulon enrages outside of the Glowing Mushroom biome and on the [[Surface]], i
 | name = Crab Shroom
 | type = Flying Enemy
 | environment = Glowing Mushroom biome
-| damage = {{dv|25|50|62|70||75}}
-| life = {{dv|25|50||||75}}
+| damage = {{mode|{{dv|25|50|62|70||75}}|{{dv|18|36}}}}
+| life = {{mode|{{dv|25|50||||75}}|{{dv|15|30}}}}
 | defense = 0
 | knockback = 25
 | immune1 = Confused

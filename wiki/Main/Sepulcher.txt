@@ -90,7 +90,7 @@ Throwing [[Holy Water]] onto the first Sepulcher Supreme Calamitas spawns will c
 | float = none
 | type = Flying Enemy
 | name = Brimstone Heart
-| life = {{dv|24,550||29,440}}
+| life = {{mode|{{dv|24,550||29,440}}|{{dv|15,000|30,000}}}}
 | damage = 0
 | defense = 0
 | ai = Brimstone Heart AI
