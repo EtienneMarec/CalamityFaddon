@@ -3241,6 +3241,16 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Full Fandom : Marnite Obliterator (50 % de pioche, 30 % de hache) coupe un arbre. En Calamity++ : pas de hache.
 - [ ] Full Fandom : Crystyl Crusher à 300 % de pioche ; son rayon casse toujours les blocs proches du curseur.
 
+## 282. Anciennes armes et munitions du wiki (Full Fandom)
+
+- [ ] `/wikigive Minigun, Terra Ray, Tome of Fates, Illustrious Knives, Old Lord Oathsword, Caustic Edge` : le Minigun tire dès le
+      clic et consomme peu de balles ; le Terra Ray fait plus d'éclats de loin que de près ; tentacules courbes, parfois rouges ;
+      les couteaux rendent du mana ; l'épée se manie et explose sur un critique ; Caustic Edge donne Poisoned et Venom.
+- [ ] `/wikigive Terra Disk, Metal Monstrosity, Bouncing Eyeball` : trois Terra Disks au plus, petits disques près d'un ennemi. En
+      furtif : petits disques en orbite ; la boule de métal sème des éclats en volant. L'œil rebondit 8 fois.
+- [ ] `/wikigive Acid Round, Verium Bullet, Napalm Arrow` : la Verium Bullet se tire au fusil et revient sur l'ennemi touché ; la
+      Napalm Arrow laisse trois flammes au sol ; l'Acid Round donne la Plague aux ennemis collés à la cible.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

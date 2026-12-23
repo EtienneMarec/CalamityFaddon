@@ -25,6 +25,9 @@
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the arrow bursts into three weak flaming shards that inflict [[Brimstone Flames]], as in the Calamity Mod.
+
 {{Master Template Consumables
 |show-main=yes
 |show-ammo=yes

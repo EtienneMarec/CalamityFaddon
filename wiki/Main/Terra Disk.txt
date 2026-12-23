@@ -30,6 +30,10 @@ Performing a [[stealth strike]] with the Terra Disk will cause the next disk thr
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, up to five disks can be active at a time, and only stealth strikes are surrounded by smaller disks, as in the Calamity Mod.
+
 {{-}}
 {{Terra}}
 {{Master Template Weapons

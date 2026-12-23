@@ -31,6 +31,9 @@ Performing a [[stealth strike]] with the Metal Monstrosity will make the metal b
 {{recipes|ingredient={{PAGENAME}}}}
 {{crafts bottom}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, stealth strikes impale the enemy instead, and pierce it with extra shards when the ball breaks, as in the Calamity Mod.
+
 {{-}}
 {{Master Template Weapons
 |show-main = yes

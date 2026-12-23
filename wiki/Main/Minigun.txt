@@ -26,6 +26,7 @@ The '''Minigun''' is a craftable Godseeker Mode [[gun]] that is an upgraded vers
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the gun revs up while it is held, releases a barrage of homing auric bullets when it stops, and has a 95% chance to not consume ammo, as in the Calamity Mod.
 *Its insanely fast rate of fire gives it good synergy with the [[Reaper Tooth Necklace]].
 *Unlike the [[Chain Gun]], the Minigun has very good accuracy.
 *The minigun's low damage prevents it from being viable against anything with a decent amount of defense.

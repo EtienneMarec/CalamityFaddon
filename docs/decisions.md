@@ -7806,3 +7806,27 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Coil de Terraria teintée.
 - La Ruga dans le haut de Caelus (au-dessus de 90 %) une fois la Mechanical Horde finie et une La Ruga vaincue (page
   Caelus). **[choix]** Poids 0,03 ; « vaincue au moins une fois » copié entre le monde et les dimensions.
+
+### Anciennes armes et munitions du wiki (`Common/Legacy/FullFandomOldShots.cs`, 23/12)
+
+Full Fandom seulement ; Calamity++ garde l'objet de Calamity (note ajoutée sur les 12 pages). Projectiles : `Content/Legacy/Projectiles/LegacyShots1223.cs`,
+adaptés de 2.0.1.005. Infobulles tirées des pages (`PAGES` de `tools/gen_tooltips.py`).
+
+- Acid Round : formule de la page, `défense × 0,05 × (dégâts / 50) × (temps d'usage / 20)`, ajoutée au coup à la place des 10 % de défense ignorée.
+  **[choix]** Défense actuelle de l'ennemi, dégâts du projectile, temps d'usage de l'arme tenue ; le Plague (3 s) touche aussi les ennemis à 3 cases (« explodes into acid »).
+- Verium Bullet : redevient une balle (flèche dans Calamity). Revient sur l'ennemi touché après 10 images, à 300 px au plus, moitié des dégâts.
+- Napalm Arrow : trois flammes à 30 % des dégâts, On Fire! 3 à 6 s. **[technique]** `LegacyNapalmFlame` hérite de `TotalityFire`.
+- Terra Disk : 3 disques à la fois (les attaques furtives ne comptent pas), 6 petits disques à 25 % des dégâts quand un ennemi est à moins de 300 px.
+  Furtif : 90 % des dégâts, 75 % de la vitesse, revient après 5 coups ou 90 images, petits disques en orbite à 80 px.
+- Terra Ray : 1 à 3 éclats par coup selon la distance (60 % des dégâts), un coup sur trois images au plus.
+- Tome of Fates : une chance sur 7 de tentacule de brimstone (150 % des dégâts, Brimstone Flames 3 s).
+- Old Lord Oathsword : épée maniée ; un critique cause une explosion égale aux dégâts de base de l'arme, sur la cible seulement, sans critique.
+  **[choix]** On Fire! 10 s (texte de la page) et non 4 s (fiche) : la fiche est corrigée.
+- Minigun : tire directement les balles, 80 % de munitions économisées. **[technique]** Munitions retirées à la main : Calamity n'en consomme que si son arme tenue existe.
+- Metal Monstrosity : une attaque furtive lance un éclat toutes les 10 images et ne se plante plus dans l'ennemi.
+- Caustic Edge : Venom 4 s en plus de Poisoned. **[choix]** Même durée que Poisoned.
+- Bouncing Eyeball : chance de critique doublée pendant une Blood Moon (au lieu du recul triplé), traverse 3 ennemis, 8 rebonds ; furtif 7 s.
+- Illustrious Knives : God Slayer Inferno 10 s. **[choix]** 10 points de mana par couteau (« a significant amount » ; 3 pour les Moonstone Knives).
+- Neuf autres objets font déjà ce que dit leur page : infobulle du wiki seulement (Onyxia, Azathoth, Eye of the Storm, Elemental Axe, Godspawn Helix
+  Staff, Terra Lance, Rare Elemental in a Bottle, Staff of the Mechworm, Oracle Headphones).
+- The Hive (51 types de roquettes sur la page) : gardé pour un lot à part.

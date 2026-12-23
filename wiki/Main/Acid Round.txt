@@ -28,6 +28,7 @@ Additional damage is added to bullets when hitting a target based on target's de
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the bullet ignores 10% of the enemy's defense and spreads the Plague for one second, as in the Calamity Mod.
 *The damage formula uses the enemy's ''current'' defense, after any reductions like [[Ichor (debuff)|Ichor]].
 {{-}}
 {{Master Template Consumables

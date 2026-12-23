@@ -28,6 +28,9 @@ The '''Terra Ray''' is a craftable [[Hardmode]] [[wand]]. It shoots a straight g
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the ray hits each enemy once and always creates two energy bolts, as in the Calamity Mod.
+
 {{Terra}}
 {{Master Template Weapons
 | show-main = yes

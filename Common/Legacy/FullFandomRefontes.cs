@@ -777,7 +777,7 @@ namespace CalamityFandom.Common.Legacy
         /// [technique] Ammo consumed by hand for the former held-projectile weapons (their CanConsumeAmmo only
         /// consumes with that projectile in flight): share saved from the page, then Terraria's reductions.
         /// </summary>
-        private static void ConsumeAmmo(Player player, Item weapon, float saved)
+        internal static void ConsumeAmmo(Player player, Item weapon, float saved)
         {
             if (saved > 0f && Main.rand.NextFloat() < saved)
                 return;

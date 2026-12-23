@@ -37,6 +37,7 @@ When a knife hits an enemy, the player is [[Lifesteal|healed]] by 1.5% of the da
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the knives only heal: they neither restore mana nor inflict God Slayer Inferno, as in the Calamity Mod.
 *The Illustrious Knives have a slightly higher chance than Vampire Knives or Empyrean Knives to throw out greater amounts of knives per usage. While they all throw a minimum of 4 knives, the predecessors have 4 independent chances of 1/2, 1/4, 1/8, and 1/16 to increase the number of knives by 1, placing their average number of knives per throw at 4.94. The Illustrious Knives' 4 independent chances are 1/2, 1/4, 1/6, and 1/8, meaning its average number of knives is 5.04.
 
 == Trivia ==

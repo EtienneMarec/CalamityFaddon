@@ -7925,6 +7925,16 @@ Projectiles: {
 	LegacyBlazingStar.DisplayName: Blazing Star
 	LegacyToxicantTwister.DisplayName: Toxicant Twister
 	LegacyToxicantDust.DisplayName: Toxicant Dust
+	LegacyVeriumBullet.DisplayName: Verium Bullet
+	LegacyNapalmArrow.DisplayName: Napalm Arrow
+	LegacyNapalmFlame.DisplayName: Napalm Flame
+	LegacyTerraDisk.DisplayName: Terra Disk
+	LegacySmallTerraDisk.DisplayName: Terra Disk
+	LegacyTerraBeam.DisplayName: Terra Ray
+	LegacyTerraBolt.DisplayName: Terra Bolt
+	LegacyCosmicTentacle.DisplayName: Cosmic Tentacle
+	LegacyBrimstoneTentacle.DisplayName: Brimstone Tentacle
+	LegacyMetalChunk.DisplayName: Metal Monstrosity
 	LegacyDestructionStar.DisplayName: Star of Destruction
 	LegacyDestructionBolt.DisplayName: Destruction Bolt
 	LegacyMoltenAmputator.DisplayName: Molten Amputator

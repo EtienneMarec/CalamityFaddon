@@ -33,6 +33,9 @@ The '''Tome of Fates''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]]. 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the tentacles aim at the cursor and lash out three times before disappearing, and there is no brimstone tentacle, as in the Calamity Mod.
+
 {{Meld}}
 {{Master Template Weapons
 | show-main = yes

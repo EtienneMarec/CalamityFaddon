@@ -36,6 +36,12 @@ PAGES = [
     "Deadshot Brooch", "Eldritch Soul Artifact", "Elemental Quiver", "Godly Soul Artifact", "Raider's Talisman", "Vampiric Talisman",
     "Rotten Dogtooth", "Spectral Veil", "Ursa Sergeant", "Void of Extinction", "Yharim's Insignia", "Dark God's Sheath", "Grand Gelatin",
     "Gravistar Sabaton", "Astral Arcanum", "Sand Shark Tooth Necklace", "Reaper Tooth Necklace",
+    # Refaits par FullFandomOldShots.cs
+    "Acid Round", "Verium Bullet", "Napalm Arrow", "Terra Disk", "Terra Ray", "Tome of Fates", "Old Lord Oathsword", "Minigun",
+    "Metal Monstrosity", "Caustic Edge", "Bouncing Eyeball", "Illustrious Knives",
+    # Armes et invocations qui font déjà ce que dit la page
+    "Onyxia", "Azathoth", "Eye of the Storm", "Elemental Axe", "Godspawn Helix Staff", "Terra Lance", "Rare Elemental in a Bottle",
+    "Staff of the Mechworm", "Oracle Headphones",
     # Accessoires qui font déjà ce que dit la page
     "Nuclear Rod", "Star-Tainted Generator",
 ]

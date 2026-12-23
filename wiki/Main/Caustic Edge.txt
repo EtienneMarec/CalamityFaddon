@@ -35,6 +35,9 @@ The '''Caustic Edge''' is a craftable [[Pre-Hardmode]] [[broadsword]]. On hit, i
 == Tips ==
 *The Caustic Edge is available after defeating the Brain of Cthulhu or Eater of Worlds; as a result, it can be a particularly strong weapon for its tier before being replaced by stronger weapons.
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the sword only inflicts Poisoned, as in the Calamity Mod.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

@@ -27,6 +27,7 @@ Performing a [[stealth strike]] with the Bouncing Eyeball will cause the eyeball
 
 {{Modifier|Spy}}
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, a Blood Moon triples the knockback of the eyeball instead of doubling its critical chance, and it pierces fewer enemies and bounces less, as in the Calamity Mod.
 *This weapon benefits greatly from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 
 == Trivia ==

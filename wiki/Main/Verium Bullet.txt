@@ -21,6 +21,9 @@
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it is an arrow, the Verium Bolt, that marks enemies: a hit deals extra damage after a short time, stacking with the number of bolts, as in the Calamity Mod.
+
 {{-}}
 {{Cryonic}}
 {{Master Template Consumables
