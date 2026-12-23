@@ -77,7 +77,7 @@ Blood-red clone attacks:
 * Jumps onto the player and sticks to them, inflicting the Confused debuff. (Death mode only)
 
 Acidated clone attacks:
-* Creates smaller copies of itself that shoot projectiles towards the player and dissapear after 10 seconds.
+* Creates smaller copies of itself that shoot projectiles towards the player and disappear after 10 seconds.
 * Creates smaller copies of itself that heal Sodis and disappear after 5 seconds. (Death mode only)
 
 Noctic clone attacks:

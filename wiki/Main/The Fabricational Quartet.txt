@@ -43,7 +43,7 @@
 
 '''The Fabricational Quartet''' (Japanese: 捏造カルテット ''Netsuzō karutetto'') is a group of [[Exo Mechs]] that is intended to be fought around the same time as [[Supreme Calamitas]], post-[[Moon Lord|Jungle Dragon, Yharon]]. The battle consists of a passive '''Draedon''' along with the four Exo Mechs: '''XS-01 Artemis''' and '''XS-03 Apollo''', '''XM-05 Thanatos''', and '''XF-09 Ares'''. They are currently one of the most challenging bosses in the Calamity Mod.
 
-Defeating them will provide the player with [[Exo Prism]]s, a [[crafting material]] for various endgame equipment. After the defeat of '''XM-O5 Thanatos''', the player will recieve 4800-6400 [[Delicious Meat]].
+Defeating them will provide the player with [[Exo Prism]]s, a [[crafting material]] for various endgame equipment. After the defeat of '''XM-O5 Thanatos''', the player will receive 4800-6400 [[Delicious Meat]].
 
 
 Should the player wish, one or more [[Exo Mech Summoning Items]] can be used to summon and fight any of the Fabricational Quartet individually.

@@ -17,7 +17,7 @@
 }}
 }}
 
-'''Lightly weathered waxed copper bricks''' are [[hardmode]] [[block|blocks]] that drop from [[Leviathan and Anahita]]. It is only avaliable in the slope form. When the player walks on it or hoiks through it he gets 2x more speed.
+'''Lightly weathered waxed copper bricks''' are [[hardmode]] [[block|blocks]] that drop from [[Leviathan and Anahita]]. It is only available in the slope form. When the player walks on it or hoiks through it he gets 2x more speed.
 
 == Trivia ==
 * The blocks are a reference to the game minecraft

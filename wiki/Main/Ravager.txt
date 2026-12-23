@@ -50,7 +50,7 @@ The only way to progress through the fight is to attempt to attack Meatmetal San
 
 Meatmetal Sans will also begin talking after every hit, causing a dialogue box to appear on top of the screen. While Sans is talking, the player will be inflicted with the Listening debuff (preventing them from using any attacks).
 
-Throughout the entirety of the fight, the player will be inclicted with the Aichmomania debuff. This debuff only allows the player to use [[True melee|True Melee]] and [[Spy]] weapons. This debuff is a subtle reference to Undertale, a game where one of the weapons is a knife.
+Throughout the entirety of the fight, the player will be inflicted with the Aichmomania debuff. This debuff only allows the player to use [[True melee|True Melee]] and [[Spy]] weapons. This debuff is a subtle reference to Undertale, a game where one of the weapons is a knife.
 
 Many attacks throughout the fight are known as '''Special Attacks'''. Special Attacks are only triggered after a player attempts to attack Meatmetal Sans or 30 seconds after the last Special Attack. These differ from usual attacks in that only one Special Attack can happen at a time.
 
@@ -60,16 +60,16 @@ Once the Player has hit Meatmetal Sans 12 times, all attacks will cease, and a t
 * '''''Regular Attacks'''''
 ** Every few seconds, a small portion of the ground will be marked with exclaimation marks, which telegraph areas where bones will shoot out of the ground.
 *** Ocassionally, Meatmetal Sans will give the player BSDM, and throw them in a cardinal direction. Once the player hits a wall, floor, or ceiling, the attack will be performed (although it will orient to the surface you are thrown against).
-** Meatmetal Sans will create Gaster Blasters every 20 seconds. These Gaster Blasters will take 2 seconds to charge up before firing a lazer in their direction that lasts for 5 seconds.
+** Meatmetal Sans will create Gaster Blasters every 20 seconds. These Gaster Blasters will take 2 seconds to charge up before firing a laser in their direction that lasts for 5 seconds.
 *** There is a 6.25% chance for the Gaster Blaster to be a Big varient. Bigger Gaster Blasters take 4 seconds to charge up and only last for 4 seconds.
-**Every few seconds, a Metal Cog will be spit out of Meatmetal Sans' mouth. This Cog will bouce off surfaces a maximum of 4 times.
+**Every few seconds, a Metal Cog will be spit out of Meatmetal Sans' mouth. This Cog will bounce off surfaces a maximum of 4 times.
 **Meatmetal Sans will sometimes shoot short Lazers out of his eyes. They are slow moving and can either be Orange, Blue, Burgundy, Forest Green, or Brown.
 ***If the Lazer is Blue, the Attack will damage the player if they are moving.
 ***If the Lazer is Orange, the Attack will not damage the player if they are moving.
 ***If the Lazer is Burgundy, the attack might damage the player if they are moving.
 ***If the Lazer is Forest Green, the attack might not damage the player if they are moving.
-***If the Lazer is Brown, then the rules that apply to the lazers will be randomly swapped.
-**Fireballs can alternativly be shot instead of lazers, which inflict the On Fire debuff.
+***If the Lazer is Brown, then the rules that apply to the lasers will be randomly swapped.
+**Fireballs can alternativly be shot instead of lasers, which inflict the On Fire debuff.
 * '''''Special Attacks'''''
 ** Long Vertical Bones move horizontally towards the player. Each Bone is spaced apart from eachother a fair amount, with a gap in the center of the Bone for the player to dodge them through. The gaps position is random on the Bone. The attack ends after the player has passed through 10 Bone gaps. The Bones can come either come in from the left or right of the screen.
 ** A box is created around the player, with 3 rows of platforms that scroll horizontally and loop around the box with randomly placed gaps. Horizontal Gaster Blasters will continuously appear on the left or right of the box, and will shoot into the space created between a row of platforms. This attack will go on until 10 Gaster Blasters have been shot.
@@ -126,7 +126,7 @@ Once Meatmetal Sans finishes talking, he will cover the entire screen with proje
 * [Player] was flayed down to the bone.
 
 ===== Phase 2 =====
-During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than have a similar appearence to the player, it will turn into a fleshy, mech-like being. Despite the texture being much bigger, Meatmetal Sans doesn't change their hitbox. Phase 2 ends once the player is able to land 10 (23 if including hits from phase 1 and 1.5) hits on Metal Sans, killing the boss.
+During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than have a similar appearance to the player, it will turn into a fleshy, mech-like being. Despite the texture being much bigger, Meatmetal Sans doesn't change their hitbox. Phase 2 ends once the player is able to land 10 (23 if including hits from phase 1 and 1.5) hits on Metal Sans, killing the boss.
 * '''''Regular Attacks'''''
 ** Phase 2 has all the regular attacks from Phase 1, with some small tweaks
 *** The chance of Meatmetal Sans Summoning a Big Gaster Blaster increases from 6.25% to 50%
@@ -139,7 +139,7 @@ During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than h
 **Every few seconds, explosive metal bones will be fired into the air, which explode on the ground after 5 seconds of being on the ground
 
 * '''''Special Attacks'''''
-** Meatmetal Sans will ocassionally blackout the screen for a breif moment, before bringing the screen back. Once the screen is back, the player will be in the middle of a random Phase 1 attack. The attack will last 5 seconds before Meatmetal Sans repeats the blackout with another random Phase 1 Special Attack. This loop will repeat until 1 minute has elapsed.
+** Meatmetal Sans will ocassionally blackout the screen for a brief moment, before bringing the screen back. Once the screen is back, the player will be in the middle of a random Phase 1 attack. The attack will last 5 seconds before Meatmetal Sans repeats the blackout with another random Phase 1 Special Attack. This loop will repeat until 1 minute has elapsed.
 ** A box is formed around the player, and Gaster Blasters continuously circle the Box aimed at the center. The Gaster Blasters form five full circles before the attack ends.
 ** If there is available space, Meatmetal Sans will use BDSM to throw you into the air, and then once again to toss you in a horizontal direction. While "falling" in the direction, an assortment of bones will get in your way. The attack lasts for 30 seconds.
 
@@ -242,7 +242,7 @@ During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than h
 
 == Notes ==
 *There is a rare bug that makes it so Meatmetal Sans sometimes resets the hit counter, which restarts the fight from the beginning.
-*In the current version of Calamity Fandom, the hit counter is shown as life: Meatmetal Sans has 23 life, every hit removes exactly 1, and hits landed less than 1.5 seconds after the previous one are dodged. All of its attacks deal 1 damage and inflict [[Poisoned]] for 5 seconds. {{mode|It fights with its regular attacks (bones, Gaster Blasters, Metal Cogs, lazers, fireballs), talks after every hit, gives its Phase 1.5 speech and uses its Special Attacks.|Its own attacks are not in the game: it still fights with the Ravager's attacks.}}
+*In the current version of Calamity Fandom, the hit counter is shown as life: Meatmetal Sans has 23 life, every hit removes exactly 1, and hits landed less than 1.5 seconds after the previous one are dodged. All of its attacks deal 1 damage and inflict [[Poisoned]] for 5 seconds. {{mode|It fights with its regular attacks (bones, Gaster Blasters, Metal Cogs, lasers, fireballs), talks after every hit, gives its Phase 1.5 speech and uses its Special Attacks.|Its own attacks are not in the game: it still fights with the Ravager's attacks.}}
 
 == Tips ==
 {{dablink|For more elaborate strategies on defeating Ravager, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Ravager strategies]].}}
@@ -262,7 +262,7 @@ During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than h
 ***For some reason, Toby Fox has also blocked me.
 ***If the Calamity Music add-on mod is disabled, '''Megalovania''' will play instead.
 *While many don't notice it at first, Meatmetal Sans is a very subtle reference to the character Sans Undertale, from the hit indie game Undertale. 
-**Its map icon appears similar to sans' overworld sprite from Undertale, which might be another referece to the character Sans Undertale, from the hit indie game Undertale.
+**Its map icon appears similar to sans' overworld sprite from Undertale, which might be another reference to the character Sans Undertale, from the hit indie game Undertale.
 
 {{Master Template Characters
 | show-main = yes

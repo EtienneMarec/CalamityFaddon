@@ -23,7 +23,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Trivia ==
-*This item was previosuly known as "Plagued Plate". The name was possibly changed to avoid confusion with the [[Plagueplate]].
+*This item was previously known as "Plagued Plate". The name was possibly changed to avoid confusion with the [[Plagueplate]].
 {{Master Template Tiles
 | show-main = yes
 | show-blocks = yes

@@ -22,7 +22,7 @@
 | element1 = Fire
 }}
 
-The '''Aflaming Crystalliser''' is a craftable [[Pre-Hardmode]] [[wand]]. It shoots burning amethyst orbs that fly in a wave-like path and shoot crystals that shatter and riccochet on collision. Normal crystals deal 70% of the damage and shards deal 30% of it
+The '''Aflaming Crystalliser''' is a craftable [[Pre-Hardmode]] [[wand]]. It shoots burning amethyst orbs that fly in a wave-like path and shoot crystals that shatter and ricochet on collision. Normal crystals deal 70% of the damage and shards deal 30% of it
 
 {{Modifier|magic}}
 

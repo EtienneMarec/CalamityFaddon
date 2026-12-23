@@ -64,7 +64,7 @@ The water in the bottom layer has the {{color|sky blue|#00BBFF}} color and has t
 }}
 
 == Enemy Fighting ==
-Most of the sky abyss enemies are able to fight eachother, with enemies killed by other enemies not droping any loot. Enemies do not defend when attacked by an enemy they do not attack. (for example, Esserwyrm can attack Sky Lacians but Sky Lacians can't attack Esserwyrm)
+Most of the sky abyss enemies are able to fight eachother, with enemies killed by other enemies not dropping any loot. Enemies do not defend when attacked by an enemy they do not attack. (for example, Esserwyrm can attack Sky Lacians but Sky Lacians can't attack Esserwyrm)
 
 {| class="terraria sortable lined"
 ! Enemy!!Fights!!Notes

@@ -74,7 +74,7 @@ Pyrogen does not spawn on its own and requires the player to throw a [[Cryo Key]
 ==Behavior==
 Pyrogen has four phases, cycling to the next after a set amount of time has passed. The speed and intensity of each phase increases as the boss loses health. 
 
-Pyrogen also spawns with an obsidian shield which destroys all incoming projectiles. Certain attacks will seperate Pyrogen from it's shield, allowing the player to attack it. 
+Pyrogen also spawns with an obsidian shield which destroys all incoming projectiles. Certain attacks will separate Pyrogen from it's shield, allowing the player to attack it. 
 
 Leaving the Underworld will cause Pyrogen to enrage, causing it's attack speeds to dramatically increase alongside it's phases. The speed of which each attack is performed is also sharply increased under the same conditions.
 ===Attacks===

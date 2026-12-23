@@ -17,7 +17,7 @@
 | element1 = Stab
 | element2 = Dark
 }}
-The '''Stringstreaker''' is a craftable Epilogue [[gun]] that is the direct upgrade to the [[Auralis]]. It creates 2 lines that deal 1200 damage per second, it peridically fires bullets on those line, the bullets deal 1800 damage
+The '''Stringstreaker''' is a craftable Epilogue [[gun]] that is the direct upgrade to the [[Auralis]]. It creates 2 lines that deal 1200 damage per second, it periodically fires bullets on those line, the bullets deal 1800 damage
 
 == Crafting ==
 === Recipe ===

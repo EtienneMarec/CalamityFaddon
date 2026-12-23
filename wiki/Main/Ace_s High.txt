@@ -52,7 +52,7 @@ The '''Ace's High''' is a craftable Godseeker Mode [[gun]]. It automatically fir
 == Trivia ==
 {{-}}
 
-* This weapon is most likey a reference to the song [https://www.youtube.com/watch?v=Xg9aQvjMS60&ab_channel=IronMaiden Aces High] by Iron Maiden
+* This weapon is most likely a reference to the song [https://www.youtube.com/watch?v=Xg9aQvjMS60&ab_channel=IronMaiden Aces High] by Iron Maiden
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

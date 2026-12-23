@@ -140,7 +140,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *20% chance to not consume [[ammunition]]
 *13% increased movement speed
 *Grants immunity to the [[Mighty Wind]] [[debuff]]
-*'''Set bonus:''' Pressing {{key|down}} twice in quick succession summons a sandnado that is roughly 10 tiles tall, that the player will jet upwards and stand on. Nearby non-challenge enemies are sucked inwards and are dealt a continous 20 damage per second. The tornado dissipates after 20 seconds or if the player jumps or is knocked off.
+*'''Set bonus:''' Pressing {{key|down}} twice in quick succession summons a sandnado that is roughly 10 tiles tall, that the player will jet upwards and stand on. Nearby non-challenge enemies are sucked inwards and are dealt a continuous 20 damage per second. The tornado dissipates after 20 seconds or if the player jumps or is knocked off.
 | style="text-align:center" |{{na}}
 | style="text-align:center" |{{na}}
 | colspan="4" style="text-align:center" |*10 {{item|Desert Feather}}
@@ -899,7 +899,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *+6 max minions
 *all bullets convert into 22 hornet rounds.
 *Standing still grants +2 life regen.
-*'''Set Bonus:'''22 auric dwarfs are defending you, If you press {{key|Coverings set Bonus}} the dwarfs would dissapear but the player would become a hornet that can fly infinetely.
+*'''Set Bonus:'''22 auric dwarfs are defending you, If you press {{key|Coverings set Bonus}} the dwarfs would disappear but the player would become a hornet that can fly infinitely.
 **Short dwarfs melee the enemy while taller dwarfs shoot the enemy with 22 hornet rounds
 | style="text-align:center" |{{na}}
 | style="text-align:center" |{{na}}
@@ -1253,7 +1253,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Cobalt Breastplate grants 11 defense.
 *Cobalt Leggings grant 10 defense.
 *Total defense granted is 25/37/28.
-*'''Set Bonus:''' 10% increased max speed and acceleration. Gain damage and and critical strike chance boost based on your current movement speed, up to 10% each.
+*'''Set Bonus:''' 10% increased max speed and acceleration. Gain damage and critical strike chance boost based on your current movement speed, up to 10% each.
 |-
 |
 [[File:Palladium coverings.png]]
@@ -1284,7 +1284,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |
 *Mythril Hood increases maximum mana by 80.
 *Mythril Helmet grants 5% increased melee critical strike chance, and an additional 5% melee critical strike chance with the set bonus.
-* Mythril Chainmail graints 12% increased damage.
+* Mythril Chainmail grants 12% increased damage.
 *Mythril Greaves grant 14% increased critical strike chance.
 *'''Set Bonus:''' Enemy hits release Mythril flares, which home in on enemies after a short delay. Mythril flares deal 40% of the damage of the attack that spawned them, softcapped at 105 damage, and have a 9 frame delay before another can be spawned.
 |-

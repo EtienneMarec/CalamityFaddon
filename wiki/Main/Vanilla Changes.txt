@@ -199,11 +199,11 @@ The Calamity Mod changes Vanilla Boss AI in both Revengeance Mode and Death Mode
 *[[Eskimo armor]] increases the damage per second of ice-themed debuffs by 50%, reduces contact damage taken from cold enemies and grants immunity to [[Frostburn]] and [[Glacial State]].
 *[[Molten armor]]'s set bonus increases [[true melee]] damage by 20%, provides the [[Lava Charm]] effect for 5 seconds, and the [[Obsidian Skull]] effect.
 *[[Meteor armor]]'s set bonus has been nerfed to reduce the mana usage of the [[Space Gun]] by 50% (instead of 100%).
-*[[Monk armor]] now grants 15% minion damage, 10% melee damage, 10% melee criticial strike chance and 10% melee speed.
+*[[Monk armor]] now grants 15% minion damage, 10% melee damage, 10% melee critical strike chance and 10% melee speed.
 *[[Squire armor]] now grants 3 life regen and 15% melee and minion damage.
 *[[Huntress armor]] and [[Red Riding armor]] now grant 10% minion and ranged damage.
 *[[Apprentice Armor|Apprentice armor]] now grants 5% minion damage and 15% magic critical strike chance.
-*[[Shinobi Infiltrator armor]] now grants 30% minion damage, 10% melee damage, 10% melee criticial strike chance and 10% melee speed.
+*[[Shinobi Infiltrator armor]] now grants 30% minion damage, 10% melee damage, 10% melee critical strike chance and 10% melee speed.
 *[[Valhalla Knight armor]] now grants 6 life regen and 10% melee and minion damage.
 *[[Dark Artist armor]] now grants 10% minion damage and 15% magic critical strike chance.
 *[[Beetle armor|Beetle Shell]]'s set bonus now makes the player take 10% less damage per beetle orb spawned (instead of 15%).

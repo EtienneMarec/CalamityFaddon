@@ -42,7 +42,7 @@ Bloodworms can also be purchased from the [[Sea King]] for {{pc|2}}.
 
 == Notes ==
 *Bloodworms can be detected by the [[Lifeform Analyzer]].
-*Bloodworms only spawn close to the bottom of the Sulphurous Sea, requring the player to dive deep underwater to find and catch them. Due to the depth they spawn, it's also possible for them to spawn near the top of the [[Abyss]].
+*Bloodworms only spawn close to the bottom of the Sulphurous Sea, requiring the player to dive deep underwater to find and catch them. Due to the depth they spawn, it's also possible for them to spawn near the top of the [[Abyss]].
 *Bloodworms will not spawn if the [[Acid Rain]] event is currently ongoing. 
 *The spawn rate is increased the lower the amount of other Bloodworms alive in the world:
 **If there are no Bloodworms, spawn rate is boosted by 400%.

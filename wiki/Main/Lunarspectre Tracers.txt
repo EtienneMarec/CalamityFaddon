@@ -27,7 +27,7 @@
 *32% increased jump speed
 *The player's max horizontal movement speed is increased to 30 miles per hour (~22 tiles per second).
 *While running, a fairy minion is spawned every 2 seconds.
-**The fairy minion homes onto the closest target, exploding upon contant and dealing 120 classless damage, which scales with the strongest class and cannot critically hit.
+**The fairy minion homes onto the closest target, exploding upon constant and dealing 120 classless damage, which scales with the strongest class and cannot critically hit.
 *The player's attacks inflict the [[Moon Burnt]] [[Debuffs|debuff]].
 *All debuffs deal 33% more damage and are 50% longer.
 *[[Wings|Flight time]] is increased by 80 frames (1.33 seconds)

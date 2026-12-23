@@ -21,7 +21,7 @@
 
 The '''Soul of Pyrogen''' is a [[Hardmode]] [[covering]] and [[quest item]] dropped by [[Pyrogen]].
 
-When equipped, all of the player's melee attacks deal 20% more damge, and true melee strikes create 5 spears that deal 50% of the held weapons damage and inflict the [[Dragon Fire]] debuff.
+When equipped, all of the player's melee attacks deal 20% more damage, and true melee strikes create 5 spears that deal 50% of the held weapons damage and inflict the [[Dragon Fire]] debuff.
 
 ==[[Endings|Elemental quest]]==
 Having the Elemental quest active will allow this item to be sold the [[Archmage]] to continue the quest, along with receiving some new dialogue.

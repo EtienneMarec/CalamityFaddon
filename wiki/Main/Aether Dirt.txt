@@ -14,7 +14,7 @@
 }}
 |}
 
-'''Aether Dirt''' is a Pre-[[Hardmode]] [[block]] which replaces [[Dirt Block]]s in [[The Aether]] [[biome]]. Much like other dirt varients, aether dirt is able to support its own grass type: [[Plants#Grass|Aether Grass]].
+'''Aether Dirt''' is a Pre-[[Hardmode]] [[block]] which replaces [[Dirt Block]]s in [[The Aether]] [[biome]]. Much like other dirt variants, aether dirt is able to support its own grass type: [[Plants#Grass|Aether Grass]].
 
 == Crafting ==
 === Recipe ===

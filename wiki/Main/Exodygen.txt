@@ -45,7 +45,7 @@ When spawned, the screen will violently shake, and a bright flash will appear wi
 == Behavior == 
 {{dablink|For strategies on defeating Exodygen, see [[Guide:Exodygen strategies]].}}
 === Phase 1 (100%) ===
-Exodygen teleports in mutliple directions  while a spread of enlarged Exoblade beams accelerate at a spread.
+Exodygen teleports in multiple directions  while a spread of enlarged Exoblade beams accelerate at a spread.
 Exodygen will then repeatedly teleport left and right and dash at the player. a spread of Exolight will spawn at the middle of the player.
 Exodygen then teleports above the player and fire multiple spreads of Exolight at random directions.
 

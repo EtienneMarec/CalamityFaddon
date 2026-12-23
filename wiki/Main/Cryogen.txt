@@ -221,7 +221,7 @@ Leaving the Snow biome will cause Cryogen to enrage, almost doubling its speed a
 *Cryogen is often fought at the start of Hardmode, as its summoning item only requires Souls of Light and Night, and Ice Blocks.
 *Originally, every time upon entering phase 6, a status message would say "Cryogen is derping out!".
 **There is now a 1% (5% if the day is April Fools' Day) chance that this message is displayed when entering phase 6.
-*If Cryogen is lured into [[The Underworld]], it will enter an "enranged prime" state that triples stats.
+*If Cryogen is lured into [[The Underworld]], it will enter an "enraged prime" state that triples stats.
 **However, none of Cryogen's items will drop normally if this is done, nor will ambrosium spawn until it is defeated properly - though, the Big Cheese NPC will still drop out of it.
 *If the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod] is installed, its unique despawn message will be "Cryogen drifts away, carried on a freezing wind."
 *Cryogen is actually [https://genshin-impact.fandom.com/wiki/Cryo_Hypostasis?so=search Cryo hypostasis] from [https://genshin.hoyoverse.com Genshin Impact].

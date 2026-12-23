@@ -67,7 +67,7 @@ If the player crosses 100mph while holding this weapon, they will drop it automa
 
 == Tips ==
 
-*While parrying a projectile makes it harmless for a second, it may at times be preferable to directly hit an enemy with the parry to recieve the 0.58 seconds of invincibility, due to the latter providing immunity to every source of damage, while the former only reduces the damage of a single projectile.
+*While parrying a projectile makes it harmless for a second, it may at times be preferable to directly hit an enemy with the parry to receive the 0.58 seconds of invincibility, due to the latter providing immunity to every source of damage, while the former only reduces the damage of a single projectile.
 *The rip attack is best used in situations where landing all of your shots is not guaranteed, as it can be used to deal a huge burst of damage in one time, alongside having piercing capabilities. If you're confident that you can land all of the charged shots and if piercing is not needed, it may be wise to refrain from using it, since the damage scaling on the rip makes it deal a bit more than half of the damage one would have gotten if they landed every shot with the solar needles.
 **While the rip attack has infinite piercing, it has damage falloff, meaning the more enemies it hits, the less damage it will deal.
 

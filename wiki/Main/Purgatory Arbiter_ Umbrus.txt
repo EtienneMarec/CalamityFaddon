@@ -176,7 +176,7 @@ All attacks inflict [[Astral Infection (debuff)|Astral Infection]] and [[God Sla
 
 == Aftermath ==
 *[[Shadowspec Ore]] {{fantag|Calamity Loot Swap}} generates in [[The Underworld]].
-*[[Shadowspec Slime]]s begin spawing in the Underworld
+*[[Shadowspec Slime]]s begin spawning in the Underworld
 *[[Sky Abyss]] biome containing [[Esseric Ore]] generates above the [[Sulphurous Sea]] 
 *All [[enemies]] now have 50% more hp and double more damage. 
 *Enemies in the Desert, Crimson, [[Brimstone Crag]] and the [[Pot of Pain]] now drop [[Bloodred Reactive Essence|Bloodred Reactive Essences]] 

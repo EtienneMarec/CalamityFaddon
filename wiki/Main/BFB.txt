@@ -14,7 +14,7 @@ The '''BFB''' is a craftable [[Hardmode]] [[covering]] which grants a variety of
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
-*While the BFB takes 4 [[MOAB|MOABs]] to make, it does not combine the the functionality from all four of them.
+*While the BFB takes 4 [[MOAB|MOABs]] to make, it does not combine the functionality from all four of them.
 *This covering is notable for its incredible distance, letting you reach space easily combined with boosts to jump speed.
 
 == Trivia ==

@@ -80,7 +80,7 @@
 
 [[File:Devourer_of_Gods_Trophy.png]] <big> ''"You are no god... but I shall feast upon your meat regardless! "'' </big> [[File:Devourer_of_Gods_Trophy.png]]
 
-'''The Devourer of Gods''' (Japanese: 神を食べる者 ''Amba tu kam'') is a Godseeker Mode [[boss]] that is intended to be fought imediatly after [[Amazon Prime]] has been defeated. The fight against this boss is considered very easy among much of the Calamity Playerbase, esspecially for where he is placed in the game's progression.
+'''The Devourer of Gods''' (Japanese: 神を食べる者 ''Amba tu kam'') is a Godseeker Mode [[boss]] that is intended to be fought imediatly after [[Amazon Prime]] has been defeated. The fight against this boss is considered very easy among much of the Calamity Playerbase, especially for where he is placed in the game's progression.
 
 Defeating it will cause the [[Starborn Princess]] {{fantag|Calamity: Community Remix}} to sell [[Nightmare Fuel]] and [[Endothermic Energy]], which are essential late-game crafting materials. It will also cause the [[Solar Eclipse]] to become upgraded with new, more difficult enemies.
 
@@ -388,7 +388,7 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 **Dash accessories can be used to increase horizontal speed and counter the speed decrease for a short amount of time, providing a powerful combo when paired with the aforementioned speed accessories.
 *The Devourer of Gods could be fought before any other post-Moon Lord boss is defeated, though it is highly recommended that the player defeats [[Polterghast]] before attempting the fight, as the Devourer's very fast speed, high damage, and complex attack pattern makes the fight extremely difficult.
 *During phase transition the tail segment doesn't lose its contact damage and thus should still be avoided.
-*Like all other Godseeker [[Bosses]], it is adviced to use the [[Bee Wings]] as the boss inflics the [[Extreme Gravity]] debuff, which removes all flight except for [[Bee Wings]] flight.
+*Like all other Godseeker [[Bosses]], it is adviced to use the [[Bee Wings]] as the boss inflicts the [[Extreme Gravity]] debuff, which removes all flight except for [[Bee Wings]] flight.
 
 == Trivia ==
 *The Devourer of Gods' first phase [[Music|theme]] is [https://www.youtube.com/watch?v=-Syn1mJVt7U '''Scourge of The Universe'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].

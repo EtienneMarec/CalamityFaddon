@@ -7,7 +7,7 @@ The '''Abyssphere''' is an aquatic [[biome]] added by the Calamity: Tales of the
 
 The Abyssphere is divided into three distinct layers, each made with a different purpose.
 *Layer 1 is the entrance to the biome consisting of [[Exoterrestrial Dust]] . It can be accessed immediately after entering the Exosphere and its only real purpose is the [[Exoterrestrial Eel]] enemy that drops various [[coverings]]
-*Layer 2 is made out of [[Overgrown Gravel]] and is intended to be accessed after the defeat of [[The Fabricational Quartet]], it has enemeis that drop [[Overgrown Rock]] which is an ingredient of [[Miracle Matter]] with the Calamity: Tales of the Aquatic addon {{tota}} enabled.
+*Layer 2 is made out of [[Overgrown Gravel]] and is intended to be accessed after the defeat of [[The Fabricational Quartet]], it has enemies that drop [[Overgrown Rock]] which is an ingredient of [[Miracle Matter]] with the Calamity: Tales of the Aquatic addon {{tota}} enabled.
 *Layer 3 is the lowest layer of the biome intended to be accessed after the defeat of the [[Esserwyrm]], its a very deep trench consisting of [[Sodis Shellstone]] and [[Stiriatic Ore]], the [[Reactive Guardian, Sodis|Sodis]] boss dashes into the player immediately as the player hits the bottom of the biome.
 
 == Contents ==

@@ -23,7 +23,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Trivia ==
-*This item was previosuly known as "Plagued Plate Wall".
+*This item was previously known as "Plagued Plate Wall".
 {{Master Template Tiles
 | show-main  = yes
 | show-walls = yes

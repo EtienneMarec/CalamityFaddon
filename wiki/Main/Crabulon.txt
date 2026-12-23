@@ -143,7 +143,7 @@ Crabulon enrages outside of the Glowing Mushroom biome and on the [[Surface]], i
 ***In [[Expert Mode]] or higher, these shots can also include Fungi Bombs.
 **Positions itself above the player, falling down afterwards and releasing {{item|Mushroom Shot|Mushroom Shots|link=|ext=gif}} moving horizontally. When the bottom of the screen is reached, shoots two circles of mushroom lasers and burrows itself away.
 ***This interaction is also triggered if a tile is touched.
-**Quickly circles around the player, limiting their movement by spawning Spore Clouds and [[Pigron|Pigrons]]. Afterwards, shoots a rotating Mushy Deathray at the player while occasionaly releasing bursts of {{item|Mushroom Shot|Falling Mushrooms|link=|ext=gif}}.
+**Quickly circles around the player, limiting their movement by spawning Spore Clouds and [[Pigron|Pigrons]]. Afterwards, shoots a rotating Mushy Deathray at the player while occasionally releasing bursts of {{item|Mushroom Shot|Falling Mushrooms|link=|ext=gif}}.
 **Shoots an undodgeable Homing Missile dealing 1 damage and inflicting a [[Odd Mushroom|Trippy]] debuff while spraying Spore Clouds outwards that slowly home in towards the center.
 **Stands still for 1.5 seconds, then summons a Mushroom Shield and five [[Pigron|Pigrons]] circling around Crabulon that explode into a damaging [[Delicious Meat]] explosion if killed.
 ***Health and Defense of the shield also scale with player strength

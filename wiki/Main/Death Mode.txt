@@ -83,7 +83,7 @@ To work out which boss will be spawned, look at the table below for the first bo
 Several enemy [[AI]]s have been adjusted to be more aggressive and dangerous:
 *[[tgc:Fighter AI|Fighter AI]] enemies can now open doors at any time. Fighter AI enemies are faster, jump higher, more aggressive, and any Fighter AI enemies that shoot projectiles now shoot more accurately.
 *Swimming AI enemies chase the player faster while they are in water. Gain a large amount of potential speed and acceleration.
-*[[Slime AI]] enemies jump lower and jump significantly higher on third jump, always aggresive towards player.
+*[[Slime AI]] enemies jump lower and jump significantly higher on third jump, always aggressive towards player.
 *Demon Eye AI enemies have a higher max speed but slower acceleration.
 *[[Worm AI]] enemies are longer, faster, and have more defense.
 *Flying, Bat, Jellyfish, and Spider AI enemies charge towards the player faster.

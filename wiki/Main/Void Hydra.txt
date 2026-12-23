@@ -15,7 +15,7 @@ The Void Hydra will spawn in the second layer in the Abyss and will teleport dee
 == Phase 1 ==
 3 Hydra Heads will emerge from the Void Hydra that share the same hp as the boss, Each head can preform a different attack at random every 4 seconds but can repeat the same attack more than once.
 
-The Void Hydra preforms the following attacks in A random order:
+The Void Hydra performs the following attacks in A random order:
 
 * Shoots Venom Bolts that travel through blocks and Inflicts Acid Venom for 5 seconds
 * Shoots Poison Bolts toward the player that can travel through blocks and inflicts Poisoned for 10 seconds

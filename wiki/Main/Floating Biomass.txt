@@ -33,7 +33,7 @@
 In [[Death Mode]], Floating Biomasses are capable of becoming intangible and passing through blocks for a brief period of time, in order to reach the player.
 
 ==Trivia==
-*These enemies are based of of the Flying Bio-mass from the ''Thorium Mod'', implying that they migrated into the Calamity mod.
+*These enemies are based of the Flying Bio-mass from the ''Thorium Mod'', implying that they migrated into the Calamity mod.
 {{-}}
 {{Master Template Characters
 | show-main = yes

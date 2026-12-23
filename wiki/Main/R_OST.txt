@@ -7,7 +7,7 @@ R.OST is an [[enemy]] that mostly spawns during Godseeker Mode at anytime on the
 '''340,000'''  (Initial Health) '''680000''' (Post The Devourer of Gods) '''1360000''' (Epilogue Mode)                                             
 
 == Trivia ==
-This enemy is based on the the enemy "R.ost" from Battle cats
+This enemy is based on the enemy "R.ost" from Battle cats
 
 
 

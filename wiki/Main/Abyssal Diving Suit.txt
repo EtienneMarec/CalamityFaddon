@@ -32,7 +32,7 @@ The suit possessed "armored plates" that [[Defense#Separate_Damage_Reduction_Boo
 
 == Notes ==
 *The damage reduction provided by the suit's plates was calculated separately from typical damage reduction. As a result, it was not affected by the Calamity Mod's [[Vanilla_changes#Defense_and_DR|DR scaling system]].
-*The check for how much damage was dealt to the player, for determining whether the plates will be damaged, occured ''after'' all defense and damage reduction calculations.
+*The check for how much damage was dealt to the player, for determining whether the plates will be damaged, occurred ''after'' all defense and damage reduction calculations.
 
 == Trivia ==
 *When the player got hurt, the sound played is similar to the mechanical hurt sound.

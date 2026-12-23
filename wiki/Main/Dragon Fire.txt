@@ -4,7 +4,7 @@
 | tooltip = Losing life, reduced movement speed
 }}
 
-{{distinguish|Searing Lava|a debuff with a similiar icon}}
+{{distinguish|Searing Lava|a debuff with a similar icon}}
 
 '''Dragon Fire''' is a [[debuff]] inflicted by [[Jungle Dragon, Yharon]] and the [[Profaned Guardians]]. It deals 9 damage per second and reduces the player's movement speed by 15%.
 

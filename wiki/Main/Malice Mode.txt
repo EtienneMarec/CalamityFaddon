@@ -252,7 +252,7 @@ Attempting to activate it in a world without Death Mode will have no effect. Mal
 *Ceaseless Void spawns more Dark Energies.
 *Ceaseless Void may spawn another swarm of Dark Energies when performing it's final attack.
 *Signus' phase selection is more random.
-*A shadow of Signus' dash will appear and charge after Signus dashs below 66% health in Phase 3.
+*A shadow of Signus' dash will appear and charge after Signus dashes below 66% health in Phase 3.
 
 ==== [[Polterghast]] ====
 

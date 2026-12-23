@@ -42,7 +42,7 @@ The '''Rampart of Deicide''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [
 *Clicking will cause a sanguine explosion to accure.
 **Sanguine explosion deals 50 damage and inflicts the [[Hemophilia]] debuff for 2 seconds, up to 20 seconds. It has a radius of 4 blocks.
 *Reworks both Rage and Adrenaline: 
-** Both meters will be devided into 3 sections, 50% of Rage or Adrenaline per each.
+** Both meters will be divided into 3 sections, 50% of Rage or Adrenaline per each.
 ***'''Rage:''' each section will last as much as it grants the '''Rage''' buff for. The base duration of the buff is 6 seconds, which can be increased or decreased. Additionally, while the player has the '''Rage''' buff, the flesh demon will replace the blood demon and won't be changed until the buff has run out. The flesh demon will also be empowered, punching enemies twice as fast and dealing 1150 classless damage per punch.
 {| class="fandom-table lined"
 !Section

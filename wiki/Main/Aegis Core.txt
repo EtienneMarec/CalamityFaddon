@@ -44,7 +44,7 @@ The '''Aegis Core''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [[coverin
 * 20% increased jump speed
 * Ability to climb walls
 * Ability to dodge attacks with a 40 sec cooldown
-* A 50 tile dash that deals 400 damage and leaves scythes behind. The scythes infict Evercold and Reactive Flames
+* A 50 tile dash that deals 400 damage and leaves scythes behind. The scythes inflict Evercold and Reactive Flames
 * constant jumping
 * {{key|Abysscent Guard}} to activate buffs to all damage, crit chance, and defense but reducing your movement speed and increases enemy aggro
 

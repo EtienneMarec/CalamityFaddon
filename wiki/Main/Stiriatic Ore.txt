@@ -26,7 +26,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes == 
-* Considering the ore isnt dropped by any enemy, the player should use the amount avaliable to them very wisely. It is adviced to not use it on Reactive Cores that are dropped by [[Reactive Guardian, Sodis]]
+* Considering the ore isnt dropped by any enemy, the player should use the amount available to them very wisely. It is adviced to not use it on Reactive Cores that are dropped by [[Reactive Guardian, Sodis]]
 == Trivia ==
 * "Stiriacus" in latin means frozen.
 

@@ -47,7 +47,7 @@ The Fractured Ark possesses a unique charge system, being able to hold up to 10 
 *The paragraph describing the parry function is colored in a cornflower blue color ({{color|#6495ED ●|#6495ED}}) 
 
 == Tips ==
-*While parrying a projectile makes it harmless for a second, it may at times be preferable to directly hit an enemy with the parry to recieve the 0.58 seconds of invincibility, due to the latter providing immunity to every source of damage, while the former only reduces the damage of a single projectile. 
+*While parrying a projectile makes it harmless for a second, it may at times be preferable to directly hit an enemy with the parry to receive the 0.58 seconds of invincibility, due to the latter providing immunity to every source of damage, while the former only reduces the damage of a single projectile. 
 
 == Trivia ==
 *The Fractured Ark was formerly known as the '''Ark of the Ancients''' and is still referred as such in the files. This name has since been taken by its successor, the [[Ark of the Ancients]], which was itself previously named the '''True Ark of the Ancients'''.

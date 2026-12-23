@@ -13,7 +13,7 @@
 | sell = No value
 }}
 
-'''Compressed Mana''' is a a [[Pre-Hardmode]] [[crafting material]] that is found placed in [[Caelus]].
+'''Compressed Mana''' is a [[Pre-Hardmode]] [[crafting material]] that is found placed in [[Caelus]].
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}

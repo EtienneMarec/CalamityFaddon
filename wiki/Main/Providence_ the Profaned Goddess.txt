@@ -336,7 +336,7 @@ If the player exits the Hallow or the Underworld for more than 5 seconds while f
 *If Providence takes any damage during the day, her night-exclusive items will not drop.
 *When Providence is defeated, the remaining Profaned Guardians will vanish immediately without dropping anything.
 *The [[Coldheart Icicle]] does not activate its effect on Providence, instead only dealing 1 damage.
-*If summoned in Malice Mode, she will always be in her nighttime appearence, even if it is daytime.
+*If summoned in Malice Mode, she will always be in her nighttime appearance, even if it is daytime.
 *Defeating Providence at nighttime will count as defeating her in [[Malice Mode]] regardless of whether or not it was actually activated, causing her to drop [[Profaned Moonlight Dye]].
 
 ==Tips==

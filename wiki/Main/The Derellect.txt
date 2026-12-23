@@ -61,7 +61,7 @@ When spawned, the Derellect will rise from the ground below its summoner, sputte
 ==== Phase 1 ====
 *The Signal Drones line up in random lines around the player. After this, they link together with an electric pulse. After this, Derellect will then charge at the player.
 **The last drone in the salvo will always line up directly with the player, attempting to cut off their movement.
-*The drone with the most health will line up in front of the player, while the others will attempt to cluster behind. The front drone will then fire {{dv|a|0|2}} Death Lasers at the player, which will then ricoshet off the drones and back at the player.
+*The drone with the most health will line up in front of the player, while the others will attempt to cluster behind. The front drone will then fire {{dv|a|0|2}} Death Lasers at the player, which will then ricochet off the drones and back at the player.
 *The Signal Drones will randomly cluster at the bottom of the screen, then fire a blast of lasers at the player. After 1.5 seconds pass, the drones will repeat this process {{dv|1|2|3}} more times.
 *The Signal Drones will arrange in a spinning line-like formation, then dash at the player. 
 **This attack will vary in velocity depending on the player's distance from it's initial position.

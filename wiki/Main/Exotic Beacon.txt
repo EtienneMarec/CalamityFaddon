@@ -28,5 +28,5 @@
 ===Used in===
 {{recipes|ingredient={{PAGENAME}}}}
 ==Trivia==
-*Along with the the [[Prehistoric Tablet]] and [[Infected Remote]], this item is one of only three elemental summoning items that don't drop from a boss or miniboss.
+*Along with the [[Prehistoric Tablet]] and [[Infected Remote]], this item is one of only three elemental summoning items that don't drop from a boss or miniboss.
 *The Exo Elemental's name in the mods files was previously "Miss Miracle".

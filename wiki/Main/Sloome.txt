@@ -77,7 +77,7 @@ When threatened by [[enemies]], he will defend himself with a sloome ball.
 *"Very spooky down here." '''(When in the dungeon)'''
 *"It blue here" '''(When in the mushroom biome)'''
 *"Puffer fishies soon here" '''(When in the ocean biome)'''
-*"Why fairy tale agressive" '''(When in the hallow biome)'''
+*"Why fairy tale aggressive" '''(When in the hallow biome)'''
 *"Who Happened" '''(When in the [[Brimstone Crag]])'''
 *"Huh? Why you has my wisdom teeth?" '''(If the player has the [[Slimy Wisdom Tooth]] equipped)'''
 *"You don't ok. who hurt you?" '''(When in For The Worthy Seed)'''

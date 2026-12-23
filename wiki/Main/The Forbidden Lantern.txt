@@ -34,7 +34,7 @@
 The '''Forbidden Lantern''' (Japanese: 禁断のランタン ''Kindan no rantan''​) is a [[Hardmode]] [[Challenges|boss]], which is intended to be fought after defeating all 3 [[Mechanical Bosses|mechanical bosses]].
 
 == Spawn==
-The Forbidden Lantern can spawn on its own in the [[Sunken Sea]] as soon as the player defeats at least 1 mechanicl boss. Alternatively, the Forbidden Lantern can be summoned manually by using the [[Lantern Shard]]. It will try to spawn as close to the geode in the center of the Sunken Sea as possible.
+The Forbidden Lantern can spawn on its own in the [[Sunken Sea]] as soon as the player defeats at least 1 mechanical boss. Alternatively, the Forbidden Lantern can be summoned manually by using the [[Lantern Shard]]. It will try to spawn as close to the geode in the center of the Sunken Sea as possible.
 
 ==Behavior==
 {{dablink|For more elaborate strategies on defeating The Forbidden Lantern, see [[Guide:The Forbidden Lantern strategies]].}}
@@ -60,7 +60,7 @@ If the player gets too close to the Forbidden Lantern, it will quickly fade away
 *The Forbidden Lantern gains a third phase that starts at 15% health.      
 **Upon entering it, the boss enrages, releasing another sound wave that decreases the player's vision to a circle with an 11 blocks radius.
 *The boss gains a new attack in the third phase.
-**The boss violently vibrates, causing a small earthquake and briefly stunning the player. Unlike the other attacks, this one will be perfomed every 3rd attack, overlapping with it.
+**The boss violently vibrates, causing a small earthquake and briefly stunning the player. Unlike the other attacks, this one will be performed every 3rd attack, overlapping with it.
 *The amount of light rays is increased to 5.
 * Seashine mines release 6 sea prisms.
 *The interval between Sunken Lanterns' attacks is decreased to 2 seconds.

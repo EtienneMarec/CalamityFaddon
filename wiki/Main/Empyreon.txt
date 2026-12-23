@@ -92,7 +92,7 @@ Empyreon uses a set of five attacks:
 *Empyreon will fire an even spread of {{dv|10|12|10|12}} Celestial Bolts around it, while moving around the player slowly in a circle.
 **In [[Revengeance Mode]], Empyreon will fire a series of {{item|Martian Rocket|ext=gif|link=}}s during this attack.
 *Empyreon will teleport around the player twice, above the player then below the player, and fire two Celestial Blasts each teleport, one that predicts player movement, and one that is fired directly at the player.
-**Celestial Blasts behave similarily to the Holy Blasts fired by [[Providence, the Profaned Goddess]], but they break into multiple Celestial Flares on death instead of Holy Flames.
+**Celestial Blasts behave similarly to the Holy Blasts fired by [[Providence, the Profaned Goddess]], but they break into multiple Celestial Flares on death instead of Holy Flames.
 **Teleport positions are telegraphed with a portal similar to [[The Devourer of Gods]].
 **In [[Expert Mode]], Empyreon will also fire a series of {{item|Martian Rocket|ext=gif|link=}}s around it whenever it teleports.
 *Empyreon will then teleport to either the right or the left of the player and fire two {{item|Lightning Orb|ext=gif|link=}}s, one at the player and the other opposite to the player, then will begin making a long stream of Celestial Fire.

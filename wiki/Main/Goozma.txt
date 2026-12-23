@@ -80,7 +80,7 @@ If either conditions for spawning are unfulfilled, less than 10 Overloaded Sludg
 ==The Slime Vassals==
 Upon spawning Goozma, the four slime vassals below will accompany Goozma and fight for it in its first phase. In Pre-Hardmode, the vassals and Goozma are about half the size of King Slime but swell to over twice the size of the King with overly buffed stats in Godseeker Mode.
 
-Each vassal hosts a unique moveset, inspired by the Corruption, Astral, Crimson, and the Hallowed biomes for the Ebonmuck Vassal, Asgeliath Vassal, Crimglop Vassal, and and the Divingoop Vassal respectively. 
+Each vassal hosts a unique moveset, inspired by the Corruption, Astral, Crimson, and the Hallowed biomes for the Ebonmuck Vassal, Asgeliath Vassal, Crimglop Vassal, and the Divingoop Vassal respectively. 
 
 {{infobox wrapper|direction = row|float = none
 |{{npc infobox

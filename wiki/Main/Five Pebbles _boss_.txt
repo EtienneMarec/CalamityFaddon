@@ -295,7 +295,7 @@ Killed
 * Cryogen is often fought at the start of Hardmode, as its summoning item only requires Souls of Light and Night, and Ice Blocks.
 * Originally, every time upon entering phase 6, a status message would say "Cryogen is derping out!".
 ** There is now a 1% (5% if the day is April Fools' Day) chance that this message is displayed when entering phase 6.
-* If Cryogen is lured into [[The Underworld]], it will enter an "enranged prime" state that triples stats.
+* If Cryogen is lured into [[The Underworld]], it will enter an "enraged prime" state that triples stats.
 ** However, none of Cryogen's items will drop normally if this is done, nor will ambrosium spawn until it is defeated properly - though, the Big Cheese NPC will still drop out of it.
 * If the Boss Checklist Mod is installed, its unique despawn message will be "Cryogen drifts away, carried on a freezing wind."
 * Cryogen is actually Cryo hypostasis from Genshin Impact.

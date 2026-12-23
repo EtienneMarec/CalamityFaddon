@@ -34,7 +34,7 @@
 The '''Exoblade''' is a craftable Godseeker Mode [[broadsword]] that auto-swings. It has one of the most complex crafting trees of all swords in the Calamity Mod.
 
 On swing, it fires a spread of colorful projectiles with different effects related to its components. These include:
-*[[Terratomere|A homing green exo beam]] that explodes into multiple homing swords with lingering slashs on enemy hits.
+*[[Terratomere|A homing green exo beam]] that explodes into multiple homing swords with lingering slashes on enemy hits.
 *[[Flarefrost Blade|A fast red exo beam]] that chooses an enemy then orbits around them while firing fireballs inwards.
 *[[Flarefrost Blade|A slow blue exo beam]] that chooses an enemy then orbits around them while firing icicles inwards.
 *[[Stellar Striker|A mint green exo beam]] that summons lunar flares above hit enemies.

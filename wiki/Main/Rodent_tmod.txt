@@ -20,7 +20,7 @@
 == Trivia ==
 *Rodent.tmod is a reference to the creepypasta Sonic.exe.
 *A tmod file is the file type used for terraria mods.
-*A rodent is is a group of mammal found in the rodentia order which contains such species as rats and guinea pigs.
+*A rodent is a group of mammal found in the rodentia order which contains such species as rats and guinea pigs.
 *The amount of coins this enemy drops is a reference to the number 666, which is known as the devils number.
 
 {{-}}

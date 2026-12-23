@@ -1,4 +1,4 @@
-{{Item infobox|damage=10500|damagetype=Melee|use=60|type=Weapon|rare=15|auto=yes|stack=1|knockback=10|critical=4%|sell={{value|0|30}}|hardmode = yes|postml = yes|tooltip=Performs a 3-swing combo that ends by thrusting the blade forward<br/>You dash torwards the blade after thrusting<br/>A masterful blade created to slay the draconic phoenix
+{{Item infobox|damage=10500|damagetype=Melee|use=60|type=Weapon|rare=15|auto=yes|stack=1|knockback=10|critical=4%|sell={{value|0|30}}|hardmode = yes|postml = yes|tooltip=Performs a 3-swing combo that ends by thrusting the blade forward<br/>You dash towards the blade after thrusting<br/>A masterful blade created to slay the draconic phoenix
 | element1 = Fire
 | element2 = Slash}}
 

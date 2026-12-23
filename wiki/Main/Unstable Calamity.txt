@@ -40,7 +40,7 @@ The Unstable Calamity transitions into it's second phase at 1 minute and 30 seco
 
 It will teleport near the player and dash towards them. The teleport will also create Calamity Lasers in an 8 way pattern. This is repeated 5 times.
 
-It summons 5 {{item|Darkscule|ext=png|maxsize=42px|Darkscules}} that home in on the the player for 5 seconds,  before exploding in a 4 way pattern of death lasers.
+It summons 5 {{item|Darkscule|ext=png|maxsize=42px|Darkscules}} that home in on the player for 5 seconds,  before exploding in a 4 way pattern of death lasers.
 
 It summons 3 Singularities that act the same as they did in phase 1, except that they shoot Calamity Lasers instead. This will repeat 3 times before the Unstable Singularity cycles back to dashing.
 

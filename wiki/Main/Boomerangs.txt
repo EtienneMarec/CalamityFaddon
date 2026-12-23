@@ -15,7 +15,7 @@
 |}
 
 == Notes ==
-*If the player has the [[Invisibility]] [[buff]] while holding a boomerang that deals spy damage, they recieve a 10% spy damage increase.
+*If the player has the [[Invisibility]] [[buff]] while holding a boomerang that deals spy damage, they receive a 10% spy damage increase.
 {{-}}
 {{Master Template Weapons
 | show-main  = yes

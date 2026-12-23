@@ -47,7 +47,7 @@ When threatened by [[enemies]], he will defend himself with [[Cutter's Gift]].
 * "I got hit by a slime and it hurts, I miss being a powerful ghost..." '''(When has less than 40% hp)'''
 *"Have you seen my lantern? I can't seem find it." '''(If [[The Forbidden Lantern]] hasn't been defeated )'''
 * "I should go to <name of Stylist> the Stylist for a hairdo." '''(When a [[Stylist]] Is in the world)'''
-* "The sword? He gave it to you too?" '''(If the player has the [[Cutter's Gift]] in their invertory)'''
+* "The sword? He gave it to you too?" '''(If the player has the [[Cutter's Gift]] in their inventory)'''
 *"It's very cold out there, I could use Laceline for energy." '''(During a frost moon)'''
 *"Oh, you have some jewelery! Wait, I think it's possessed by a ghost." '''(When player has [[Expensive Jewelery]] in their inventory)'''
 * "I feel my lantern, it's somewhere here." '''(When in [[Sunken Sea]])'''

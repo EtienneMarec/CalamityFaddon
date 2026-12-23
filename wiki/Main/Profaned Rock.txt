@@ -14,7 +14,7 @@
 }}
 |}
 
-'''Profaned Rock''' is a a craftable Godseeker Mode [[block]] crafted with [[Unholy Essence]] and [[Stone Block]]s, and also comprises the box that spawns around [[Providence, the Profaned Goddess]]'s loot when she is defeated.
+'''Profaned Rock''' is a craftable Godseeker Mode [[block]] crafted with [[Unholy Essence]] and [[Stone Block]]s, and also comprises the box that spawns around [[Providence, the Profaned Goddess]]'s loot when she is defeated.
 
 == Crafting ==
 === Recipe ===

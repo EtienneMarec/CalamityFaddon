@@ -46,7 +46,7 @@ The Devil of Vehemnce will preform the following attacks in order.
 *(DOV) Fires Brimstone Fireballs at the player that can curve in or out.
 
 ===At 90% Health (Invulnerable)===
-The Brimstone Lanterns create A circle around the boss and can be damaged while the Devil of Vehemence preforms the following attacks. The Devil of Vehemence Is invulnerable Until all of the lanterns HP reach zero.   
+The Brimstone Lanterns create A circle around the boss and can be damaged while the Devil of Vehemence performs the following attacks. The Devil of Vehemence Is invulnerable Until all of the lanterns HP reach zero.   
 
 *(Lanterns) Creates A small damaging aura that can randomly move around and disappear after a few seconds while.
 *(Lanterns) Sometimes lights up and creates A small shockwave from it.
@@ -70,14 +70,14 @@ The Brimstone Lanterns create A circle around the boss and can be damaged while 
 Lightning can strike the arena at random from now on. Vehement Tendrils Sprout From her body and can strike the player.
 
 *(DOV) Creates A large Brimstone energy sphere and fires lightning in random directions and explodes across the whole screen (Parry Accessories can save you from the screen wide explosion)
-*(DOV) Follows the player and preforms A slow dash releasing Brimstone Darts in random directions.
+*(DOV) Follows the player and performs A slow dash releasing Brimstone Darts in random directions.
 *(Lanterns) Fires gravity affected Brimstone Darts upwards for {{dv|10|12|13|14}} seconds. (DOV) Throws the Vehemence at the player every {{dv|5|4.5|4|3.5}} seconds.
 *(DOV) Fires Brimstone Hellblasts that explode into 8 Spiraling Shots and then dashes toward the player.
 *(DOV) pulls in the player for A few seconds and unleashes A shockwave shortly after and releases {{dv|6|8|10|12}} Brimstone bombs in random directions and explode shortly after, (Lanterns) Moves into random positions and creates A small shockwave after the bombs explode.
 * (DOV) Dashes toward the player 3 times in A Row, and sends A Shockwave afterwards, sends multiple Brimstone Energy Spheres Outward. (Lanterns) Can light up and fire lightning projectiles after the energy spheres explode.
 
 ===At 30% Health (Invulnerable)===
-The Brimstone Lanterns create A circle around the boss and can be damaged while the Devil of Vehemence preforms the following attacks. The Devil of Vehemence Is invulnerable Until all of the lanterns HP reach zero
+The Brimstone Lanterns create A circle around the boss and can be damaged while the Devil of Vehemence performs the following attacks. The Devil of Vehemence Is invulnerable Until all of the lanterns HP reach zero
 (DOV) Creates A summoning circle around herself and summons {{dv|10|12|15|20}} Vehement Imps, (Lanterns) Follows one (For Each Imp) behind them and gives them health regeneration. (Always Done First And Cant Be Done Again)    (Lanterns) Moves toward the center of the arena and outwards again. (Also Done During This Phase)  
 
 *(Lanterns) Creates A small damaging aura that can randomly move around and disappear after a few seconds while.

@@ -146,6 +146,6 @@ Mushroom Planetoids are uncommon, average sized planetoids composed of mud and [
 == Trivia ==
 *A concept [[Music|theme]] for the Planetoids has been made by [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO], known as [https://www.youtube.com/watch?v=BvR7dzXBQSE '''Blessing of the Moon'''], but it is not intended to be a part of the mod.
 *A small Planetoid is depicted in the Space's [[Draedon's Logs#Gallery|Draedon's Log]].
-*The [[Cinderplate]] in the the center of the Main Planetoid is based off of the core of the Earth.
+*The [[Cinderplate]] in the center of the Main Planetoid is based off of the core of the Earth.
 
 {{Biomes}}

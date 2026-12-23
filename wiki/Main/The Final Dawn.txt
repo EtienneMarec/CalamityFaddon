@@ -38,7 +38,7 @@
 
 '''The Final Dawn''' is a Godseeker Mode [[Spy weapon]] that drops from the [[Jungle Dragon, Yharon]]. When used it charges up and swings a large scythe that damages enemies and replenishes 40% of the player's maximum Spy stealth. Holding {{key|up}} while charging up the scythe will cause it to be thrown out akin to a [[Boomerang]]. Both methods of attack inflict the [[Holy Flames]] [[debuff]] onto enemies.
 
-Performing a [[stealth strike]] with The Final Dawn will cause the player to spin around and create a horizontal fire aura that lingers for six seconds. All enemies that touch the fire aura will take damage. Holding {{key|up}} while preforming a stealth strike will cause the player to be flung towards the direction of the cursor, damaging enemies. The player will stop being flung when they either contact a [[block]] or reach the maximum travel distance the player can be flung.
+Performing a [[stealth strike]] with The Final Dawn will cause the player to spin around and create a horizontal fire aura that lingers for six seconds. All enemies that touch the fire aura will take damage. Holding {{key|up}} while performing a stealth strike will cause the player to be flung towards the direction of the cursor, damaging enemies. The player will stop being flung when they either contact a [[block]] or reach the maximum travel distance the player can be flung.
 
 {{Modifier|Spy}}
 

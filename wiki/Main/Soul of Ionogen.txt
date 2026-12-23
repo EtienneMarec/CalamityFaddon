@@ -15,7 +15,7 @@
 
 The '''Soul of Ionogen''' is a [[Hardmode]] [[covering]] and [[quest item]] dropped by [[Ionogen]].
 
-When equipped, the player is occasionally stuck with lightning which damages on-screen NPCs around the player. The damage dealt is equal to the base damage of of the item currently held. Lightning strikes do not occur if the player is underground.
+When equipped, the player is occasionally stuck with lightning which damages on-screen NPCs around the player. The damage dealt is equal to the base damage of the item currently held. Lightning strikes do not occur if the player is underground.
 
 ==[[Endings|Elemental quest]]==
 Having the Elemental quest active will allow this item to be sold the [[Archmage]] to continue the quest, along with receiving some new dialogue.

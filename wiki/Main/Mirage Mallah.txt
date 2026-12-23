@@ -46,7 +46,7 @@ Upon being summoned, Mirage Mallah will conjure 2 tall sand tornadoes that serve
 
 ====Phase 2====
 Once phase 2 begins, its mask flies off, revealing its true form. In this new phase, he ditches the greater sandnado attack in exchange for a few new attacks:
-*'''Puppet Summon:''' It will call in 2 medjed puppets from the top, controlled on a string by the shadow hands. These puppets fire egyptian runes that inflicts the [[Holy Flames]] debuff, and are seperate entities from the boss itself.
+*'''Puppet Summon:''' It will call in 2 medjed puppets from the top, controlled on a string by the shadow hands. These puppets fire egyptian runes that inflicts the [[Holy Flames]] debuff, and are separate entities from the boss itself.
 *'''Shadow Grab:''' Mirage Mallah opens its hands in preparation of grabbing the player. The hands then lunges at the player 2/{{revengeance|3}} times. If it successfully grabs the player, a quick-time event ensues where the player must press their movement keys in the correct direction to make the hand loses its grasps. If unsuccessful, the hand will throw the player to the border sandnadoes.
 *'''Shadow Cloning:''' Mallah will teleport, leaving behind a clone that shoots the aforementioned purple lightning bolts for a few seconds before dissipating. At lower health, the clones will last longer and fires faster.
 

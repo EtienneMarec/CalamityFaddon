@@ -25,7 +25,7 @@
 *12% increased acceleration and deceleration
 * Allows auto-jumping, [[Wings|flying]] for an infinite amount of time, walking on various [[tgc:Liquids|liquids]] and grants greater mobility on ice.
 *While running, an entropic fairy minion is spawned every 1.5 seconds.  
-**The fairy minion homes onto the closest target, exploding upon contant and dealing 460 classless damage, which scales with the strongest class and cannot critically hit.
+**The fairy minion homes onto the closest target, exploding upon constant and dealing 460 classless damage, which scales with the strongest class and cannot critically hit.
 *Pressing {{key|Down}} in a rapid succession while in mid-air will cause the player to rapidly fall down, gaining even more momentum over time. Hitting the ground will cause an entropic explosion that spawns 4-5 entropic fairies, which deal double the base damage each. 
 **Both the range and the damage of which scales depending on the player's downward momentum, scaling linearly from 7 blocks radius and 1860 classless damage to triple the values, or 21 blocks and 5580 classless damage respectively. The explosion cannot critically hit and its damage scales with the player's strongest class.
 * After performing a dash, the player will become a shadow with red eyes for 1.5 seconds, similarly to [[Shadow Potion]]s. 

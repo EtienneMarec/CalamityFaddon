@@ -86,7 +86,7 @@ Its attack cycle during Phase 3 was the same as Phase 2, though its charges and 
 
 === In [[Revengeance Mode]] ===
 *Switched between its attacks faster and had increased movement speed.
-*Charges were faster in velocity and occured more frequently.
+*Charges were faster in velocity and occurred more frequently.
 
 === In [[Death Mode]] ===
 *Switched between its attacks even faster and had further increased movement speed.

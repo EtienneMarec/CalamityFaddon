@@ -517,7 +517,7 @@ The Magnificent Lightning Avian drops weapons themed around birds and red lightn
 | width="25%" align="center" |[[File:AX-P03.png|link=Artificial Sentience System, AX-P03]]
 | width="75%" |
 
-'''Artificial Sentience System, AX-P03''' (Japanese: 人工感覚システム、AX-P03 ''Jinkō kankaku shisutemu, AX - P 03'') is a giant, sentient computer that can be summoned by using the [[Emergency Transfer Machine]] with an elaborate summoning procedure, intended to be fought just before [[Astrum Deus]] and the [[Moon Lord]]. It has 100,000 health, {{expert|200,000}} in [[Expert Mode]], and {{revengeance|500,000}} in [[Revengeance Mode]]. It is also a two-phase boss and also currently the only "secret boss" (due to this complicated summoning procedure) and can be summoned anywhere at any time. AX-P03 main source of damage consists of attacks frequently with a continous barrage of missiles and spawns of clusters of drones. 
+'''Artificial Sentience System, AX-P03''' (Japanese: 人工感覚システム、AX-P03 ''Jinkō kankaku shisutemu, AX - P 03'') is a giant, sentient computer that can be summoned by using the [[Emergency Transfer Machine]] with an elaborate summoning procedure, intended to be fought just before [[Astrum Deus]] and the [[Moon Lord]]. It has 100,000 health, {{expert|200,000}} in [[Expert Mode]], and {{revengeance|500,000}} in [[Revengeance Mode]]. It is also a two-phase boss and also currently the only "secret boss" (due to this complicated summoning procedure) and can be summoned anywhere at any time. AX-P03 main source of damage consists of attacks frequently with a continuous barrage of missiles and spawns of clusters of drones. 
 
 To summon this boss requires an elaborate procedure. It is as follows. First, the player needs to equip the [[Dimensional Communication Transfer Device]] to an available covering slot. Then, enter an [[Arsenal Lab]] that isn't a Bio-Center, and the following message will appear (unless you defeated Moon Lord) at the center of your screen (command-prompt style) which says {{code|inline=y|data sent to 'drdn@exOS-hell2' from 'AXP03@exOS-xsphr3'}}, indicating that data to a device that contains the summons for AXP-03 has been sent to the player.
 
@@ -980,7 +980,7 @@ When spawned, the screen violently shakes followed with a bright flash where Exo
 | width="25%" align="center" |[[File:Xeroc Phase 2.webp|frameless|300x300px]]
 | width="25%" align="center" |[[File:The True Ascended Master, Xeroc Phase 3.png|frameless|300x300px]]
 |[[File:terminus.png|right|link=terminus|81x81px]]
-'''The Fallen Ascended Master, Xeroc''' (Japanese: 堕落したアセンデッドマスター ゼロク ''Daraku shita asendeddomasutā zeroku'') Is the the final Major superboss of Calamity, he can be summoned with the Terminus after the Boss Rush, [[Purgatory Arbiter, Umbrus|Noxus]], and [[Exodygen]] have been defeated. 
+'''The Fallen Ascended Master, Xeroc''' (Japanese: 堕落したアセンデッドマスター ゼロク ''Daraku shita asendeddomasutā zeroku'') Is the final Major superboss of Calamity, he can be summoned with the Terminus after the Boss Rush, [[Purgatory Arbiter, Umbrus|Noxus]], and [[Exodygen]] have been defeated. 
 
 |}
 
@@ -1049,7 +1049,7 @@ When spawned, the screen violently shakes followed with a bright flash where Exo
 | colspan="10" |[[File:THE LORDE SMASHING MELONS.mp4|thumb|302x302px]]
 | colspan="11" |[[File:SMALLY EVIL LORDE.png|thumb|285x285px]]
 | colspan="20" |Evil Lorde ('''邪悪なロード in japanesse) is a superboss from godseeker mode, he's intended to be fought after all of the bosses (superbosses included) and even the Lorde. He's an alternative version of the Lorde after they called him cringe and easy, he's very angry, may you have luck.'''
-The bossfight is similar to the Lorde's, but he has 666.666.666.666.666 health, the health doesn't change between dificulties and always stays the same no matter what. All of his attacks are instakills, dealing infinite damage and ignoring all equipment, it's recomended to use a glass cannon build, much like daytime empress of light.
+The bossfight is similar to the Lorde's, but he has 666.666.666.666.666 health, the health doesn't change between dificulties and always stays the same no matter what. All of his attacks are instakills, dealing infinite damage and ignoring all equipment, it's recommended to use a glass cannon build, much like daytime empress of light.
 |}
 
 
@@ -1057,7 +1057,7 @@ The bossfight is similar to the Lorde's, but he has 666.666.666.666.666 health, 
 ==Mini Bosses ==
 
 === [[Gem Devourer]] ===
-The '''Gem Devourer''' (Japanese: '''貪る人」kaburu hito''') is a large gem worm mini-boss with 550 health in classic  ({{expert|880}}) in expert  ({{expert|1,220}}) in master and attacks by raming into the player doing 15 damage and the second attack is it shooting gems at the player doing 25 damage.
+The '''Gem Devourer''' (Japanese: '''貪る人」kaburu hito''') is a large gem worm mini-boss with 550 health in classic  ({{expert|880}}) in expert  ({{expert|1,220}}) in master and attacks by ramming into the player doing 15 damage and the second attack is it shooting gems at the player doing 25 damage.
 [[File:Gem Devourer.png|thumb|422x422px]]It spawns at the [[Shimmer]] with a 13% chance of spawning every time a player visits or gets close to the [[Shimmer]] biome. 
 
 it drops the [[Gem Sword]] when killed.

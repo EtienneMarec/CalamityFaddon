@@ -4,7 +4,7 @@
 | tooltip = The brimstone lava sears your flesh
 }}
 
-{{distinguish|Dragon Fire|a debuff with a similiar icon}}
+{{distinguish|Dragon Fire|a debuff with a similar icon}}
 
 '''Searing Lava''' is a [[debuff]] caused by touching [[lava]] in the [[Brimstone Crag]] [[biome]]. It causes the player's health to quickly drain, even if they possess lava immunity.
 
