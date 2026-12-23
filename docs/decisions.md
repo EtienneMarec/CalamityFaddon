@@ -6823,7 +6823,7 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
 
 ### Accessoires de Calamity refaits en Full Fandom (23/12)
 
-21 accessoires dont la page décrit d'autres effets que Calamity 2.2 (`Common/Legacy/FullFandomAccessories.cs`). Calamity++ garde ceux de Calamity
+24 accessoires dont la page décrit d'autres effets que Calamity 2.2 (`Common/Legacy/FullFandomAccessories.cs`, `FullFandomSharks.cs`). Calamity++ garde ceux de Calamity
 (une note le dit sur chaque page). Valeurs de la page, sauf :
 
 - **[choix]** **Eldritch Soul Artifact** : 2 sbires (infobulle et version 2022) ; le texte de la page disait 1, corrigé.
@@ -6838,7 +6838,11 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
 - **[choix]** **Raider's Talisman** : les coups critiques comptés se perdent à la mort et en changeant de monde.
 - **[choix]** **Vampiric Talisman** : pas de soin sous Moon Bite.
 - **[technique]** Les lignes « N defense » des infobulles du wiki sont retirées : le jeu affiche déjà la défense.
-- **[technique]** Restent à faire : **Astral Arcanum** (menu de téléportation), **Sand Shark** et **Reaper Tooth Necklace** (requin contrôlé au curseur).
+- **[choix]** **Sand Shark** et **Reaper Tooth Necklace**, « all stats » : dégâts, critique, vitesse de mêlée, déplacement, vie et mana max, défense.
+- **[choix]** Leur requin ne prend pas d'emplacement de sbire ; il voit à 800 px et mord 3 fois par seconde. Requin des sables : 70 de dégâts
+  (la page n'en donne pas ; 200 pour l'autre). La touche Shark Recall (U) le rappelle, un second appui le renvoie.
+- **[choix]** **Astral Arcanum** : menu ouvert par la touche O, au curseur ; la jungle est cherchée en surface, au milieu du biome. Sous l'effet
+  d'un alcool, la régénération est de 2, comme sur la page. Pas de menu en multijoueur ni pendant un boss (page).
 - **[technique]** Bandeau du wiki : les pages dont l'infobulle vient de `WikiData/tooltips.json` ne sont plus « Partly done ».
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)

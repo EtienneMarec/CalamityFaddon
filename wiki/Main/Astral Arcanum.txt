@@ -36,6 +36,7 @@ Pressing the {{key|Astral Arcanum UI Toggle}} key opens up a small menu, allowin
 *The boost life regen while under the effects of a damaging debuff stat is powerful enough to bypass the disabled life regen stat given from [[Vulnerability Hex]].
 *Due to the Jungle's imprecisely defined location, teleporting to the Jungle can place the player nearby it instead of within it. It also tends to place the player underground.
 *If the player is under the effect of one of the alcohols sold by the [[Drunk Princess]], the covering's life regen bonuses will be reduced to 2 regardless of other debuffs.
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the arcanum regenerates life faster the lower the player's life is, reduces the damage taken from debuffs, and gives neither defense nor a teleport menu, as in the Calamity Mod.
 
 {{Master Template Equipables
 | show-main = yes

@@ -29,6 +29,9 @@ Pressing the Shark Recall key will make the Reaper Shark return to your side, ev
 *This covering is best used with weapons with a high attack speed, as they will get the best benefit from the armor penetration.
 
 {{-}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the necklace increases damage by 20% and armor penetration by 30, and summons no shark, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

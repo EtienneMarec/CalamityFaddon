@@ -13,6 +13,7 @@ using CalamityMod.Projectiles.Summon;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.Audio;
+using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -25,7 +26,7 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki: Corrupt Flask.txt, Crimson Flask.txt, Deadshot Brooch.txt, Eldritch Soul Artifact.txt, Elemental Quiver.txt
     /// - Wiki: Godly Soul Artifact.txt, Raider's Talisman.txt, Vampiric Talisman.txt, Rotten Dogtooth.txt, Spectral Veil.txt
     /// - Wiki: Ursa Sergeant.txt, Void of Extinction.txt, Yharim's Insignia.txt, Dark God's Sheath.txt, Grand Gelatin.txt
-    /// - Wiki: Gravistar Sabaton.txt
+    /// - Wiki: Gravistar Sabaton.txt, Astral Arcanum.txt, Sand Shark Tooth Necklace.txt, Reaper Tooth Necklace.txt
     /// </summary>
     public class FullFandomAccessories : GlobalItem
     {
@@ -196,6 +197,23 @@ namespace CalamityFandom.Common.Legacy
                 }
             });
             Add<InterstellarStompers>(p => Of(p).Sabaton = true);
+            Add<Radiance>(p =>
+            {
+                p.buffImmune[ModContent.BuffType<AstralInfectionDebuff>()] = true;
+                Of(p).Arcanum = true;
+            });
+            Add<SandSharkToothNecklace>(p =>
+            {
+                Of(p).AllStats += 0.1f;
+                Of(p).SandShark = true;
+                p.GetArmorPenetration(DamageClass.Generic) += 10;
+            });
+            Add<ReaperToothNecklace>(p =>
+            {
+                Of(p).AllStats += 0.15f;
+                Of(p).ReaperShark = true;
+                p.GetArmorPenetration(DamageClass.Generic) += 15;
+            });
             Debug.SelfTest.ExtraChecks.Add(Check);
         }
 
@@ -213,7 +231,7 @@ namespace CalamityFandom.Common.Legacy
             }
             static bool Near(float a, float b) => Math.Abs(a - b) < 0.001f;
 
-            test.Expect(Effects.Count == 21, $"wiki accessories: {Effects.Count}/21 hooked");
+            test.Expect(Effects.Count == 24, $"wiki accessories: {Effects.Count}/24 hooked");
             Player blood = Wear<ChaliceOfTheBloodGod>();
             test.Expect(Of(blood).BloodGod == full && Near(blood.endurance, 0.08f) == full, $"Core of the Blood God: 8% damage reduction in Full Fandom only ({blood.endurance})");
             Player scarf = Wear<BloodyWormScarf>();
@@ -223,6 +241,10 @@ namespace CalamityFandom.Common.Legacy
             test.Expect(Near(Wear<DarkMatterSheath>().Calamity().rogueVelocity, full ? 2f : 1f), "Dark God's Sheath: spy velocity doubled in Full Fandom only");
             test.Expect(Wear<DivineProvidence>().noKnockback != full, "Blazing Core: no parry in Full Fandom");
             test.Expect(Wear<AscendantInsignia>().kbGlove == full, "Yharim's Insignia: melee knockback in Full Fandom only");
+
+            Player shark = Wear<ReaperToothNecklace>();
+            test.Expect(Of(shark).ReaperShark == full && Near(shark.GetArmorPenetration(DamageClass.Generic), full ? 15f : 30f), $"Reaper Tooth Necklace: shark in Full Fandom only (armor penetration {shark.GetArmorPenetration(DamageClass.Generic)})");
+            test.Expect(Of(Wear<Radiance>()).Arcanum == full, "Astral Arcanum: teleport menu in Full Fandom only");
 
             Player raider = new() { whoAmI = Main.maxPlayers };
             float before = raider.GetTotalDamage<RogueDamageClass>().ApplyTo(100f);
@@ -244,7 +266,9 @@ namespace CalamityFandom.Common.Legacy
         public const float AbyssLight = 0.4f;
         private const int ContactCooldown = 60 * 20, VeilCooldown = 60 * 70, FallTime = 60 * 5, SabatonCooldown = 60 * 8, FireballDelay = 60 * 10;
 
-        public bool Crush, BlazingCore, BloodGod, Eldritch, Raider, Vampiric, Dogtooth, Veil, Ursa, Extinction, Insignia, Sheath, Sabaton;
+        public bool Crush, BlazingCore, BloodGod, Eldritch, Raider, Vampiric, Dogtooth, Veil, Ursa, Extinction, Insignia, Sheath, Sabaton, Arcanum, SandShark, ReaperShark;
+        /// <summary>Tooth necklaces: "all of the player's stats will increase".</summary>
+        public float AllStats;
         private float abyssLife;
         private int contactTimer, fallTimer, sabatonTimer, fireballTimer;
 
@@ -260,8 +284,8 @@ namespace CalamityFandom.Common.Legacy
 
         public override void ResetEffects()
         {
-            Crush = BlazingCore = BloodGod = Eldritch = Raider = Vampiric = Dogtooth = Veil = Ursa = Extinction = Insignia = Sheath = Sabaton = false;
-            abyssLife = 0f;
+            Crush = BlazingCore = BloodGod = Eldritch = Raider = Vampiric = Dogtooth = Veil = Ursa = Extinction = Insignia = Sheath = Sabaton = Arcanum = SandShark = ReaperShark = false;
+            abyssLife = AllStats = 0f;
         }
 
         public override void UpdateDead()
@@ -284,14 +308,57 @@ namespace CalamityFandom.Common.Legacy
             if (Insignia && Player.statLife <= Player.statLifeMax2 / 2)
                 Player.GetDamage(DamageClass.Generic) += 0.1f;
 
+            if (AllStats > 0f)
+                BoostStats();
             if (Extinction)
                 RainFire();
             UpdateFall();
+            UpdateShark<BabyReaperShark, ReaperSharkBuff>(ReaperShark, BabyReaperShark.Damage);
+            UpdateShark<NecklaceSandShark, SandSharkBuff>(SandShark, NecklaceSandShark.Damage);
+        }
+
+        /// <summary>[choix] "All stats": damage, critical strike chance, melee speed, movement speed, maximum life and mana, and defense.</summary>
+        private void BoostStats()
+        {
+            Player.GetDamage(DamageClass.Generic) += AllStats;
+            Player.GetCritChance(DamageClass.Generic) += AllStats * 100f;
+            Player.GetAttackSpeed(DamageClass.Melee) += AllStats;
+            Player.moveSpeed += AllStats;
+            Player.statLifeMax2 += (int)(Player.statLifeMax * AllStats);
+            Player.statManaMax2 += (int)(Player.statManaMax * AllStats);
+            Player.statDefense *= 1f + AllStats;
+        }
+
+        private void UpdateShark<TShark, TBuff>(bool worn, int damage) where TShark : NecklaceShark where TBuff : SharkBuff
+        {
+            if (!worn || Player.whoAmI != Main.myPlayer)
+                return;
+            Player.AddBuff(ModContent.BuffType<TBuff>(), 2);
+            int type = ModContent.ProjectileType<TShark>();
+            if (Player.ownedProjectileCounts[type] > 0)
+                return;
+            int shark = Projectile.NewProjectile(Player.GetSource_FromThis(), Player.Center, Vector2.Zero, type, (int)Player.GetTotalDamage(DamageClass.Summon).ApplyTo(damage), 4f, Player.whoAmI);
+            Main.projectile[shark].originalDamage = damage;
+        }
+
+        public override void ProcessTriggers(TriggersSet triggersSet)
+        {
+            if (Arcanum && ArcanumMenu.Toggle.JustPressed)
+                ArcanumMenu.OnKey(Player);
+            if ((SandShark || ReaperShark) && ArcanumMenu.SharkRecall.JustPressed)
+                NecklaceShark.Recall(Player);
         }
 
         /// <summary>Runs after the damaging debuffs.</summary>
         public override void UpdateLifeRegen()
         {
+            if (Arcanum)
+            {
+                bool suffering = Player.lifeRegen < 0, drunk = Player.Calamity().alcoholPoisonLevel > 0;
+                Player.lifeRegen += drunk ? 2 : suffering ? 6 : 3;
+                if (suffering)
+                    Player.statDefense += 15;
+            }
             if (!Ursa)
                 return;
             float ratio = Player.statLife / (float)Player.statLifeMax2;

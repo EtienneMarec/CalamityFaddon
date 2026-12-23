@@ -35,7 +35,7 @@ PAGES = [
     "Abyssal Amulet", "Lumenous Amulet", "Blazing Core", "Bloody Worm Scarf", "Core of the Blood God", "Corrupt Flask", "Crimson Flask",
     "Deadshot Brooch", "Eldritch Soul Artifact", "Elemental Quiver", "Godly Soul Artifact", "Raider's Talisman", "Vampiric Talisman",
     "Rotten Dogtooth", "Spectral Veil", "Ursa Sergeant", "Void of Extinction", "Yharim's Insignia", "Dark God's Sheath", "Grand Gelatin",
-    "Gravistar Sabaton",
+    "Gravistar Sabaton", "Astral Arcanum", "Sand Shark Tooth Necklace", "Reaper Tooth Necklace",
     # Accessoires qui font déjà ce que dit la page
     "Nuclear Rod", "Star-Tainted Generator",
 ]
@@ -54,7 +54,9 @@ def main():
     for title in PAGES + DRINKS:
         page = pages.get(title)
         classes = [c["class"] for c in (page or {}).get("calamity") or []]
-        text = clean_text(pick_mode((page or {}).get("fields", {}).get("tooltip"), "fandom"))
+        raw = pick_mode((page or {}).get("fields", {}).get("tooltip"), "fandom") or ""
+        # Touche : [nom], remplacé dans le jeu par la touche choisie (WikiTooltips) ; « </br> » est une faute de la page
+        text = clean_text(re.sub(r"\{\{key\|([^}|]*)\}\}", r"[\1]", raw).replace("</br>", "<br/>"))
         # Ligne ajoutée par Calamity, qui connaît la charge
         # et défense, que le jeu affiche déjà
         text = "\n".join(line for line in text.split("\n") if "[CHARGE]" not in line and not re.fullmatch(r"\d+ defense", line))

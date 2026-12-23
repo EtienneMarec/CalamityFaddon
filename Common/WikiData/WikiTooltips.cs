@@ -37,6 +37,8 @@ namespace CalamityFandom.Common.WikiData
 
         private static readonly Dictionary<int, string[]> Lines = new();
 
+        private const string ArcanumKey = "[Astral Arcanum UI Toggle]";
+
         public override bool IsLoadingEnabled(Mod mod) => FandomMode.IsFull;
 
         public override void SetStaticDefaults()
@@ -71,8 +73,12 @@ namespace CalamityFandom.Common.WikiData
             FullFandomMechanics.ReplaceTooltip(Mod, tooltips, text);
             // Raider's Talisman: the page writes "Spy Crit Level: [LEVEL HERE]"
             foreach (TooltipLine line in tooltips)
+            {
                 if (line.Text.Contains("[LEVEL HERE]"))
                     line.Text = line.Text.Replace("[LEVEL HERE]", Main.LocalPlayer.GetModPlayer<AccessoryPlayer>().RaiderCrits.ToString());
+                if (line.Text.Contains(ArcanumKey))
+                    line.Text = line.Text.Replace(ArcanumKey, ArcanumMenu.Toggle.GetAssignedKeys() is { Count: > 0 } keys ? keys[0] : "[NONE]");
+            }
         }
     }
 }

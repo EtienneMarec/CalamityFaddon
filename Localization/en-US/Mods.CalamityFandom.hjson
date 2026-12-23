@@ -8021,6 +8021,8 @@ Projectiles: {
 	ExtinctionFire.DisplayName: Brimstone Fire
 	ExtinctionFireball.DisplayName: Brimstone Fireball
 	SabatonBlast.DisplayName: Astral Explosion
+	BabyReaperShark.DisplayName: Reaper Shark
+	NecklaceSandShark.DisplayName: Sand Shark
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
 	ExoGladiusExplosion.DisplayName: Exo Gladius Explosion
@@ -9376,7 +9378,24 @@ Elements: {
 	Machine: Machine
 }
 
+ArcanumMenu: {
+	Underworld: Underworld
+	Jungle: Jungle
+	Dungeon: Dungeon
+	Random: Random
+}
+
 Buffs: {
+	ReaperSharkBuff: {
+		DisplayName: Reaper Shark
+		Description: The Reaper Shark awaits your command
+	}
+
+	SandSharkBuff: {
+		DisplayName: Sand Shark
+		Description: The Sand Shark awaits your command
+	}
+
 	MaliciousRing: {
 		DisplayName: Malicious Ring
 		Description: Doubled Regeneration and Magic Damage
@@ -13460,6 +13479,8 @@ FullFandomHydra: {
 FlameCube.Crash: "{0} crashed the Brimthrone at full speed."
 
 Keybinds: {
+	AstralArcanumUIToggle.DisplayName: Astral Arcanum UI Toggle
+	SharkRecall.DisplayName: Shark Recall
 	AbysscentGuard.DisplayName: Abysscent Guard
 	ScrollAbility.DisplayName: Scroll Ability
 	ButcherMachete.DisplayName: Machete

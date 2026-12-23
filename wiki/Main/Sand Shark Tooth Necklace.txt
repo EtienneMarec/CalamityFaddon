@@ -20,6 +20,9 @@ Pressing the Shark Recall key will make the Sand Shark return to your side, even
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
 {{Grand Scale}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the necklace increases damage by 10% and armor penetration by 10, and summons no shark, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

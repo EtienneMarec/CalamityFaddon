@@ -3229,6 +3229,12 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] **Lumenous Amulet** : +25% de vie max dans l'Abyss, vue plus claire ; les attaques donnent Crush Depth.
 - [ ] **Vampiric Talisman** : les critiques d'espion soignent (6 PV au plus, trait rouge).
 
+`/wikigive Astral Arcanum, Reaper Tooth Necklace, Sand Shark Tooth Necklace, Staff of the Mechworm`
+
+- [ ] **Astral Arcanum** : la touche O ouvre 4 cercles au curseur (enfer, jungle, donjon, hasard) ; cliquer téléporte. Rien pendant un boss.
+- [ ] **Colliers** : un requin attaque les ennemis proches ; il suit le curseur quand on tient une arme d'invocateur.
+- [ ] La touche U rappelle le requin près du joueur ; un second appui le renvoie. Le retirer le fait disparaître.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
