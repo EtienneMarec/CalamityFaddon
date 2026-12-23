@@ -26,7 +26,9 @@
 	-->|summonalt=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Mythical'''. While '''Ruthless''' may seem to provide a bigger damage by percentages, rounding reveals that Mythical and Ruthless boost the damage equally for this weapon.</esc><!--
 	-->|summonactive=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Mythical''', due to {{#if:$plural$|their|its}} unique nature of not requiring minion slots to be used and being able to be summoned in large numbers with a low enough use time, resulting in high damage output.</esc><!--
 	-->|spy=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Flawless'''.</esc><!--
+	-->|Spy=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Flawless'''.</esc><!--
 	-->|rogue=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Flawless'''.</esc><!--
+	-->|Rogue=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Flawless'''.</esc><!--
 	-->|lowdamage=<esc>{{#if:$plural$|Their|Its}} best [[modifier]] is '''Agile''' due to {{#if:$plural$|their|its}} unusually low base damage, resulting in an inability to obtain damage boosts from modifiers.</esc><!--
 	-->|error=(Please input a valid value. See {{tl|modifier}}.)<!--
 -->}}<!-- en l10n end

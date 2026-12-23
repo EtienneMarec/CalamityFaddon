@@ -7850,3 +7850,9 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - **[technique]** L'explosion s'arrête aux murs, sauf celle du Goliath Mortar. En multijoueur, l'écho de la Pestilent Ordnance ne reprend pas les abeilles ennemies ni la
   propagation des biomes (faites par le serveur, qui ne connaît pas les tirs précédents).
 - **[technique]** `/wikihive <nom>` choisit la roquette pour les tests ; `/wikihive` seul remet le hasard.
+
+### Corrections du wiki en ligne (23/12)
+
+- Modèle `Modifier` : `Spy` et `Rogue` avec majuscule sont acceptés (47 pages d'armes affichaient « Please input a valid value »).
+- `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
+  Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
