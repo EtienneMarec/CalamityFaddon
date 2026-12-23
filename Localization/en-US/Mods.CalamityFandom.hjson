@@ -7978,6 +7978,19 @@ Projectiles: {
 	LegacyExoLunarFlare.DisplayName: Lunar Flare
 	LegacyExoBlast.DisplayName: Exo Explosion
 	LegacyExoFreezeBlast.DisplayName: Exo Explosion
+	Futaba.DisplayName: Futaba
+	LegacyMagicHat.DisplayName: Magic Hat
+	LegacyMagicAxe.DisplayName: Axe
+	LegacyMagicUmbrella.DisplayName: Umbrella
+	LegacyMagicBat.DisplayName: Baseball Bat
+	LegacyMagicHammer.DisplayName: Hammer
+	LegacyMagicBird.DisplayName: Bird
+	LegacyMagicRifle.DisplayName: Rifle
+	LegacyMagicBullet.DisplayName: Bullet
+	CarrionGeyser.DisplayName: Geyser
+	CarrionFlakShot.DisplayName: Flak Shot
+	LegacySolarGod.DisplayName: Solar God Spirit
+	LegacySolarBeam.DisplayName: Solar Beam
 	LegacyRustyDrone.DisplayName: Rusty Drone
 	LegacyStarSwallowerSummon.DisplayName: Star Swallower
 	LegacyStarSwallowerAcid.DisplayName: Acid Droplet
@@ -9670,6 +9683,21 @@ Buffs: {
 	Crimslime: {
 		DisplayName: Crimslime
 		Description: The crimslime will protect you
+	}
+
+	LegacyMagicHatBuff: {
+		DisplayName: Magic Hat
+		Description: The hat carries your soul, bound by a contract
+	}
+
+	FutabaBuff: {
+		DisplayName: Futaba
+		Description: Futaba will protect you.
+	}
+
+	LegacySolarGodBuff: {
+		DisplayName: Solar God Spirit
+		Description: The solar god spirit will protect you
 	}
 
 	LegacyRustyDroneBuff: {

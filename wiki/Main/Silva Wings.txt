@@ -4,12 +4,12 @@
 | rare = 14
 | sell = {{value|0|28}}
 | stack = 1
-| tooltip = The purest of nature<br/>Horizontal speed: 11<br/>Acceleration multiplier: 2.8<br/>Excellent vertical speed<br/>Flight time: 270<br/>The Silva revive heals you to half health while wearing the Silva armor
+| tooltip = {{mode|The purest of nature<br/>Horizontal speed: 11<br/>Acceleration multiplier: 2.8<br/>Excellent vertical speed<br/>Flight time: 270<br/>The Silva revive heals you to half health while wearing the Silva armor|<br/>Allows flight and slow fall<br/>Flight time: 4.5 seconds<br/>Max horizontal speed: Excellent<br/>Max vertical speed: Excellent<br/>Horizontal acceleration: Excellent<br/>Vertical acceleration: Great<br/>'The purest of nature'}}
 | hardmode = yes
 | postml = yes
 }}
 
-'''Silva Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Silva armor]] with any Silva headpiece, the player will be healed to 50% of their max life when the Silva revive procs.
+'''Silva Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Silva armor]] with any Silva headpiece, the player will be healed to 50% of their max life when the Silva revive procs. In Calamity++, the armor gives no such bonus.
 
 == Crafting ==
 === Recipe ===

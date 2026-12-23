@@ -5,7 +5,7 @@
 | rare = 12
 | sell = {{value|0|24}}
 | stack = 1
-| tooltip = Blessed by the Profaned Flame<br/>Horizontal speed: 9.75<br/>Acceleration multiplier: 2.7<br/>Great vertical speed<br/>Flight time: 240<br/>Temporary immunity to lava and 15% increased movement speed
+| tooltip = {{mode|Blessed by the Profaned Flame<br/>Horizontal speed: 9.75<br/>Acceleration multiplier: 2.7<br/>Great vertical speed<br/>Flight time: 240<br/>Temporary immunity to lava and 15% increased movement speed|<br/>Allows flight and slow fall<br/>Flight time: 3.5 seconds<br/>Max horizontal speed: Excellent<br/>Max vertical speed: Excellent<br/>Horizontal acceleration: Excellent<br/>Vertical acceleration: Great<br/>Blessed by the Profaned Flame}}
 | hardmode = yes
 | postml = yes
 }}
@@ -14,7 +14,7 @@
 }}
 }}
 
-'''Elysian Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide, dropped by [[Providence, the Profaned Goddess]] when summoned in the [[Hallow]]. It grants temporary immunity to [[lava]], 15% increased movement speed, and heat protection in [[Death Mode]].
+'''Elysian Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide, dropped by [[Providence, the Profaned Goddess]] when summoned in the [[Hallow]]. It grants temporary immunity to [[lava]], 15% increased movement speed, and heat protection in [[Death Mode]]. In Calamity++, they only allow flight.
 
 == Crafting ==
 === Used in ===

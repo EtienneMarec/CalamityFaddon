@@ -7832,8 +7832,8 @@ adaptés de 2.0.1.005. Infobulles tirées des pages (`PAGES` de `tools/gen_toolt
 - Caustic Edge : Venom 4 s en plus de Poisoned. **[choix]** Même durée que Poisoned.
 - Bouncing Eyeball : chance de critique doublée pendant une Blood Moon (au lieu du recul triplé), traverse 3 ennemis, 8 rebonds ; furtif 7 s.
 - Illustrious Knives : God Slayer Inferno 10 s. **[choix]** 10 points de mana par couteau (« a significant amount » ; 3 pour les Moonstone Knives).
-- Neuf autres objets font déjà ce que dit leur page : infobulle du wiki seulement (Onyxia, Azathoth, Eye of the Storm, Elemental Axe, Godspawn Helix
-  Staff, Terra Lance, Rare Elemental in a Bottle, Staff of the Mechworm, Oracle Headphones).
+- Huit autres objets font déjà ce que dit leur page : infobulle du wiki seulement (Onyxia, Azathoth, Eye of the Storm, Elemental Axe, Godspawn Helix
+  Staff, Terra Lance, Rare Elemental in a Bottle, Staff of the Mechworm). Oracle Headphones : invocation ajoutée le 23/12, plus bas.
 - The Hive (51 types de roquettes sur la page) : gardé pour un lot à part.
 
 ### The Hive : 52 roquettes (`Common/Legacy/FullFandomHive.cs`, `Content/Projectiles/Hive/`, 23/12)
@@ -7861,6 +7861,50 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - Modèle `Modifier` : `Spy` et `Rogue` avec majuscule sont acceptés (47 pages d'armes affichaient « Please input a valid value »).
 - `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
   Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
+
+### Ailes de Calamity en Full Fandom (`Common/Legacy/FullFandomWings.cs`, 23/12)
+
+Full Fandom seulement ; Calamity++ garde les ailes de Calamity. Valeurs lues dans l'infobulle des pages (`tools/gen_wings.py` →
+`WikiData/wings.json`) : temps de vol, vitesse, accélération de 12 ailes.
+
+- Bonus avec l'armure complète, retirés de Calamity depuis : Skyline (Aerospec, +10 % de saut), Aureate Booster (Reaver, +10 % de
+  déplacement), Starlight (Daedalus, +5 % dégâts et critique), Hadal Mantle (Hydrothermic, +5 % dégâts), Hadarian (Astral, +10 %
+  déplacement et saut), Tarragon (+15 défense, +2 régénération), Silva (la résurrection remonte à la moitié de la vie), Exodus
+  (Empyrean, +5 % dégâts et critique d'Espion, à la place d'Empyrean Wrath permanent).
+- Elysian Wings : +15 % de déplacement et 4 s d'immunité à la lave. La page Wings dit 10 % : la page de l'objet l'emporte.
+- Soul of Cryogen : +7 % de dégâts, Frostburn en mêlée (6, 4 ou 2 s). Éclats à 25 dégâts au lieu de 32.
+- **[choix]** Vitesse verticale : Good 2,5, Great 3, Excellent 3,25 (celles de l'ancien Calamity) ; Average = inchangée.
+- **[choix]** Skyline Wings : sa page dit « Flight time: 0 » (planer seulement), la page Wings dit 1,33 s comme le jeu. Vol gardé, à
+  trancher.
+- **[choix]** Celestial Tracers = les Seraph Tracers du jeu (haut de gamme), Elysian Tracers = Void Striders. La page Seraph Tracers
+  (140 de vol) n'est appliquée à rien : le nom des trois paires est encore à trancher. Moon Walkers inchangées.
+
+### Invocations de l'ancien Fandom en Full Fandom (`Common/Legacy/FullFandomOldSummons.cs`, 23/12)
+
+- **Sun God Staff** : l'esprit de Calamity 2.0.1.005 (`LegacySolarGod`), au-dessus de la tête, un seul à la fois, un rayon toutes les
+  20 frames à moins de 700 px. Le rayon explose, comme le dit la page (l'ancien code n'explosait pas) : carré de 80 px **[choix]**,
+  un ennemi touché par le rayon n'est pas touché par l'explosion. Calamity++ garde le Vengeful Sun, qui grandit à chaque emplacement.
+- **Infected Remote** : prend tous les emplacements libres (1 au minimum), au lieu de 3. La page dit « puissance selon le nombre
+  d'emplacements » sans chiffre : 100 % jusqu'à 3 emplacements, puis emplacements / 3 **[choix]** (mêmes dégâts par emplacement que
+  Calamity). Ordre des attaques et nombre de charges : ceux de Calamity, le cycle est le même. Calamity++ : 3 emplacements.
+
+- **Cadaverous Carrion** : geyser (le Flak Crab caché, comme le montre la page) qui tire 5 croix à tête chercheuse par seconde, à 845 px
+  **[choix]** (la page dit « rapidly » et « nearby » ; portée de la sentinelle de Calamity). Pas de debuff, la page n'en donne pas.
+  Calamity++ : tête de l'Old Duke.
+- **Oracle Headphones** (`FullFandomFutaba.cs`, `Content/Legacy/Projectiles/Futaba.cs`) : arme d'invocation, comme sur la page, avec
+  l'image et le buff du Fandom ; Calamity n'en a jamais fait qu'un costume. La page dit seulement « se bat pour le joueur » : elle fonce
+  sur les ennemis à moins de 1000 px du joueur, à travers les murs, toutes les 30 frames, à la moitié de la taille de l'image
+  **[choix]**. En Full Fandom, l'objet ne se porte plus **[choix]**. Calamity++ garde le costume.
+- **Rare Elemental in a Bottle** : ses orbes soignent 15 PV en Full Fandom (page), 10 en Calamity++ (Calamity).
+- **Armes Exo** (`FullFandomExoDebuffs.cs`) : en Full Fandom, celles qui utilisent encore les projectiles de Calamity (Vivid Clarity, Celestus,
+  Magnomaly Cannon, Cosmic Immaterializer...) donnent les quatre debuffs de leur page au lieu de Miracle Blight **[technique]** : la cible y est
+  immunisée le temps du coup, le Miracle Blight d'une autre arme reste. Calamity++ garde Miracle Blight.
+- **Temporal Umbrella** (`Content/Legacy/Projectiles/LegacyMagicHat.cs`) : le chapeau de Calamity 2.0.1.005, un seul à la fois, pour 8 emplacements
+  (page ; 5 dans l'ancien code). Un outil au hasard toutes les 5 frames tant qu'un ennemi est à moins de 1500 px : fusil, hache, marteau,
+  parapluie (une touche sur quatre fait tomber 1 ou 2 battes), oiseau. Balles : War Cleave de la page à la place de Marked for Death.
+  Calamity++ : l'ensemble d'outils de Calamity, 5 emplacements.
+- **The Community** (`FullFandomAccessories.cs`) : sous un alcool, sa régénération contre les dégâts sur la durée tombe à 1, comme le dit
+  la note de sa page **[technique]** (le surplus est retiré après le calcul de Calamity). Calamity++ : pas de réduction.
 
 ### Liens rouges du wiki (23/12)
 

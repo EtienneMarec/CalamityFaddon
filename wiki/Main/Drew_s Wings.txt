@@ -5,7 +5,7 @@
 | rare = 15
 | sell = {{value|0|30}}
 | stack = 1
-| tooltip = Absolutely Fabulous<br/>Horizontal speed: 12<br/>Acceleration multiplier: 3<br/>Excellent vertical speed<br/>Flight time: 361
+| tooltip = {{mode|Absolutely Fabulous<br/>Horizontal speed: 12<br/>Acceleration multiplier: 3<br/>Excellent vertical speed<br/>Flight time: 361|<br/>Allows flight and slow fall<br/>Flight time: 6 seconds<br/>Max horizontal speed: Excellent<br/>Max vertical speed: Excellent<br/>Horizontal acceleration: Excellent<br/>Vertical acceleration: Great<br/>'Resplendent to the very end'}}
 | hardmode = yes
 | postml = yes
 }}

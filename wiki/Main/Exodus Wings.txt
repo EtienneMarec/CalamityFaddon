@@ -4,12 +4,12 @@
 | rare = 10
 | sell = {{value|0|16}}
 | stack = 1
-| tooltip = Pulsing with an alien heartbeat<br/>Horizontal speed: 9<br/>Acceleration multiplier: 2.5<br/>Good vertical speed<br/>Flight time: 180<br/>5% increased Spy damage and critical strike chance while wearing the Empyrean Armor
+| tooltip = {{mode|Pulsing with an alien heartbeat<br/>Horizontal speed: 9<br/>Acceleration multiplier: 2.5<br/>Good vertical speed<br/>Flight time: 180<br/>5% increased Spy damage and critical strike chance while wearing the Empyrean Armor|<br/>Allows flight and slow fall<br/>Flight time: 3 seconds<br/>Max horizontal speed: Great<br/>Max vertical speed: Excellent<br/>Horizontal acceleration: Great<br/>Vertical acceleration: Great<br/>Grants permanent Empyrean Wrath while wearing the Empyrean armor<br/>Pulsing with an alien heartbeat}}
 | hardmode = yes
 | postml = yes
 }}
 
-'''Exodus Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Empyrean armor]], the player's Spy damage and critical strike chance are increased by 5%.
+'''Exodus Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Empyrean armor]], the player's Spy damage and critical strike chance are increased by 5%. In Calamity++, they keep the Empyrean Wrath of the armor active at all times instead.
 
 == Crafting ==
 === Recipe ===

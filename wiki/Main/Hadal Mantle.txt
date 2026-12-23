@@ -4,11 +4,11 @@
 | rare = 8
 | sell = {{value|0|12}}
 | stack = 1
-| tooltip = Fueled by the fury of the depths<br/>Horizontal speed: 7.75<br/>Acceleration multiplier: 1.5<br/>Average vertical speed<br/>Flight time: 180<br/>5% increased damage while wearing the Hydrothermic Armor
+| tooltip = {{mode|Fueled by the fury of the depths<br/>Horizontal speed: 7.75<br/>Acceleration multiplier: 1.5<br/>Average vertical speed<br/>Flight time: 180<br/>5% increased damage while wearing the Hydrothermic Armor|<br/>Allows flight and slow fall<br/>Flight time: 2.17 seconds<br/>Max horizontal speed: Great<br/>Max vertical speed: Good<br/>Horizontal acceleration: Great<br/>Vertical acceleration: Good<br/>Fueled by the fury of the depths}}
 | hardmode = yes
 }}
 
-The '''Hadal Mantle''' is a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allows the player to fly and glide. If these wings are worn along with [[Hydrothermic armor]] and any Hydrothermic headpiece, the player's damage is increased by 5%.
+The '''Hadal Mantle''' is a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allows the player to fly and glide. If these wings are worn along with [[Hydrothermic armor]] and any Hydrothermic headpiece, the player's damage is increased by 5%. In Calamity++, the armor gives no such bonus.
 
 == Crafting ==
 === Recipe ===

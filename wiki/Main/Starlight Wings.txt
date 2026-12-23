@@ -4,11 +4,11 @@
 | rare = 5
 | sell = {{value|0|4|80}}
 | stack = 1
-| tooltip = Wings of the Nightingale<br/>Horizontal speed: 7.5<br/>Acceleration multiplier: 1<br/>Average vertical speed<br/>Flight time: 150<br/>5% increased damage and critical strike chance while wearing the Daedalus Armor
+| tooltip = {{mode|Wings of the Nightingale<br/>Horizontal speed: 7.5<br/>Acceleration multiplier: 1<br/>Average vertical speed<br/>Flight time: 150<br/>5% increased damage and critical strike chance while wearing the Daedalus Armor|<br/>Allows flight and slow fall<br/>Flight time: 2.83 seconds<br/>Max horizontal speed: Good<br/>Max vertical speed: Average<br/>Horizontal acceleration: Good<br/>Vertical acceleration: Average<br/>Wings of the Nightingale}}
 | hardmode = yes
 }}
 
-'''Starlight Wings''' are a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Daedalus armor]] with any Daedalus headpiece, the player's damage and critical strike chance are increased by 5%.
+'''Starlight Wings''' are a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Daedalus armor]] with any Daedalus headpiece, the player's damage and critical strike chance are increased by 5%. In Calamity++, the armor gives no such bonus.
 
 == Crafting ==
 === Recipe ===

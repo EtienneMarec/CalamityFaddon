@@ -3298,11 +3298,34 @@ En Calamity++, ces objets restent ceux de Calamity.
       tournent autour de toi, défense +20 chacune) ; clic droit : bouquets qui éclatent en fleur. Tout est perdu si tu es touché.
 - [ ] `/wikigive Quiver of Madness` avec un arc : des crânes rouges apparaissent sur les ennemis ; tirer dessus fait bien plus mal.
 
+## 288. Ailes de Calamity (Full Fandom)
+
+- [ ] `/wikigive Drew's Wings` puis `/wikigive Starlight Wings` : l'infobulle est celle de la page (vitesse, temps de vol) et les
+      deux volent normalement, la première bien plus vite et plus longtemps.
+- [ ] `/wikigive Tarragon Wings` avec l'armure Tarragon complète : +15 défense dès que les ailes sont équipées, plus rien si on
+      retire une pièce.
+- [ ] `/wikigive Silva Wings` avec l'armure Silva complète : à la mort évitée, la vie remonte à la moitié.
+- [ ] `/wikigive Soul of Cryogen` : une arme de mêlée met les ennemis en Frostburn.
+
+## 289. Cinq invocations du Fandom (Full Fandom)
+
+- [ ] `/wikigive Sun God Staff` : un seul esprit au-dessus de la tête, rayons jaunes qui explosent ; le bâton ne fait plus rien tant
+      que l'esprit est là, et l'esprit part quand on retire le buff.
+- [ ] `/wikigive Infected Remote` : l'élémentaire prend tous les emplacements de sbires libres.
+- [ ] `/wikigive Cadaverous Carrion` : un geyser posé sur le sol tire des croix vertes à tête chercheuse.
+- [ ] `/wikigive Oracle Headphones` : invoque une image de Futaba qui fonce sur les ennemis, une par emplacement de sbire.
+- [ ] `/wikigive Temporal Umbrella` (8 emplacements de sbires, 520 de mana) : un chapeau au-dessus de la tête, qui lance fusils, haches, marteaux,
+     parapluies et oiseaux de couleur dès qu'un ennemi est proche.
+- [ ] `/wikigive Celestus, Vivid Clarity` : un ennemi touché se fige une demi-seconde et prend feu, sans Miracle Blight.
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur
+      donne 1,33 s de vol comme Calamity. Proposition : garder le vol (fait) et corriger la page de l'objet.
+
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
-      navbox et des changelogs) : Grand Guardian (37 liens), Earth (30), Planetary Annihilation (20), Lunar Kunai (14),
-      Majestic Guard (13), Celestial Claymore (12), puis des reliques, trophées et meubles Sacrilegious. Ils existent en
+      navbox et des changelogs) : Earth (30), Planetary Annihilation (20), Lunar Kunai (14),
+      Celestial Claymore (12), puis des reliques, trophées et meubles Sacrilegious. Ils existent en
       jeu (cités, donc pas masqués). Proposition : leur écrire une page tirée du jeu, comme pour les objets du mod, avec
       la mention « absent de l'ancien Fandom » et `{{mode}}` là où Full Fandom diffère (recette désactivée). Ou les
       laisser en lien rouge ?

@@ -12,7 +12,7 @@
 }}
 }}
 
-'''Skyline Wings''' are a [[Pre-Hardmode]] [[Wings|wing]]-type [[covering]] that allow the player to glide. They can be crafted after defeating [[The Hive Mind]]/[[The Perforators|Perforators]]. If these wings are worn along with [[Aerospec armor]] with any Aerospec headpiece, the player's jump speed is increased by 10%.
+'''Skyline Wings''' are a [[Pre-Hardmode]] [[Wings|wing]]-type [[covering]] that allow the player to glide. They can be crafted after defeating [[The Hive Mind]]/[[The Perforators|Perforators]]. If these wings are worn along with [[Aerospec armor]] with any Aerospec headpiece, the player's jump speed is increased by 10%. In Calamity++, the armor gives no such bonus.
 
 == Crafting ==
 === Recipe ===

@@ -64,7 +64,7 @@ The stats presented in the table are not cumulative, rather, they are the exact 
 
 == Notes ==
 *Though it is technically able to be obtained in [[Pre-Hardmode]], it is extremely difficult to do so, and is instead intended to be obtained in the middle of [[Hardmode]].
-*If the player is under the effect of one of the alcohols sold by the [[Drunk Princess]] while they have The Community equipped, the life regen it provides will be reduced to 1, no matter how many bosses the player has killed.
+*If the player is under the effect of one of the alcohols sold by the [[Drunk Princess]] while they have The Community equipped, the life regen it provides will be reduced to 1, no matter how many bosses the player has killed. In Calamity++, alcohols do not change it.
 *The amount of maximum life gained is based on the player's permanent health power-ups in vanilla, meaning the max life gained from equipping this covering is 50.
 *Defeating a boss will not grant the stat boosts for bosses earlier in progression. For example, beating the Eye of Cthulhu before King Slime will not grant King Slime's bonuses.
 *If the player has the [[Shattered Community]] equipped, they cannot equip The Community and vice versa.

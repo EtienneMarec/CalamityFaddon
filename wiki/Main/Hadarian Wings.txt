@@ -8,7 +8,7 @@
 | hardmode = yes
 }}
 
-'''Hadarian Wings''' are a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. Pressing {{key|Jump}} and {{key|Down}} allows the player to hover and increase flight time. If these wings are worn along with [[Astral armor]], the player's movement speed and jump speed are increased by 10%.
+'''Hadarian Wings''' are a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. Pressing {{key|Jump}} and {{key|Down}} allows the player to hover and increase flight time. If these wings are worn along with [[Astral armor]], the player's movement speed and jump speed are increased by 10%. In Calamity++, the armor gives no such bonus.
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

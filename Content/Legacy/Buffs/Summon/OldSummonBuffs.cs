@@ -28,6 +28,24 @@ namespace CalamityFandom.Content.Legacy.Buffs.Summon
         public override string Texture => "CalamityFandom/Content/Legacy/Buffs/Summon/LegacyStarSwallower";
     }
 
+    /// <summary>Wiki: Sun God Staff.txt — Solar God Spirit.</summary>
+    public class LegacySolarGodBuff : SlimeBuff<LegacySolarGod>
+    {
+        public override string Texture => "CalamityMod/Buffs/Summon/SolarGodSpiritBuff";
+    }
+
+    /// <summary>Wiki: Temporal Umbrella.txt — Magic Hat.</summary>
+    public class LegacyMagicHatBuff : SlimeBuff<LegacyMagicHat>
+    {
+        public override string Texture => "CalamityMod/Buffs/Summon/MagicHatBuff";
+    }
+
+    /// <summary>Wiki: Oracle Headphones.txt — Futaba.</summary>
+    public class FutabaBuff : SlimeBuff<Futaba>
+    {
+        public override string Texture => "CalamityFandom/Content/Legacy/Buffs/Summon/Futaba";
+    }
+
     /// <summary>Wiki: Buffs.txt — Mini Old Duke; stays while the Mutated Truffle is worn.</summary>
     public class LegacyMiniOldDukeBuff : ModBuff
     {

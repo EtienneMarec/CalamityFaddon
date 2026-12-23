@@ -6,7 +6,7 @@
 | damagetype = summon
 | use = 29
 | mana = 5
-| tooltip = Summons a slime ball that follows your cursor<br/>Slime balls will connect to eachother when close
+| tooltip = {{mode|Summons a slime ball that follows your cursor<br/>Slime balls will connect to eachother when close|<br/>Summons a slime ball that follows you<br/>The ball flies toward nearby enemies and explodes into slime on enemy hits<br/>Does not consume minion slots}}
 | knockback = 5
 | rare = 4
 | sell = {{value|0|2|40}}
@@ -21,7 +21,9 @@
 
 The '''Slime Puppet Staff''' is a [[Pre-Hardmode]] [[summon weapon]], that drops from [[The Slime God]], which summons floating slime balls. Only 10 slime balls can exist at once, and do not take up minion slots.
 
-When the attack button is held down, a slime ball will spawn and follow the players cursor similarly to the magic missile. Releasing the button will cause the slime ball to stick in place. Any slime balls placed within approximately 2.5 blocks of one another will connect via supports. Slime balls and supports do not deal damage, but will prevent enemies from walking through them.
+When the attack button is held down, a slime ball will spawn and follow the players cursor similarly to the magic missile. Releasing the button will cause the slime ball to stick in place. Any slime balls placed within approximately 2.5 blocks of one another will connect via supports. Slime balls and supports do not deal damage, but will prevent enemies from walking through them. Summoning an eleventh slime ball removes the oldest one. Bosses are not stopped.
+
+In Calamity++, the staff summons slime balls that fly over the player, home in on enemies and explode, inflicting [[Slimed]] for 5 seconds.
 
 {{Modifier|none}}
 

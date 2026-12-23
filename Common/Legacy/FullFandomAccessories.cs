@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection;
 using CalamityFandom.Common.Config;
 using CalamityMod;
 using CalamityMod.Buffs.DamageOverTime;
@@ -349,6 +350,10 @@ namespace CalamityFandom.Common.Legacy
                 NecklaceShark.Recall(Player);
         }
 
+        /// <summary>Share of the bosses defeated, as The Community counts it (internal to Calamity).</summary>
+        private static readonly Func<bool, float> CommunityPower =
+            typeof(TheCommunity).GetMethod("CalculatePower", BindingFlags.NonPublic | BindingFlags.Static).CreateDelegate<Func<bool, float>>();
+
         /// <summary>Runs after the damaging debuffs.</summary>
         public override void UpdateLifeRegen()
         {
@@ -359,6 +364,10 @@ namespace CalamityFandom.Common.Legacy
                 if (suffering)
                     Player.statDefense += 15;
             }
+            CalamityPlayer calamity = Player.Calamity();
+            // Page of The Community: an alcohol lowers its regeneration to 1. Calamity has just added the whole bonus, only to a negative regeneration.
+            if (FandomMode.IsFull && calamity.community && calamity.alcoholPoisonLevel > 0 && Player.lifeRegen < 0)
+                Player.lifeRegen -= (int)(CommunityPower(false) * TheCommunity.RegenMultiplier);
             if (!Ursa)
                 return;
             float ratio = Player.statLife / (float)Player.statLifeMax2;

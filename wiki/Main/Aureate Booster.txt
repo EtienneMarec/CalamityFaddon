@@ -4,11 +4,11 @@
 | rare = 7
 | sell = {{value|0|9|60}}
 | stack = 1
-| tooltip = Mach speed with style!<br/>Horizontal speed: 8<br/>Acceleration multiplier: 1.5<br/>Good vertical speed<br/>Flight time: 80<br/>10% increased movement speed while wearing the Reaver Armor
+| tooltip = {{mode|Mach speed with style!<br/>Horizontal speed: 8<br/>Acceleration multiplier: 1.5<br/>Good vertical speed<br/>Flight time: 80<br/>10% increased movement speed while wearing the Reaver Armor|<br/>Allows flight and slow fall<br/>Flight time: 2 seconds<br/>Max horizontal speed: Great<br/>Max vertical speed: Great<br/>Horizontal acceleration: Good<br/>Vertical acceleration: Good<br/>Hold Up to boost faster!<br/>'Mach speed with style!'}}
 | hardmode = yes
 }}
 
-The '''Aureate Booster''' is a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allows the player to fly and glide. If these wings are worn along with [[Reaver armor]] with any Reaver headpiece, the player's movement speed is increased by 10%.
+The '''Aureate Booster''' is a [[Hardmode]] [[Wings|wing]]-type [[covering]] that allows the player to fly and glide. If these wings are worn along with [[Reaver armor]] with any Reaver headpiece, the player's movement speed is increased by 10%. In Calamity++, the armor gives no such bonus.
 
 == Crafting ==
 === Recipe ===

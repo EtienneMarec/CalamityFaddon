@@ -52,6 +52,11 @@ PAGES = [
     # Objets refaits en Full Fandom (Common/Legacy/FullFandomOldWeapons3.cs)
     "Exoblade", "Rusty Beacon Prototype", "Star Swallower Containment Unit", "Mutated Truffle", "Wulfrum Digging Turtle",
     "Cosmolight", "Celestial Jewel",
+    # Ailes (Common/Legacy/FullFandomWings.cs)
+    "Aureate Booster", "Drew's Wings", "Elysian Wings", "Exodus Wings", "Hadal Mantle", "Silva Wings", "Soul of Cryogen", "Starlight Wings",
+    "Tarragon Wings",
+    # Invocations (Common/Legacy/FullFandomOldSummons.cs)
+    "Infected Remote", "Sun God Staff", "Slime Puppet Staff", "Cadaverous Carrion", "Temporal Umbrella",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

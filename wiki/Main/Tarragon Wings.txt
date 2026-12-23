@@ -4,12 +4,12 @@
 | rare = 12
 | sell = {{value|0|24}}
 | stack = 1
-| tooltip = Born of the jungle<br/>Horizontal speed: 9.5<br/>Acceleration multiplier: 2.5<br/>Great vertical speed<br/>Flight time: 250<br/>+15 defense and +2 life regen while wearing the Tarragon Armor
+| tooltip = {{mode|Born of the jungle<br/>Horizontal speed: 9.5<br/>Acceleration multiplier: 2.5<br/>Great vertical speed<br/>Flight time: 250<br/>+15 defense and +2 life regen while wearing the Tarragon Armor|<br/>Allows flight and slow fall<br/>Flight time: 4.5 seconds<br/>Max horizontal speed: Excellent<br/>Max vertical speed: Excellent<br/>Horizontal acceleration: Great<br/>Vertical acceleration: Great<br/>'Born of the jungle'}}
 | hardmode = yes
 | postml = yes
 }}
 
-'''Tarragon Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Tarragon armor]] with any Tarragon headpiece, the player is granted 15 defense and life regeneration is increased by 2.
+'''Tarragon Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide. If these wings are worn along with [[Tarragon armor]] with any Tarragon headpiece, the player is granted 15 defense and life regeneration is increased by 2. In Calamity++, the armor gives no such bonus.
 
 == Crafting ==
 === Recipe ===

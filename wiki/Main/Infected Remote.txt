@@ -8,7 +8,7 @@
 | mana = 10
 | knockback = 5
 | use = 19
-| tooltip = There’s a faded note written on it in green<br/>Only the first line is readable: ‘She won’t afflict you, I promise!’<br/>Summons a Plague Elemental<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of minion slots used
+| tooltip = {{mode|There’s a faded note written on it in green<br/>Only the first line is readable: ‘She won’t afflict you, I promise!’<br/>Summons a Plague Elemental<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of minion slots used|<br/>Uses 3 minion slots<br/>Summons a humanoid-hybrid Plaguebringer, codenamed 'Virili', to aid you in battle<br/>Virili can only be summoned once<br/>Virili uses a variety of attacks which she cycles through on a timer<br/>All attacks spread the [[Plague]], as was her original design intention<br/>'There's a single label on the back:<br/>WARNING: Subject is extremely corrosive and contagious. Avoid direct contact.'}}
 | debuff = Plague
 | debufftip = Rotting from the inside
 | debuffduration = 3 seconds (Contact)<br/>2 seconds (Missile, Mini-Plaguebringer)<br/>1 second (Plague Bee)
@@ -39,6 +39,8 @@ The '''Infected Remote''' is a [[Hardmode]] [[covering]] that drops from [[The P
 *Distances herself away from an enemy and launches up to six plague nukes that create a small explosion on enemy hits.
 *Summons several miniature [[Plaguebringer]]s and tiny plagued bees around her. Plagued bees home in towards the enemy similarly to normal friendly bees, while Mini-Plaguebringers perform up to five successful horizontal charges before dissipating and may idle when no enemies are nearby.
 *Charges her enemy up to a total of nine times.
+The Plague Elemental deals the listed damage with up to 3 minion slots, and a third of it per slot with more of them. In Calamity++, she always takes 3 minion slots.
+
 All of the Plague Elemental’s patterns are based on a timer that will run even if no enemies are nearby, meaning she can start attacking an enemy in the middle of her attack pattern.
 
 {{Modifier|summon}}

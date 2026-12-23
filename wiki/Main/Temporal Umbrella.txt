@@ -7,7 +7,7 @@
 | mana = 520
 | use = 12
 | stack = 1
-| tooltip = Surprisingly sturdy, I reckon this could defeat the Mafia in a single blow<br/>Summons a magic hat to hover above your head<br/>The hat will release a variety of objects to assault your foes<br/>Requires 8 minion slots to use and there can only be one hat
+| tooltip = {{mode|Surprisingly sturdy, I reckon this could defeat the Mafia in a single blow<br/>Summons a magic hat to hover above your head<br/>The hat will release a variety of objects to assault your foes<br/>Requires 8 minion slots to use and there can only be one hat|<br/>Uses 5 minion slots<br/>Summons a variety of tools to assist you in battle:<br/>- A vermilion arrow to pierce your adversaries<br/>- A marmalade hammer to bonk enemies in style<br/>- A jade axe to cleave monsters and occasionally fell a tree<br/>- A cyan umbrella to beat down your foes with grace<br/>- A lavender rifle to snipe those who stand in your way<br/>Best of all, you get to wear a top hat<br/>There can only be one set of tools at a time<br/>'Surprisingly sturdy, I reckon this could defeat the Mafia in a single blow'}}
 | buff = Magic Hat (buff)| bufflink = no
 | bufftip = The hat carries your soul, bound by a contract
 | rare = 16
@@ -46,6 +46,8 @@
 {{summoned|Magic Hat (minion)|type=minion}}
 
 The '''Temporal Umbrella''' is a craftable Epilogue [[summon weapon]] that is the direct upgrade of [[Saros Possession]] and the final upgrade to the [[Sun Spirit Staff]]. It summons up to only one Magic Hat minion which summons elemental sniper rifles, axes, bats, hammers, umbrellas, and birds to attack nearby enemies. It requires 8 minion slots to use.
+
+In Calamity++, it takes 5 minion slots and summons a set of tools instead of the hat: an arrow, a hammer, an axe, an umbrella and a rifle, while the player wears a top hat.
 
 The Temporal Umbrella's various projectiles can inflict a variety of debuffs. They are listed below:
 *Elemental Axes inflict [[Brimstone Flames]], [[Frostburn]], and [[Holy Flames]] for 1.5 seconds.

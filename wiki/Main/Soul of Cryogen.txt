@@ -3,7 +3,7 @@
 | image = Soul of Cryogen.gif
 | type = Covering
 | type2 = Crafting material
-| tooltip = The magic of the ancient ice castle is yours<br/>Counts as wings<br/>Horizontal speed: 6.25<br/>Acceleration multiplier: 1<br/>Average vertical speed<br/>Flight time: 120<br/>7% increase to all damage<br/>All melee attacks and projectiles inflict frostburn<br/>Icicles rain down as you fly
+| tooltip = {{mode|The magic of the ancient ice castle is yours<br/>Counts as wings<br/>Horizontal speed: 6.25<br/>Acceleration multiplier: 1<br/>Average vertical speed<br/>Flight time: 120<br/>7% increase to all damage<br/>All melee attacks and projectiles inflict frostburn<br/>Icicles rain down as you fly|<br/>Allows flight and slow fall<br/>Flight time: 2.67 seconds<br/>Max horizontal speed: Good<br/>Max vertical speed: Average<br/>Horizontal acceleration: Average<br/>Vertical acceleration: Average<br/>Icicles rain down as you fly}}
 | rare = -11
 | sell = {{value|0|4|80}}
 | stack = 1
@@ -22,7 +22,7 @@
 }}
 }}
 
-The '''Soul of Cryogen''' is a [[Hardmode]] [[covering]] and [[quest item]] dropped by [[Cryogen]]. It is a [[Wings|wing]] covering, allowing the player to fly and glide, and grants immunity to fall damage. While flying, the player continuously rains down icicle shards that harm enemies on contact, dealing 25 base damage which is boosted by all class damage boosts. The Soul of Cryogen also increases the damage the player deals by 7%, and causes all of the player's melee attacks to inflict the [[Frostburn]] [[debuff]].
+The '''Soul of Cryogen''' is a [[Hardmode]] [[covering]] and [[quest item]] dropped by [[Cryogen]]. It is a [[Wings|wing]] covering, allowing the player to fly and glide, and grants immunity to fall damage. While flying, the player continuously rains down icicle shards that harm enemies on contact, dealing {{mode|25|32}} base damage which is boosted by all class damage boosts. The Soul of Cryogen also increases the damage the player deals by 7%, and causes all of the player's melee attacks to inflict the [[Frostburn]] [[debuff]]. In Calamity++, it only gives flight and the icicle shards.
 
 ==[[Endings|Elemental quest]]==
 Talking to the [[Archmage]] with this item in the player's inventory will display a unique quote, prompting the player to sell the item to the NPC. Doing so initiates the Elemental quest and rewards the player with a unique string of dialogue:

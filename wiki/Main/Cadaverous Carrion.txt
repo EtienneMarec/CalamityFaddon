@@ -6,7 +6,7 @@
 | knockback = 4
 | mana = 10
 | use = 13
-| tooltip = Summons a geyser on the ground
+| tooltip = {{mode|Summons a geyser on the ground|<br/>Summons a sentry<br/>Summons a gross, shark-puking Old Duke head on the ground}}
 | rare = 13
 | sell = {{value|0|26}}
 | stack = 1
@@ -24,6 +24,8 @@
 {{summoned|Flak Crab (disguised)|name=Geyser|type=sentry}}
 
 The '''Cadaverous Carrion''' is a Godseeker Mode [[sentry]] that drops from tier 3 [[Flak Crab]]s. It summons a geyser sentry, the sentry rapidly fires homing sulphurous cross blasts at nearby enemies.
+
+In Calamity++, it summons the head of an [[Old Duke]] instead of a geyser, which only attacks enemies above it.
 
 {{Modifier|summon}}
 
