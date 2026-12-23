@@ -7830,3 +7830,23 @@ adaptés de 2.0.1.005. Infobulles tirées des pages (`PAGES` de `tools/gen_toolt
 - Neuf autres objets font déjà ce que dit leur page : infobulle du wiki seulement (Onyxia, Azathoth, Eye of the Storm, Elemental Axe, Godspawn Helix
   Staff, Terra Lance, Rare Elemental in a Bottle, Staff of the Mechworm, Oracle Headphones).
 - The Hive (51 types de roquettes sur la page) : gardé pour un lot à part.
+
+### The Hive : 52 roquettes (`Common/Legacy/FullFandomHive.cs`, `Content/Projectiles/Hive/`, 23/12)
+
+Full Fandom seulement ; Calamity++ garde le lanceur à charge de Calamity. Chaque tir choisit au hasard une ligne du tableau « Rocket Types » de la page.
+Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies dans `HiveRocket.png` (13 × 4 cases de 28 × 46, ordre de la page).
+
+- **[choix]** Vitesses (la page ne donne que des mots), en multiple des 13 de l'arme : nulle 0, très lente 0,35, lente 0,6, moyenne 1, rapide 1,5, très rapide 2,
+  « incredibly high » 3. Débuffs 3 s (fiche), nuages 3 s, pollen 5 s, explosion de 120 px (Blight RPG 40, Hive Nuke et Goliath Mortar 200).
+- **[choix]** Silver Rocket dans un monde à argent, Goliath Missile dans un monde à tungstène ; avant le Hardmode, seulement pendant une Blood Moon. Hive Mortar
+  jamais tirée (« unused »). Golgotha : description vide sur la page, simple roquette sans nuage.
+- **[choix]** Plague Warhead : « permanently locks » = jusqu'à ce que le joueur quitte le monde, rien n'est enregistré sur l'arme. À trancher.
+- **[choix]** Disease Bomb : détruit les blocs à 3 cases, comme une Rocket II. Hive Grenade (Corruption) et Pestilent Warhead (Hallow, puis Crimson) : 3 cases aussi.
+- **[choix]** Blight Nuke : trois lapins au plus par nuage, sans butin. La page décrit une fuite de mémoire et des sauvegardes corrompues : jamais reproduit, la page le dit au passé.
+- **[choix]** Tainted Bee RPG : tombe au sol, attire des abeilles ennemies (20 au plus dans le monde) ; le joueur qui la touche la lance vers la souris. Les abeilles
+  ennemies sont celles de la Queen Bee.
+- Bee Warhead : +0,02 % de vitesse des abeilles alliées par tir, compté et enregistré par monde (`HiveSystem.BeeWarheads`).
+- Stinger Mortar : le bonus de Luck « arrondi à 0 » ne fait rien. Nuages roses : **[choix]** -0,1 de Luck tant qu'il y en a un.
+- **[technique]** L'explosion s'arrête aux murs, sauf celle du Goliath Mortar. En multijoueur, l'écho de la Pestilent Ordnance ne reprend pas les abeilles ennemies ni la
+  propagation des biomes (faites par le serveur, qui ne connaît pas les tirs précédents).
+- **[technique]** `/wikihive <nom>` choisit la roquette pour les tests ; `/wikihive` seul remet le hasard.

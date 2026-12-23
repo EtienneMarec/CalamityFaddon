@@ -7935,6 +7935,10 @@ Projectiles: {
 	LegacyCosmicTentacle.DisplayName: Cosmic Tentacle
 	LegacyBrimstoneTentacle.DisplayName: Brimstone Tentacle
 	LegacyMetalChunk.DisplayName: Metal Monstrosity
+	HiveRocket.DisplayName: Hive Rocket
+	HiveBlast.DisplayName: Hive Blast
+	HiveGlob.DisplayName: Plague Glob
+	HiveCloud.DisplayName: Hive Cloud
 	LegacyDestructionStar.DisplayName: Star of Destruction
 	LegacyDestructionBolt.DisplayName: Destruction Bolt
 	LegacyMoltenAmputator.DisplayName: Molten Amputator

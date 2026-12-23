@@ -3251,6 +3251,14 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikigive Acid Round, Verium Bullet, Napalm Arrow` : la Verium Bullet se tire au fusil et revient sur l'ennemi touché ; la
       Napalm Arrow laisse trois flammes au sol ; l'Acid Round donne la Plague aux ennemis collés à la cible.
 
+## 283. The Hive et ses roquettes (Full Fandom)
+
+- [ ] `/wikigive The Hive, Rocket I` : chaque tir part tout de suite avec une roquette au hasard ; abeilles, nuages colorés, bombes en grappe.
+- [ ] `/wikihive Stinger Nuke`, puis `Meteor`, `Blight Missile`, `Goliath RPG` : bombes puis Blight RPG ; un rebond ; suit le sol et enraye l'arme
+      2 s ; les abeilles foncent sur l'ennemi au pollen.
+- [ ] `/wikihive Tainted` : la roquette tombe à tes pieds, des abeilles ennemies en sortent, elle part vers la souris quand tu la touches.
+      Puis `/wikihive` pour remettre le hasard.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

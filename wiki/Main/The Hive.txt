@@ -30,6 +30,15 @@
 '''The Hive''' is a [[Hardmode]] [[Launchers|launcher]] that has a chance to drop from [[The Plaguebringer Goliath]]. Every time it fires, it will shoot 1 of 51 types of rockets, each with varying effects.
 
 {{Modifier|ranged}}
+
+== Notes ==
+*The rocket types are those of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the launcher charges up while it is held: it fires a spread of four missiles, tighter and faster the longer it charges, or a [[Plague]] nuke when fully charged, as in the Calamity Mod.
+*The Silver Rocket and the Goliath Missile are never found in the same world: which one is fired depends on whether the world has silver or tungsten.
+*A Blight Missile jams the weapon for 2 seconds.
+*Once a Plague Warhead has been fired, the Hive only fires this rocket until the player leaves the world.
+*A Disease Bomb destroys tiles within 3 blocks. The Hive Grenade and the Pestilent Warhead spread their biomes over the same distance.
+*Pollen stays on enemies for 5 seconds, and clouds last for 3 seconds.
+
 == Rocket Types ==
 {| class="terraria"
 |-
@@ -186,7 +195,7 @@
 | align=center | A green velocity rocket that spews plague globs as it travels and explodes into a cloud. The globs stick to surfaces and cycle through various debuffs to inflict before landing on the Plague. The cloud sprite has an opacity of 0 and its colour is unknown.
 |-
 | align="center" | {{item|Blight Nuke|mode=table|nolink=y}}
-| align=center | A high velocity rocket that explodes into a green cloud. The rocket will continuously spawn friendly bees on contact with friendly NPCs. The cloud will continuously spawn friendly NPCs on contact with friendly bees, causing a memory leak and a potential corruption of the world and character save files as of version [[1.5.1.006]].
+| align=center | A high velocity rocket that explodes into a green cloud. The rocket will continuously spawn friendly bees on contact with friendly NPCs. The cloud will spawn up to three [[Bunny|bunnies]] on contact with friendly bees. As of version [[1.5.1.006]], it spawned friendly NPCs continuously, causing a memory leak and a potential corruption of the world and character save files.
 |-
 | align="center" | {{item|Bee Missile|mode=table|nolink=y}}
 | align=center | A medium velocity rocket that inflicts [[Oiled]].
