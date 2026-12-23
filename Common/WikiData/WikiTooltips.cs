@@ -38,6 +38,7 @@ namespace CalamityFandom.Common.WikiData
         private static readonly Dictionary<int, string[]> Lines = new();
 
         private const string ArcanumKey = "[Astral Arcanum UI Toggle]";
+        private const string TeleportKey = "[Astral Teleport]";
 
         public override bool IsLoadingEnabled(Mod mod) => FandomMode.IsFull;
 
@@ -78,6 +79,8 @@ namespace CalamityFandom.Common.WikiData
                     line.Text = line.Text.Replace("[LEVEL HERE]", Main.LocalPlayer.GetModPlayer<AccessoryPlayer>().RaiderCrits.ToString());
                 if (line.Text.Contains(ArcanumKey))
                     line.Text = line.Text.Replace(ArcanumKey, ArcanumMenu.Toggle.GetAssignedKeys() is { Count: > 0 } keys ? keys[0] : "[NONE]");
+                if (line.Text.Contains(TeleportKey))
+                    line.Text = line.Text.Replace(TeleportKey, Legacy.OldCoveringsPlayer.TeleportKey.GetAssignedKeys() is { Count: > 0 } teleport ? teleport[0] : "[NONE]");
             }
         }
     }

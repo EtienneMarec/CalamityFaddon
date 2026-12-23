@@ -3279,6 +3279,17 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikigive Stream Gouge` : la lance lâche un clone, qui devient un portail après 15 blocs et envoie d'autres clones.
 - [ ] `/wikigive Subsuming Vortex` : garder le clic : vortex autour de toi, ennemis aspirés et sans dégâts de contact ; s'arrête sans mana.
 
+## 286. Exoblade, invocations et outils de l'ancien Fandom (Full Fandom)
+
+- [ ] `/wikigive Exoblade` : l'épée se balance et lance 5 rayons de couleur ; vert : épées qui visent l'ennemi ; rouge et bleu : tournent
+      autour de lui en tirant ; menthe : éclairs du ciel ; orange : grosse explosion. Tuer avec la lame gèle les ennemis autour.
+- [ ] `/wikigive Rusty Beacon Prototype, Star Swallower Containment Unit` : le drone suit le curseur lentement, bute sur les blocs, sa zone
+      grandit près du curseur ; la grenouille saute au sol, te suit et crache de l'acide.
+- [ ] `/wikigive Mutated Truffle, Celestial Jewel` : ce sont deux accessoires. Le petit Old Duke fonce sur les ennemis, plus vite et avec
+      des nuages sous la moitié de ta vie. Celestial Jewel : touche « Astral Teleport » (P) = téléportation au hasard, pas pendant un boss.
+- [ ] `/wikigive Wulfrum Digging Turtle, Cosmolight` : la tortue marche, saute sur l'ennemi et explose ; clic droit : elle reste au sol et
+      attire les ennemis ; 4 au plus. Cosmolight passe à l'aube, midi, crépuscule ou minuit suivant.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

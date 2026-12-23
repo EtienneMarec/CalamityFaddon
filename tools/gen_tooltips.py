@@ -49,6 +49,9 @@ PAGES = [
     "Staff of the Mechworm", "Oracle Headphones",
     # Accessoires qui font déjà ce que dit la page
     "Nuclear Rod", "Star-Tainted Generator",
+    # Objets refaits en Full Fandom (Common/Legacy/FullFandomOldWeapons3.cs)
+    "Exoblade", "Rusty Beacon Prototype", "Star Swallower Containment Unit", "Mutated Truffle", "Wulfrum Digging Turtle",
+    "Cosmolight", "Celestial Jewel",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

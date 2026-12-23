@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = Summons a gaseous Old Duke to fight for you<br/>When below 50% life, it moves much faster and additionally spawns gassy clouds on hit
+| tooltip = {{mode|Summons a gaseous Old Duke to fight for you<br/>When below 50% life, it moves much faster and additionally spawns gassy clouds on hit|<br/>Uses 3 minion slots<br/>Summons a younger fishron to irradiate your foes<br/>The fishron will cycle between charging, projectiles, and a typhoon<br/>There can only be one minion}}
 | sell = {{value|0|26}}
 | rare = 13
 | damage = 1200
@@ -24,6 +24,8 @@
 {{distinguish|Shrimpy Truffle|a vanilla [[mount]]-summoning item}}
 
 The '''Mutated Truffle''' is a Godseeker Mode [[covering]] dropped by [[Pigron]]s after [[Polterghast]] has been defeated. It summons a miniature [[Old Duke]] minion to attack nearby enemies by ramming into them, dealing 1200 base summon damage. The mini Old Duke will enrage when the player is below 50% of their health, moving and ramming at a much higher speed, also indicated by the mini Old Duke's eyes turning yellow.
+
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it is a [[summon weapon]] whose minion charges, spits toothballs and creates a typhoon, as in the Calamity Mod.
 
 == Crafting ==
 === Used in ===

@@ -7961,6 +7961,20 @@ Projectiles: {
 	LegacyEssenceSpear.DisplayName: Essence Spear Clone
 	LegacyEssencePortal.DisplayName: Essence Portal
 	LegacySubsumingField.DisplayName: Subsuming Vortex
+	LegacyExobladeSwing.DisplayName: Exoblade
+	LegacyExoBeam.DisplayName: Exobeam
+	LegacyExoOrbitShot.DisplayName: Exo Bolt
+	LegacyExoSword.DisplayName: Exo Sword
+	LegacyExoSlash.DisplayName: Exo Slash
+	LegacyExoLunarFlare.DisplayName: Lunar Flare
+	LegacyExoBlast.DisplayName: Exo Explosion
+	LegacyExoFreezeBlast.DisplayName: Exo Explosion
+	LegacyRustyDrone.DisplayName: Rusty Drone
+	LegacyStarSwallowerSummon.DisplayName: Star Swallower
+	LegacyStarSwallowerAcid.DisplayName: Acid Droplet
+	LegacyYoungDuke.DisplayName: Mini Old Duke
+	LegacyGassyCloud.DisplayName: Gassy Cloud
+	LegacyWulfrumTurtle.DisplayName: Wulfrum Turtle
 	LegacyDestructionStar.DisplayName: Star of Destruction
 	LegacyDestructionBolt.DisplayName: Destruction Bolt
 	LegacyMoltenAmputator.DisplayName: Molten Amputator
@@ -9645,6 +9659,21 @@ Buffs: {
 	Crimslime: {
 		DisplayName: Crimslime
 		Description: The crimslime will protect you
+	}
+
+	LegacyRustyDroneBuff: {
+		DisplayName: Rusty Drone
+		Description: A pitifully fragile drone is observing you
+	}
+
+	LegacyStarSwallowerBuff: {
+		DisplayName: Star Swallower
+		Description: Mmmm myes
+	}
+
+	LegacyMiniOldDukeBuff: {
+		DisplayName: Mini Old Duke
+		Description: The young duke will protect you
 	}
 
 	Corroslime: {
@@ -13515,6 +13544,7 @@ FullFandomHydra: {
 FlameCube.Crash: "{0} crashed the Brimthrone at full speed."
 
 Keybinds: {
+	AstralTeleport.DisplayName: Astral Teleport
 	AstralArcanumUIToggle.DisplayName: Astral Arcanum UI Toggle
 	SharkRecall.DisplayName: Shark Recall
 	AbysscentGuard.DisplayName: Abysscent Guard

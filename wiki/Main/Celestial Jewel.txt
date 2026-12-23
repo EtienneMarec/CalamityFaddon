@@ -3,7 +3,7 @@
 | type2 = Crafting material
 | stack = 1
 | defense = {{mode|8|0}}
-| tooltip = Boosts life regen even while under the effects of a damaging debuff<br/>While under the effects of a damaging debuff you will gain 11 defense<br/>Press {{key|Astral Teleport}} to teleport to a random location while no bosses are alive
+| tooltip = {{mode|Boosts life regen even while under the effects of a damaging debuff<br/>While under the effects of a damaging debuff you will gain 11 defense<br/>Press {{key|Astral Teleport}} to teleport to a random location while no bosses are alive|<br/>+1 HP/s life regen<br/>Reduces damage over time taken by 6 HP/s<br/>Jump-starts regeneration after a damaging debuff ends<br/>'A beautiful gemstone tarnished by spaceborne rot'}}
 | rare = 7
 | sell = {{value|0|9|60}}
 | hardmode = yes
@@ -12,6 +12,8 @@
 The '''Celestial Jewel''' is a craftable [[Hardmode]] [[covering]].
 
 It boosts [[defense]] by 8 and life regeneration by 2, even while the player is under the effects of a damaging debuff. When worn while being damaged by a debuff, the player's defense will increase by an additional 11 (for a total of 19) and life regen will increase by an additional 2 (for a total of 4). Pressing the {{key|Astral Teleport}} key while no bosses are alive will teleport the player to a random location in the same manner as a [[Teleportation Potion]], and has no cooldown.
+
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives life regeneration, reduces damage over time and restarts regeneration once a damaging debuff ends, as in the Calamity Mod; it has no key.
 
 == Crafting ==
 === Recipe ===

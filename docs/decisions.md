@@ -7862,6 +7862,29 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
   Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
 
+### Exoblade, invocations et outils refaits (`Common/Legacy/FullFandomOldWeapons3.cs`, 23/12)
+
+Full Fandom seulement ; Calamity++ garde les objets de Calamity. Projectiles : `Content/Legacy/Projectiles/LegacyShots1223d.cs`, buffs :
+`Content/Legacy/Buffs/Summon/OldSummonBuffs.cs`.
+
+- Exoblade : épée balancée, 5 rayons par coup, un effet par couleur (page). **[choix]** Rayon à 50 % des dégâts de l'arme ; puis, en part du rayon :
+  2 épées à 30 % (entaille : un tiers de l'épée), 3 éclairs lunaires à 30 %, explosion à 60 % sur 25 blocs, boules de feu et glaçons à 25 %.
+  Rouge : 1,3 fois la vitesse, un tir toutes les 18 images ; bleu : 0,6 fois, un tir toutes les 24 ; orbite de 2 s à 13 blocs, pendant laquelle le
+  rayon ne blesse pas lui-même. La lame cause les cinq effets à 230 % des dégâts de l'arme. Tué par la lame : Exo Freeze 30 s à 40 blocs, sans dégâts.
+  Clic droit (ruée de Calamity) : rien, la page n'en parle pas.
+- Rusty Beacon Prototype : Irradiated 1 s, renouvelé 3 fois par seconde, à 5 blocs, 20 si le drone est à 2 blocs du curseur. **[choix]** Un seul drone
+  (un second ne ferait que répéter la zone), un emplacement de serviteur, 15 blocs par seconde. Il éclaire les Abysses de 2 niveaux.
+  Les éclats de rouille (cités dans l'infobox seulement, l'arme a 0 dégât) ne sont pas refaits.
+- Star Swallower : code de Calamity 2.0.1.005 adapté, 5 gouttes par salve. **[choix]** La grenouille vise aussi les ennemis plus bas qu'elle
+  (l'ancien code ne visait que ceux du dessus). 1 emplacement de serviteur.
+- Mutated Truffle : redevient un accessoire, 1200 dégâts. **[choix]** Sous la moitié de la vie, chaque coup laisse 2 nuages à 25 % des dégâts, 3 s.
+- Wulfrum Digging Turtle : mine de 200 dégâts, 4 au plus, explosion sur 11 blocs ; le leurre (clic droit) est consommé aussi. **[technique]** Il attire par
+  la case « tankPet » du jeu : les ennemis qui visent directement la position du joueur (beaucoup de boss) l'ignorent. **[choix]** Durée 60 s, puis explosion.
+- Cosmolight : aube, midi, crépuscule, minuit ; impossible pendant un boss. La lune change et les événements se tirent comme d'habitude.
+- Celestial Jewel : régénération +2 (Calamity), 4 sous un débuff qui blesse, +11 de défense sous ce débuff ; l'effet de l'Infected Jewel (dégâts dans le
+  temps réduits) disparaît. Touche « Astral Teleport » (P par défaut), sans délai, comme une Teleportation Potion. **[technique]** L'effet des alcools de la
+  Drunk Princess sur sa régénération n'est pas fait.
+
 ### Munitions et armes exo refaites (`Common/Legacy/FullFandomOldWeapons2.cs`, 23/12)
 
 Full Fandom seulement ; Calamity++ garde les objets de Calamity. Projectiles : `Content/Legacy/Projectiles/LegacyShots1223c.cs`.

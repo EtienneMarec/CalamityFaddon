@@ -1,6 +1,6 @@
 {{item infobox
 | type = Weapon
-| tooltip = Ancient blade of Yharim's weapons and armors expert, Draedon<br/> Fires a spread of exo beams with different effects based on the beam's color<br/>Killing an enemy with true melee strikes causes a large explosion that freezes nearby enemies
+| tooltip = {{mode|Ancient blade of Yharim's weapons and armors expert, Draedon<br/> Fires a spread of exo beams with different effects based on the beam's color<br/>Killing an enemy with true melee strikes causes a large explosion that freezes nearby enemies|<br/>Press Left Click to release multiple energy beams that home in on enemies and slice them on hit<br/>Press Right Click to dash in the direction of the cursor with the blade<br/>Enemy hits from the blade during the dash result in massive damage and a rebound<br/>Press Left Click immediately after a rebound to perform a powerful slash<br/>Powerful slashes are larger, heal you, and create a large explosion<br/>Struck enemies are torn apart by Miracle Blight}}
 | damage = 1680
 | use = 11
 | damagetype = melee
@@ -53,6 +53,8 @@ When Exoblade and its projectiles hit an enemy, they will inflict the following 
 *[[Brimstone Flames]] (3 seconds)
 
 {{modifier|melee}}
+
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the sword is swung in wide arcs, releases homing beams that inflict Miracle Blight and dashes with right click, as in the Calamity Mod.
 
 == Crafting ==
 {{dablink|For a full crafting tree, see [[Exoblade/Crafting tree|here]].}}

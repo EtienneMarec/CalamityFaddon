@@ -5,7 +5,7 @@
 | mana = 10
 | use = {{mode|30|36}}
 | knockback = 2.25
-| tooltip = Small novelties created to easily transport and fire plasma, strangely popular with humans<br/>Summons a biomechanical frog that vomits plasma onto enemies<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Small novelties created to easily transport and fire plasma, strangely popular with humans<br/>Summons a biomechanical frog that vomits plasma onto enemies<br/>Current Charge: [CHARGE]|<br/>Uses 4 minion slots<br/>Summons a shrimp drone that fires bursts of homing plasma missiles<br/>Right Click while holding any summon weapon to command the shrimp to launch a vertical missile barrage<br/>Vertical missiles aim towards your cursor and leave a lingering blast if they hit solid ground<br/>Each shrimp uses 4 minion slots<br/>Ignores 15 points of enemy Defense<br/>'When pursuing the adherents of gods, Yharim believed no stone should be left unturned.<br/>Weaponry for underwater contingencies was an unusually heavy focus, but no models ever saw deployment.'}}
 | stack = 1
 | auto = yes
 | rare = a
@@ -29,6 +29,8 @@ The '''Star Swallower Containment Unit''' is a craftable [[Pre-Hardmode]] [[summ
 The weapon consumes 0.08 units of [[charge]] per use and has a maximum charge of 50. In Calamity++, the weapon does not use charge.
 
 {{Modifier|summon}}
+
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the weapon summons a shrimp drone that uses 4 minion slots and fires homing plasma missiles, as in the Calamity Mod.
 
 == Crafting ==
 === Recipe ===

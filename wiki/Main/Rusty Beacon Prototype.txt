@@ -10,7 +10,7 @@
 | auto = yes
 | use = 33
 | velocity = 10
-| tooltip = Summons a long-abandoned drone to support you<br/>The drone slowly follows your cursor and inflicts Irradiated to nearby enemies
+| tooltip = {{mode|Summons a long-abandoned drone to support you<br/>The drone slowly follows your cursor and inflicts Irradiated to nearby enemies|<br/>Summons a sentry<br/>Summons a long-abandoned drone that passively emits [[Irradiated]] waves}}
 | buff = Rusty Drone (buff) | bufflink = no
 | bufftip = A pitifully fragile drone is observing you
 | debuff = Irradiated
@@ -29,6 +29,8 @@
 The '''Rusty Beacon Prototype''' is a craftable [[Pre-Hardmode]] [[summon weapon]] that can also be found in [[Rusty Chest]]s. When used, it summons a Rusty drone that follows the player's cursor slowly. It cannot move through blocks. It will inflicts the [[Irradiated]] [[debuff]] on enemies within a 5 tile radius of the drone. This radius is increased to 20 tiles if the drone is within a 2 tile range of the player's cursor. The Rusty drone is also helpful for providing light, and will provide an [[Abyss]] light level of 2.
 
 {{Modifier|none}}
+
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the drone is a stationary [[sentry]] that emits Irradiated waves, as in the Calamity Mod.
 
 == Crafting ==
 === Recipe ===
