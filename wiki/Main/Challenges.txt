@@ -27,7 +27,7 @@ After the player has killed the [[King Slime]] will find these bosses and events
 [[File:Wulfrum Signal Transmitter (placed).png|right|link=Wulfrum Signal Transmitter]]
 '''The Inventors''' (Japanese: 発明者たち ''Hatsumei-sha-tachi'') are a pair of armored individuals with 900 total health ({{expert|1,040}} health in [[Expert Mode]], and {{revengeance|1,128}} health in [[Revengeance Mode]]). They are summoned anywhere and at any time by using the [[Wulfrum Signal Transmitter]] with a [[Draedon Power Cell]], and do not spawn naturally. They are intended to be the first bosses fought and have a relatively simple AI, though they can easily overwhelm an unprepared player. John Wulfrum utilizes short-ranged melee attacks while Jane Wulfrum shoots at the player from a medium distance with different weapons.
 
-The Inventors drop higher-tiered Wulfrum weapons , as well as [[Wulfrum Metal Scrap]]s and [[Energy Core|Energy Cores]]. Defeating them will also allow [[Cnidrion]]s to start dropping [[Desert Medallion]]s.
+The Inventors drop higher-tiered Wulfrum weapons , as well as [[Wulfrum Bar]]s and [[Energy Core|Energy Cores]]. Defeating them will also allow [[Cnidrion]]s to start dropping [[Desert Medallion]]s.
 |}
 
 === [[Wulfrum Excavator]] {{fantag|Calamity: Community Remix}} ===
@@ -40,7 +40,7 @@ The Inventors drop higher-tiered Wulfrum weapons , as well as [[Wulfrum Metal Sc
 [[File:Wulfrum Pickaxe.png|right|link=Pickaxes]]
 The '''Wulfrum Excavator''' (Japanese: ウルフルム掘削機 ''Urufurumu kussaku-ki'') is a sleek metal serpent with 2,000 health ({{expert|3,500}} health in [[Expert Mode]], and {{revengeance|5,000}} health in [[Revengeance Mode]]). It is summoned by hitting a [[Wulfrum Pylon|Wulfrum Amplifier]] with a [[pickaxe]] ({{fantag|Calamity's Vanities}} while an [[Ogscule]] is in the player's inventory), and does not spawn naturally. It is intended to be the first boss that the player fights, even before [[King Slime]]. The boss attacks by cycling through different movement patterns while firing lasers.
 
-The Wulfrum Excavator drops [[Wulfrum Metal Scrap]]s as well as several items crafted from them. Killing it will also allow [[Cnidrion]]s to start dropping [[Desert Medallion]]s.
+The Wulfrum Excavator drops [[Wulfrum Bar]]s as well as several items crafted from them. Killing it will also allow [[Cnidrion]]s to start dropping [[Desert Medallion]]s.
 |}
 
 === [[Desert Scourge]] {{fantag|Calamity: Community Remix}} ===
@@ -234,7 +234,7 @@ Cryogen drops ice-themed weapons. Defeating it for the first time will generate 
 [[File:Cryo Key.png|right|link=Cryo Key]]
 '''Pyrogen''' (Japanese: パイロジェン ''Pairojen'') is a crystal of sealed lava magic with 44,000 health ({{expert|52,000}} in [[Expert Mode]], and {{revengeance|66,000}} in [[Revengeance Mode]]). It is summoned by throwing a [[Cryo Key]] in lava. Much like Cryogen, Pyrogen has multiple phases, and it cycles to the next after a set amount of time has passed. The speed and intensity of each phase increases as the boss loses health. It also spawns with an obsidian shield which destroys all incoming projectiles. Certain attacks will separate Pyrogen from its shield, allowing the player to attack it. Leaving the Underworld (where it is intended to be fought) will cause Pyrogen to enrage, causing its attack speeds to dramatically increase alongside it's phases. The speed of which each attack is performed is also sharply increased under the same conditions.
 
-Pyrogen drops fire-themed weapons. Defeating it for the first time will generate [[Scoria Ore]] in the [[Abyss]], if not generated already, and free the [[Guide]] NPC to move into an available house, if not freed already.
+Pyrogen drops fire-themed weapons. Defeating it for the first time will generate [[Abyss Ore]] in the [[Abyss]], if not generated already, and free the [[Guide]] NPC to move into an available house, if not freed already.
 |}
 
 === [[Ionogen]] ===
@@ -517,7 +517,7 @@ The Magnificent Lightning Avian drops weapons themed around birds and red lightn
 | width="25%" align="center" |[[File:AX-P03.png|link=Artificial Sentience System, AX-P03]]
 | width="75%" |
 
-'''Artificial Sentience System, AX-P03''' (Japanese: 人工感覚システム、AX-P03 ''Jinkō kankaku shisutemu, AX - P 03'') is a giant, sentient computer that can be summoned by using the [[Emergency Transfer Machine]] with an elaborate summoning procedure, intended to be fought just before [[Astrum Deus]] and the [[Moon Lord]]. It has 100,000 health, {{expert|200,000}} in [[Expert Mode]], and {{revengeance|500,000}} in [[Revengeance Mode]]. It is also a two-phase boss and also currently the only "secret boss" (due to this complicated summoning procedure) and can be summoned anywhere at any time. AX-P03 main source of damage consists of attacks frequently with a continuous barrage of missiles and spawns of clusters of drones. 
+'''Artificial Sentience System, AX-P03''' (Japanese: 人工感覚システム、AX-P03 ''Jinkō kankaku shisutemu, AX - P 03'') is a giant, sentient computer that can be summoned by using the [[Emergency Transfer Machine]] with an elaborate summoning procedure, intended to be fought just before [[Astral Deus]] and the [[Moon Lord]]. It has 100,000 health, {{expert|200,000}} in [[Expert Mode]], and {{revengeance|500,000}} in [[Revengeance Mode]]. It is also a two-phase boss and also currently the only "secret boss" (due to this complicated summoning procedure) and can be summoned anywhere at any time. AX-P03 main source of damage consists of attacks frequently with a continuous barrage of missiles and spawns of clusters of drones. 
 
 To summon this boss requires an elaborate procedure. It is as follows. First, the player needs to equip the [[Dimensional Communication Transfer Device]] to an available covering slot. Then, enter an [[Arsenal Lab]] that isn't a Bio-Center, and the following message will appear (unless you defeated Moon Lord) at the center of your screen (command-prompt style) which says {{code|inline=y|data sent to 'drdn@exOS-hell2' from 'AXP03@exOS-xsphr3'}}, indicating that data to a device that contains the summons for AXP-03 has been sent to the player.
 
@@ -534,7 +534,7 @@ Once down to 50% health, AX-P03 goes into its second phase. In addition to havin
 AX-P03 doesn't drop anything as of yet.
 |}
 
-===[[Astrum Deus]]===
+===[[Astral Deus]]===
 [[File:Astrum Deus Trophy.png|left|link=Astrum Deus Trophy]]
 {{dablink|For elaborate strategies on defeating Astrum Deus, including [[Weapon]] and Arena recommendations, see [[Guide:Astrum Deus strategies]].}}
 {| style="width:100%"
@@ -609,7 +609,7 @@ The Profaned Guardians drop the [[Profaned Core]], which is used to summon their
 [[File:Profaned Core.png|right|link=Profaned Core]]
 '''Providence, the Profaned Goddess''' (Japanese: プロビデンス、冒涜の女神 ''Purobidensu, bōtoku no megami'') is a fiery deity of light and dark with 330,000 health ({{expert|528,000}} in [[Expert Mode]], and {{revengeance|600,000}} in [[Revengeance Mode]]). She is the first major Godseeker Mode boss, and her defeat causes several prior bosses to be buffed. She is summoned in the [[Hallow]] or the [[Underworld]] using a [[Profaned Core]]. She has many dangerous attacks and several different phases, such as hiding in her cocoon while emitting stars and spears, dropping flare bombs on the player, shooting molten globes, and summoning [[Profaned Guardians]]. Additionally, she spawns a large crystal above the player or fires a Holy Ray depending on the biome she is spawned in. During the night, her color changes and her attacks become faster and stronger alongside many other changes.
 
-Providence drops weapons themed around the profaned flame, and an abundance of [[Unholy Essence]] and [[Divine Geode]]s. If she is spawned in the Hallow, she will drop the highly mobile [[Elysian Wings]]. If she is spawned in the Underworld, she will drop the heavily defensive [[Elysian Aegis]]. She will always drop the [[Rune of Kos]], a non-consumable item which is used to summon the Sentinels of the Devourer. [[Uelibloom Ore]] will generate in [[Mud Block]]s upon her first defeat. 
+Providence drops weapons themed around the profaned flame, and an abundance of [[Unholy Essence]] and [[Divine Bar]]s. If she is spawned in the Hallow, she will drop the highly mobile [[Elysian Wings]]. If she is spawned in the Underworld, she will drop the heavily defensive [[Elysian Aegis]]. She will always drop the [[Rune of Kos]], a non-consumable item which is used to summon the Sentinels of the Devourer. [[Tarragon Ore]] will generate in [[Mud Block]]s upon her first defeat. 
 |}
 
 ===[[Ceaseless Void]]===
@@ -833,7 +833,7 @@ Upon defeat, HuY drops powerful Exo-themed weaponry and other coverings.
 | width="75%" |
 
 [[File:Brimstone Locus.png|right|link=Brimstone Locus]]
-'''XC-39 Oizys''' (Japanese: XC-39 オイジーズ ''XC - 39 oijīzu'') is an incredibly powerful [[Exo Mechs|Exo Mech]] entirely based around Supreme Calamitas. She has 2,400,000 health ({{expert|3,600,000}} in [[Expert Mode]], and {{revengeance|4,200,000}} in [[Revengeance Mode]]). She can be spawned at any time by pressing the Contact button on a fully completed [[Codebreaker]] with the [[Brimstone Locus]] and an Auric Quantum Cooling Cell inserted. Upon successful completion, the Contact button will lead to summoning one boss, Oizys herself. Much like Supreme Calamitas, Oizys creates a walled space around the player from which the player would need to attack, dodging her many projectile and laser-based attacks in both phases. In the first phase, Oizys randomly cycles through various attacks and overheats for 10 seconds when she cycles through all of them, from which she attacks again. If in Revengeance mode, Oizys has a nuke attack. If in Death Mode, she also gains the ability to attack and cover the entire screen with a holographic sword resembling the [[Murasama]], from which the only way the player would survive would be to use i-frame-based dash-shields.
+'''XC-39 Oizys''' (Japanese: XC-39 オイジーズ ''XC - 39 oijīzu'') is an incredibly powerful [[Exo Mechs|Exo Mech]] entirely based around Supreme Calamitas. She has 2,400,000 health ({{expert|3,600,000}} in [[Expert Mode]], and {{revengeance|4,200,000}} in [[Revengeance Mode]]). She can be spawned at any time by pressing the Contact button on a fully completed [[Codebreaker]] with the [[Brimstone Locus]] and an Auric Quantum Cooling Cell inserted. Upon successful completion, the Contact button will lead to summoning one boss, Oizys herself. Much like Supreme Calamitas, Oizys creates a walled space around the player from which the player would need to attack, dodging her many projectile and laser-based attacks in both phases. In the first phase, Oizys randomly cycles through various attacks and overheats for 10 seconds when she cycles through all of them, from which she attacks again. If in Revengeance mode, Oizys has a nuke attack. If in Death Mode, she also gains the ability to attack and cover the entire screen with a holographic sword resembling the [[Graydron]], from which the only way the player would survive would be to use i-frame-based dash-shields.
 
 While in the first phase, Oizys has 50% damage reduction by all players' attacks, making it extremely difficult to sustain a long duration of fighting without the proper gear. However, her brief overheating (after one cycle of all the attacks) will make her extremely vulnerable, and all players' attacks will instead deal 100% more damage.
 
@@ -1293,7 +1293,7 @@ It drops the [[Terminus]] and a couple other miscellaneous items upon defeat.
 | width="75%" |
 
 [[File:Scoria Ore.png|right|link=Scoria Ore]]
-'''Lav'e Rugamarius''' (Enchanting Table: ∷ᒷᓵꖌ𝙹リ╎リ⊣ ᓭℸ ̣ ᔑ╎リ 𝙹⎓ ⊣𝙹↸ ''"The Reckoning Stain of God"'') is a deformed humanoid centipede mini-boss with 600,000 ({{revengeance|645,000}}) health. It fights by crawling towards the player, dealing percentage-based damage, and using its hands to either swat at the player or push them into its mouth. It does not spawn on its own and only appears when right-clicking La Ruga with a piece of [[Scoria Ore]] after it spawns on the surface when it has been defeated once.
+'''Lav'e Rugamarius''' (Enchanting Table: ∷ᒷᓵꖌ𝙹リ╎リ⊣ ᓭℸ ̣ ᔑ╎リ 𝙹⎓ ⊣𝙹↸ ''"The Reckoning Stain of God"'') is a deformed humanoid centipede mini-boss with 600,000 ({{revengeance|645,000}}) health. It fights by crawling towards the player, dealing percentage-based damage, and using its hands to either swat at the player or push them into its mouth. It does not spawn on its own and only appears when right-clicking La Ruga with a piece of [[Abyss Ore]] after it spawns on the surface when it has been defeated once.
 
 It unlocks the monitor room in the [[Exosphere]] [[Arsenal Labs|Lab]] when defeated.
 |}
@@ -1618,7 +1618,7 @@ Some [[NPC|town NPC]]s sell boss or event summoning items after that boss or eve
 |-
 | align="center" |[[File:AX-P03.png|70px]]||[[Artificial Sentience System, AX-P03]]
 |-
-| align="center" |{{item|Astrum Deus|size=160px}}
+| align="center" |{{item|Astral Deus|size=160px}}
 |-
 | align="center" |[[File:Moon Lord.png|150px]]||[[Moon Lord]]
 |}

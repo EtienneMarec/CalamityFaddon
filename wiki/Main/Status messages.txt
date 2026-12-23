@@ -34,7 +34,7 @@
 |-
 | ''"A star-spawned horror tunnels through the astral infection."'' || The [[Lunatic Cultist]] has been defeated for the first time in a world. || [[Atlas]]es spawn three times as often and gain an increase in stats. ||{{color|#FFD700 ●|#FFD700}}
 |-
-| ''"The seal of the stars has been broken! You can now mine Astral Ore."'' || [[Astrum Deus]] is defeated for the first time. ||  [[Astral Ore]] can now be broken. ||{{color|#FFD700 ●|#FFD700}}
+| ''"The seal of the stars has been broken! You can now mine Astral Ore."'' || [[Astral Deus]] is defeated for the first time. ||  [[Astral Ore]] can now be broken. ||{{color|#FFD700 ●|#FFD700}}
 |-
 | ''"The profaned flame blazes fiercely!"'' || [[Moon Lord]] is defeated for the first time. ||  [[Scorn Eater]]s, [[Impious Immolator]]s, and [[Profaned Energy|Profaned Energies]] begin spawning in [[The Hallow]] and [[The Underworld]]. ||{{color|#FFA500 ●|#FFA500}}
 |-
@@ -46,7 +46,7 @@
 |-
 | ''"The calamitous beings have been inundated with bloodstone."'' || [[Providence, the Profaned Goddess]] is defeated for the first time. ||  [[Calamitas]], [[Brimstone Elemental]], [[Ravager]], and [[Brimstone Crag]] enemies are buffed and begin dropping [[Bloodstone]]. ||{{color|#FFA500 ●|#FFA500}}
 |-
-| ''"Fossilized tree bark is bursting through the jungle's mud."'' || [[Providence, the Profaned Goddess]] is defeated for the first time. ||  [[Uelibloom Ore]] generates in the world. ||{{color|#90EE90 ●|#90EE90}}
+| ''"Fossilized tree bark is bursting through the jungle's mud."'' || [[Providence, the Profaned Goddess]] is defeated for the first time. ||  [[Tarragon Ore]] generates in the world. ||{{color|#90EE90 ●|#90EE90}}
 |-
 | ''"The abyssal spirits have been disturbed."'' || [[Polterghast]] is defeated for the first time. ||  Immediately plays the roar of a [[Reaper Shark]]. Several [[Abyss]] enemies gain new drops. ||{{color|#4169E1 ●|#4169E1}}
 |-

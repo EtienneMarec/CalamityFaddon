@@ -66,7 +66,7 @@ This is a list of all NPCs in the Calamity Mod which have <code>canGhostHeal</co
 |-
 | {{item|The Devourer of Gods|image=The Devourer of Gods Final Phase Tail.png|The Devourer of Gods Tail (Final Form)|size=70px}}
 |-
-| {{item|Draconic Swarmer}}
+| {{item|Tempest Toddler}}
 |-
 | {{item|Eater of Worlds Body}}
 |-

@@ -13,7 +13,7 @@
 }}
 }}
 
-The '''Titan Heart''' is a [[Hardmode]] [[crafting material]] that drops from [[Atlas]]es. It is used to craft [[Titan Heart armor]] and summon the [[Astrum Deus]] [[boss]] when interacting (right-click) with the [[Astral Beacon]].
+The '''Titan Heart''' is a [[Hardmode]] [[crafting material]] that drops from [[Atlas]]es. It is used to craft [[Titan Heart armor]] and summon the [[Astral Deus]] [[boss]] when interacting (right-click) with the [[Astral Beacon]].
 
 == Crafting ==
 === Used in ===

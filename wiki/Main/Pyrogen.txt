@@ -68,7 +68,7 @@
 
 '''Pyrogen''' (Japanese: パイロジェン ''Pairojen'') is the final [[Hardmode]] [[boss]] that can be fought in the [https://terraria.fandom.com/wiki/The_Underworld%7CUnderworld Underworld] or [[Brimstone Crag]]. Being a construct of the same nature as [[Cryogen]], Pyrogen possesses many similarities to it in battle.
 
-Defeating Pyrogen will free the [[Guide]], as well as generate [[Scoria Ore]] in the [[Abyss]].
+Defeating Pyrogen will free the [[Guide]], as well as generate [[Abyss Ore]] in the [[Abyss]].
 ==Spawn==
 Pyrogen does not spawn on its own and requires the player to throw a [[Cryo Key]] into lava.
 ==Behavior==
@@ -126,7 +126,7 @@ Leaving the Underworld will cause Pyrogen to enrage, causing it's attack speeds 
 **These deflections have the exact same damage and debuffs as the original projectile.
 
 ==Aftermath==
-*Once Pyrogen is defeated for the first time, [[Scoria Ore]] spawns in the [[Abyss]].
+*Once Pyrogen is defeated for the first time, [[Abyss Ore]] spawns in the [[Abyss]].
 *The [[Guide]] will begin to arrive if provided suitable housing.
 **If the Guide isn't in the player's current world, he will drop alongside Pyrogen's loot.
 ==Tips==

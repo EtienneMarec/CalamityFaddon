@@ -419,7 +419,7 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 *The Devourer of Gods can be summoned sometime after the Moon Lord is defeated, as its summoning item can be crafted without needing to defeat the Sentinels of the Devourer.
 *Several Devourer of Gods features were present in previous versions of the mod that have since been removed or changed:
 **Using the [[Rod of Discord]] at any point during the fight instantly drains the all of a player's life away.
-**The Devourer of Gods used to drop the [[Murasama]] at a guaranteed rate in Revengeance Mode, however it is now found in [[The Underworld]] [[Arsenal Lab]].
+**The Devourer of Gods used to drop the [[Graydron]] at a guaranteed rate in Revengeance Mode, however it is now found in [[The Underworld]] [[Arsenal Lab]].
 **The Devourer's first phase has had no resprites, since the developers were able to perfect the design the first tine.
 ***This means that the current ingame sprite is actually its concept art.
 **The Devourer of Gods' final form's [[Boss Health Bar|boss health bar]] intentionally started at 600% instead of 100%, alluding to its increased armor and health.

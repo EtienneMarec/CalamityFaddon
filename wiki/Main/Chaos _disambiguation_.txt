@@ -9,7 +9,7 @@
 *{{item|Chaos Stone}}, an covering dropped by Calamitas.
 *{{item|Chaosplate}}, a [[block]] found in the [[Arsenal Labs|Underworld Bio-center Lab]].
 *{{item|Chaosplate Wall}}, a [[wall]] crafted from Chaosplate.
-*{{item|Chaotic Brick}}, a block crafted from [[Scoria Ore]] and [[Stone Block]]s.
+*{{item|Chaotic Brick}}, a block crafted from [[Abyss Ore]] and [[Stone Block]]s.
 *{{item|Chaotic Brick Wall}}, a wall crafted from Chaotic Brick.
 *{{item|Chaotic Fish}}, a [[grab bag]] that contains Essences of Chaos.
 *{{item|Chaotic Puffer}}, an enemy found in layer 4 of the [[Abyss]].

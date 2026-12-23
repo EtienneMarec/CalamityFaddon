@@ -100,13 +100,13 @@ The Calamity Mod adds several new pieces of equipment that are related to or obt
 |-
 | {{item|Procyonid Prawn}} || [[Crafting material]] || Fished from the [[Astral Infection]] with a 15% chance || Used to craft [[Cooked Shrimp]]. ||<center>{{yes}}</center>
 |-
-| {{item|Rear Gar}} || [[Grab bag]] || Fished from the [[Jungle]] post-[[Providence, the Profaned Goddess]] with a 10% chance || Contains multiple [[Uelibloom Ore]]. ||<center>{{yes}}</center>
+| {{item|Rear Gar}} || [[Grab bag]] || Fished from the [[Jungle]] post-[[Providence, the Profaned Goddess]] with a 10% chance || Contains multiple [[Tarragon Ore]]. ||<center>{{yes}}</center>
 |-
 | {{item|Robo Puffer}} || [[Grab bag]] || Fished from the [[Ocean]] during [[Hardmode]]|| Contains [[Mechanical Bosses|Mechanical Boss]] summon items. || <center>{{yes}}</center>
 |-
 | {{item|Scarred Angelfish}} || [[Crafting material]] || Fished from the [[Sunken Sea]] during [[Hardmode]] with a 15% chance || Used to craft [[Revivify Potion]]. ||<center>{{yes}}</center>
 |-
-| {{item|Scoria Ore}} || [[Block]]<br/>[[Crafting material]] || Fished from the [[Abyss]] or [[Sulphurous Sea]] after [[Golem]] has been defeated || Used to craft [[Life Alloy]] and [[Hydrothermic armor]]. ||<center>{{yes}}</center>
+| {{item|Abyss Ore}} || [[Block]]<br/>[[Crafting material]] || Fished from the [[Abyss]] or [[Sulphurous Sea]] after [[Golem]] has been defeated || Used to craft [[Life Alloy]] and [[Hydrothermic armor]]. ||<center>{{yes}}</center>
 |-
 | {{item|Shadowfish}} ||[[Crafting material]]|| Fished from the [[Brimstone Crag]] in lava with an 8% chance || Used to craft [[Shadow Potion]]. ||<center>{{no}}</center>
 |-

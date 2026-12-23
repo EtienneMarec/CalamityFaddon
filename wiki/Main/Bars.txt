@@ -101,7 +101,7 @@ __FORCETOC__
 == Trivia ==
 *[[Victide Bar]]s are the only bars that are not placeable.
 *[[Cosmilite Bar]]s are the only bars that are exclusively obtainable from bosses.
-**[[Perennial Bar]]s, [[Scoria Bar]]s, and [[Cryonic Bar]]s can also be obtained from [[Ravager]].
+**[[Perennial Bar]]s, [[Abyss Bar]]s, and [[Cryonic Bar]]s can also be obtained from [[Ravager]].
 **{{fantag|Calamity: Community Remix}} [[Yharim Bar]]s are exclusively obtained by several lategame bosses. 
 **[[Divine Bar]]s are the only bar that can only be obtained from [[Town NPCs]].
 *[[Natrisodic Alloy]]s are the only bars that arent named bars, they are counted as bars because of their sprite.

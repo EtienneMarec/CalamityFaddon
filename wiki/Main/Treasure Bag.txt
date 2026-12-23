@@ -31,7 +31,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 {{item|mode=imageonly|link=Treasure Bag#Astrum Aureus|Astrum Aureus|image=Treasure Bag (Astrum Aureus).png}}
 {{item|mode=imageonly|link=Treasure Bag#The Plaguebringer Goliath|The Plaguebringer Goliath|image=Treasure Bag (The Plaguebringer Goliath).png}}
 {{item|mode=imageonly|link=Treasure Bag#Ravager|Ravager|image=Treasure Bag (Ravager).png}}
-{{item|mode=imageonly|link=Treasure Bag#Astrum Deus|Astrum Deus|image=Treasure Bag (Astrum Deus).png}}
+{{item|mode=imageonly|link=Treasure Bag#Astrum Deus|Astral Deus|image=Treasure Bag (Astrum Deus).png}}
 {{item|mode=imageonly|link=Treasure Bag#The Dragonfolly|The Dragonfolly|image=Treasure Bag (The Dragonfolly).png}}
 {{item|mode=imageonly|link=Treasure Bag#Providence, the Profaned Goddess|Providence|image=Treasure Bag (Providence).png}}
 {{item|mode=imageonly|link=Treasure Bag#Ceaseless Void|Ceaseless Void|image=Treasure Bag (Ceaseless Void).png}}
@@ -74,7 +74,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Wulfrum Shock Cutter}}||33.33%||1
 |-
-|{{item|Wulfrum Metal Scrap}} ||100%||20-26
+|{{item|Wulfrum Bar}} ||100%||20-26
 |-
 |{{item|Energy Core}}||100%||1-2
 |-
@@ -524,7 +524,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Surgical Glove}}
 |10%||1
 |- 
-|{{item|Malachite}}||10%||1
+|{{item|Garnet}}||10%||1
 |- class="bottomline"
 |{{item|Plaguebringer Goliath Mask}}||14.29%||1
 |-
@@ -722,7 +722,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Telluric Glare}}||33.33%||1
 |-
-|{{item|Divine Geode}}||100%||20-30
+|{{item|Divine Bar}}||100%||20-30
 |-
 |{{item|Unholy Essence}}||100%||25-35
 |}

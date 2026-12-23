@@ -160,7 +160,7 @@ These items have no sprite on the wiki yet: in game they use a temporary sprite 
 *[[Astrum Aureus]]'s trophy is its front plate.
 *[[The Plaguebringer Goliath]]'s trophy is her stinger.
 *The [[Ravager]]'s trophy is its two skulls.
-*[[Astrum Deus]]'s trophy is its tail.
+*[[Astral Deus]]'s trophy is its tail.
 *The [[Profaned Guardians]]' trophy is a chunk of the main guardian's body.
 *[[The Dragonfolly]]'s trophy is its head.
 *[[Providence]]'s trophy is her main crystal.

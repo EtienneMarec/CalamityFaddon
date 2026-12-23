@@ -679,7 +679,7 @@ Regardless of the type of attack, open segments always fire at each individual p
 **80% damage from [[Eclipse's Fall]] small spears.
 **70% damage from [[Ark of the Cosmos]]'s throw.
 **50% damage from [[true melee]] attacks and [[The Enforcer]]'s essence flames.
-**40% damage from [[Murasama]].
+**40% damage from [[Graydron]].
 **25% damage from [[Dragon Rage]], including its fireball and explosion projectiles.
 *Artemis and Apollo take 90% damage from Eclipse's Fall small spears.
 *Thanatos takes: 

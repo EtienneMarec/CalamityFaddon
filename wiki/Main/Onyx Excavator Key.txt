@@ -25,7 +25,7 @@ The Onyx Excavator can only dig to the sides. It cannot dig vertically.
 
 == Notes ==
 *Several blocks are specifically blacklisted to prevent sequence breaks:
-**[[Abyss Gravel]], [[Charred Ore]], [[Scoria Ore]], [[Voidstone]], and the [[Eternia Crystal Stand]] cannot be mined at all with the Drill.
+**[[Abyss Gravel]], [[Charred Ore]], [[Abyss Ore]], [[Voidstone]], and the [[Eternia Crystal Stand]] cannot be mined at all with the Drill.
 **[[Sunken Sea]] blocks cannot be mined unless the [[Desert Scourge]] has been defeated.
 **[[Hellstone]] cannot be mined unless the player has a pickaxe that can mine them.
 ***Similarly, [[Dungeon Brick]]s cannot be mined unless the player has a pickaxe with at least 65% pickaxe power, which is the pickaxe power needed to mine the bricks when they are located in the [[Underground]] Layer and below. Note that this pickaxe power requirement also applies to bricks on the [[surface]] and in [[space]], even though they can be mined with any pickaxe in those layers.
@@ -33,7 +33,7 @@ The Onyx Excavator can only dig to the sides. It cannot dig vertically.
 **[[Planty Mush]] and [[Tenebris]] cannot be mined unless [[Calamitas]] or [[Plantera]] have been defeated.
 **[[Chlorophyte Ore]] cannot be mined unless Plantera has been defeated.
 **[[Lihzahrd Brick]]s cannot be mined unless [[Golem]] has been defeated.
-**[[Astral Ore]] cannot be mined unless [[Astrum Deus]] has been defeated.
+**[[Astral Ore]] cannot be mined unless [[Astral Deus]] has been defeated.
 *Falling down the edge of a 2-block wide shaft while holding "use" will allow it to mine all nearby blocks, widening the shaft to 5 blocks, while mining most of the 6th column behind it.
 **This could be useful for containing the spreading biomes, as they cannot spread across a 5 block wide gap.
 

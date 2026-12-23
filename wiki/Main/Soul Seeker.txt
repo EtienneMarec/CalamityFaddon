@@ -83,7 +83,7 @@ Both variants circle their respective boss, attacking by firing {{item|Brimstone
 *Supreme Soul Seekers have the following resistances, taking:
 **90% damage from [[Celestus]] and the stealth strike of the [[Executioner's Blade]].
 **75% damage from [[Yharim's Crystal]].
-**65% damage from the [[Murasama]].
+**65% damage from the [[Graydron]].
 **15% damage from the [[Chicken Cannon|Chicken Cannon's]] explosions.
 
 == Tips ==

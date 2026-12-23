@@ -23,7 +23,7 @@ The Sulphurous Sea is a biome located at the edge of the world on the [[Dungeon]
 
 === [[Abyss]] ===
 [[File:BiomeBannerAbyss.png|300px|right]]
-The Abyss is an incredibly hazardous biome found underneath the [[Sulphurous Sea]], composed mostly of [[Abyss Gravel]] and the deeper portions being made of [[Voidstone]]. The player will be killed in seconds, be it by the aggressive enemies or the intense water pressure, if they do not come prepared with proper equipment and stealth ability. Floating islands and wall protrusions can also be found in lower areas, housing [[Scoria Ore]] as well as locked [[Shadow Chest]]s containing equipment to better explore the depths with.
+The Abyss is an incredibly hazardous biome found underneath the [[Sulphurous Sea]], composed mostly of [[Abyss Gravel]] and the deeper portions being made of [[Voidstone]]. The player will be killed in seconds, be it by the aggressive enemies or the intense water pressure, if they do not come prepared with proper equipment and stealth ability. Floating islands and wall protrusions can also be found in lower areas, housing [[Abyss Ore]] as well as locked [[Shadow Chest]]s containing equipment to better explore the depths with.
 {{-}}
 
 === [[Brimstone Crag]] ===

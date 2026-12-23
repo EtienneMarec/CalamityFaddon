@@ -31,7 +31,7 @@
 
 After being defeated for the first time or defeating [[The Hive Mind]], La Ruga will have a very low chance to spawn on the surface at night. If La Ruga spawns this way, it will not hurt the player unless attacked. Right clicking La Ruga with a chunk of Scoria Ore will cause it to transform into [[Lav'e Rugamarius]]. If the player has a [[Deadflower]] in their inventory, [[La Ruga]] will not spawn naturally.
 
-Upon being defeated, La Ruga will fade away with a soft scream and drop some [[22 Hornet Round]]s, [[Scoria Ore]], and the [[Terminus]].
+Upon being defeated, La Ruga will fade away with a soft scream and drop some [[22 Hornet Round]]s, [[Abyss Ore]], and the [[Terminus]].
 
 == Trivia ==
 *While La Ruga is alive, [https://youtu.be/gdV_zPGqLm4 a custom ambience] plays, which was created by Sploopo.
@@ -97,10 +97,10 @@ A full list of items that can be converted into Scoria equivalents can be found 
 | {{item|Hydrothermic Subligar}}
 |-
 | Any [[Potions]]
-| {{item|Scoria Ore}}
+| {{item|Abyss Ore}}
 |-
 | Any other item
-| {{item|Scoria Bar}}
+| {{item|Abyss Bar}}
 |-
 |}
 {{collapse bottom}}

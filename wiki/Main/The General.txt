@@ -28,7 +28,7 @@
 *There is an empty house.
 *Any one of the following three conditions are met:
 **It is either December, January, or February.
-**[[Astrum Deus]] has been defeated in the [[snow biome]].
+**[[Astral Deus]] has been defeated in the [[snow biome]].
 **[[The General (miniboss)]] has been defeated.
 
 When threatened by [[enemies]], he will defend himself with the [[Halberd of the Holidays]].
@@ -150,7 +150,7 @@ Talking to The General in [[Revengeance Mode]] while [[Stamina]] {{fantag|Cataly
 '''During the [[tgc:Old One's Army|Old One’s Army]]:'''
 :*“Shouldn’t you be defending something right now? Get to it! We can’t let the enemy breach our defenses!”
 
-'''If [[Astrum Deus]] is alive:'''
+'''If [[Astral Deus]] is alive:'''
 :*“Splitting yourself in fragments just so that you can continue living… That hits a bit close to home. Not that you’d know.”
 
 '''If the player is under the effects of [[alcohol]]:'''

@@ -17,7 +17,7 @@
 | postml = yes
 }}
 
-The '''Genesis Pickaxe''' is a craftable Godseeker Mode [[pickaxe]] capable of mining {{item|Uelibloom Ore}}. It has the same [[tgc:Pickaxe power|pickaxe power]] as the [[Luminite Pickaxe]]s. It has +4 increased block breaking range and produces magenta light particles when swung.
+The '''Genesis Pickaxe''' is a craftable Godseeker Mode [[pickaxe]] capable of mining {{item|Tarragon Ore}}. It has the same [[tgc:Pickaxe power|pickaxe power]] as the [[Luminite Pickaxe]]s. It has +4 increased block breaking range and produces magenta light particles when swung.
 
 {{modifier|harvestalt}}
 

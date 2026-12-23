@@ -33,7 +33,7 @@ The '''Helstorm''' is a craftable [[Hardmode]] [[gun]]. When used, it rapidly au
 
 == Trivia ==
 *Despite being called the "Helstorm", it does not share a connection with [[The Underworld]].
-**This is likely because [[Scoria Ore]] used to spawn in the Underworld, before being moved to the [[Abyss]].
+**This is likely because [[Abyss Ore]] used to spawn in the Underworld, before being moved to the [[Abyss]].
 
 {{Scoria}}
 {{Master Template Weapons

@@ -27,7 +27,7 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |Your armor is shredded
 |-
 |{{item|Ancient Astral Blight}}
-|[[Astrum Deus]] and the blighted weapons it drops.
+|[[Astral Deus]] and the blighted weapons it drops.
 |If inflicted on an enemy: Target loses 52 health per second and 10 defense.<br/>If inflicted on a player: Target loses 14 health per second, 12 defense and 15% movement speed.
 |An ancient cosmic affliction spreads through you
 |-
@@ -77,7 +77,7 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |Celestial voids are manifesting around you; defense and damage reduction reduced
 |-
 |{{item|Extreme Gravity}}
-|[[Astrum Deus]], [[The Devourer of Gods]]
+|[[Astral Deus]], [[The Devourer of Gods]]
 |All infinite flight is disabled, and maximum flight time is reduced by 25%.
 |Your wing time is reduced by 25%, infinite flight is disabled
 |-

@@ -21,7 +21,7 @@ Puffed=[[File:Chaotic Puffer (Puffed).png]]
 | immune3 = Kami Flu
 | banner = yes
 | money = {{value|0|0|50|0}}
-| custom| {{item|Scoria Ore|note=(After defeating<br/>[[Golem]])|wrap=y}} (10-26)| 100%
+| custom| {{item|Abyss Ore|note=(After defeating<br/>[[Golem]])|wrap=y}} (10-26)| 100%
 | hardmode = yes
 | hurt = NPC_Hit_23.wav
 | killed = NPC_Killed_28.wav

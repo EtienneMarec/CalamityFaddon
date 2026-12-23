@@ -9,12 +9,12 @@
 |{{item drops infobox
 |All [[Astral Infection]] enemies| [[Stardust#Drop Chance List|Varies]] | Varies
 |[[Astrum Aureus]] | 20-30 / {{expert|30-40}} | 100%
-|[[Astrum Deus]] | 55-95 / {{expert|65-105}} | 100%
+|[[Astral Deus]] | 55-95 / {{expert|65-105}} | 100%
 }}
 }}
 {{distinguish|Stardust Fragment|a vanilla [[crafting material]]}}
 
-'''Stardust''' is a [[Hardmode]] [[crafting material]] dropped by monsters in the [[Astral Infection]] biome as well as [[Astrum Deus]] and the [[Astrum Aureus]].
+'''Stardust''' is a [[Hardmode]] [[crafting material]] dropped by monsters in the [[Astral Infection]] biome as well as [[Astral Deus]] and the [[Astrum Aureus]].
 
 {{dei}} Stardust can also be placed.
 

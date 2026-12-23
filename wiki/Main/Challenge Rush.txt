@@ -193,7 +193,7 @@ The order is as follows:
 {{dv|310,000|465,000|798,000}}
 |
 |-
-|[[File:Astrum Deus.png|left|frameless]][[Astrum Deus]]||
+|[[File:Astrum Deus.png|left|frameless]][[Astral Deus]]||
 {{dv|650,000|1,040,000}}
 |Sets the time to night (7:30 PM)
 |-

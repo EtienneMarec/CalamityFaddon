@@ -24,7 +24,7 @@
 | resistant3 = Stab
 }}
 
-The '''Lava Squid''' is an [[enemy]] that spawns around [[Scoria Ore]] in the [[Abyss]]. It moves slowly in random patterns, launching fireballs at players if it spots them. Lava squids can be easily spotted due to their bioluminescence.
+The '''Lava Squid''' is an [[enemy]] that spawns around [[Abyss Ore]] in the [[Abyss]]. It moves slowly in random patterns, launching fireballs at players if it spots them. Lava squids can be easily spotted due to their bioluminescence.
 
 {{-}}
 {{Master Template Characters

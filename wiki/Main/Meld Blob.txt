@@ -20,7 +20,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*Meld Blobs may also be obtained from [[Astral Crate]]s once [[Astrum Deus]] has been defeated.
+*Meld Blobs may also be obtained from [[Astral Crate]]s once [[Astral Deus]] has been defeated.
 {{-}}
 {{Meld}}
 {{Master Template Consumables

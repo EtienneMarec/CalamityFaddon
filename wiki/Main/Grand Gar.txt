@@ -30,7 +30,7 @@ The '''Grand Gar''' is a craftable [[Hardmode]] [[broadsword]] and is the direct
 
 == Notes ==
 *The defense reduction applied by the weapon can stack as long as the enemy's defense is over 0 or they haven't changed their base defense values (e.g. When a boss changes phases).
-*[[Astrum Deus]] takes only 50% damage from the Grand Gar's explosions and rainbow bolts.
+*[[Astral Deus]] takes only 50% damage from the Grand Gar's explosions and rainbow bolts.
 
 {{Master Template Weapons
 | show-main = yes

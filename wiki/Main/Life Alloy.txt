@@ -6,7 +6,7 @@
 | hardmode = yes
 }}
 
-'''Life Alloys''' are [[Hardmode]] [[crafting material]]s crafted with [[Cryonic Bar|Cryonic]], [[Perennial Bar|Perennial]], and [[Scoria Bar]]s, additionally being dropped from [[Necromantic Geode]]s at a 50% chance. They are primarily used in the crafting of many powerful upgrades. Additionally, they are used in the crafting of multiple Elemental items, and one of the components of [[Miracle Matter]].
+'''Life Alloys''' are [[Hardmode]] [[crafting material]]s crafted with [[Cryonic Bar|Cryonic]], [[Perennial Bar|Perennial]], and [[Abyss Bar]]s, additionally being dropped from [[Necromantic Geode]]s at a 50% chance. They are primarily used in the crafting of many powerful upgrades. Additionally, they are used in the crafting of multiple Elemental items, and one of the components of [[Miracle Matter]].
 
 == Crafting ==
 {{dablink|For a full crafting tree, see [[Life Alloy/Crafting tree|here]].}}

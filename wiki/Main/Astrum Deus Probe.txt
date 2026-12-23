@@ -1,6 +1,6 @@
 {{historical content}}
 
-'''Astrum Deus Probe'''s were variants of the [[Astral Probe]] summoned by [[Astrum Deus]].
+'''Astrum Deus Probe'''s were variants of the [[Astral Probe]] summoned by [[Astral Deus]].
 
 The flying Astrum Deus Probes moved freely through the air and fired lasers at the player, similarly to the [[Probe]]s spawned by [[The Destroyer]]. They differed from normal Astral Probes due to their greatly increased health and further increased damage reduction in [[Revengeance Mode]].
 

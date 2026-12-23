@@ -82,7 +82,7 @@ The player is also able to select buffs and debuffs that will be applied to them
 '''If [[The Slime God]], and [[Queen Slime]] have not been defeated:'''
 :*"There are titans of our species that roam this earth. Ones more powerful than even the mighty king you have felled."
 
-'''If [[Astrum Deus]] has been defeated:'''
+'''If [[Astral Deus]] has been defeated:'''
 :*"It's inspiring to see what powerful creatures lie among the stars. I wonder if there is a slime out there of even greater enormity then those we see on Terraria."
 
 '''If [[Goozma]] has been defeated:'''

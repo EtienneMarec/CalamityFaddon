@@ -92,7 +92,7 @@ In [[Death Mode]], the Underground, Cavern, and Underworld layers become darker 
 :{{item|Perennial Ore}}
 
 '''From [[Bloom Slime]]s:'''
-:{{item|Uelibloom Ore}}
+:{{item|Tarragon Ore}}
 
 '''From [[Auric Slime]]s:'''
 :{{item|Auric Ore}}
@@ -125,7 +125,7 @@ In [[Death Mode]], the Underground, Cavern, and Underworld layers become darker 
 :{{item|Perennial Ore}}
 
 '''After defeating [[Providence]]:'''
-:{{item|Uelibloom Ore}}
+:{{item|Tarragon Ore}}
 
 '''After defeating [[Jungle Dragon, Yharon]]:'''
 :{{item|Auric Ore}}

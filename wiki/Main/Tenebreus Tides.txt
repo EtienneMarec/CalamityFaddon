@@ -39,7 +39,7 @@ The '''Tenebreus Tides''' is a craftable [[Hardmode]] [[spear]]. When swung, it 
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*The Tenebreus Tides's water blade projectile only deals 50% damage to [[Astrum Deus]].
+*The Tenebreus Tides's water blade projectile only deals 50% damage to [[Astral Deus]].
 
 == Tips ==
 *Because this weapon's projectiles pierce infinitely, they can be effective on worm enemies.

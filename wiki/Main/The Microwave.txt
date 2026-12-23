@@ -24,11 +24,11 @@
 | element3 = Poison
 }}
 |{{item drops infobox
-| [[Astrum Deus]]|1|{{dv|25%|33.33%}}
+| [[Astral Deus]]|1|{{dv|25%|33.33%}}
 }}
 }}
 
-'''The Microwave''' is a [[Hardmode]] [[yoyo]] dropped by [[Astrum Deus]]. While the yoyo is in the air, a small aura surrounds it which continuously damages nearby enemies, dealing 35% of the yoyo's base damage and inflicting the [[Ancient Astral Blight]] [[debuff]].
+'''The Microwave''' is a [[Hardmode]] [[yoyo]] dropped by [[Astral Deus]]. While the yoyo is in the air, a small aura surrounds it which continuously damages nearby enemies, dealing 35% of the yoyo's base damage and inflicting the [[Ancient Astral Blight]] [[debuff]].
 
 {{modifier|meleealt}}
 

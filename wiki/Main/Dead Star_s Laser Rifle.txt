@@ -20,12 +20,12 @@
 | proj2caption = Lingering Stellar Spark
 }}
 |{{item drops infobox
-| [[Astrum Deus]]|1|{{dv||||100%}}
+| [[Astral Deus]]|1|{{dv||||100%}}
 }}
 }}
 
 
-The '''Dead Star's Laser Rifle''' is a [[Legendary items|Legendary]] gun dropped by the [[Astrum Deus]] with a 100% chance in [[Death Mode]], which shoots an infinitely piercing laser that changes its color and on-hit effects every shot:
+The '''Dead Star's Laser Rifle''' is a [[Legendary items|Legendary]] gun dropped by the [[Astral Deus]] with a 100% chance in [[Death Mode]], which shoots an infinitely piercing laser that changes its color and on-hit effects every shot:
 *Blue lasers stun enemies and pulverize their defense and DR, inflicting the [[Glacial State]] debuff.
 *Orange lasers ignore immunity frames, lighten the enemies ablaze and make them generate the colossal explosions on death.
 *Yellow lasers make the enemies explode on hit and generate a few lingering stellar sparks on each hit which deal 80% of the weapon's damage.

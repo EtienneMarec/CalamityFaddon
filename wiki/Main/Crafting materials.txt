@@ -19,7 +19,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 | {{recipes/extract|result=Alloy Bar|mode=amount}}
 |-
 | align=center | {{item|Astral Bar}}
-| After defeating [[Astrum Deus]]
+| After defeating [[Astral Deus]]
 | {{recipes/extract|result=Astral Bar}}
 | {{recipes/extract|result=Astral Bar|mode=amount}}
 |-
@@ -59,7 +59,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 | {{recipes/extract|result=Enchanted Metal|mode=amount}}
 |-
 | align=center | {{item|Essential Essence Bar}}
-| After defeating [[Astrum Deus]]
+| After defeating [[Astral Deus]]
 | {{recipes/extract|result=Essential Essence Bar}}
 | {{recipes/extract|result=Essential Essence Bar|mode=amount}}
 |-
@@ -88,7 +88,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 | {{recipes/extract|result=Perennial Bar}}<br/>''Also dropped by [[Fleshy Geode]]s<br/>Also dropped by [[Necromantic Geode]]s''
 | {{recipes/extract|result=Perennial Bar|mode=amount}}<br/>{{dv|1-3|2-3}}<br/>{{dv|5-10|7-12}}
 |-
-| align=center | {{item|Scoria Bar}}
+| align=center | {{item|Abyss Bar}}
 | After defeating the [[Golem]]
 | {{recipes/extract|result=Scoria Bar}}<br/>''Also dropped by [[Fleshy Geode]]s<br/>Also dropped by [[Necromantic Geode]]s''
 | {{recipes/extract|result=Scoria Bar|mode=amount}}<br/>{{dv|1-3|2-3}}<br/>{{dv|5-10|7-12}}
@@ -113,7 +113,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 | {{recipes/extract|result=Twisted Netherite Bar}}
 | {{recipes/extract|result=Twisted Netherite Bar|mode=amount}}
 |-
-| align=center | {{item|Uelibloom Bar}}
+| align=center | {{item|Tarragon Bar}}
 | After defeating [[Providence, the Profaned Goddess]]
 | {{recipes/extract|result=Uelibloom Bar}}
 | {{recipes/extract|result=Uelibloom Bar|mode=amount}}
@@ -243,7 +243,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 |-
 | align=center | {{item|Soul of Plight}} {{fantag|Calamity: Community Remix}} || Always available in [[Hardmode]] || [[The Derellect]] || {{dv|20-40|35-50}}
 |-
-| align=center | {{item|Stardust}} || Always available in [[Hardmode]] || [[Astral Infection]] enemies<br/>[[Astrum Aureus]]<br/>[[Astrum Deus]] || [[Stardust#Drop_Chance_List|Varies]]<br/>{{dv|20-30|30-40}}<br/>{{dv|55-95|65-105}}
+| align=center | {{item|Stardust}} || Always available in [[Hardmode]] || [[Astral Infection]] enemies<br/>[[Astrum Aureus]]<br/>[[Astral Deus]] || [[Stardust#Drop_Chance_List|Varies]]<br/>{{dv|20-30|30-40}}<br/>{{dv|55-95|65-105}}
 |-
 | align=center | {{item|Titan Heart}} || Always available in [[Hardmode]] || [[Atlas]] || 1
 |-
@@ -264,7 +264,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 |-
 | align=center | {{item|Darksun Fragment}} || After defeating [[The Devourer of Gods]] || [[Mothron]]<br/>All other [[Solar Eclipse]] enemies || 10-20<br/>1
 |-
-| align=center | {{item|Effulgent Feather}} || After defeating the [[Moon Lord]] || [[Draconic Swarmer]]<br/>[[The Dragonfolly]] || 2-4<br/>{{dv|11-17|15-21}}
+| align=center | {{item|Effulgent Feather}} || After defeating the [[Moon Lord]] || [[Tempest Toddler]]<br/>[[The Dragonfolly]] || 2-4<br/>{{dv|11-17|15-21}}
 |-
 | align=center | {{item|Endothermic Energy}} || After defeating [[The Devourer of Gods]] || [[Nutcracker]], [[Elf Copter]], [[Flocko]]<br/>[[Krampus]], [[Yeti]], [[Present Mimic]]<br/>[[Everscream]]<br/>[[Santa-NK1]]<br/>[[Ice Queen]] || 1<br/>1-2<br/>3-5<br/>5-10<br/>10-20<br/>
 |-

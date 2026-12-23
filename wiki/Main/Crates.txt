@@ -50,7 +50,7 @@
 |-
 ! Item !! Quantity !! Chance
 |-
-| {{item|Wulfrum Metal Scrap}}
+| {{item|Wulfrum Bar}}
 | rowspan="2" style="border-bottom: 0;" |5-8
 | rowspan="2" style="border-bottom: 0;" |25%
 |-
@@ -62,7 +62,7 @@
 |-
 ! Item !! Quantity !! Chance
 |- 
-| {{item|Wulfrum Metal Scrap}}
+| {{item|Wulfrum Bar}}
 | 3-5
 | 25%
 |}
@@ -154,7 +154,7 @@
 | 3-6
 | 20% <span style="font-size:0.75em">( Post-{{item|mode=image|Map Icon Golem|link=Golem|size=24px}} )</span>
 |-
-| {{item|Uelibloom Bar}}
+| {{item|Tarragon Bar}}
 | 1-3
 | 10% <span style="font-size:0.75em">( Post-{{item|mode=image|Providence map|link=Providence|size=30px}} )</span>
 |}

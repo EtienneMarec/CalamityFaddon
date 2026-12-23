@@ -102,9 +102,9 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | style="text-align:center" |[[File:Cold (element).png]][[File:Dark (element).png]]
 | style="text-align:center" |[[File:Fire (element).png]][[File:Magic (element).png]]
 | colspan="3" style="text-align:center" |
-* 25 {{item|Wulfrum Metal Scrap}}
+* 25 {{item|Wulfrum Bar}}
 *3 {{item|Energy Core}} for one set
-*45 {{item|Wulfrum Metal Scrap}}
+*45 {{item|Wulfrum Bar}}
 *7 {{item|Energy Core}} for all pieces
 *Crafted at {{item|Iron Anvil}}
 |-
@@ -595,7 +595,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | style="text-align:center" |{{na}}
 | style="text-align:center" | {{na}}
 | colspan="2" style="text-align:center" |
-* 32 {{item|Scoria Bar}}
+* 32 {{item|Abyss Bar}}
 *17 {{item|Hellstone Bar}}
 *6 {{item|Core of Chaos}}
 *Crafted at {{item|Mythril Anvil}}
@@ -790,8 +790,8 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | style="text-align:center" |{{na}}
 | style="text-align:center" |{{na}}
 | colspan="2" style="text-align:center" |
-*33 {{item|Uelibloom Bar}}
-*36 {{item|Divine Geode}}
+*33 {{item|Tarragon Bar}}
+*36 {{item|Divine Bar}}
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Prismatic coverings.png]]
@@ -816,7 +816,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | colspan="2" style="text-align:center" |
 *9 {{item|Coveringsed Shell}}
 * 15 {{item|Exodium Cluster}}
-*18 {{item|Divine Geode}}
+*18 {{item|Divine Bar}}
 *900 {{item|Nanites}}
 *Crafted at {{item|Ancient Manipulator}}
 |-
@@ -905,7 +905,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | style="text-align:center" |{{na}}
 | colspan="4" style="text-align:center" |
 *3 {{item|Klepticoin}}
-*66 {{item|Scoria Bar}}
+*66 {{item|Abyss Bar}}
 *66 {{item|Soul of Plight}}
 *66 {{item|22 Hornet Round}}
 *Crafted at {{item|Aquatic Hypercomputer ERM}}

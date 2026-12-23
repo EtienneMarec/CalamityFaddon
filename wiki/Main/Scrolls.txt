@@ -114,7 +114,7 @@ Two indicators appears beside the health bar, showing which scrolls are currentl
 |[[File:Main Sequence.png]]
 |[[Main Sequence]]
 |WIP
-|[[File:Astrum Deus map.png]] [[Astrum Deus]]
+|[[File:Astrum Deus map.png]] [[Astral Deus]]
 |{{yes}}
 |{{no}}
 |{{no}}

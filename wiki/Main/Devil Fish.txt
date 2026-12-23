@@ -24,7 +24,7 @@ Unmasked=[[File:Devil Fish (Unmasked).png]]
 | money = {{value|0|0|15|0}}
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|1-2|2-3}}) | 50%
 | custom | {{item|Lumenyl|note=(After defeating<br/>[[Calamitas]])|wrap=y}}|50%
-| custom| {{item|Scoria Ore|note=(After defeating<br/>[[Golem]])|wrap=y}} (3-9)|100%
+| custom| {{item|Abyss Ore|note=(After defeating<br/>[[Golem]])|wrap=y}} (3-9)|100%
 | killed = NPC_Killed_1.wav
 | sound = NPC_Hit_4.wav 
 | soundtext = Hurt (masked)

@@ -20,7 +20,7 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-| [[Astral Slime]] (After [[Astrum Deus]] has been defeated)|{{dv|8-12|11-16}}| 100%
+| [[Astral Slime]] (After [[Astral Deus]] has been defeated)|{{dv|8-12|11-16}}| 100%
 }}
 }}
 <big> ''"The seal of the stars has been broken!"'' </big>
@@ -36,7 +36,7 @@ Astral Ore is also used in order to obtain [[tgc:Shimmer|Shimmer]], via a specia
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*Astral Ore can also be obtained from opening [[Astral Crate]]s and feeding [[Novae Slag]] or [[Celestial Remains]] into the [[Extractinator]] once [[Astrum Deus]] is defeated.
+*Astral Ore can also be obtained from opening [[Astral Crate]]s and feeding [[Novae Slag]] or [[Celestial Remains]] into the [[Extractinator]] once [[Astral Deus]] is defeated.
 *Astral Ore is immune to explosives, even after Astrum Deus is defeated.
 *The [[Crystyl Crusher]]'s beam can destroy Astral Ore before Astrum Deus is defeated.
 {{-}}

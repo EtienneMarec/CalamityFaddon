@@ -229,7 +229,7 @@ The Calamity Mod re-balances many tools by buffing or nerfing certain attributes
 
 === Coverings ===
 *The [[Titan Glove]], [[Power Glove]], [[Mechanical Glove]], or [[Fire Gauntlet]] now boosts [[true melee]] damage by 10%.
-*The Fire Gauntlet's melee speed and damage have been increased from 10% to 14%. Its recipe also has been changed, now requiring an additional 5 [[Scoria Bar]]s to craft.
+*The Fire Gauntlet's melee speed and damage have been increased from 10% to 14%. Its recipe also has been changed, now requiring an additional 5 [[Abyss Bar]]s to craft.
 *Several vanilla [[wings]] have been given stat boosts.
 **A list of those wing changes can be found [[Wings#Augmented Vanilla Wings|here]].
 *[[Hand Warmer]] increases life regen by 2 while wearing a full set of [[Eskimo armor]].

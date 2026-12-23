@@ -37,7 +37,7 @@ In [[Death Mode]], during [[Rain]], lightning will occasionally strike down and 
 :{{item|Cent Striker}}
 
 '''From [[Wulfrum Drone]]s, [[Wulfrum Gyrator|Gyrator]]s, [[Wulfrum Hovercraft|Hovercraft]], [[Wulfrum Pylon|Pylons]] and [[Wulfrum Rover|Rovers]]:'''
-:{{item|Wulfrum Metal Scrap}}
+:{{item|Wulfrum Bar}}
 :{{item|Energy Core}}
 :{{item|Wulfrum Battery}}
 
@@ -63,7 +63,7 @@ In [[Death Mode]], during [[Rain]], lightning will occasionally strike down and 
 :{{item|Bacon}}
 
 '''From [[La Ruga]] {{fantag|Polyphemalus}}:'''
-:{{item|Scoria Ore}}
+:{{item|Abyss Ore}}
 :{{item|22 Hornet Round}}
 :{{item|Terminus}}
 

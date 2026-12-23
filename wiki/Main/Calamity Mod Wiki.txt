@@ -167,7 +167,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|Ravager|image=Ravager map.png|size=25px}}</div><!--
                         			--><div> {{item|The Dragonfolly|image=Dragonfolly map.png|size=20px}}</div><!--
 						--><div> {{item|Artificial Sentience System, AX-P03|image=Laboratory Plating.png|size=25px}}</div><!--
-						--><div> {{item|Astrum Deus|image=Astrum Deus map.png|size=25px}}</div><!--
+						--><div> {{item|Astral Deus|image=Astrum Deus map.png|size=25px}}</div><!--
 						--><div> {{item|Astrageldon Slime|image=Astrageldon map.png|size=25px}}</div><!--
 						--><div> {{item|Cyrogen|image=Cryogen map.png|size=25px}} {{fantag|Catalyst}}</div><!--
 						--><div> {{item|Dihydrogen Monoxide|image=Dihydrogen_Monoxide.png|size=25px}}</div><!--

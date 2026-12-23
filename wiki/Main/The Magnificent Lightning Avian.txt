@@ -71,7 +71,7 @@ Upon spawning, the Magnificent Lightning Avian will rain lightning sparks onto t
 {| class="terraria"
 ! Image !! Name !! Condition
 |-
-| align=center | {{item|mode=table|Draconic Swarmer}} || Phase 1 and 2
+| align=center | {{item|mode=table|Tempest Toddler}} || Phase 1 and 2
 |}
 
 == Tips ==
@@ -79,7 +79,7 @@ Upon spawning, the Magnificent Lightning Avian will rain lightning sparks onto t
 *The Magnificent Lightning Avian is incredibly quick, making high acceleration and max speed a must.
 *Focus on the Magnificent Lightning Avian as much as possible. Defeating the Draconic Swarmers is futile, as more will easily spawn in their place.
 *Circling the Swarmers is an effective way to avoid being hit, as they reduce in speed when changing direction. Make sure to dodge the spars, however, as they can easily swarm the player.
-*Although its summoning item can be crafted after [[Astrum Deus]] or the Solar Pillar is defeated, it is highly recommended that the player waits to fight this boss until after the Moon Lord is defeated, as its extremely high speed and damage can be entirely overwhelming if unprepared.
+*Although its summoning item can be crafted after [[Astral Deus]] or the Solar Pillar is defeated, it is highly recommended that the player waits to fight this boss until after the Moon Lord is defeated, as its extremely high speed and damage can be entirely overwhelming if unprepared.
 
 == Trivia ==
 *The Magnificent Lightning Avian's [[Music|theme]] is [https://www.youtube.com/watch?v=KU7VZRgjYaE '''Murderswarm'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].

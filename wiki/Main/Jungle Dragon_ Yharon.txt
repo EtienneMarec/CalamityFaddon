@@ -169,7 +169,7 @@ When Yharon is killed, a large ring of {{item|FlareDust2|nolink=yes|ext=gif|size
 Once Yharon is defeated, the following things happen:
 *The [[Bandit]] will begin selling [[Dragon Scales]].
 *The Pathway to the [[Dragon's Aerie]] opens up, allowing players through
-*The [[Murasama]] can be used properly.
+*The [[Graydron]] can be used properly.
 *The Offensive and Defensive Guardians from the [[Profaned Soul Artifact]] now deal 225 damage.
 *[[Sky Crate]]s begin dropping [[Dragonfruit]] if a [[Wyvern]] is alive while opened.
 

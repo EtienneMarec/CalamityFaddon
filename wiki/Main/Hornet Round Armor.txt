@@ -21,7 +21,7 @@ Hornet=[[File:Hornet Round Hornet.png]]
 }}
 {{summoned|Auric Dwarf Tall}}
 {{summoned|Auric Dwarf Short}}
-'''Hornet Round armor''' is a craftable Godseeker Mode [[Covering]] set crafted from [[22 Hornet Round]]s, [[Klepticoin]]s, [[Soul of Plight]]s and [[Scoria Bar]]s. 
+'''Hornet Round armor''' is a craftable Godseeker Mode [[Covering]] set crafted from [[22 Hornet Round]]s, [[Klepticoin]]s, [[Soul of Plight]]s and [[Abyss Bar]]s. 
 
 It consists of a '''Hornet Round Helm''', '''Hornet Round Mantleplate''', and '''Hornet Round Leggins'''.
 

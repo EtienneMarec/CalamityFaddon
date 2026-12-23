@@ -64,7 +64,7 @@ The following must be completed:
 *[[The Exosphere]]'s monitor room must have been accessed.
 *The player must have 2,222 [[22 Hornet Round]]s in their inventory
 *The player must have [[Terminus]].
-*The player must have exactly 50 [[Scoria Ore]].
+*The player must have exactly 50 [[Abyss Ore]].
 
 [[Lav'e Rugamarius]] is the final boss of this route. Extensive knowledge of the game's exploits is recommended, and La Ruga's true identity will be revealed at the end of the fight.
 

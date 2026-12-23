@@ -17,11 +17,11 @@
 | listexclude = yes
 }}
 |{{item drops infobox
-| [[Astrum Deus]]|1|{{expert|100%}}
+| [[Astral Deus]]|1|{{expert|100%}}
 }}
 }}
 
-The '''Astral Bulwark''' is a [[Hardmode]], [[Expert Mode]]-exclusive [[covering]] obtained from the [[Treasure Bag]] dropped by [[Astrum Deus]], which causes five stars to drop from the sky when the player is hit. It also grants immunity to the [[Astral Infection (debuff)|Astral Infection]] [[debuff]], which is inflicted by enemies in the [[Astral Infection]] biome.
+The '''Astral Bulwark''' is a [[Hardmode]], [[Expert Mode]]-exclusive [[covering]] obtained from the [[Treasure Bag]] dropped by [[Astral Deus]], which causes five stars to drop from the sky when the player is hit. It also grants immunity to the [[Astral Infection (debuff)|Astral Infection]] [[debuff]], which is inflicted by enemies in the [[Astral Infection]] biome.
 
 == Crafting ==
 === Used in ===

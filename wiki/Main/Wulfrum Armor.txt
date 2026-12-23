@@ -10,7 +10,7 @@
 }}
 
 
-'''Wulfrum armor''' is a craftable [[Pre-Hardmode]] summoner [[Covering]] set crafted from [[Wulfrum Metal Scrap]]s and [[Energy Core]]s. It takes a total of 25 Wulfrum Metal Scraps and 3 Energy Cores to make the full set.
+'''Wulfrum armor''' is a craftable [[Pre-Hardmode]] summoner [[Covering]] set crafted from [[Wulfrum Bar]]s and [[Energy Core]]s. It takes a total of 25 Wulfrum Metal Scraps and 3 Energy Cores to make the full set.
 
 It consists of a '''Wulfrum Hat  & Goggles''', '''Wulfrum Jacket''', and '''Wulfrum Overalls'''.
 
@@ -18,7 +18,7 @@ The '''Wulfrum Hat & Goggles''' gives 0 defense and 10% increased minion damage.
 
 Wulfrum armor's set bonus is +1 minion slot. When double tapping the downwards movement key, the armor  set transforms into power armor.
 
-* Calling the power armor consumes one piece of [[Wulfrum Metal Scrap]].
+* Calling the power armor consumes one piece of [[Wulfrum Bar]].
 *While the power armor is active, you can only use the gun built into the armor, but your defense is increased by 13.
 *The power armor can last up to 30 seconds before falling apart, and 20 seconds to recharge. The time wearing the armor is decreased by roughly 2 seconds per hit.
 

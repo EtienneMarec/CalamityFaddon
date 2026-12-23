@@ -11,7 +11,7 @@ The Abyss is divided into four distinct layers, each with a different set of ene
 *Layer 2 is the first exploration site of the Abyss. There will be 'islands' in the middle and on the sides of the Abyss, which have small houses on them. These houses have locked [[Shadow Chest]]s containing either powerful late [[Pre-Hardmode]] weapons or useful items for further Abyss exploration. As a [[Shadow Key]] is required to obtain the loot from the chests, it is highly recommended to explore these layers after [[Skeletron]] has been defeated.
 *Layers 3 and 4 contain the most dangerous enemies present in the biome, which include the biome's mini-bosses. Layer 3 is similar in structure to layer 2, while layer 4 is relatively open until it comes to a closing point. A Shadow Chest containing the [[Terminus]] can be found at the bottom of the Abyss. It is recommended to explore these layers after [[Polterghast]] has been defeated.
 
-The upper two layers of the Abyss are mostly composed of [[Abyss Gravel]], with [[Abyss Gravel Wall]]s as a background. The third layer begins replacing Abyss Gravel with [[Voidstone]] and [[Voidstone Wall]]s, while the fourth layer is completely made out of Voidstone. [[Planty Mush]], [[Tenebris]], [[Lumenyl]] after the defeat of [[Calamitas]], and [[Scoria Ore]] can also be found in the 2nd and 3rd layers. Several [[Pot]]s are scattered around the islands, containing several useful drops.
+The upper two layers of the Abyss are mostly composed of [[Abyss Gravel]], with [[Abyss Gravel Wall]]s as a background. The third layer begins replacing Abyss Gravel with [[Voidstone]] and [[Voidstone Wall]]s, while the fourth layer is completely made out of Voidstone. [[Planty Mush]], [[Tenebris]], [[Lumenyl]] after the defeat of [[Calamitas]], and [[Abyss Ore]] can also be found in the 2nd and 3rd layers. Several [[Pot]]s are scattered around the islands, containing several useful drops.
 
 == Contents ==
 {{biome
@@ -86,7 +86,7 @@ The upper two layers of the Abyss are mostly composed of [[Abyss Gravel]], with 
 '''From [[Box Jellyfish]] and [[Mirage Jelly|Mirage Jellies]]<br/>after defeating [[Skeletron]]:'''
 :{{item|Abyss Shocker|size=50px}}
 '''From [[Devil Fish]], [[Chaotic Puffer]], and [[La Ruga]] {{fantag|Polyphemalus}}<br/>after defeating [[Golem]]:'''
-:{{item|Scoria Ore}}
+:{{item|Abyss Ore}}
 '''From [[Bobbit Worm]] after defeating [[Polterghast]]:'''
 :{{item|Bobbit Hook}}
 '''From Eidolon Wyrm<br/>after defeating [[Polterghast]]<br/>and Adult Eidolon Wyrm:'''
@@ -109,7 +109,7 @@ The upper two layers of the Abyss are mostly composed of [[Abyss Gravel]], with 
 '''From terrain:'''
 :{{item|Abyss Gravel}}
 :{{item|Voidstone}}
-:{{item|Scoria Ore}}
+:{{item|Abyss Ore}}
 :{{item|Planty Mush}}
 :{{item|Tenebris}}
 :{{item|Shadow Chest|size=24px}}

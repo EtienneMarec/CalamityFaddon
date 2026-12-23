@@ -89,7 +89,7 @@
 | {{item|Eidolon Tablet}} || [[Lunatic Cultist]] ||
 *{{na}}
 |-
-| {{item|Titan Heart}}<br/>''or'' {{item|Starcore}}<br/>({{@|Used At}}{{item|Astral Beacon}}) || [[Astrum Deus]] ||
+| {{item|Titan Heart}}<br/>''or'' {{item|Starcore}}<br/>({{@|Used At}}{{item|Astral Beacon}}) || [[Astral Deus]] ||
 *[[Night]]
 |-
 | {{item|Calamitous Certificate EX}} || [[Unstable Calamity]] ||

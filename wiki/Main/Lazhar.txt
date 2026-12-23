@@ -32,7 +32,7 @@ The '''Lazhar''' is a craftable [[Hardmode]] [[magic gun]] that is the upgraded 
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*[[Astrum Deus]] takes only 75% damage from the Lazhar.
+*[[Astral Deus]] takes only 75% damage from the Lazhar.
 
 {{-}}
 {{Master Template Weapons

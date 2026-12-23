@@ -7,7 +7,7 @@
 | hardmode = yes
 }}	
 
-The '''Starcore''' is a craftable [[Hardmode]] item. Interacting with the [[Astral Beacon]] at [[night]] with the Starcore in the player's inventory will [[Summoning items|summon]] the [[Astrum Deus]] [[boss]]. This item is only accessible after the [[Celestial Pillars]] hve already been defeated; before defeating the Celestial Pillars, consumable [[Titan Heart]]s must be used instead. The Starcore is not consumed upon use; therefore, it can be used as many times as the player desires.
+The '''Starcore''' is a craftable [[Hardmode]] item. Interacting with the [[Astral Beacon]] at [[night]] with the Starcore in the player's inventory will [[Summoning items|summon]] the [[Astral Deus]] [[boss]]. This item is only accessible after the [[Celestial Pillars]] hve already been defeated; before defeating the Celestial Pillars, consumable [[Titan Heart]]s must be used instead. The Starcore is not consumed upon use; therefore, it can be used as many times as the player desires.
 
 == Crafting ==
 === Recipe ===

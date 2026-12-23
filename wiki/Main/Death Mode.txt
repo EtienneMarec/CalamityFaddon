@@ -196,7 +196,7 @@ Its projectile speed is roughly doubled.
 ==== ''[[Lunatic Cultist]]'' ====
 Projectiles travel faster. Ancient Dooms explode faster. Moves faster while relocating.
 
-==== [[Astrum Deus]] ====
+==== [[Astral Deus]] ====
 Worms and lasers are faster. Worms gain increased velocity as their health decreases. Fires more Astral orbs.
 
 ==== ''[[Moon Lord]]'' ====

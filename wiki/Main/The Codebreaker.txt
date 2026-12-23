@@ -13,7 +13,7 @@
 | sell = No value
 }}
 
-'''The Codebreaker''' is a piece of constructible [[furniture]] that consists of six different components scattered throughout progression: '''Codebreaker Base''', '''Decryption Computer''', '''Long Ranged Sensor Array''', '''Advanced Display''', [[Honey Cooling Cell]], '''Voltage Regulation System''', and '''Auric Quantum Cooling Cell'''. It is used to decrypt [[schematics]] to unlock various items, to initiate the battle with [[The Fabricational Quartet]], [[XP-00 Hypnos]], and [[XB-10 Losbaf]] [[bosses]], to unlock the [[Murasama]] once the Voltage Regulation System has been installed, by inserting the Murasama into the Schematic slot and the desired gem color in the Power Cell slot, and to communicate with '''Draedon'''.
+'''The Codebreaker''' is a piece of constructible [[furniture]] that consists of six different components scattered throughout progression: '''Codebreaker Base''', '''Decryption Computer''', '''Long Ranged Sensor Array''', '''Advanced Display''', [[Honey Cooling Cell]], '''Voltage Regulation System''', and '''Auric Quantum Cooling Cell'''. It is used to decrypt [[schematics]] to unlock various items, to initiate the battle with [[The Fabricational Quartet]], [[XP-00 Hypnos]], and [[XB-10 Losbaf]] [[bosses]], to unlock the [[Graydron]] once the Voltage Regulation System has been installed, by inserting the Murasama into the Schematic slot and the desired gem color in the Power Cell slot, and to communicate with '''Draedon'''.
 
 == Components ==
 {{item/options|nolink=y|anchor=y}}

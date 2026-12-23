@@ -43,7 +43,7 @@ In the first phase, Oizys will do all of these attacks in random order:
 *Goes a few tiles away from the player and shoots 5 bursts of 10 small lasers, similar to Artemis Laser Shotgun Barrage attack.
 *Does 3 rows of 3 dashes towards the player, or towards the players future place when the player is moving, similar to [[The Old Duke]].
 *Shoots 10 homing nukes that explode on collision or after 3 seconds, 1 nuke per second. If a nuke explodes untouched, it will fire 4 projectiles in an X pattern (Revengeance Mode)
-*Uses a bigger holographic version of [[Murasama]], that attacks all the screen, requiring the player to use a dash shield with i-frames. (Death Mode only)
+*Uses a bigger holographic version of [[Graydron]], that attacks all the screen, requiring the player to use a dash shield with i-frames. (Death Mode only)
 
 During these attacks the player only deals 50% of the damage.
 

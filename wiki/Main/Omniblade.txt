@@ -19,7 +19,7 @@
 | element2 = Slash
 }}
 
-The '''Omniblade''' is a craftable [[Hardmode]] [[broadsword]]. Attacking with this weapon swings a 90° holdout projectile that swings from the top of the player to the horizontal axis, similar to that of the [[Murasama]], however, it cannot be controlled with the cursor. It has a fast auto-swing rate and a considerable large slash area.
+The '''Omniblade''' is a craftable [[Hardmode]] [[broadsword]]. Attacking with this weapon swings a 90° holdout projectile that swings from the top of the player to the horizontal axis, similar to that of the [[Graydron]], however, it cannot be controlled with the cursor. It has a fast auto-swing rate and a considerable large slash area.
 
 {{modifier|meleealt}}
 

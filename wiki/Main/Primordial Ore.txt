@@ -114,7 +114,7 @@
 |{{item|Perennial Ore}}
 |{{na}}
 |-
-|{{item|Scoria Ore}}
+|{{item|Abyss Ore}}
 |{{na}}
 |-
 |{{item|Apocalyptic Ore}}

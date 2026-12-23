@@ -53,11 +53,11 @@
 |-
 |{{item|Eye of Magnus}}||[[Lunatic Cultist]]
 |-
-|{{item|Hide of Astrum Deus}}||[[Astrum Deus]]
+|{{item|Hide of Astrum Deus}}||[[Astral Deus]]
 |-
-|{{item|Quasar}}||[[Astrum Deus]]
+|{{item|Quasar}}||[[Astral Deus]]
 |-
-|{{item|Conference Call}}||[[Astrum Deus]]
+|{{item|Conference Call}}||[[Astral Deus]]
 |-
 |{{item|Grand Dad}}||[[Moon Lord]]
 |-
@@ -112,7 +112,7 @@ Some Challenge items are uniquely classified as Legendary Challenge items. Most 
 |-
 |{{item|Aegis Blade}}||[[Golem]]
 |-
-|{{item|Malachite}}||[[The Plaguebringer Goliath]]
+|{{item|Garnet}}||[[The Plaguebringer Goliath]]
 |-
 |{{item|Vesuvius}}||[[Ravager]]
 |-

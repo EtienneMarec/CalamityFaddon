@@ -32,7 +32,7 @@
 | vulnerable3 = Holy
 }}
 
-'''Lav'e Rugamarius''' (Enchanting Table: ∷ᒷᓵꖌ𝙹リ╎リ⊣ ᓭℸ ̣ ᔑ╎リ 𝙹⎓ ⊣𝙹↸ ''"The Reckoning Stain of God"'') is a Godseeker Mode [[mini boss]] that is summoned by right clicking [[La Ruga]] on the surface at night with a chunk of [[Scoria Ore]]. 
+'''Lav'e Rugamarius''' (Enchanting Table: ∷ᒷᓵꖌ𝙹リ╎リ⊣ ᓭℸ ̣ ᔑ╎リ 𝙹⎓ ⊣𝙹↸ ''"The Reckoning Stain of God"'') is a Godseeker Mode [[mini boss]] that is summoned by right clicking [[La Ruga]] on the surface at night with a chunk of [[Abyss Ore]]. 
 
 It attacks by trying to crawl into the player similar to most other worm enemies while ignoring gravity and making swift turns. If the player narrowly doges Lav'e Rugamarius but is within range of its arms, the arms on its nearest segment will make a cracking noise then extend outwards. The arms will then attempt to swat at the player, dealing damage if they hit. Upon reaching 50% health, Lav'e Rugamarius will make a loud screech, causing the screen to dim and all light sources to burn out for the duration of the encounter. Instead of swatting at the player with its arms, the arms will try to grab the player then drag them into Lav'e Rugamarius' mouth, locking the player in place and dealing damage to them 22 times. Upon being defeated Lav'e Rugamarius doesn't die and instead spins in a circle then dives downwards and despawns. 
 

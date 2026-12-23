@@ -254,9 +254,9 @@ The Calamity Mod adds 62 new [[tgc:Blocks|block]] types, including both natural 
 | {{item|Astral Ore}}
 | [[File:Astral Ore (placed).png|center]]
 | [[Astral Infection]]
-| [[Picksaw]] (post-[[Astrum Deus]])
+| [[Picksaw]] (post-[[Astral Deus]])
 | align=center | {{no}}
-| Initially indestructible. Can be mined once [[Astrum Deus]] is defeated.
+| Initially indestructible. Can be mined once [[Astral Deus]] is defeated.
 |-
 | {{item|Cosmilite Slag}} {{fantag|Calamity Loot Swap}}
 | [[File:Cosmilite Slag (placed).png|center]]
@@ -602,7 +602,7 @@ The Calamity Mod adds 62 new [[tgc:Blocks|block]] types, including both natural 
 |-
 | {{item|Uelibloom Brick}}
 | [[File:Uelibloom Brick (placed).png|center]]
-| {{item|Uelibloom Ore}} + {{item|Stone Block}}
+| {{item|Tarragon Ore}} + {{item|Stone Block}}
 | align=center | {{item|Adamantite Forge}}/{{item|Titanium Forge}}
 | align=center | {{yes}}
 |-

@@ -65,7 +65,7 @@ The Calamity Mod currently adds 50 new '''Music Boxes''' into the game, should i
 | class="small" | [https://www.youtube.com/watch?v=-NKaXqLhN3c YouTube]
 |-
 | {{item|Music Box (Astrum Deus)|Astrum Deus|css=font-weight:bold}}
-| class="small" | [[Astrum Deus]]
+| class="small" | [[Astral Deus]]
 | class="small" | [https://www.youtube.com/watch?v=KJHNdl3R8GM YouTube]
 |-
 | {{item|Music Box (Brimstone Crag)|Brimstone Crag|css=font-weight:bold}}

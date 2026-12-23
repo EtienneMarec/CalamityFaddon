@@ -42,7 +42,7 @@
 }}
 <big>''"The desert sand shifts intensely!"''</big>
 
-The '''Great Sand Shark''' (Japanese: 偉大なシロザメ ''Idaina shirozame'') is a post-[[Plantera]] [[boss]] that spawns during a [[Sandstorm]] after killing 10 [[Sand Shark]]s. It can be summoned manually by using a [[Sandstorm's Core]] in the [[Desert]] at noon. While it swims through sand like the more common Sand Shark, it has a much greater variety of attacks on top of its increased size, speed, health and damage, making it a dangerous foe. It drops a variety of desert-themed weapons when defeated, as well as a  [[Grand Scale]], which can be used to craft it's drops.
+The '''Great Sand Shark''' (Japanese: 偉大なシロザメ ''Idaina shirozame'') is a post-[[Plantera]] [[boss]] that spawns during a [[Sandstorm]] after killing 10 [[Sand Shark]]s. It can be summoned manually by using a [[Sandstorm's Core]] in the [[Desert]] at noon. While it swims through sand like the more common Sand Shark, it has a much greater variety of attacks on top of its increased size, speed, health and damage, making it a dangerous foe. It drops a variety of desert-themed weapons when defeated, as well as a  [[Parched Scale]], which can be used to craft it's drops.
 
 The Great Sand Shark enrages outside of the Desert biome, increasing its attack speed and damage drastically. 
 

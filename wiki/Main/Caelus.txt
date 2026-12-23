@@ -72,7 +72,7 @@ Liquids, items, and falling blocks will stay in place in the subworld and gravit
 :{{item|Meteorite}}
 
 '''From [[Wulfrum Pylon]]s, and [[Wulfrum Scouter]]s:'''
-:{{item|Wulfrum Metal Scrap}}
+:{{item|Wulfrum Bar}}
 :{{item|Energy Core}}
 :{{item|Wulfrum Battery}}
 
@@ -92,7 +92,7 @@ Liquids, items, and falling blocks will stay in place in the subworld and gravit
 '''From [[Astral Slime]]s after defeating [[Astrum Aureus]]:'''
 :{{item|Abandoned Slime Staff|size=50px}}
 
-'''From [[Astral Slime]]s after defeating [[Astrum Deus]]:'''
+'''From [[Astral Slime]]s after defeating [[Astral Deus]]:'''
 :{{item|Astral Ore}}
 
 '''From [[Asura]]s and [[Side Mollusk]]s:'''
@@ -211,7 +211,7 @@ Liquids, items, and falling blocks will stay in place in the subworld and gravit
 :{{item|Tenebris}}
 '''From terrain after defeating [[Golem]]:'''
 :{{item|Abyss Gravel}}
-:{{item|Scoria Ore}}
+:{{item|Abyss Ore}}
 '''From terrain after defeating [[Ravager]]:'''
 :{{item|Life Ore}} {{fantag|Calamity: Community Remix}}
 '''From terrain after defeating the [[Lunatic Cultist]]:'''
@@ -312,8 +312,8 @@ Ore Planetoids from the main world can generate uncommonly in Caelus, with extra
 }}
 {{-}}
 ====Stars====
-[[File:Caelus Scoria Star.png|225px|thumb|A [[Scoria Ore]] star as seen in Caelus.]]
-Star shaped structures can generate in Caelus with 5 distinct variants; one with a crust of [[Meteorite]] filled with [[Compressed Mana]] that generates at any time, one with a crust of [[Stardust]] filled with [[Astral Ore]] that generates in [[Hardmode]], one with a crust of [[Brimstone Slag]] filled with [[Charred Ore]] that generates after one [[Mechanical Bosses|Mechanical Boss]] has been defeated, one with a crust of [[Abyss Gravel]] filled with [[Scoria Ore]] that generates after [[Golem]] is defeated. and one with a crust of [[Astral Ore]] filled with [[Meld Blob]]s that generates after the [[Lunatic Cultist]] is defeated.
+[[File:Caelus Scoria Star.png|225px|thumb|An [[Abyss Ore]] star as seen in Caelus.]]
+Star shaped structures can generate in Caelus with 5 distinct variants; one with a crust of [[Meteorite]] filled with [[Compressed Mana]] that generates at any time, one with a crust of [[Stardust]] filled with [[Astral Ore]] that generates in [[Hardmode]], one with a crust of [[Brimstone Slag]] filled with [[Charred Ore]] that generates after one [[Mechanical Bosses|Mechanical Boss]] has been defeated, one with a crust of [[Abyss Gravel]] filled with [[Abyss Ore]] that generates after [[Golem]] is defeated. and one with a crust of [[Astral Ore]] filled with [[Meld Blob]]s that generates after the [[Lunatic Cultist]] is defeated.
 {{biome
 |drop=<nowiki />
 '''From terrain:'''
@@ -328,7 +328,7 @@ Star shaped structures can generate in Caelus with 5 distinct variants; one with
 :{{item|Charred Ore}}
 '''From terrain after defeating [[Golem]]:'''
 :{{item|Abyss Gravel}}
-:{{item|Scoria Ore}}
+:{{item|Abyss Ore}}
 :{{item|Water}}
 '''From terrain after defeating the [[Lunatic Cultist]]:'''
 :{{item|Meld Blob}}

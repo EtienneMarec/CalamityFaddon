@@ -1,6 +1,6 @@
 {{disambig}}
 '''Wulfrum''' may refer to:
-*{{item|Wulfrum Metal Scrap}}, an early-game [[crafting material]] dropped by Wulfrum [[enemies]].
+*{{item|Wulfrum Bar}}, an early-game [[crafting material]] dropped by Wulfrum [[enemies]].
 *{{item|Energy Core}}, a material dropped by [[Wulfrum Pylon]]s, and other Wulfrum enemies when supercharged by Pylons.
 *Similarly-themed early-game enemies which drop Wulfrum Metal Scraps:
 **{{item|Wulfrum Rover|size=24px}}

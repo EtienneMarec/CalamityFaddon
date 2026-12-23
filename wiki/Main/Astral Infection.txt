@@ -10,7 +10,7 @@ The cavern strain is significantly smaller, however it is able to naturally expa
 
 The meteor itself is made out of [[Astral Ore]], which can only be mined after defeating the [[Astrum Deus|Astrum Deus boss]]. Tiles in a large area around and below the impact site are converted into Astral versions of themselves, including [[Astral Dirt]], [[Astral Stone]], [[Astral Sand]], and [[Astral Ice]], among others. [[Tree]]s are converted into [[Plants#Trees|Astral Monolith]]s as well. However, the infection does not actively spread; only the initial impact converts tiles.
 
-Two [[bosses]], [[Astrum Aureus]] and [[Astrum Deus]], can be summoned in this biome.
+Two [[bosses]], [[Astrum Aureus]] and [[Astral Deus]], can be summoned in this biome.
 
 == Contents ==
 {{biome
@@ -44,7 +44,7 @@ Two [[bosses]], [[Astrum Aureus]] and [[Astrum Deus]], can be summoned in this b
 
 '''[[Bosses]]:'''
 :{{item|Astrum Aureus|size=150px}}
-:{{item|Astrum Deus|size=160px}}
+:{{item|Astral Deus|size=160px}}
 
 |treasures=
 '''From [[Shrine]]s:'''
@@ -91,7 +91,7 @@ Two [[bosses]], [[Astrum Aureus]] and [[Astrum Deus]], can be summoned in this b
 :'''From [[Stellar Culex]]es:'''
 ::{{item|Starbuster Core|size=20px}}
 
-'''From [[Astral Slime]]s<br/>after defeating [[Astrum Deus]]:'''
+'''From [[Astral Slime]]s<br/>after defeating [[Astral Deus]]:'''
 :{{item|Astral Ore}}
 
 '''From all enemies after defeating<br/>[[Hydrabots Invasion]]

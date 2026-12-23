@@ -36,7 +36,7 @@ The '''Resurrection Butterfly''' is a craftable [[Hardmode]] [[Summon weapon|sum
 {{recipes|ingredient={{PAGENAME}}}}
 == Notes ==
 *One pair of butterflies counts as one minion toward the maximum minion count, similar to the [[Optic Staff]].
-*The two butterflies do 135% damage to [[Duke Fishron]], and only 75% damage to the [[Lunatic Cultist]] and [[Astrum Deus]].
+*The two butterflies do 135% damage to [[Duke Fishron]], and only 75% damage to the [[Lunatic Cultist]] and [[Astral Deus]].
 
 == Trivia ==
 *The name of the weapon, "Resurrection Butterfly", and the weapon's tooltip are references to a spell-card used by the character [https://en.touhouwiki.net/wiki/Yuyuko_Saigyouji Saigyouji Yuyuko] from the ''[[wikipedia:Touhou Project|Touhou Project]]'' series.

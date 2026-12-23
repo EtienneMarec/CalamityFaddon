@@ -28,7 +28,7 @@ Performing a [[stealth strike]] with the Sandslasher will cause the next shurike
 *Although the maximum speed-based damage boost is incredibly high, it is very difficult to keep up with the projectile for the full 10 seconds, let alone hit the intended target. By the end of its duration, it is moving faster than a [[High Velocity Bullet]].
 
 == Trivia ==
-*This is the only item crafted with a [[Grand Scale]] that isn't also crafted with a weapon or covering.
+*This is the only item crafted with a [[Parched Scale]] that isn't also crafted with a weapon or covering.
 {{-}}
 {{Grand Scale}}
 {{Master Template Weapons

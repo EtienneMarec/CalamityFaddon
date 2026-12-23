@@ -306,31 +306,31 @@
 |-
 | align="center" | {{item|Fallen Star}}
 | align=center | [[Crafting material]] - [[Ammunition]]
-| align=center | [[Astrum Aureus]]<br/>[[Astrum Deus]]
+| align=center | [[Astrum Aureus]]<br/>[[Astral Deus]]
 | align=center | {{dv|18-24|20-30}}<br/>{{dv|25-40|30-50}}
 | align=center | 100%
 |-
 | align="center" | {{item|Solar Fragment}}
 | align=center | [[Crafting material]]
-| align=center | [[Astrum Deus]]<br/>[[Corite]], [[Crawltipede]], [[Drakanian]], [[Drakomire]], [[Drakomire Rider]], [[Selenian]], [[Sroller]]
+| align=center | [[Astral Deus]]<br/>[[Corite]], [[Crawltipede]], [[Drakanian]], [[Drakomire]], [[Drakomire Rider]], [[Selenian]], [[Sroller]]
 | align=center | {{dv|16-24|20-32}}<br/>1
 | align=center | 100%<br/>{{dv|20%|25%}}
 |-
 | align="center" | {{item|Vortex Fragment}}
 | align=center | [[Crafting material]]
-| align=center | [[Astrum Deus]]<br/>[[Alien Queen]], [[Alien Hornet]], [[Alien Larva]], [[Storm Diver]], [[Vortexian]]
+| align=center | [[Astral Deus]]<br/>[[Alien Queen]], [[Alien Hornet]], [[Alien Larva]], [[Storm Diver]], [[Vortexian]]
 | align=center | {{dv|16-24|20-32}}<br/>1
 | align=center | 100%<br/>{{dv|20%|25%}}
 |-
 | align="center" | {{item|Nebula Fragment}}
 | align=center | [[Crafting material]]
-| align=center | [[Astrum Deus]]<br/>[[Brain Suckler]], [[Evolution Beast]], [[Nebula Floater]], [[Predictor]]
+| align=center | [[Astral Deus]]<br/>[[Brain Suckler]], [[Evolution Beast]], [[Nebula Floater]], [[Predictor]]
 | align=center | {{dv|16-24|20-32}}<br/>1
 | align=center | 100%<br/>{{dv|20%|25%}}
 |-
 | align="center" | {{item|Stardust Fragment}}
 | align=center | [[Crafting material]]
-| align=center | [[Astrum Deus]]<br/>[[Star Cell]] (full-sized), [[Flow Invader]], [[Twinkle Popper]], [[Milkyway Weaver]], [[Stargazer]]
+| align=center | [[Astral Deus]]<br/>[[Star Cell]] (full-sized), [[Flow Invader]], [[Twinkle Popper]], [[Milkyway Weaver]], [[Stargazer]]
 | align=center | {{dv|16-24|20-32}}<br/>1
 | align=center | 100%<br/>{{dv|20%|25%}}
 |-

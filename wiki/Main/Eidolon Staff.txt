@@ -38,7 +38,7 @@ With the [[Community modifications|Calamity: Community Remix]] {{fantag|Calamity
 {{Modifier|magic}}
 
 ==Notes== 
-*[[Astrum Deus]] takes only 75% damage from the Eidolon Staff's ice balls.
+*[[Astral Deus]] takes only 75% damage from the Eidolon Staff's ice balls.
 
 == Trivia ==
 * The name and appearance of this weapon is a reference to the Eidolon Wyrm.

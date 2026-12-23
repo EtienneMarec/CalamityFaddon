@@ -66,7 +66,7 @@ Defense damage also reduces Damage Reduction by the following amount:<math>Damag
 |-
 | {{item|mode=table|Astrum Aureus}}
 |-
-| {{item|mode=table|Astrum Deus}}
+| {{item|mode=table|Astral Deus}}
 |-
 | {{item|mode=table|Atlas}}
 |-

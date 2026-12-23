@@ -24,11 +24,11 @@
 | element1 = Magic
 }}
 |{{item drops infobox
-| [[Astrum Deus]]|1|{{dv|25%|33.33%}}
+| [[Astral Deus]]|1|{{dv|25%|33.33%}}
 }}
 }}
 
-The '''Starfall''' is a [[Hardmode]] [[Spell tomes|spell tome]] dropped by [[Astrum Deus]]. When used, it summons 5 purple stars from the cursor's location, which travel in a downward spread at a high velocity. The stars do not pierce, but they can go through blocks.
+The '''Starfall''' is a [[Hardmode]] [[Spell tomes|spell tome]] dropped by [[Astral Deus]]. When used, it summons 5 purple stars from the cursor's location, which travel in a downward spread at a high velocity. The stars do not pierce, but they can go through blocks.
 
 In Calamity++, the 5 stars instead fall from the sky, converge at the cursor and inflict [[Astral Infection]].
 

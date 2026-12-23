@@ -88,7 +88,7 @@ The Calamity Mod currently adds 16 [[tgc:Pet|pets]] and 5 [[tgc:Light Pet|light 
 |- class="unsortable"
 ! Buff !!width=185| Pet !! Item !! Source !! Notes
 |-
-| align="center"| {{item|mode=image|Dreamfog}} || {{item|Yuu}} || {{item|Chromatic Orb}} || Dropped by {{item|Astrum Deus|size=90px}} || Can be controlled manually using the movement keys. Grants the [[Hunter]] and [[Dangersense]] effects.
+| align="center"| {{item|mode=image|Dreamfog}} || {{item|Yuu}} || {{item|Chromatic Orb}} || Dropped by {{item|Astral Deus|size=90px}} || Can be controlled manually using the movement keys. Grants the [[Hunter]] and [[Dangersense]] effects.
 |-
 | align="center"| {{item|mode=image|Sparks (buff)}} || {{item|Sparks}} || {{item|Enchanted Butterfly}} || Crafted at a [[Crystal Ball]]. || Consumes nearby butterflies and picks up items.
 |-

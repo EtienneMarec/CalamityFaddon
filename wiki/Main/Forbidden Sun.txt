@@ -34,7 +34,7 @@ The '''Forbidden Sun''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]]. 
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*[[Astrum Deus]] takes only 50% damage from the Forbidden Sun.
+*[[Astral Deus]] takes only 50% damage from the Forbidden Sun.
 *The Forbidden Sun's explosion always launches foes to the right. Combined with its high knockback and hits per second, it can be dangerous to attack enemies not resistant to knockback that are on the player's left, as they will often be launched towards the player. 
 
 == Trivia ==

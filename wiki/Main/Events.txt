@@ -98,7 +98,7 @@ In [[Death Mode]], several additional effects may occur:
 '''From [[Dune Splicer]]s after defeating [[Plantera]]:'''
 :{{item|Terra-cotta}}
 '''From [[Great Sand Shark]]s:'''
-:{{item|Grand Scale}}
+:{{item|Parched Scale}}
 :{{item|Forbidden Fragment}}
 }}
 {{clear}}

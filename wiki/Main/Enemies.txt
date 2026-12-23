@@ -163,7 +163,7 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|size=40px|Cosmilite Slime}} {{fantag|Calamity Loot Swap}}
 | {{item|size=60px|Crackling}}
 | {{item|Death Slime}}
-| {{item|size=60px|Draconic Swarmer}}
+| {{item|size=60px|Tempest Toddler}}
 | {{item|size=60px|Elemental Spawns}}
 | {{item|Everquartz}} {{fantag|Calamity: Community Remix}}
 | {{item|Exo Armada}}
@@ -505,7 +505,7 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|size=140px|Amazon Prime}}
 | {{item|size=100px|Artificial Sentience System, AX-P03|Artificial Sentience System,<br/>AX-P03|image=AX-P03.png}}
 | {{item|size=120px|Astrum Aureus}}
-| {{item|size=200px|Astrum Deus}}
+| {{item|size=200px|Astral Deus}}
 | {{item|size=80px|Bioticia of the Hive Dimension}}
 | {{item|size=100px|Birdest Up, Kulu-Yharon-Ku|image=Kulu yharon.png}}
 | {{item|size=50px|Brimstone Elemental}}

@@ -60,7 +60,7 @@
 |-
 | {{item|Titanium Ore}} || 0.75% after defeating two Mechanical Bosses || 1–16
 |-
-| {{item|Astral Ore}} || 11.47% after defeating [[Astrum Deus]] || 1
+| {{item|Astral Ore}} || 11.47% after defeating [[Astral Deus]] || 1
 |-
 |}
 

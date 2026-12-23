@@ -211,7 +211,7 @@ Attempting to activate it in a world without Death Mode will have no effect. Mal
 *Summons 6 Ancient Dooms that circle the player below 50% health.
 *All attacks have prediction.
 
-==== [[Astrum Deus]] ====
+==== [[Astral Deus]] ====
 
 *Moves much faster.
 *Shoots more rapidly.

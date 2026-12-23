@@ -65,7 +65,7 @@ In Calamity++, left-clicking fires a spread of starshots and right-clicking a sh
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Tips ==
-*Repeatedly killing [[Astrum Deus]] is an efficient and relatively easy way of obtaining fallen stars for this weapon.
+*Repeatedly killing [[Astral Deus]] is an efficient and relatively easy way of obtaining fallen stars for this weapon.
 
 == Trivia ==
 *Its name is a portmanteau of ''star'' and ''armada'', referring to the Starmada's ability to fire large amounts of stars quickly.

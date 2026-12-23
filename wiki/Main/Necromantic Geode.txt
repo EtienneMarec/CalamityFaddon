@@ -25,7 +25,7 @@ The '''Necromatic Geode''' is a [[Grab bag]] that drops from [[Ravager]] that re
 |-
 | {{item|Perennial Bar}} || {{dv|5-10|7-12}} || 100%
 |-
-| {{item|Scoria Bar}} || {{dv|5-10|7-12}} || 100%
+| {{item|Abyss Bar}} || {{dv|5-10|7-12}} || 100%
 |- class="topline"
 | {{item|Bloodstone}} || {{dv|50-60|60-70}} || 100%
 |- class="topline"

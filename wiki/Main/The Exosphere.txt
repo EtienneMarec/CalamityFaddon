@@ -7,7 +7,7 @@
 
 Liquids can be placed in The Exosphere by players, but will inflict the [[Electrified]] debuff onto them when entered, regardless of any immunities.
 
-{{fantag|Polyphemalus}} In the bottom left corner of the world is a very small vein of [[Scoria Ore]] with [[La Ruga]] on top of it (once the [[Mechanical Horde]] has been completed), eating some of the ore: while left alone, it eats one block of the vein every 10 seconds, up to 10 blocks per visit.
+{{fantag|Polyphemalus}} In the bottom left corner of the world is a very small vein of [[Abyss Ore]] with [[La Ruga]] on top of it (once the [[Mechanical Horde]] has been completed), eating some of the ore: while left alone, it eats one block of the vein every 10 seconds, up to 10 blocks per visit.
 
 {{tota}} The bottom border of the exosphere is moved a lot deeper, with the [[Abyssphere]] biome generating in the new area.
 
@@ -37,7 +37,7 @@ Liquids can be placed in The Exosphere by players, but will inflict the [[Electr
 |drop=<nowiki />
 '''From terrain:'''
 :{{item|Exo Platform}}
-:{{item|Scoria Ore}} {{fantag|Polyphemalus}}
+:{{item|Abyss Ore}} {{fantag|Polyphemalus}}
 :{{item|Aeroplate}}
 :{{item|Exoterrestrial Dust}} {{tota}}
 

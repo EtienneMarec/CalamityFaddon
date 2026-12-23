@@ -349,7 +349,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 **90% damage from [[Phoenix Flame Barrage]].
 *Supreme Soul Seekers take:
 **15% damage from [[Chicken Cannon]]'s explosion.
-**65% damage from [[Murasama]].
+**65% damage from [[Graydron]].
 **75% damage from [[Yharim's Crystal]].
 **90% damage from [[Executioner's Blade]]'s stealth strike and [[Celestus]].
 

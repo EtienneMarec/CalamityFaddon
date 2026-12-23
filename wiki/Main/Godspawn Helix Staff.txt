@@ -20,12 +20,12 @@
 | element2 = Fire
 }}
 |{{item drops infobox
-| [[Astrum Deus]] | 1 | {{dv|25%|33.33%}}
+| [[Astral Deus]] | 1 | {{dv|25%|33.33%}}
 }}
 }}
 {{summoned|Blight Probe|name=Astral Blight Probe (minion)|type=minion}}
 
-The '''Godspawn Helix Staff''' is a [[Hardmode]] [[summon weapon]] dropped by [[Astrum Deus]]. It summons an Astral Blight Probe that orbits the player and fires homing blight lasers that pass through tiles.
+The '''Godspawn Helix Staff''' is a [[Hardmode]] [[summon weapon]] dropped by [[Astral Deus]]. It summons an Astral Blight Probe that orbits the player and fires homing blight lasers that pass through tiles.
 
 {{Modifier|summon}}
 

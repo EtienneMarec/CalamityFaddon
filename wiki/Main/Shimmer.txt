@@ -44,7 +44,7 @@
 
 | {{item|Clock Gatlignum}}
 | {{item|Astral Blaster}}
-| The [[Starborn Princess]] has moved in and [[Astrum Deus]] has been defeated. {{dei}}
+| The [[Starborn Princess]] has moved in and [[Astral Deus]] has been defeated. {{dei}}
 |-
 | {{item|Prismatic Greaves}}
 | {{item|Tarragon Breastplate}}
@@ -207,16 +207,16 @@
 | {{item|Chlorophyte Ore}}
 | {{na}}
 |-
-| {{item|Scoria Ore}}
+| {{item|Abyss Ore}}
 | {{item|Perennial Ore}}
 | {{na}}
 |-
 | {{item|Life Ore}}
-| {{item|Scoria Ore}}
+| {{item|Abyss Ore}}
 | {{na}} {{fantag|Calamity: Community Remix}}
 |-
 | {{item|Apocalyptic Ore}}
-| {{item|Scoria Ore}}
+| {{item|Abyss Ore}}
 | {{na}}
 |-
 | {{item|Astral Ore}}
@@ -382,7 +382,7 @@
 | {{item|Quark-Gluon Sludge}}
 | {{na}}
 |-
-| {{item|Rogue Emblem}}
+| {{item|Spy Emblem}}
 | {{item|Ranger Emblem}}
 | {{na}}
 |-
@@ -396,7 +396,7 @@
 |-
 | {{item|Soul of Ionogen}}
 | {{item|The Microwave}}
-| After defeating [[Astrum Deus]].
+| After defeating [[Astral Deus]].
 |-
 | {{item|Soul of Phytogen}}
 | {{item|Quagmire}}
@@ -423,7 +423,7 @@
 | After defeating [[Moon Lord]].
 |-
 | {{item|Warrior Emblem}}
-| {{item|Rogue Emblem}}
+| {{item|Spy Emblem}}
 | {{na}}
 |-
 |}

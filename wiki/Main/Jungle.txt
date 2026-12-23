@@ -1,4 +1,4 @@
-The '''Jungle''' [[biome|book]] features seven new [[enemies]], including a [[mini boss]]. Most of the enemies spawn after the [[Golem]] is defeated and a "[[plague]]" is released into the Jungle, and they are therefore related to [[The Plaguebringer Goliath]] [[boss]], which is summoned and fought in this biome. During Godseeker Mode, [[Draconic Swarmer]]s begin spawning in the biome, and [[The Dragonfolly]] and [[Jungle Dragon, Yharon]] bosses must be fought here as well.
+The '''Jungle''' [[biome|book]] features seven new [[enemies]], including a [[mini boss]]. Most of the enemies spawn after the [[Golem]] is defeated and a "[[plague]]" is released into the Jungle, and they are therefore related to [[The Plaguebringer Goliath]] [[boss]], which is summoned and fought in this biome. During Godseeker Mode, [[Tempest Toddler]]s begin spawning in the biome, and [[The Dragonfolly]] and [[Jungle Dragon, Yharon]] bosses must be fought here as well.
 
 There is also a unique [[Jungle Bio-center Lab]], containing the [[schematic]] used to craft the third tier of Draedon's arsenal and decrypt the fourth schematic.
 
@@ -19,7 +19,7 @@ In [[Death Mode]], the player will be inflicted with the [[Bleeding]] debuff whe
 :{{item|Plaguebringer|note=(Miniboss)|size=60px}}
 
 '''In Godseeker Mode:'''
-:{{item|Draconic Swarmer|size=60px}}
+:{{item|Tempest Toddler|size=60px}}
 
 '''Bosses:'''
 :{{item|The Plaguebringer Goliath|size=90px}}
@@ -52,7 +52,7 @@ In [[Death Mode]], the player will be inflicted with the [[Bleeding]] debuff whe
 :{{item|Plagued Fuel Pack}}
 :{{item|Plague Caller}}
 
-'''From [[Draconic Swarmer]]s:'''
+'''From [[Tempest Toddler]]s:'''
 :{{item|Effulgent Feather}}
 
 |drop2=

@@ -198,7 +198,7 @@ Most Spy weapons have unique stealth strike effects, listed below.
 |-
 | {{item|Lunar Kunai}} || Throws eight supercharged kunai.
 |-
-| {{item|Malachite}} || Throws three homing kunai at once.
+| {{item|Garnet}} || Throws three homing kunai at once.
 |-
 | {{item|Mangrove Chakram}} || Leaves a trail of lingering flowers as it travels.
 |-
@@ -504,7 +504,7 @@ The Calamity Mod modifies two vanilla armors to grant Spy-based effects.
 *'''Wulfrum Mask:''' 10% increased spy damage
 *'''Set Bonus:''' +3 defense, +5 defense when below 50% life<br/>Maximum spy stealth of 50
 | colspan="3" style="text-align:center" |
-*25 {{item|Wulfrum Metal Scrap}}
+*25 {{item|Wulfrum Bar}}
 *3 {{item|Energy Core}}
 *Crafted at {{item|Iron Anvil}}
 
@@ -713,7 +713,7 @@ The Calamity Mod modifies two vanilla armors to grant Spy-based effects.
 *'''Hydrothermic Hood:''' 12% increased spy damage and 10% increased spy critical strike chance, 50% chance to not consume thrown items and 15% increased movement speed
 **'''Set Bonus:''' 5% increased spy damage. Spy weapons unleash a volley of homing chaos flames around the player every 2.5 seconds<br/>Maximum spy stealth of 110
 | colspan="2" style="text-align:center" |
-*32 {{item|Scoria Bar}}
+*32 {{item|Abyss Bar}}
 *17 {{item|Hellstone Bar}}
 *6 {{item|Core of Chaos}}
 *Crafted at {{item|Mythril Anvil}}
@@ -775,8 +775,8 @@ The Calamity Mod modifies two vanilla armors to grant Spy-based effects.
 *'''Tarragon Helmet:''' 10% increased spy damage and critical strike chance, 12% increased movement speed
 **'''Set Bonus:''' After every 25 spy critical hits grants 3 seconds of damage immunity with a cooldown of 30 seconds. While afflicted with a debuff, 10% increased spy damage<br/>Maximum spy stealth of 115
 | colspan="2" style="text-align:center" |
-*33 {{item|Uelibloom Bar}}
-*36 {{item|Divine Geode}}
+*33 {{item|Tarragon Bar}}
+*36 {{item|Divine Bar}}
 *Crafted at {{item|Ancient Manipulator}}
 
 |- class="topline"

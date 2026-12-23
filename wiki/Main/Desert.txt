@@ -54,7 +54,7 @@ The '''Desert''' [[biome]] features 5 new [[enemies]], with one of them being a 
 :{{item|Terra-cotta}}
 
 '''From [[Great Sand Shark]]s:'''
-:{{item|Grand Scale}}
+:{{item|Parched Scale}}
 :{{item|Forbidden Fragment}}
 
 '''From terrain after <br> defeating [[Desert Scourge]]:'''

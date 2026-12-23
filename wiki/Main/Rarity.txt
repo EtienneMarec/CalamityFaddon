@@ -10,7 +10,7 @@ Click a rarity color to see a listing of items of that rarity.
 |-
 | '''12'''
 | [[File:Rarity color 12.png|Rarity Level: 12|link=:Category:Items of rarity 12]]
-| align=left | This tier is for post-[[Providence, the Profaned Goddess]] items. These mainly include items made from [[Uelibloom Bar]]s and [[Bloodstone Core]]s, along with drops from the [[Sentinels of the Devourer]], and other items that can be obtained after defeating Providence but before Polterghast. It also includes the [[Necroplasmic Beacon]].
+| align=left | This tier is for post-[[Providence, the Profaned Goddess]] items. These mainly include items made from [[Tarragon Bar]]s and [[Bloodstone Core]]s, along with drops from the [[Sentinels of the Devourer]], and other items that can be obtained after defeating Providence but before Polterghast. It also includes the [[Necroplasmic Beacon]].
 |-
 | '''13'''
 | [[File:Rarity color 13.png|Rarity Level: 13|link=:Category:Items of rarity 13]]
@@ -22,7 +22,7 @@ Click a rarity color to see a listing of items of that rarity.
 |-
 | '''15'''
 | [[File:Rarity color 15.png|Rarity Level: 15|link=:Category:Items of rarity 15]]
-| align=left | This tier is mostly comprised of post-[[Yharon]] items. It includes direct drops from Yharon, [[Yharon Soul Fragment]]s, [[Auric Bar]]s, items dropped from the [[The Fabricational Quartet]], [[Exo Prism]]s, the items crafted from them, and [[Ashes of Annihilation]]. It also includes [[Murasama]], the [[Ceremonial Urn]], and [[Shadowspec Bar]]s.
+| align=left | This tier is mostly comprised of post-[[Yharon]] items. It includes direct drops from Yharon, [[Yharon Soul Fragment]]s, [[Auric Bar]]s, items dropped from the [[The Fabricational Quartet]], [[Exo Prism]]s, the items crafted from them, and [[Ashes of Annihilation]]. It also includes [[Graydron]], the [[Ceremonial Urn]], and [[Shadowspec Bar]]s.
 |-
 | '''16'''
 | [[File:Rarity color 16.png|Rarity Level: 16|link=:Category:Items of rarity 16]]

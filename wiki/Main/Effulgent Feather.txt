@@ -10,12 +10,12 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Draconic Swarmer]]| 2-4 | 100%
+| [[Tempest Toddler]]| 2-4 | 100%
 | [[The Dragonfolly]]| {{dv|11-17|15-21}} | 100%
 }}
 }}
 
-'''Effulgent Feathers''' are Godseeker Mode [[crafting material]]s that drop from [[Draconic Swarmer]]s and [[The Dragonfolly]].   
+'''Effulgent Feathers''' are Godseeker Mode [[crafting material]]s that drop from [[Tempest Toddler]]s and [[The Dragonfolly]].   
 
 == Crafting ==
 === Used in ===

@@ -189,7 +189,7 @@ HP increased to 80,000.
 
 Lunatic Cultist, its clones, and Ancient Dooms deal no contact damage. Time window to defeat the illusions decreases as the Cultist's health decreases. Homing weapons ignore Lunatic Cultist while it is performing the ritual. Clones no longer disappear. Any projectile that tracks the player can make sharper turns, and are faster. While the Lunatic Cultist is alive, the player takes 15% more damage from all sources. Lightning is slightly predictive and inflicts the [[Electrified]] debuff for 3 seconds. Ice Mists home in towards the player, and inflict the [[Frozen]] debuff for 2 seconds and the [[Chilled]] debuff for 3 seconds. When below 70% HP, fires 2 Ice Mists at once. Ancient Light attack can always be used. Ancient Lights are much faster, are indestructible, and inflict the [[Holy Flames]] debuff for 3 seconds. When below 55% HP, three bursts of Ancient Lights are fired instead of two. Ancient Doom projectiles and Shadow Fireballs inflict the [[Shadowflame]] debuff for 2 seconds. Ancient Doom attack can always be used. Ancient Dooms fire 8 projectiles in the cardinal and ordinal directions which are faster. When below 55% HP, Ancient Dooms will circle the player before exploding into 4 projectiles in the cardinal directions.
 
-==== [[Astrum Deus]] ====
+==== [[Astral Deus]] ====
 Total HP increased to 1,152,000.
 
 Increased movement speed. Inflicts [[Extreme Gravity]] for the entire fight.

@@ -14,7 +14,7 @@
 }}
 |}
 
-'''Chaotic Bricks''' are craftable [[Hardmode]] [[block]]s crafted with [[Scoria Ore]] and [[Stone Block]]s.
+'''Chaotic Bricks''' are craftable [[Hardmode]] [[block]]s crafted with [[Abyss Ore]] and [[Stone Block]]s.
 
 == Crafting ==
 === Recipe ===

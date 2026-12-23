@@ -170,7 +170,7 @@ When threatened by [[enemies]], she will defend herself with holy spears.
 |5 minutes
 |-
 |{{item|Soul of Carcinogen}} 
-|{{item|Scoria Bar}} x 25
+|{{item|Abyss Bar}} x 25
 |{{item|Delicious Meat}}
 |5 minutes
 |-

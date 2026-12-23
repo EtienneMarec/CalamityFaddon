@@ -43,15 +43,15 @@
 |-
 | align=center | {{item|Front Gar}} || [[Reaper Tooth]] || [[Fishing|Fished]] from the [[Sulphurous Sea]] post-[[Polterghast]].
 |-
-| align=center | {{item|Rear Gar}} || [[Uelibloom Ore]] || [[Fishing|Fished]] from the [[Jungle]] post-[[Providence, the Profaned Goddess]].
+| align=center | {{item|Rear Gar}} || [[Tarragon Ore]] || [[Fishing|Fished]] from the [[Jungle]] post-[[Providence, the Profaned Goddess]].
 |-
 | align=center | {{item|Xerocodile}} || [[Blood Orb]] || [[Fishing|Fished]] from the Surface layer during a [[Blood Moon]]
 |-
 | align=center | {{item|Sulphuric Treasure}} || Various typical drops from Pots. || Drops from [[Sulphurous Pots]].
 |-
-| align=center | {{item|Abyssal Crate}} || Various [[potions]], [[crafting material]]s, and money. After defeating [[The Slime God]] or [[Wall of Flesh]]], it contains Abyss [[coverings]] normally found in the Shadow Chests in the [[Abyss]]. After defeating [[Calamitas]], it drops [[Depth Cells]], [[Lumenyl]], [[Planty Mush]], and [[Tenebris]];  drops [[Scoria Bar]]s after [[Golem]] has been defeated, and drops [[Reaper Tooth|Reaper Teeth]] after [[Polterghast]] has been defeated.|| [[Fishing|Fished]] while in the [[Sulphurous Sea]] biome.
+| align=center | {{item|Abyssal Crate}} || Various [[potions]], [[crafting material]]s, and money. After defeating [[The Slime God]] or [[Wall of Flesh]]], it contains Abyss [[coverings]] normally found in the Shadow Chests in the [[Abyss]]. After defeating [[Calamitas]], it drops [[Depth Cells]], [[Lumenyl]], [[Planty Mush]], and [[Tenebris]];  drops [[Abyss Bar]]s after [[Golem]] has been defeated, and drops [[Reaper Tooth|Reaper Teeth]] after [[Polterghast]] has been defeated.|| [[Fishing|Fished]] while in the [[Sulphurous Sea]] biome.
 |-
-| align=center | {{item|Astral Crate}} || Various [[potions]], [[crafting material]]s, [[bait]], and money. After defeating [[Astrum Aureus]], it contains Astral [[weapons]] and improved potions, and after [[Astrum Deus]], it contains [[Astral Ore]], [[Astral Bar]]s and [[Meld Blob]]s. || [[Fishing|Fished]] while in the [[Astral Infection]] biome
+| align=center | {{item|Astral Crate}} || Various [[potions]], [[crafting material]]s, [[bait]], and money. After defeating [[Astrum Aureus]], it contains Astral [[weapons]] and improved potions, and after [[Astral Deus]], it contains [[Astral Ore]], [[Astral Bar]]s and [[Meld Blob]]s. || [[Fishing|Fished]] while in the [[Astral Infection]] biome
 |-
 | align=center | {{item|Brimstone Crate}} || Various [[potions]], [[crafting material]]s, [[bait]], and money. Once the world is in [[Hardmode]], it drops several hardmode materials related to Brimstone enemies. Drops [[Unholy Core]]s once the [[Brimstone Elemental]] has been defeated, and drops [[Bloodstone]] once both [[Providence, the Profaned Goddess]] and [[Polterghast]] have been defeated. || [[Fishing|Fished]] while in the [[Brimstone Crag]] biome
 |-

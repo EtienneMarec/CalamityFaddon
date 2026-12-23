@@ -203,7 +203,7 @@ In addition to these AI states, Vision of the Tyrant gains different passive abi
 *The Curse of Encumbering causes Vision of the Tyrant to release a cross pattern of deathrays each time it changes AI.
 
 == Resistances ==
-*Vision of the Tyrant takes 50% damage from [[Murasama]], [[Nanoblack Reaper]], [[Vermillion Angel]], and [[Apotheosis]].
+*Vision of the Tyrant takes 50% damage from [[Graydron]], [[Nanoblack Reaper]], [[Vermillion Angel]], and [[Apotheosis]].
 
 == Tips ==
 {{dablink|For more elaborate strategies on defeating Vision of the Tyrant, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Vision of the Tyrant strategies]].}}

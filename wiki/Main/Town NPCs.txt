@@ -79,7 +79,7 @@ The Calamity Mod adds seven / ten {{fantag}} friendly NPCs to provide the player
 | align="center" | Bullet
 |-
 | align="center" |{{item|The General}} {{fantag|Apotheosis and Friends}}
-|One of the following three conditions have been met:<br />**[[Astrum Deus]] has been defeated in the [[snow biome]]<br />**It is December, January, or February<br />**[[The General (miniboss)]] has been defeated.
+|One of the following three conditions have been met:<br />**[[Astral Deus]] has been defeated in the [[snow biome]]<br />**It is December, January, or February<br />**[[The General (miniboss)]] has been defeated.
 |Sells a set of ice-themed weapons and gear.
 | align="center" |{{na}}
 | align="center" | Halberd of the Holidays

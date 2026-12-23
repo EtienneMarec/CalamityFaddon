@@ -172,7 +172,7 @@
 |-
 | {{item|The Dragonfolly}}
 |-
-| {{item|Draconic Swarmer}}
+| {{item|Tempest Toddler}}
 |-
 | {{item|Providence, the Profaned Goddess|size=220px}}
 |-

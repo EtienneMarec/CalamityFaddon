@@ -82,7 +82,7 @@
 |-
 | {{item|Dune Hopper|image=Wave Skipper.png|size=70px}}||{{item|Scourge of the Desert|size=70px}}|| [[Desert Scourge]]|||2.5%
 |-
-| {{item|Quasar}}||{{item|Radiant Star}}|| [[Astrum Deus]]||2.5%
+| {{item|Quasar}}||{{item|Radiant Star}}|| [[Astral Deus]]||2.5%
 |-
 | {{item|The Reaper}}|| {{item|Valediction}}|| [[Reaper Shark]]s post-[[Polterghast]]||1%
 |-
@@ -104,7 +104,7 @@
 |-
 | {{item|Fabled Tortoise Shell}}|| {{item|Giant Tortoise Shell}}|| [[Giant Tortoise]]s||0.5%
 |-
-| {{item|Hide of Astrum Deus}}|| {{item|Astral Bulwark}}|| [[Astrum Deus]]||2.5%
+| {{item|Hide of Astrum Deus}}|| {{item|Astral Bulwark}}|| [[Astral Deus]]||2.5%
 |-
 | {{item|Regenator}}|| {{item|Ornate Shield}}|| [[Cryogen]]||2.5%
 |-

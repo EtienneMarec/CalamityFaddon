@@ -13,12 +13,12 @@
 | bufftip = Xi believes in Yuu
 }}
 |{{item drops infobox
-| [[Astrum Deus]]|1|20%
+| [[Astral Deus]]|1|20%
 }}
 }}
 {{summoned|Yuu|type=light pet}}
 
-The '''Chromatic Orb''' is a [[Pets|light pet]] summoning item that drops from [[Astrum Deus]]. It summons an ancient dragon to follow the player. The player can control the location of the pet by using the movement keys. While the pet is active, the player gains the [[Hunter]] and [[Dangersense]] effects.
+The '''Chromatic Orb''' is a [[Pets|light pet]] summoning item that drops from [[Astral Deus]]. It summons an ancient dragon to follow the player. The player can control the location of the pet by using the movement keys. While the pet is active, the player gains the [[Hunter]] and [[Dangersense]] effects.
 
 == Trivia ==
 *Its name is a reference to a [https://dungeonsdragons.fandom.com/wiki/Chromatic_orb spell of the same name] from ''[[wikipedia:Dungeons & Dragons|Dungeons & Dragons]]''.

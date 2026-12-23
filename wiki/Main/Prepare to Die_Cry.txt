@@ -94,7 +94,7 @@ In Prepare to Die and Prepare to Cry (Expert Mode):
 *{{item|Vehemence}}, dropped by the {{item|Wall of Flesh|size=50px}}
 
 === Prepare to Cry ===
-*{{item|Murasama}}, dropped by {{item|The Devourer of Gods|size=150px}}
+*{{item|Graydron}}, dropped by {{item|The Devourer of Gods|size=150px}}
 
 *{{item|Drew's Wings}}, dropped by {{item|Jungle Dragon, Yharon|size=120px}} in Expert Mode
 

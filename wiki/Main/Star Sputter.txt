@@ -25,11 +25,11 @@
 | element2 = Smash
 }}
 |{{item drops infobox
-| [[Astrum Deus]] | 1 | {{dv|25%|33.33%}}
+| [[Astral Deus]] | 1 | {{dv|25%|33.33%}}
 }}
 }}
 
-The '''Star Sputter''' is a [[Hardmode]] [[ranged weapon]] dropped by [[Astrum Deus]]. It fires volleys of three Sputter Comets and fires one Large Sputter Comet on every fourth volley fired, consuming [[Fallen Star]]s as ammo.
+The '''Star Sputter''' is a [[Hardmode]] [[ranged weapon]] dropped by [[Astral Deus]]. It fires volleys of three Sputter Comets and fires one Large Sputter Comet on every fourth volley fired, consuming [[Fallen Star]]s as ammo.
 
 {{Modifier|ranged}}
 

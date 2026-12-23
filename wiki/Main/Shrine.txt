@@ -35,6 +35,6 @@
 
 == Trivia ==
 *In previous versions of the mod, most shrines contained vanilla [[coverings]], including some that were normally exclusive to [[Hardmode]].
-**In versions prior to update [[1.4.5.001]], an {{item|Underworld Shrine|nolink=y|size=60px}} was generated in [[The Underworld]], containing the [[Murasama]].
+**In versions prior to update [[1.4.5.001]], an {{item|Underworld Shrine|nolink=y|size=60px}} was generated in [[The Underworld]], containing the [[Graydron]].
 
 {{Biomes}}

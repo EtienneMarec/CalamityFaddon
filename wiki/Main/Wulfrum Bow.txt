@@ -16,7 +16,7 @@
 }}
 }}
 
-The '''Wulfrum Bow''' is a craftable [[pre-Hardmode]] [[bow]] that is crafted with [[Wulfrum Metal Scrap]]s.
+The '''Wulfrum Bow''' is a craftable [[pre-Hardmode]] [[bow]] that is crafted with [[Wulfrum Bar]]s.
 
 {{Modifier|ranged}}
 

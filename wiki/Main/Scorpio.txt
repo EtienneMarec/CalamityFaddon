@@ -34,7 +34,7 @@ Left-click gives a fully automatic rapid-fire stream of homing rockets that infl
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Tips ==
-*Against worm enemies like [[Astrum Deus]], the Scorpio is spectacularly effective, often requiring no other equipment aside from reasonable armor.
+*Against worm enemies like [[Astral Deus]], the Scorpio is spectacularly effective, often requiring no other equipment aside from reasonable armor.
 *The obscenely large area of effect can be a pain in certain circumstances, as it may kill benign creatures the player wanted to capture.
 *The left-click rapid fire functionality can be useful against hard to hit enemies, as you can put more rockets in the air faster. However, right-click has superior damage-per-money spent on ammo.
 

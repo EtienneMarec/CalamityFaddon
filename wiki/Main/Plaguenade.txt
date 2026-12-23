@@ -35,7 +35,7 @@ Performing a [[stealth strike]] with Plaguenades causes the resulting grenade to
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
-*[[Astrum Deus]] takes only 25% damage from Plaguenades.
+*[[Astral Deus]] takes only 25% damage from Plaguenades.
 
 == Trivia ==
 *The name of this weapon is a portmanteau of "Plague" and "Grenade".

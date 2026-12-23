@@ -174,9 +174,9 @@ The accursed thing was banished to wander the land, and Draedon began testing a 
 |-
 |{{item|The Red Moon (Lore)|The Red Moon}}{{fantag|Calamity: Communiy Remix}}||We long ago feared the light of the red moon.<br />Many went mad, others died, but a scant few became blessed with a wealth of cosmic understanding.||[[Lunatic Cultist]] during a [[Blood Moon]]||{{rare|sort=yes|9}}
 |-
-|{{item|Astral Infection (Lore)|Astral Infection}} ||This twisted dreamscape, surrounded by unnatural pillars under a dark and hazy sky.<br />Natural law has been upturned. What will you make of it?||[[Astrum Deus]]||{{rare|sort=yes|9}}
+|{{item|Astral Infection (Lore)|Astral Infection}} ||This twisted dreamscape, surrounded by unnatural pillars under a dark and hazy sky.<br />Natural law has been upturned. What will you make of it?||[[Astral Deus]]||{{rare|sort=yes|9}}
 |-
-|{{item|Astrum Deus (Lore)|Astrum Deus}} ||God of the stars and largest vessel for the Astral Infection.<br />Though struck down from its place among the stars its remnants have gathered strength, aiming to take its rightful place in the cosmos once more. || [[Astrum Deus]]||{{rare|sort=yes|9}}
+|{{item|Astrum Deus (Lore)|Astrum Deus}} ||God of the stars and largest vessel for the Astral Infection.<br />Though struck down from its place among the stars its remnants have gathered strength, aiming to take its rightful place in the cosmos once more. || [[Astral Deus]]||{{rare|sort=yes|9}}
 |-
 |{{item|Moon Lord (Lore)|Moon Lord}}|| What a waste.<br />Had it been fully restored it would have been a force to behold, but what you fought was an empty shell.<br />However, that doesn't diminish the immense potential locked within it, released upon its death.||[[Moon Lord]]||{{rare|sort=yes|10}}
 |-

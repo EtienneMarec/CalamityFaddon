@@ -47,7 +47,7 @@ The '''Abyssal Crate''' is a [[Fishing]] [[Crate]] variant that can only be hook
 |-
 | {{item|Tenebris}}
 |-
-| {{item|Scoria Bar}}
+| {{item|Abyss Bar}}
 |rowspan="2" style="border-bottom: 1px solid #CCCCCC;" | 1-3
 | 10% <br/><small>( Post - {{item|mode=image|Map Icon Golem|link=Golem|size=18px}} )</small>
 |-

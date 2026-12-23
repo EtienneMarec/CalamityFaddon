@@ -25,7 +25,7 @@
 }}
 {{summoned|image=[[File:Hydrothermic Vent.gif]]|type=minion|name=Hydrothermic Vent}}
 
-'''Hydrothermic armor''' is a craftable [[Hardmode]] [[Covering]] set, crafted from [[Core of Chaos|Cores of Chaos]], [[Hellstone Bar]]s, and [[Scoria Bar]]s. It requires 6 Cores of Chaos, 17 Hellstone Bars, and 32 Scoria Bars to make the whole set or 10 Cores of Chaos, 33 Hellstone Bars, and 60 Scoria Bars for a set with all five headpieces.
+'''Hydrothermic armor''' is a craftable [[Hardmode]] [[Covering]] set, crafted from [[Core of Chaos|Cores of Chaos]], [[Hellstone Bar]]s, and [[Abyss Bar]]s. It requires 6 Cores of Chaos, 17 Hellstone Bars, and 32 Scoria Bars to make the whole set or 10 Cores of Chaos, 33 Hellstone Bars, and 60 Scoria Bars for a set with all five headpieces.
 
 A full set consists of an '''Hydrothermic Armor''' and an '''Hydrothermic Subligar''' as well as five different headpieces: The '''Hydrothermic Mask''', '''Hydrothermic  Helmet''', '''Hydrothermic Helm''', '''Hydrothermic Headgear''' and '''Hydrothermic Hood'''. All of the helmets share the set bonus, but also each piece providing boosts to the specific class. All helmets also provide temporary immunity to lava and immunity to fire damage.
 

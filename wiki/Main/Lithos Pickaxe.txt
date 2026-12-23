@@ -21,7 +21,7 @@
 | element2 = stab
 }}
 
-The '''Lithos Pickaxe''' is a [[Hardmode]] [[Pickaxe]] capable of mining blocks up to {{item|Lihzahrd Brick}} and {{item|Scoria Ore}}. It can automatically swing, emit fiery particles, and inflict the [[On Fire!]] debuff on contact.
+The '''Lithos Pickaxe''' is a [[Hardmode]] [[Pickaxe]] capable of mining blocks up to {{item|Lihzahrd Brick}} and {{item|Abyss Ore}}. It can automatically swing, emit fiery particles, and inflict the [[On Fire!]] debuff on contact.
 
 {{modifier|harvestalt}}
 

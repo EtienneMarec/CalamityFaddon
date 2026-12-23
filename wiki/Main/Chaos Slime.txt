@@ -14,7 +14,7 @@
 | killed = NPC_Killed_1.wav
 }}
 
-The '''Chaos Slime''' is a [[Hardmode]] [[slime]] that spawns naturally during the [[Jelly Monsoon]] after [[Golem]] has been defeated. It exists to drop [[Scoria Ore]].
+The '''Chaos Slime''' is a [[Hardmode]] [[slime]] that spawns naturally during the [[Jelly Monsoon]] after [[Golem]] has been defeated. It exists to drop [[Abyss Ore]].
 
 
 {{-}}

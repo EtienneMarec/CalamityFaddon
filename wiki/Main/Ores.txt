@@ -14,7 +14,7 @@
 
 '''Ores''' are primary [[crafting material]]s necessary for game progress. They usually must be crafted into [[bars]] at a [[Furnace]], after which they can craft several essential [[tools]], [[weapons]], [[Covering]], and other [[items]]. Some items require raw ores themselves, most commonly [[potions]]. Raw ores can also be used as plain blocks for construction.
 
-The Calamity Mod adds 10 (25 {{fantag}}) new ore [[block]]s to the game, that are used to craft a variety of [[tools]], [[weapons]], and [[Covering]]. With the exception of [[Sea Prism]], [[Charred Ore]], and [[Scoria Ore]], which are generated upon world creation, all ores are spawned upon the defeat of specific [[bosses]].
+The Calamity Mod adds 10 (25 {{fantag}}) new ore [[block]]s to the game, that are used to craft a variety of [[tools]], [[weapons]], and [[Covering]]. With the exception of [[Sea Prism]], [[Charred Ore]], and [[Abyss Ore]], which are generated upon world creation, all ores are spawned upon the defeat of specific [[bosses]].
 
 __FORCETOC__
 {{-}}
@@ -98,7 +98,7 @@ __FORCETOC__
 |[[Plantera|Plantera]]
 |-
 !9
-|[[File:Scoria Ore (placed).png]] {{item|Scoria Ore}}|| style="text-align:center" |{{item|mode=image|Picksaw|size=35px}}|| style="text-align:center" |5||[[Abyss]]
+|[[File:Scoria Ore (placed).png]] {{item|Abyss Ore}}|| style="text-align:center" |{{item|mode=image|Picksaw|size=35px}}|| style="text-align:center" |5||[[Abyss]]
 |{{na}} ([[Golem]])
 |-
 !10
@@ -115,7 +115,7 @@ __FORCETOC__
 |-
 !13
 |[[File:Astral Ore (placed).png]] {{item|Astral Ore}}|| style="text-align:center" |{{item|mode=image|Picksaw|size=35px}}|| style="text-align:center" |2||[[Astral Infection]]
-|[[Astrum Deus]]
+|[[Astral Deus]]
 |-
 |}
 

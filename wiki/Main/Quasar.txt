@@ -25,10 +25,10 @@
 | proj3caption  = Hallowed Star
 }}
 |{{item drops infobox
-| [[Astrum Deus]]|1|10%
+| [[Astral Deus]]|1|10%
 }}
 }}
-The '''Quasar''' is a [[Hardmode]] non-consumable [[dagger]] dropped by [[Astrum Deus]]. It functions identically to the [[Radiant Star]] with the main difference being that the explosion will pull in enemies. The black hole-like effect do not affect [[bosses]]. If an enemy is hit by a Quasar knife that is caught up in the explosion, astral, fallen, and hallowed stars will rain down on them, dealing full damage of the Quasar knife. Unlike the Radiant Star, the split knives of Quasar do not home in on enemies.
+The '''Quasar''' is a [[Hardmode]] non-consumable [[dagger]] dropped by [[Astral Deus]]. It functions identically to the [[Radiant Star]] with the main difference being that the explosion will pull in enemies. The black hole-like effect do not affect [[bosses]]. If an enemy is hit by a Quasar knife that is caught up in the explosion, astral, fallen, and hallowed stars will rain down on them, dealing full damage of the Quasar knife. Unlike the Radiant Star, the split knives of Quasar do not home in on enemies.
 
 Performing a [[stealth strike]] with the Quasar will cause the split Quasar knives to emit explosions on contact that rain down astral, holy, and fallen stars as long as an enemy is within the explosion.
 

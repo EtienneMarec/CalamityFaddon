@@ -288,7 +288,7 @@ This is a list of all items and their projectiles in the Calamity Mod which use 
 |-
 | {{item|Magical Conch}} || Hermit Crab || 10
 |-
-| {{item|Malachite}} || Large Kunais<br/>Small Kunais || 10<br/>1
+| {{item|Garnet}} || Large Kunais<br/>Small Kunais || 10<br/>1
 |-
 | {{item|Mantis Claws}} || Explosions || 10
 |-

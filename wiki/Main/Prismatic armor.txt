@@ -23,7 +23,7 @@
 | postml = yes
 }}
 
-'''Prismatic armor''' is a craftable Godseeker Mode [[Covering]] set. It requires 9 [[Armored Shell]]s, 15 [[Exodium Cluster]]s, 18 [[Divine Geode]]s, and 900 [[Nanites]] to craft the entire set. If the entire set is visible (regardless of whether it is equipped or in social slots), the wearer will have a faint pulsing aura.
+'''Prismatic armor''' is a craftable Godseeker Mode [[Covering]] set. It requires 9 [[Armored Shell]]s, 15 [[Exodium Cluster]]s, 18 [[Divine Bar]]s, and 900 [[Nanites]] to craft the entire set. If the entire set is visible (regardless of whether it is equipped or in social slots), the wearer will have a faint pulsing aura.
 
 It consists of a '''Prismatic Helmet''', '''Prismatic Regalia''', and '''Prismatic Greaves'''.
 

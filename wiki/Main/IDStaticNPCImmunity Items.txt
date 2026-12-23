@@ -50,7 +50,7 @@ This is a list of all items in the Calamity Mod, and their projectiles, which us
 |-
 | {{item|Midnight Sun Beacon}} || Sweeping Laser || 30
 |-
-| {{item|Murasama}} || Slashes || 21
+| {{item|Graydron}} || Slashes || 21
 |-
 | {{item|Napalm Arrow}} || Flames || 10
 |-
@@ -66,7 +66,7 @@ This is a list of all items in the Calamity Mod, and their projectiles, which us
 |-
 | {{item|Plasma Rifle}} || Clouds || 10
 |-
-| {{item|Pristine Fury}} || Secondary Fire || 3
+| {{item|Pristine Annihilation}} || Secondary Fire || 3
 |-
 | {{item|Regulus Riot}} || Disks || 15
 |-

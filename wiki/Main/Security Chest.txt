@@ -48,7 +48,7 @@ If the [http://forums.terraria.org/index.php?threads/the-thorium-mod.40788/ Thor
 | 1
 | Space Bio-center Lab
 |-
-| {{item|Murasama}}
+| {{item|Graydron}}
 | 1
 | Underworld Bio-center Lab
 |-

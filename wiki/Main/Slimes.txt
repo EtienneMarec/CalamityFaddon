@@ -42,7 +42,7 @@ The Calamity Mod adds numerous '''slime''' [[enemies]] that can be found in vari
 | {{dv|160|320}} || {{dv|45|90|108|118}} || 10 || align="right" | {{na}} || {{na}} || {{item|mode=image|Nazar}} || align="left" | <small>Summoned by [[The Slime God]]. <br />Fires spike projectiles.</small>
 |-
 | '''{{item|Astral Slime}}'''
-| {{dv|200|400}} || {{dv|40|80}} || 8 || align="right" | {{sc|5}} || [[File:Astral Slime Banner.png]]  || {{item|mode=image|Abandoned Slime Staff|size=40px}}<br />{{item|mode=image|Astral Ore}}{{dv|8-12|11-16}}<br />{{item|mode=image|Stardust}}{{dv|1-3}} || align="left" | <small>Spawns in the [[Astral Infection]] biome.<br />Will only drop the Abandoned Slime Staff after [[Astrum Aureus]] has been defeated.<br />Will only drop Astral Ore after [[Astrum Deus]] has been defeated.</small>
+| {{dv|200|400}} || {{dv|40|80}} || 8 || align="right" | {{sc|5}} || [[File:Astral Slime Banner.png]]  || {{item|mode=image|Abandoned Slime Staff|size=40px}}<br />{{item|mode=image|Astral Ore}}{{dv|8-12|11-16}}<br />{{item|mode=image|Stardust}}{{dv|1-3}} || align="left" | <small>Spawns in the [[Astral Infection]] biome.<br />Will only drop the Abandoned Slime Staff after [[Astrum Aureus]] has been defeated.<br />Will only drop Astral Ore after [[Astral Deus]] has been defeated.</small>
 |-
 | '''{{item|Cryo Slime}}'''
 | {{dv|120|240}} || {{element|Holy}} {{dv|30|60||75}} || 12 || align="right" | {{sc|6}} || [[File:Cryo Slime Banner.png]] || {{item|mode=image|Cryonic Ore}} 10-26 || align="left" | <small>Spawns in the [[Cavern]] layer after [[Cryogen]] has been defeated.</small>

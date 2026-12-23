@@ -13,7 +13,7 @@
 | postml = yes
 }}
 
-'''Mortar Rounds''' are a Godseeker Mode [[bullet]] type crafted from [[Rocket IV]]s and [[Uelibloom Bar]]s. They can be used by all [[guns]] that do not shoot custom bullets. Upon impact, it creates an explosion similar to that of [[Bomb|Bombs]].
+'''Mortar Rounds''' are a Godseeker Mode [[bullet]] type crafted from [[Rocket IV]]s and [[Tarragon Bar]]s. They can be used by all [[guns]] that do not shoot custom bullets. Upon impact, it creates an explosion similar to that of [[Bomb|Bombs]].
 
 == Crafting ==
 === Recipe ===
