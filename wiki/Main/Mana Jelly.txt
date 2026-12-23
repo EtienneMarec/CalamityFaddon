@@ -14,6 +14,8 @@
 
 The '''Mana Jelly''' is a [[Pre-Hardmode]] [[covering]] dropped by [[Blue Jellyfish]] and [[Mirage Jelly]]. It increases the player's maximum [[mana]] by 20 and boosts mana regeneration by +4 while standing still. It can be combined with [[Life Jelly]] and [[Vital Jelly]] in order to craft the [[Grand Gelatin]].
 
+In Calamity++, it does not affect mana. Instead, using a healing potion creates a blue aura that lasts for 30 seconds and removes all debuffs once from a player who walks into it.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}

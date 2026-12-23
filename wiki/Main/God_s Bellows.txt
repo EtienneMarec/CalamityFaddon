@@ -19,6 +19,8 @@
 
 '''God's Bellows''' is a craftable [[Hardmode]] [[flamethrowers|flamethrower]] that uses [[gel]] as [[ammunition]]. It shoots a stream of green and purple flames at a long range that pierce indefinitely but do not travel through solid blocks.
 
+In Calamity++, it instead fires a blast of plasma that explodes and can bounce off blocks. Shots aggressively home in on enemies after a bounce, and consecutive hits cause larger explosions.
+
 {{Modifier|ranged}}
 
 == Crafting ==

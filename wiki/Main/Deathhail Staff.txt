@@ -32,6 +32,8 @@
 
 The '''Deathhail Staff''' is a Godseeker Mode [[wand]] that is dropped by [[The Devourer of Gods]]. It rains down a barrage of nebula lasers on the cursor's location upon use. The lasers will inflict the [[Frostburn]] [[debuff]] for 10 seconds and will reduce the number of [[Immunity frames]] given to an enemy by 80%. The lasers can pierce up to eight targets and will phase through blocks.
 
+In Calamity++, it instead fires a single long laser across the cursor's location after a short delay, which pierces every enemy and inflicts [[God Slayer Inferno]] for 3 seconds.
+
 {{Modifier|magic}}
 
 == Notes ==

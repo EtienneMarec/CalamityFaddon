@@ -23,6 +23,8 @@
 
 The '''Seabound Staff''' is a [[Pre-Hardmode]] [[summon weapon]] that is dropped by the [[Desert Scourge]]. It summons a starfish-like minion, which follows the player and attacks [[enemies]] with short dashes, dealing damage on contact.
 
+In Calamity++, the starfish shatters after dashing through enemies and quickly regenerates. Holding right-click switches between dashing and circling the player, and each circling starfish gives 3 defense.
+
 {{Modifier|summonalt}}
 
 == Tips ==

@@ -21,6 +21,8 @@
 
 The '''Storm Spray''' is a [[Pre-Hardmode]] [[wand]] obtained from the [[Desert Scourge]]. When used, it fires an arc of water particles that damage [[enemies]]. From points across the arc, extra trails of water fire downward which damage enemies as well.
 
+In Calamity++, it instead fires a stream of sand that falls after hitting an enemy and explodes when it disappears.
+
 {{Modifier|magic}}
 
 == Notes ==

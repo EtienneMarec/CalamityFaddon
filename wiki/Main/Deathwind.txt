@@ -33,6 +33,8 @@
 
 '''Deathwind''' is a Godseeker Mode [[bow]] that is dropped by [[The Devourer of Gods]]. Upon use, the Deathwind turns [[Wooden Arrow]]s into a spread of 4 blue and pink nebula arrows. Nebula arrows do not pierce tiles nor enemies and inflicts [[On Fire!]] and [[Frostburn]] [[debuff]]s. Unconverted arrows deal 80% damage.
 
+In Calamity++, the bow must instead be charged. A normal shot fires a powerful beam, while holding the attack button for longer opens a rift and slows down the turning speed of the bow. It always lands critical hits, and critical strike chance increases critical damage instead.
+
 {{Modifier|ranged}}
 
 == Tips ==

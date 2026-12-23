@@ -36,6 +36,8 @@
 
 Performing a [[stealth strike]] with a Shock Grenade causes an electrifying aura, which continually damages enemies within it, to be left at the resulting grenade's point of impact; additionally, it causes the lightning bolts the grenade spawns to home in on the nearest enemy.
 
+In Calamity++, it is instead a high-tech explosive that does not explode. Direct hits restore stealth, and stealth strikes bounce between several enemies before a strong final impact. Holding a full stealth charge for too long quickly drains stealth.
+
 {{Modifier|none}}
 
 == Crafting ==

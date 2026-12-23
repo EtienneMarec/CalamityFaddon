@@ -28,6 +28,8 @@ The '''Night's Gaze''' is a craftable Godseeker Mode [[javelin]]. It throws a ra
 
 Performing a [[stealth strike]] with the Night's Gaze will summon stars that travel along parallel to the trajectory of the spear and will home in if an enemy is near.
 
+In Calamity++, the spear instead shatters into star fragments and generates Starbursts. Stealth strikes conjure an image that deals heavy damage in an area. Right-clicking consumes 20 Starbursts to perform a stealth strike immediately, which calls all star fragments to the enemy and inflicts Voidfrost.
+
 {{Modifier|rogue}}
 
 == Crafting ==

@@ -25,6 +25,8 @@
 
 The '''Energy Staff''' is a Godseeker Mode [[sentry]] dropped by [[Impious Immolator]]s. When used, it summons a stationary Impious Immolator sentry that rapidly fires homing sparks of energy at the nearest enemy. Only one can be summoned at a time.
 
+In Calamity++, the Immolator is not stationary: it floats towards the player, rapidly fires homing flares that inflict [[Holy Flames]], then returns. After firing, it shoots one healing bolt at the player for every 4 summon slots they have.
+
 {{Modifier|summon}}
 
 == Crafting ==

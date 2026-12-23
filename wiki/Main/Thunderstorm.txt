@@ -25,6 +25,8 @@
 {{dablink|This page is about the [[magic weapon]]. For the [[event]], see [[tgc:Thunderstorm|here]].}}
 '''Thunderstorm''' is a Godseeker Mode [[magic gun]] that drops from [[Storm Weaver]]. When used it will fire a stream of green plasma bullets that explode upon contact with blocks or enemies. Each explosion causes five smaller plasma bullets to rain down within the vicinity of the explosion. Each smaller plasma bullet will do full damage and will pass through blocks for a few seconds. A decorative green circle is also created by the explosion.
 
+In Calamity++, it instead fires a stream of electricity that bursts into 5 balls of lightning on hit. Each ball emits two more lightning bolts before exploding.
+
 {{Modifier|magic}}
 
 == Trivia ==

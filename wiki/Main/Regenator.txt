@@ -15,6 +15,8 @@
 
 The '''Regenator''' is a [[Hardmode]] [[covering]] that drops from [[Calamitas]]. While equipped, the player's maximum health is halved. In return, the player gains 12 extra life regeneration.
 
+In Calamity++, the player's health instead cannot exceed 50% of its maximum. The covering heals 7.5 health per second and lengthens invincibility after taking damage, while all normal life regeneration is converted into bonus damage.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
