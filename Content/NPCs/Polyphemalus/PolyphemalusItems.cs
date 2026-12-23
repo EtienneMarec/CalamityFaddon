@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using CalamityFandom.Common.Debug;
 using CalamityMod;
@@ -10,6 +11,7 @@ using Terraria;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.GameContent;
+using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -227,8 +229,9 @@ namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
     /// Wiki: Polypebral Shield.txt — 8 defense; dash in all directions that bashes enemies (80 damage), 12
-    /// invulnerability frames per enemy hit; long cooldown (Polyphemalus challenge succeeded).
-    /// [technique] Ricochets (press again just before impact) and ricochet sounds not done; cooldown: that of Calamity's dashes.
+    /// invulnerability frames per enemy hit; long cooldown (Polyphemalus challenge succeeded). The hit bounces the player
+    /// back; pressing Dash right before it sends them where they are heading instead, with 40 more damage per ricochet; an
+    /// enemy is only hit once per dash. [technique] Cooldown: that of Calamity's dashes. [choix] "Right before" = 12 frames.
     /// </summary>
     public class PolypebralShield : WikiCovering
     {
@@ -260,6 +263,8 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override float CalculateDashSpeed(Player player) => 17f;
 
+        public override void OnDashEffects(Player player) => player.GetModPlayer<PolypebralPlayer>().StartDash();
+
         public override void MidDashEffects(Player player, ref float dashSpeed, ref float dashSpeedDecelerationFactor, ref float runSpeedDecelerationFactor)
         {
             if (!Main.dedServ)
@@ -268,11 +273,74 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override void OnHitEffects(Player player, NPC npc, IEntitySource source, ref DashHitContext hitContext)
         {
+            PolypebralPlayer dash = player.GetModPlayer<PolypebralPlayer>();
+            // No damage class = no hit: each enemy is only struck once per dash
+            if (!dash.Struck.Add(npc.whoAmI))
+                return;
             hitContext.HitDirection = npc.Center.X > player.Center.X ? 1 : -1;
             hitContext.PlayerImmunityFrames = 12;
             hitContext.damageClass = DamageClass.Melee;
-            hitContext.BaseDamage = 80;
+            hitContext.BaseDamage = PolypebralPlayer.HitDamage(dash.Ricochets);
             hitContext.BaseKnockback = 7f;
+            dash.Bounce();
+        }
+    }
+
+    /// <summary>Polypebral Shield: timing of the Dash key around a hit, ricochets of the current dash.</summary>
+    public class PolypebralPlayer : ModPlayer
+    {
+        public const int Window = 12, EarlyWindow = 35;
+
+        public readonly HashSet<int> Struck = new();
+        public int Ricochets;
+        private int sincePress = 999, sinceBounce = 999;
+
+        public static int HitDamage(int ricochets) => 80 + 40 * ricochets;
+
+        public void StartDash()
+        {
+            Struck.Clear();
+            Ricochets = 0;
+            // The press that starts the dash is not a ricochet
+            sincePress = sinceBounce = 999;
+        }
+
+        public override void ProcessTriggers(TriggersSet triggersSet)
+        {
+            sincePress++;
+            sinceBounce++;
+            ModKeybind key = CalamityKeybinds.DashHotkey;
+            bool bound = key.GetAssignedKeysOrEmpty().Count > 0;
+            // Without a Dash key, the dash is a double tap: a tap on a direction counts
+            bool pressed = bound ? key.JustPressed : PlayerInput.Triggers.JustPressed.Left || PlayerInput.Triggers.JustPressed.Right
+                || PlayerInput.Triggers.JustPressed.Up || PlayerInput.Triggers.JustPressed.Down;
+            if (!pressed)
+                return;
+            sincePress = 0;
+            if (sinceBounce <= Window)
+            {
+                sinceBounce = 999;
+                SoundEngine.PlaySound(SoundID.MenuTick with { Pitch = -0.5f }, Player.Center);
+            }
+        }
+
+        /// <summary>Hit during the dash: ricochet toward the held direction if the key was pressed in time, bounce back otherwise.</summary>
+        public void Bounce()
+        {
+            if (sincePress <= Window)
+            {
+                Ricochets++;
+                sincePress = 999;
+                Vector2 held = new((Player.controlRight ? 1 : 0) - (Player.controlLeft ? 1 : 0), (Player.controlDown ? 1 : 0) - (Player.controlUp ? 1 : 0));
+                Player.velocity = (held == Vector2.Zero ? -Player.velocity : held).SafeNormalize(-Vector2.UnitY) * 17f;
+                SoundEngine.PlaySound(SoundID.Item37 with { Pitch = 0.1f * System.Math.Min(Ricochets, 8) }, Player.Center);
+                return;
+            }
+            Player.velocity = -Player.velocity;
+            if (sincePress <= EarlyWindow)
+                SoundEngine.PlaySound(SoundID.MenuClose, Player.Center);
+            else
+                sinceBounce = 0;
         }
     }
 }
@@ -413,6 +481,7 @@ namespace CalamityFandom.Content.Projectiles.Polyphemalus
         {
             SelfTest.ExtraChecks.Add(t =>
             {
+                t.Expect(Items.Accessories.PolypebralPlayer.HitDamage(0) == 80 && Items.Accessories.PolypebralPlayer.HitDamage(2) == 160, "Polypebral Shield : 80 dégâts, +40 par ricochet");
                 int eye = ModContent.ItemType<Items.SummonItems.FusedEye>();
                 t.Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == eye && !r.Disabled), "recette du wiki du Fused Eye");
                 t.Expect(Common.Taming.TamingSystem.EntryOf(ModContent.NPCType<NPCs.Polyphemalus.Polyphemalus>()) != null, "Polyphemalus a une méthode de Taming");

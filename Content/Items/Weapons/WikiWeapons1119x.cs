@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     /// (300%) which, if it hits, empowers the blades for 10 s (+25%); full stealth: the sword is thrown, homes on
     /// enemies and explodes (500%); when empowered, a spectral copy stays in hand during the throw.
     /// [technique] Ordinary swings (the custom animation is not done); the spectral copy = you can strike during the throw.
-    /// [choix] The dash must follow the 3rd swing within a second; Holy Flame: the stealth part is not done.
+    /// [choix] The dash must follow the 3rd swing within a second.
     /// </summary>
     public class JusticeandSplendor : ModItem
     {

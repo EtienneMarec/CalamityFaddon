@@ -94,8 +94,9 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Hemophilia.txt — -10 HP/s; the target's defense drops by one point per second left on the debuff.
-    /// [technique] The defense gain of the player who inflicted it is not done (the game doesn't keep who applied the debuff).
+    /// Wiki: Hemophilia.txt — -10 HP/s, plus one per second left; the target's defense drops by one point per second left
+    /// on the debuff, and goes to the player who inflicted it. [technique] The game doesn't keep who applied the debuff: the
+    /// last player to hit the enemy (HemophiliaDefense).
     /// </summary>
     public class Hemophilia : WikiDebuff
     {
@@ -104,7 +105,27 @@ namespace CalamityFandom.Content.Buffs
 
         public override int NPCDefenseLoss(NPC npc, int buffTime) => buffTime / 60;
 
+        protected override void UpdateNPC(NPC npc, int buffTime) => npc.lifeRegen -= buffTime / 60 * 2;
+
         protected override void UpdatePlayer(Player player) => player.statDefense -= 10;
+    }
+
+    /// <summary>Hemophilia: the defense stolen from the enemies goes to the last player who hit them.</summary>
+    public class HemophiliaDefense : ModPlayer
+    {
+        public override void PostUpdateEquips()
+        {
+            // The Catarachedrae already gives it for every enemy
+            if (Player.GetModPlayer<Items.Accessories.Lot1130.Covering1130Player>().Catarachedrae)
+                return;
+            int type = ModContent.BuffType<Hemophilia>();
+            foreach (NPC npc in Main.ActiveNPCs)
+            {
+                int i = npc.lastInteraction == Player.whoAmI ? npc.FindBuffIndex(type) : -1;
+                if (i >= 0)
+                    Player.statDefense += npc.buffTime[i] / 60;
+            }
+        }
     }
 
     /// <summary>

@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
     /// Wiki: Whipped Bouquet Blade.txt — sword that throws 4 cream pearls that explode (enemy or block) and drop 6 to 8
-    /// petals. [choix] Pearls at 80%, petals at 30%; the grazing mechanic ("Cream points", dessert charges)
-    /// is not done.
+    /// petals (80% and 10%). Grazing enemy projectiles gives cream points (CreamPointsPlayer); right click spends the
+    /// dessert charges on bouquets (150%). [choix] Right click = the page's "open" key.
     /// </summary>
     public class WhippedBouquetBlade : ModItem
     {
@@ -86,12 +86,96 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.shootSpeed = 6f;
         }
 
+        public override bool AltFunctionUse(Player player) => player.GetModPlayer<CreamPointsPlayer>().Charges > 0;
+
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
+            if (player.altFunctionUse == 2)
+            {
+                // One bouquet, plus one per dessert charge
+                CreamPointsPlayer cream = player.GetModPlayer<CreamPointsPlayer>();
+                int bouquets = cream.Charges + 1;
+                cream.Points = 0;
+                for (int i = 0; i < bouquets; i++)
+                    Projectile.NewProjectile(source, position, velocity.RotatedBy(0.12f * (i - (bouquets - 1) / 2f)) * 2f, ModContent.ProjectileType<CreamBouquet>(), (int)(damage * 1.5f), knockback, player.whoAmI);
+                SoundEngine.PlaySound(SoundID.Item92 with { Volume = 0.6f }, player.Center);
+                return false;
+            }
             for (int i = 0; i < 4; i++)
                 Projectile.NewProjectile(source, position, velocity.RotatedBy(MathHelper.Lerp(-0.3f, 0.3f, i / 3f)) * Main.rand.NextFloat(1f, 1.6f), type, (int)(damage * 0.8f), knockback, player.whoAmI);
             return false;
         }
+    }
+}
+
+namespace CalamityFandom.Content.Items.Weapons.Melee
+{
+    /// <summary>
+    /// Whipped Bouquet Blade in hand: each enemy projectile that comes within 12 blocks gives 5 cream points, once; every
+    /// 120 points = one dessert charge (+20 defense, +5% damage), six at most. All lost on a weapon change, on a hit taken
+    /// and out of combat. [choix] Out of combat = 10 s without grazing or hitting.
+    /// </summary>
+    public class CreamPointsPlayer : ModPlayer
+    {
+        public const int PerGraze = 5, PerCharge = 120, MaxPoints = 720;
+
+        public int Points;
+        private int idle;
+
+        public int Charges => Points / PerCharge;
+
+        public override void Load() => Common.Debug.SelfTest.ExtraChecks.Add(t =>
+        {
+            var cream = new CreamPointsPlayer { Points = 239 };
+            t.Expect(cream.Charges == 1 && MaxPoints / PerCharge == 6, "Whipped Bouquet Blade : une charge tous les 120 points, six au plus");
+        });
+
+        public override void PostUpdateEquips()
+        {
+            if (Player.whoAmI != Main.myPlayer)
+                return;
+            if (Player.HeldItem.type != ModContent.ItemType<WhippedBouquetBlade>() || ++idle > 600)
+            {
+                Points = 0;
+                idle = System.Math.Min(idle, 600);
+            }
+            if (Player.HeldItem.type != ModContent.ItemType<WhippedBouquetBlade>())
+                return;
+            foreach (Projectile p in Main.ActiveProjectiles)
+            {
+                if (!p.hostile || p.damage <= 0 || p.DistanceSQ(Player.Center) > 192f * 192f)
+                    continue;
+                CreamGraze graze = p.GetGlobalProjectile<CreamGraze>();
+                if (graze.Grazed)
+                    continue;
+                graze.Grazed = true;
+                idle = 0;
+                Points = System.Math.Min(MaxPoints, Points + PerGraze);
+                SoundEngine.PlaySound(SoundID.Item30 with { Volume = 0.25f, Pitch = 0.6f, MaxInstances = 3 }, Player.Center);
+                Dust.NewDustPerfect(p.Center, Points >= MaxPoints ? DustID.BlueFairy : DustID.PinkFairy, Vector2.Zero, 0, default, 1.5f).noGravity = true;
+            }
+            Player.statDefense += 20 * Charges;
+            Player.GetDamage(DamageClass.Generic) += 0.05f * Charges;
+            // The page's glowing white feathers, one per charge
+            for (int i = 0; i < Charges; i++)
+            {
+                Vector2 spot = Player.Center + (Main.GlobalTimeWrappedHourly * 2f + MathHelper.TwoPi * i / Charges).ToRotationVector2() * 52f;
+                Dust.NewDustPerfect(spot, DustID.WhiteTorch, Vector2.Zero, 0, default, 1.6f).noGravity = true;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => idle = 0;
+
+        public override void OnHurt(Player.HurtInfo info) => Points = 0;
+
+        public override void UpdateDead() => Points = 0;
+    }
+
+    /// <summary>Enemy projectile already grazed by the local player.</summary>
+    public class CreamGraze : GlobalProjectile
+    {
+        public override bool InstancePerEntity => true;
+        public bool Grazed;
     }
 }
 
@@ -203,7 +287,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
         }
     }
 
-    /// <summary>Cream pearl: explodes (enemy or block) and drops 6 to 8 petals (30%).</summary>
+    /// <summary>Cream pearl: explodes (enemy or block) and drops 6 to 8 petals (10%).</summary>
     public class CreamPearl : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.WhitePearl;
@@ -230,11 +314,47 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
                 return;
             for (int i = 0; i < Main.rand.Next(6, 9); i++)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center + new Vector2(Main.rand.Next(-60, 61), -200f), new Vector2(Main.rand.NextFloat(-1f, 1f), 6f),
-                    ModContent.ProjectileType<CreamPetal>(), (int)(Projectile.damage * 0.3f / 0.8f), 0f, Projectile.owner);
+                    ModContent.ProjectileType<CreamPetal>(), (int)(Projectile.damage * 0.1f / 0.8f), 0f, Projectile.owner);
         }
     }
 
-    /// <summary>Cream petal: floats down.</summary>
+    /// <summary>Cream Bouquet (150%): falls, and explodes into petals (10%) in a flower pattern.</summary>
+    public class CreamBouquet : ModProjectile
+    {
+        public override string Texture => "Terraria/Images/Item_" + ItemID.FlowerofFrost;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 24;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 240;
+        }
+
+        public override void AI()
+        {
+            Projectile.velocity.Y = System.Math.Min(Projectile.velocity.Y + 0.25f, 16f);
+            Projectile.rotation += 0.2f * System.Math.Sign(Projectile.velocity.X);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item14 with { Volume = 0.5f }, Projectile.Center);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            // Five-petal flower: the speed follows the outline
+            for (int i = 0; i < 20; i++)
+            {
+                float angle = MathHelper.TwoPi * i / 20f;
+                float speed = 3f + 5f * Math.Abs((float)Math.Cos(angle * 2.5f));
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, angle.ToRotationVector2() * speed, ModContent.ProjectileType<CreamPetal>(),
+                    (int)(Projectile.damage / 15f), 0f, Projectile.owner, 1f);
+            }
+        }
+    }
+
+    /// <summary>Cream petal: floats down, goes through enemies and blocks; ai[0] = 1: straight, slowing down (bouquet).</summary>
     public class CreamPetal : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -244,14 +364,19 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
             Projectile.width = Projectile.height = 10;
             Projectile.friendly = true;
             Projectile.DamageType = DamageClass.Melee;
-            Projectile.penetrate = 1;
+            Projectile.penetrate = -1;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -1;
             Projectile.timeLeft = 120;
             Projectile.tileCollide = false;
         }
 
         public override void AI()
         {
-            Projectile.velocity.X = (float)Math.Sin(++Projectile.localAI[0] * 0.1f) * 2f;
+            if (Projectile.ai[0] == 1f)
+                Projectile.velocity *= 0.97f;
+            else
+                Projectile.velocity.X = (float)Math.Sin(++Projectile.localAI[0] * 0.1f) * 2f;
             if (!Main.dedServ)
                 Dust.NewDustPerfect(Projectile.Center, DustID.PinkFairy, Vector2.Zero, 100, default, 1f).noGravity = true;
         }

@@ -256,8 +256,8 @@ namespace CalamityFandom.Content.Items.Accessories
     /// <summary>
     /// Wiki: Shatterspectre Tracers.txt — 10 defense, +2 HP/s, +10% speed, very fast running (30 mph), all
     /// attacks inflict Crush Depth, a fairy fires homing petals. Upgrade of the Fairy Boots and the Hellfire
-    /// Treads. [choix] Crush Depth 2 s; fairy: 25 damage every 40 frames. "Water and ice debuffs are stronger" is
-    /// not done (no common rule for these debuffs).
+    /// Treads. [choix] Crush Depth 2 s; fairy: 40 damage every 1.5 s, of the best class, without crit.
+    /// Water and ice debuffs deal 50% more. No fall damage.
     /// </summary>
     public class ShatterspectreTracers : ModItem
     {
@@ -277,10 +277,13 @@ namespace CalamityFandom.Content.Items.Accessories
         {
             player.lifeRegen += 4;
             player.moveSpeed += 0.1f;
-            player.accRunSpeed = Math.Max(player.accRunSpeed, 6.75f);
+            player.accRunSpeed = Math.Max(player.accRunSpeed, 6f);
+            player.noFallDmg = true;
+            player.Calamity().WaterDebuffMultiplier += 0.5f;
+            player.Calamity().ColdDebuffMultiplier += 0.5f;
             player.GetModPlayer<ShatterspectrePlayer>().Equipped = true;
             if (player.whoAmI == Main.myPlayer && player.ownedProjectileCounts[ModContent.ProjectileType<SpectreFairy>()] < 1)
-                Projectile.NewProjectile(player.GetSource_Accessory(Item), player.Center, Vector2.Zero, ModContent.ProjectileType<SpectreFairy>(), 25, 0f, player.whoAmI);
+                Projectile.NewProjectile(player.GetSource_Accessory(Item), player.Center, Vector2.Zero, ModContent.ProjectileType<SpectreFairy>(), 40, 0f, player.whoAmI);
         }
     }
 
@@ -446,8 +449,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
             if (!Main.dedServ && Main.rand.NextBool(3))
                 Dust.NewDustPerfect(Projectile.Center, DustID.PinkFairy, Vector2.Zero, 100, default, 0.8f).noGravity = true;
             NPC target = Projectile.Center.ClosestNPCAt(600f);
-            if (target != null && Projectile.owner == Main.myPlayer && ++Projectile.ai[0] % 40f == 0f)
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(target.Center) * 10f, ModContent.ProjectileType<FairyPetal>(), Projectile.damage, 0f, Projectile.owner);
+            if (target != null && Projectile.owner == Main.myPlayer && ++Projectile.ai[0] % 90f == 0f)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(target.Center) * 10f, ModContent.ProjectileType<FairyPetal>(), (int)owner.GetBestClassDamage().ApplyTo(Projectile.damage), 0f, Projectile.owner);
         }
 
         public override bool PreDraw(ref Color lightColor) => false;
@@ -467,6 +470,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
             Projectile.timeLeft = 120;
             Projectile.tileCollide = false;
         }
+
+        public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers) => modifiers.DisableCrit();
 
         public override void AI()
         {

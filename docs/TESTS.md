@@ -3290,6 +3290,14 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikigive Wulfrum Digging Turtle, Cosmolight` : la tortue marche, saute sur l'ennemi et explose ; clic droit : elle reste au sol et
       attire les ennemis ; 4 au plus. Cosmolight passe à l'aube, midi, crépuscule ou minuit suivant.
 
+## 287. Effets de page qui manquaient (les deux modes)
+
+- [ ] `/wikigive Polypebral Shield` : foncer sur un ennemi te renvoie en arrière ; touche de ruée juste avant le choc + une direction =
+      ricochet dans cette direction, avec un son métallique. Dire si le moment à viser est trop court.
+- [ ] `/wikigive Whipped Bouquet Blade` : des projectiles ennemis à moins de 12 blocs font monter les charges (points blancs qui
+      tournent autour de toi, défense +20 chacune) ; clic droit : bouquets qui éclatent en fleur. Tout est perdu si tu es touché.
+- [ ] `/wikigive Quiver of Madness` avec un arc : des crânes rouges apparaissent sur les ennemis ; tirer dessus fait bien plus mal.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

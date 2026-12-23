@@ -90,7 +90,8 @@ namespace CalamityFandom.Content.Items.Accessories
     /// Wiki: Quiver of Madness.txt — +30% ranged damage and +25% ranged crit, Deadshot Brooch effects (ammo
     /// not consumed, 15 defense, +2 regeneration, +35% mining speed); 4 sulphur portals circle the
     /// player: a ranged projectile that goes through one deals x3 and homes on enemies.
-    /// [choix] Portals at 90 px; the skull-shaped targets (+500%) are not done.
+    /// Skulls appear on nearby enemies, bosses first: a ranged projectile that hits there deals 500%.
+    /// [choix] Portals at 90 px; 3 skulls at most, on the outline of the enemy, one per second; 500% is the total even through a portal.
     /// </summary>
     public class QuiverofMadness : WikiCovering
     {
@@ -190,7 +191,7 @@ namespace CalamityFandom.Content.Items.Accessories
     public class WikiCoveringPlayer : ModPlayer
     {
         public bool BlazingPowder, BFB, MagnaCore, QuiverOfMadness, SocraticSapphire, NightCircuit;
-        private int rangedShots, bfbFlight, magnaCooldown;
+        private int rangedShots, bfbFlight, magnaCooldown, skullTimer;
 
         public override void ResetEffects() => BlazingPowder = BFB = MagnaCore = QuiverOfMadness = SocraticSapphire = NightCircuit = false;
 
@@ -217,6 +218,11 @@ namespace CalamityFandom.Content.Items.Accessories
             if (QuiverOfMadness && Player.whoAmI == Main.myPlayer && Player.ownedProjectileCounts[ModContent.ProjectileType<MadnessPortal>()] < 4)
                 for (int i = 0; i < 4; i++)
                     Projectile.NewProjectile(Player.GetSource_Accessory(Player.HeldItem), Player.Center, Vector2.Zero, ModContent.ProjectileType<MadnessPortal>(), 0, 0f, Player.whoAmI, i);
+            if (QuiverOfMadness && Player.whoAmI == Main.myPlayer && ++skullTimer >= 60)
+            {
+                skullTimer = 0;
+                MadnessSkull.TryMark(Player);
+            }
         }
 
         public override void PostUpdateBuffs()
@@ -392,11 +398,91 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
+    /// <summary>Quiver of Madness skull: ai[0] = marked enemy, ai[1] = angle on its outline. Only its owner needs it.</summary>
+    public class MadnessSkull : ModProjectile
+    {
+        private const float Range = 1000f;
+        private const int Max = 3;
+
+        public override string Texture => "Terraria/Images/Item_" + ItemID.Skull;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 36;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = 2;
+        }
+
+        /// <summary>Marks the nearest enemy without a skull, bosses first.</summary>
+        public static void TryMark(Player player)
+        {
+            int type = ModContent.ProjectileType<MadnessSkull>();
+            if (player.ownedProjectileCounts[type] >= Max)
+                return;
+            NPC best = null;
+            float bestScore = float.MaxValue;
+            foreach (NPC n in Main.ActiveNPCs)
+            {
+                float distance = n.Distance(player.Center);
+                if (distance > Range || !n.CanBeChasedBy())
+                    continue;
+                float score = distance + (n.boss ? 0f : Range);
+                if (score >= bestScore)
+                    continue;
+                bool marked = false;
+                foreach (Projectile p in Main.ActiveProjectiles)
+                    marked |= p.owner == player.whoAmI && p.type == type && (int)p.ai[0] == n.whoAmI;
+                if (marked)
+                    continue;
+                best = n;
+                bestScore = score;
+            }
+            if (best != null)
+                Projectile.NewProjectile(player.GetSource_FromThis(), best.Center, Vector2.Zero, type, 0, 0f, player.whoAmI, best.whoAmI, Main.rand.NextFloat(MathHelper.TwoPi));
+        }
+
+        public override void AI()
+        {
+            Player owner = Main.player[Projectile.owner];
+            NPC npc = Main.npc[(int)Projectile.ai[0]];
+            if (!owner.active || owner.dead || !owner.GetModPlayer<WikiCoveringPlayer>().QuiverOfMadness || !npc.CanBeChasedBy() || npc.Distance(owner.Center) > Range * 1.5f)
+            {
+                Projectile.Kill();
+                return;
+            }
+            Projectile.timeLeft = 2;
+            Projectile.Center = npc.Center + Projectile.ai[1].ToRotationVector2() * npc.Size / 2f;
+        }
+
+        public override bool? CanDamage() => false;
+
+        public override Color? GetAlpha(Color lightColor) => new Color(255, 90, 90, 160);
+    }
+
     /// <summary>Projectile that went through a Quiver of Madness portal: strongly homes on enemies.</summary>
     public class MadnessEmpowered : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
         public bool Empowered;
+
+        public override void ModifyHitNPC(Projectile projectile, NPC target, ref NPC.HitModifiers modifiers)
+        {
+            if (!projectile.CountsAsClass(DamageClass.Ranged) || !projectile.TryGetOwner(out Player owner) || !owner.GetModPlayer<WikiCoveringPlayer>().QuiverOfMadness)
+                return;
+            foreach (Projectile skull in Main.ActiveProjectiles)
+            {
+                if (skull.owner != projectile.owner || skull.type != ModContent.ProjectileType<MadnessSkull>() || (int)skull.ai[0] != target.whoAmI)
+                    continue;
+                // The skull is on the outline: the projectile may touch the enemy just before it
+                Vector2 step = projectile.velocity.SafeNormalize(Vector2.Zero) * 48f;
+                if (!Collision.CheckAABBvLineCollision(skull.position, skull.Size, projectile.Center - step, projectile.Center + step))
+                    continue;
+                modifiers.SourceDamage *= Empowered ? 5f / 3f : 5f;
+                skull.Kill();
+                return;
+            }
+        }
 
         public override void AI(Projectile projectile)
         {

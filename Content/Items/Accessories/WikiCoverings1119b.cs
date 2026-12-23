@@ -109,10 +109,10 @@ namespace CalamityFandom.Content.Items.Accessories
 
     /// <summary>
     /// Wiki: Lunarspectre Tracers.txt — +12 defense, +5 regeneration, +12% speed, +32% jump speed, running
-    /// up to ~22 blocks/s, +80 flight frames, auto jump, no fall damage; while running, a fairy every 2 s
+    /// up to 30 mph (~22 blocks/s), +80 flight frames, auto jump, no fall damage; while running, a fairy every 2 s
     /// that rushes at the nearest enemy and explodes (120, of the best class, without crit); attacks
-    /// inflict Moon Burnt (Nightwither). [technique] "Debuffs deal 33% more damage and last 50% longer":
-    /// not done (no hook for debuffs applied by other items). [choix] Moon Burnt 3 s.
+    /// inflict Moon Burnt (Nightwither). Debuffs deal 33% more damage and last 50% longer.
+    /// [technique] Longer: those applied during the wearer's hit (LunarspectreDebuffs). [choix] Moon Burnt 3 s.
     /// </summary>
     public class LunarspectreTracers : WikiCovering
     {
@@ -132,11 +132,65 @@ namespace CalamityFandom.Content.Items.Accessories
             player.lifeRegen += 5;
             player.moveSpeed += 0.12f;
             player.jumpSpeedBoost += 1.6f;
-            player.accRunSpeed = Math.Max(player.accRunSpeed, 10.3f);
+            player.accRunSpeed = Math.Max(player.accRunSpeed, 6f);
             player.wingTimeMax += 80;
             player.autoJump = true;
             player.noFallDmg = true;
             player.GetModPlayer<CoveringsBPlayer>().Lunarspectre = true;
+            var cal = player.Calamity();
+            cal.TypelessDebuffMultiplier += 0.33f;
+            cal.HeatDebuffMultiplier += 0.33f;
+            cal.ColdDebuffMultiplier += 0.33f;
+            cal.SicknessDebuffMultiplier += 0.33f;
+            cal.WaterDebuffMultiplier += 0.33f;
+            cal.ElectricDebuffMultiplier += 0.33f;
+        }
+    }
+
+    /// <summary>
+    /// Lunarspectre Tracers: the debuffs an enemy receives during a hit of the wearer last 50% longer. The hit is noted
+    /// before it is applied; every debuff the same enemy gets in that frame is counted as coming from it.
+    /// </summary>
+    public class LunarspectreDebuffs : ModPlayer
+    {
+        private static int target = -1;
+        private static uint frame;
+
+        public override void Load()
+        {
+            On_NPC.AddBuff += LongerDebuff;
+            Common.Debug.SelfTest.ExtraChecks.Add(t =>
+            {
+                NPC npc = new();
+                npc.SetDefaults(NPCID.Zombie);
+                npc.active = true;
+                Mark(npc);
+                npc.AddBuff(BuffID.OnFire, 100, true);
+                int i = npc.FindBuffIndex(BuffID.OnFire);
+                t.Expect(i >= 0 && npc.buffTime[i] == 150, "Lunarspectre Tracers : debuffs 50 % plus longs");
+                target = -1;
+            });
+        }
+
+        public override void ModifyHitNPC(NPC npc, ref NPC.HitModifiers modifiers)
+        {
+            if (Player.GetModPlayer<CoveringsBPlayer>().Lunarspectre)
+                Mark(npc);
+            else
+                target = -1;
+        }
+
+        private static void Mark(NPC npc)
+        {
+            target = npc.whoAmI;
+            frame = Main.GameUpdateCount;
+        }
+
+        private static void LongerDebuff(On_NPC.orig_AddBuff orig, NPC self, int type, int time, bool quiet)
+        {
+            if (target == self.whoAmI && frame == Main.GameUpdateCount && Main.debuff[type])
+                time = time * 3 / 2;
+            orig(self, type, time, quiet);
         }
     }
 

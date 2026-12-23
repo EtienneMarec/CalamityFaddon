@@ -1234,7 +1234,7 @@ Page Ravager, sections Expert, Revengeance et Death. Full Fandom seulement.
   du wiki (`Sulfuric_Scale.png`).
 - **[choix]** **Flask of Plague** : inventée par le wiki, faite comme les flasks de Calamity (un seul buff de flask à la
   fois) ; Plague 3 s sur les coups de mêlée, de fouet et spy (y compris leurs projectiles). Texte gardé tel quel
-  (« Rogue », comme la page). Pas encore dans les caisses de jungle (Notes de la page).
+  (« Rogue », comme la page). Dans les caisses de jungle depuis le 23/12.
 - **[choix]** **Microxodonta** (inventé) : « en vol » = ailes en cours d'utilisation ; la Microbial Cluster amicale reprend
   la texture et le mouvement du PNJ de Calamity, dure 5 s, 300 dégâts fixes (ni bonus, ni critique, ni défense).
   **Plague Balloon** (inventé) : l'image portée est celle de l'objet, la nuée d'abeilles à la mort est de la poussière
@@ -2309,7 +2309,7 @@ Cirrhotipede : fouet ; Hi-Scan Camera : modes non décrits) attendent : système
 - **[choix]** Magna Core : sphères de granite chercheuses (20 000 x bonus magiques), lancées par toute potion qui rend du
   mana ; 20 s d'attente.
 - **[choix]** Quiver of Madness : munitions jamais consommées ; 4 portails à 90 px ; projectile à distance passé par un
-  portail : dégâts x3 une fois, chercheur à 900 px. Les cibles-crânes (+500 %) ne sont pas faites.
+  portail : dégâts x3 une fois, chercheur à 900 px. Cibles-crânes faites le 23/12.
 - **[choix]** Socratic Sapphire : critique total et réduction des dégâts divisés par deux ; « coup sauvage » = dégâts
   critiques x5 (au lieu de x2), chance 10 % + (critique + réduction x 100) / 2, au plus 75 % ; debuffs 3,33 fois plus
   courts (sauf ceux que l'infirmière ne peut pas retirer).
@@ -2375,8 +2375,8 @@ Objets fabricables aux premières étapes de l'Aquatic Hypercomputer (recettes d
 - **[choix]** Landscapist / Seascapist Mobilite Fragment : double appui gauche ou droite, ruée de 20 images à 20 px/image
   (~25 blocs), 80 images d'attente ; Landscapist au sol et hors des liquides, Seascapist sous l'eau ; traînée de 30 dégâts
   (Plague 1 s / Suffocation 2 s).
-- **[choix]** Shatterspectre Tracers : vitesse de course max 6,75 (comme les Lightning Boots) ; Crush Depth 2 s sur tous les
-  coups ; fée (25 dégâts, pétale toutes les 40 images). Debuffs d'eau et de glace renforcés : pas fait.
+- **[choix]** Shatterspectre Tracers : Crush Depth 2 s sur tous les coups. Vitesse, fée et debuffs d'eau et de glace :
+  valeurs de la page depuis le 23/12.
 
 ### Lot U du 19/11 (`Content/Items/Weapons/WikiWeapons1119q.cs`)
 
@@ -2435,7 +2435,7 @@ Armes fabricables à Draedon's Forge (recettes du wiki). Valeurs des infobox.
   6 mini-lances (56 %) par coup de celles-ci.
 - **[choix]** Exodimus : 5 dagues en éventail ; après 0,5 s, foncent vers l'ennemi le plus proche (ou le curseur), se
   plantent 10 s (coup toutes les 20 images, 20 par ennemi au plus), puis 4 lasers (Last Prism vanilla, 50 %), 8 en
-  furtif. Vulnerability Hex non fait. Infobulle inventée (la page n'en a pas).
+  furtif. Vulnerability Hex fait le 23/12. Infobulle inventée (la page n'en a pas).
 - **[choix]** Endentant Bow : 3 flèches depuis 300 px derrière l'ennemi à chaque coup, 4 générations au plus ; les copies
   disparaissent au tir suivant (page).
 - **[choix]** Dethermination : vitesse 30 avec 3 mises à jour (« INSANELY fast ») ; entaille de 40 px toutes les 8 images
@@ -2469,8 +2469,8 @@ Armes fabricables à l'Ancient Manipulator et à la Cosmic Anvil (recettes du wi
 
 - **[choix]** Twin Cranes : 4 rayons blancs/noirs en éventail + une balle ronde (75 %) et un losange en vagues (45 %) par
   carré et par utilisation ; la barrière (touche non nommée) n'est pas faite ; infobulle inventée (la page n'en a pas).
-- **[choix]** Whipped Bouquet Blade : 4 perles (White Pearl vanilla, 80 %), 6 à 8 pétales (30 %) ; « Cream points » et
-  charges de dessert pas faits ; infobulle inventée.
+- **[choix]** Whipped Bouquet Blade : 4 perles (White Pearl vanilla, 80 %), 6 à 8 pétales (10 %, tableau de la page). « Cream points »
+  et charges de dessert faits le 23/12.
 - **[choix]** Cirnogenic Staff : étoile de glace (sprite du wiki), 1 place ; clic droit : bascule sbire / sentinelle pour
   toutes les étoiles ; pics toutes les 40 / 10 images (50 %), rayon endo toutes les 3 s en sentinelle.
 - Pas faits : Tyrant Shield (cadavre de Yharim qui renvoie ennemis et projectiles), Gloomy Trident (page sans description).
@@ -2648,7 +2648,7 @@ Armes fabricables (recettes du wiki) et debuffs Wither et Shred. Valeurs des inf
 - **[choix]** Exotic Beacon : un Élémentaire Exo (sans emplacement de sbire, comme les élémentaires des accessoires de
   Calamity) qui alterne toutes les 3 s : 3 cristaux chercheurs (50 %, toutes les 40 images) qui se divisent en 3 éclats
   à 33 %, puis une charge (= les lianes) ; Elemental Mix 2 s.
-- **[choix]** Lunarspectre Tracers : vitesse de course max 10,3 (≈ 22 blocs/s) ; +32 % de vitesse de saut = +1,6 dans
+- **[choix]** Lunarspectre Tracers : +32 % de vitesse de saut = +1,6 dans
   l'échelle de Terraria ; fée toutes les 2 s de course au sol, 120 dégâts de la meilleure classe, sans critique ;
   Nightwither 3 s sur toutes les attaques. « Debuffs +33 % et +50 % de durée » non fait (aucun crochet pour les debuffs
   des autres objets).
@@ -2973,7 +2973,7 @@ Horror, Silva Stun : effets de l'infobox sur le joueur et sur les ennemis (perte
   Tracers, 3 s.
 - **[choix]** Embers of Civilization sur un ennemi : « -15 % de réduction des dégâts » = +15 % de dégâts reçus. Silva
   Stun et Accelerated Photosynthesis n'arrêtent pas les boss.
-- **[technique]** Pas faits : gain de défense de Hemophilia pour celui qui l'inflige, déformation de la vision d'Umbric Fumes.
+- **[technique]** Pas fait : déformation de la vision d'Umbric Fumes.
 - **[technique]** Pages de debuffs qui décrivent des mécaniques de Calamity sous un autre nom (temps de recharge des
   armures, Elysian Guard...) ou d'anciennes versions (Freezing Weather, Heat Exhaustion) : laissées de côté.
 
@@ -3008,7 +3008,7 @@ séparation, Polypebral Shield. Fused Eye (recette du wiki) la nuit. Les deux mo
   demande de tous les apprivoiser).
 - **[choix]** Objets : Heterochromia (arc de 15°, salve toutes les 12 images) ; Chain-Saw (balancée comme une épée, un œil
   par tranche de 100 d'obscurité au clic droit) ; Nystagmus (15 mana la spirale) ; Tetrachromancy (10 mana).
-  **[technique]** Polypebral Shield : ricochets non faits, recharge des ruées de Calamity.
+  **[technique]** Polypebral Shield : ricochets faits le 23/12, recharge des ruées de Calamity.
 
 ### Lot BF du 29/11 : Destroyer of Sanity (`Content/NPCs/DestroyerofSanity/`)
 
@@ -7861,6 +7861,27 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - Modèle `Modifier` : `Spy` et `Rogue` avec majuscule sont acceptés (47 pages d'armes affichaient « Please input a valid value »).
 - `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
   Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
+
+### Effets de page qui manquaient sur neuf objets du mod (23/12)
+
+Les deux modes. Effets notés « pas faits » dans le code, repris de leur page.
+
+- Polypebral Shield : un coup renvoie le joueur d'où il vient ; touche de ruée juste avant = ricochet vers la direction tenue, +40 dégâts
+  par ricochet déjà fait ; un ennemi n'est touché qu'une fois par ruée. **[choix]** « Juste avant » = 12 images ; sans touche de ruée
+  réglée, une pression sur une direction compte. Trois sons vanilla : réussi (Item37), trop tôt (MenuClose, jusqu'à 35 images avant), trop
+  tard (MenuTick, 12 images après).
+- Whipped Bouquet Blade : +5 points par projectile ennemi à moins de 12 blocs (une fois chacun), une charge tous les 120 points (+20
+  défense, +5 % dégâts), 6 au plus. **[choix]** « open » = clic droit, qui dépense tout : un bouquet à 150 %, plus un par charge ; rien sans
+  charge. « Hors combat trop longtemps » = 10 s sans frôler ni toucher. Bouquet : 20 pétales en fleur. Image vanilla (Flower of Frost).
+- Quiver of Madness : crânes sur le contour des ennemis proches, boss d'abord. **[choix]** 3 au plus, un par seconde, à 1000 px ; 500 %
+  au total, même si le tir est passé par un portail (300 %). Image vanilla (Skull) teintée en rouge.
+- Exodimus : 2e et 4e dagues, Vulnerability Hex après Supreme Calamitas. **[choix]** 3 s.
+- Shatterspectre Tracers : fée à 40 dégâts de la meilleure classe toutes les 1,5 s, sans critique ; debuffs d'eau et de glace +50 % ; pas de
+  dégâts de chute. Lunarspectre Tracers : tous les debuffs +33 % et 50 % plus longs (ceux reçus par l'ennemi pendant un coup du porteur).
+  **[choix]** 30 mph de la page = vitesse 6 (Hermes Boots) pour les deux ; avant, 6,75 et 10,3 (erreur de calcul : 38 blocs/s).
+- Hemophilia : perte de vie +1 PV/s par seconde restante ; la défense volée va au dernier joueur qui a frappé l'ennemi. **[technique]** Le
+  jeu ne garde pas qui a posé le debuff. Avec les Catarachedrae, qui la donnent déjà, rien de plus.
+- Flask of Plague : 1 ou 2 à 15 % dans les Jungle et Bramble Crates après le Plaguebringer Goliath.
 
 ### Exoblade, invocations et outils refaits (`Common/Legacy/FullFandomOldWeapons3.cs`, 23/12)
 

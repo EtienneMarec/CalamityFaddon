@@ -3120,6 +3120,7 @@ Items: {
 			30% increased ranged damage and 25% increased ranged critical strike chance
 			100% reduced ammo usage, 15 defense, +2 life regen and 35% increased pick speed
 			Summons four brimstone portals; ranged projectiles that pass through them deal triple damage and home in
+			Skull targets occasionally appear on enemies which increase damage taken when hit
 			'''
 	}
 
@@ -3543,7 +3544,14 @@ Items: {
 
 	WhippedBouquetBlade: {
 		DisplayName: Whipped Bouquet Blade
-		Tooltip: Fires cream pearls that explode into falling petals
+		Tooltip:
+			'''
+			Cast out a volley of Cream Pearl every swing
+			Graze enemy projectiles to gain cream points
+			Gaining 120 cream points adds a Dessert Charge, increasing defense by 20 and damage by 5%
+			Right click to use up all stored charges, firing out dessert bouquets that explodes into more cream petals
+			'As light as the sound of falling morning dew...'
+			'''
 	}
 
 	CirnogenicStaff: {
@@ -5079,6 +5087,7 @@ Items: {
 			'''
 			Press Dash to perform a omnidirectional dash that can be used to bonk enemies.
 			Has a long cooldown.
+			Initiating another dash right before hitting an enemy will allow you to control your ricochet
 			'''
 	}
 
@@ -8304,6 +8313,8 @@ Projectiles: {
 	CraneRay.DisplayName: Monochrome Ray
 	CraneBullet.DisplayName: Bullet
 	CreamPearl.DisplayName: Cream Pearl
+	CreamBouquet.DisplayName: Cream Bouquet
+	MadnessSkull.DisplayName: Skull Target
 	CreamPetal.DisplayName: Cream Petal
 	IceStar.DisplayName: Ice Star
 	CirnoIceSpike.DisplayName: Ice Spike

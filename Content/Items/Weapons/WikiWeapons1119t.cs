@@ -55,8 +55,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     /// <summary>
     /// Wiki: Exodimus.txt — 5 daggers in a fan that pierce infinitely; after 0.5 s they rush at enemies (or the
     /// cursor) and stick in them (continuous damage, 20 at most per enemy); after 10 s, each explodes into a cross of
-    /// lasers (4); stealth strike: star of 8 lasers. Upgrade of the Seraphim. [choix] Vulnerability Hex (after Supreme
-    /// Calamitas) not done; one hit every 20 frames when stuck; lasers at 50%.
+    /// lasers (4); stealth strike: star of 8 lasers. Upgrade of the Seraphim. The second and fourth daggers inflict
+    /// Vulnerability Hex once Supreme Calamitas is defeated. [choix] Hex 3 s; one hit every 20 frames when stuck; lasers at 50%.
     /// </summary>
     public class Exodimus : RogueWeapon
     {
@@ -84,7 +84,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
             bool stealth = player.Calamity().StealthStrikeAvailable();
             for (int i = -2; i <= 2; i++)
             {
-                int p = Projectile.NewProjectile(source, position, velocity.RotatedBy(0.15f * i), type, damage, knockback, player.whoAmI);
+                int p = Projectile.NewProjectile(source, position, velocity.RotatedBy(0.15f * i), type, damage, knockback, player.whoAmI, 0f,
+                    DownedBossSystem.downedCalamitas && (i == -1 || i == 1) ? 1f : 0f);
                 if (stealth && Main.projectile.IndexInRange(p))
                     Main.projectile[p].Calamity().stealthStrike = true;
             }
@@ -376,6 +377,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
+            if (Projectile.ai[1] == 1f)
+                target.AddBuff(ModContent.BuffType<VulnerabilityHex>(), 180);
             if (stuckTo >= 0 || Projectile.ai[0] < 30f)
                 return;
             int stuck = 0;
