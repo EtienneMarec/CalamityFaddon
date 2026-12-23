@@ -46,6 +46,9 @@ The '''Subsuming Vortex''' is a craftable Godseeker Mode [[Spell tomes|spell tom
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the tome works as in the Calamity Mod.
+
 == Trivia ==
 *In previous versions of the mod, this weapon fired a large vortex which split into multiple vortices.
 **Before that, it fired two rebounding vortices that would home-in onto enemies similarly to the [[Razorblade Typhoon]].

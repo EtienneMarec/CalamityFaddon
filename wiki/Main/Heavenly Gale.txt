@@ -48,6 +48,9 @@ All arrows fired from the bow inflict the following [[debuffs]] on hit enemies:
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the bow is charged by holding the button and works as in the Calamity Mod.
+
 {{Exo}}
 {{Master Template Weapons
 | show-main = yes

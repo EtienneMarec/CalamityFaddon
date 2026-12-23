@@ -21,6 +21,7 @@
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the arrow works as in the Calamity Mod.
 *Their effect mirrors that of [[Terra Bullet]]s.
 *It takes roughly fifty blocks for Terra Arrows to accelerate enough to explode.
 *When used with [[Daedalus Stormbow]], they will only explode upon collision, ignoring its velocity.

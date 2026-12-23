@@ -7857,6 +7857,21 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
   Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
 
+### Munitions et armes exo refaites (`Common/Legacy/FullFandomOldWeapons2.cs`, 23/12)
+
+Full Fandom seulement ; Calamity++ garde les objets de Calamity. Projectiles : `Content/Legacy/Projectiles/LegacyShots1223c.cs`.
+
+- Terra Arrow, Terra Bullet, Icy Bullet : code de Calamity 2.0.1.005 adapté, valeurs de la page (2 à 4 éclats à 30 %, 3 à 5 éclats de glace à 50 %,
+  2 flèches à 25 %). **[choix]** Accélération 3,6 % par image (7 % dans un liquide), choisie pour les « cinquante blocs » de la page.
+  Tirée au Daedalus Stormbow, la flèche n'éclate qu'au contact.
+- The Maelstrom : bonus à bout portant de l'ancien Calamity (+50 % au départ, nul après 18 images).
+- Heavenly Gale : 20 flèches par tir au-dessus du curseur ; seules les Wooden Arrows deviennent dorées ; débuffs sur toutes. **[choix]** Entaille à
+  50 % des dégâts ; éclair à 36 % (valeur de Calamity), 100 images (1,67 s) après le début de la rafale. **[technique]** 12 éclairs et
+  12 entailles au plus à la fois. La charge de Calamity (bouton maintenu) disparaît.
+- Stream Gouge : clone à 15 pixels par image, portail après 15 blocs. **[choix]** Le portail dure 40 images et envoie un clone toutes les
+  10 images vers l'ennemi le plus proche (50 blocs), sinon tout droit ; ces clones ne font pas de portail.
+- Subsuming Vortex : même vortex que le Calamitous Vortex, dont la page décrit le même effet. Clic droit : rien. Les boss ne sont pas aspirés.
+
 ### Arsenal de Draedon : charge et huit armes refaites (`Common/Legacy/ArsenalCharge.cs`, `FullFandomOldWeapons.cs`, 23/12)
 
 Full Fandom seulement ; Calamity++ garde les armes de Calamity, sans charge. **À confirmer par l'utilisateur** : Calamity a retiré la charge de ses armes.

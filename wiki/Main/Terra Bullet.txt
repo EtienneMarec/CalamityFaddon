@@ -21,6 +21,9 @@
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the bullet works as in the Calamity Mod.
+
 == Tips ==
 *Despite having low base damage, Terra Bullets can have an incredibly high DPS when used with a gun that has a high enough base damage, even surpassing Godseeker Mode bullets in many cases.
 

@@ -508,6 +508,9 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
 
         private readonly List<Vector2> lashes = new();
 
+        /// <summary>Weapon that keeps the vortex alive (also used by the Subsuming Vortex in Full Fandom).</summary>
+        protected virtual int WeaponType => ModContent.ItemType<Items.Weapons.Magic.CalamitousVortex>();
+
         public override void SetDefaults()
         {
             Projectile.width = Projectile.height = 320;
@@ -525,7 +528,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         public override void AI()
         {
             Player owner = Main.player[Projectile.owner];
-            if (!owner.channel || owner.dead || owner.noItems || owner.CCed || owner.HeldItem.type != ModContent.ItemType<Items.Weapons.Magic.CalamitousVortex>())
+            if (!owner.channel || owner.dead || owner.noItems || owner.CCed || owner.HeldItem.type != WeaponType)
             {
                 Projectile.Kill();
                 return;

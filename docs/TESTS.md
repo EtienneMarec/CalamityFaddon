@@ -3270,6 +3270,15 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikigive Deep Sea Dumbbell, Death's Ascension` : l'haltère frappe de près et lâche deux poids, clic droit sans effet ; la faux sort des
       âmes violettes (soin) et bleues (dégâts), clic droit : cinq entailles en éventail.
 
+## 285. Munitions et armes exo de l'ancien Fandom (Full Fandom)
+
+- [ ] `/wikigive Terra Arrow, Terra Bullet, Icy Bullet` : la flèche accélère et éclate en deux flèches qui visent l'ennemi ; la balle verte
+      éclate en 2 à 4 éclats ; la balle de glace traverse deux ennemis, se casse sur le troisième.
+- [ ] `/wikigive Heavenly Gale, The Maelstrom, Wooden Arrow` : l'arc se tient normalement ; 20 flèches dorées tombent au-dessus du curseur,
+      filent à droite après un ennemi, puis des éclairs tombent. The Maelstrom : plus de dégâts à bout portant.
+- [ ] `/wikigive Stream Gouge` : la lance lâche un clone, qui devient un portail après 15 blocs et envoie d'autres clones.
+- [ ] `/wikigive Subsuming Vortex` : garder le clic : vortex autour de toi, ennemis aspirés et sans dégâts de contact ; s'arrête sans mana.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

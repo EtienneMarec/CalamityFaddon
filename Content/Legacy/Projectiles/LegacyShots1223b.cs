@@ -601,6 +601,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/ExobeamSlash";
         public new string LocalizationCategory => "Projectiles";
+        protected virtual Color Tint => Main.rand.NextBool() ? Color.MediumPurple : Color.DarkViolet;
 
         public override void AI()
         {
@@ -608,7 +609,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles
             Projectile.Opacity = Projectile.timeLeft / 35f;
             if (Projectile.timeLeft == 34 && !Main.dedServ)
                 GeneralParticleHandler.SpawnParticle(new GlowSparkParticle(Projectile.Center, Projectile.velocity, false, 12, Main.rand.NextFloat(0.05f, 0.09f),
-                    (Main.rand.NextBool() ? Color.MediumPurple : Color.DarkViolet) * 0.8f, new Vector2(2f, 0.5f), true));
+                    Tint * 0.8f, new Vector2(2f, 0.5f), true));
         }
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) { }

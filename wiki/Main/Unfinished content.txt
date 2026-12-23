@@ -850,6 +850,7 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 * [[Midas' Handshake]]
 * [[Ogswarm]]
 * [[Otherworldly Log]]
+* [[Phaseslayer]]
 * [[Plagued Jungle]]
 * [[Planetarium]]
 * [[Q.C.S.T.T.]]

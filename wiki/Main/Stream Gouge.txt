@@ -33,6 +33,9 @@ The '''Stream Gouge''' is a craftable Godseeker Mode [[spear]]. This weapon igno
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the spear works as in the Calamity Mod.
+
 {{-}}
 {{Cosmilite}}
 {{Master Template Weapons

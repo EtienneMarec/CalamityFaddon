@@ -7950,6 +7950,17 @@ Projectiles: {
 	LegacyTaserHook.DisplayName: Taser Hook
 	LegacyHealingSoul.DisplayName: Phantasmal Spirit
 	LegacyDeathRip.DisplayName: Death's Rip
+	LegacyTerraArrow.DisplayName: Terra Arrow
+	LegacyTerraArrowSplit.DisplayName: Terra Arrow
+	LegacyTerraBullet.DisplayName: Terra Bullet
+	LegacyTerraShard.DisplayName: Terra Shard
+	LegacyIcyBullet.DisplayName: Icy Bullet
+	LegacyGildedArrow.DisplayName: Gilded Exo Arrow
+	LegacyGaleSlash.DisplayName: Gale Slash
+	LegacyStreamGouge.DisplayName: Stream Gouge
+	LegacyEssenceSpear.DisplayName: Essence Spear Clone
+	LegacyEssencePortal.DisplayName: Essence Portal
+	LegacySubsumingField.DisplayName: Subsuming Vortex
 	LegacyDestructionStar.DisplayName: Star of Destruction
 	LegacyDestructionBolt.DisplayName: Destruction Bolt
 	LegacyMoltenAmputator.DisplayName: Molten Amputator
