@@ -959,6 +959,15 @@ def mod_sprites(files, titles):
     return added
 
 
+# Objets renommés dont le Fandom n'a l'image que sous l'ancien nom
+RENAMED_IMAGES = {
+    "Aether Valkyrie Banner": "Cloud Elemental Banner",
+    "Aether Valkyrie Banner (placed)": "Cloud Elemental Banner (placed)",
+    "Astral Deus (Lore)": "Astrum Deus (Lore)",
+    "Astral Deus map": "Astrum Deus map",
+}
+
+
 def collect_files():
     files = {}
     # ordre de priorité croissante : images du wiki Terraria (dépôt partagé du Fandom), sprites du Fandom, sprites faits à la main
@@ -971,6 +980,9 @@ def collect_files():
                 # caractères interdits par Windows remplacés à l'enregistrement (tools/fetch_shared_files.py, WINDOWS_SAFE)
                 real = name.translate({0xFF02: '"', 0xFF1F: "?", 0xFF0A: "*", 0xFF1C: "<", 0xFF1E: ">", 0xFF5C: "|", 0xFF1A: ":"})
                 files["File:" + norm(real)] = os.path.relpath(os.path.join(folder, name), ROOT).replace("\\", "/")
+    for new, old in RENAMED_IMAGES.items():
+        if f"File:{old}.png" in files:
+            files.setdefault(f"File:{new}.png", files[f"File:{old}.png"])
     return files
 
 
