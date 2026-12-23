@@ -28,7 +28,7 @@ The '''1.1.7''' update added a variety of Godseeker Mode content, with a total o
 *Added [[God Slayer Cooldown]], [[God Slayer Inferno]], [[Icarus' Folly]], [[Scarf Boost]], [[Scarf Cooldown]], [[Tyrant's Fury]], [[Vulnerability Hex]].
 
 === [[Weapons]] ===
-*Added [[Anarchy Blade]], [[Ancient Shiv]], [[Aquatic Discharge]], [[Blissful Bombardier]], [[Bloody Rupture]], [[Brimblade]], [[Brimrose Staff]], [[Brimstone Fury]], [[Burning Sea]], [[Burnt Sienna]], [[Cleansing Blaze]], [[Cosmic Kunai]], [[Diseased Pike]], [[Elemental Blaster]], [[Energy Staff]], [[The Enforcer]], [[Essence Flayer]], [[Executioner's Blade]], [[Flameburst Shortsword]], [[Grand Guardian]], [[Holy Collider]], [[Icebreaker]], [[Leeching Dagger]], [[Mirror Blade]], [[Murasama]], [[Phoenix Blade]], [[Profaned Sword]], [[Purge Guzzler]], [[Sausage Maker]], [[SDFMG]], [[The Storm]], [[Stream Gouge]], [[Telluric Glare]], [[Terra-cotta]], [[Wrath of the Ancients]], and [[YinYo]].
+*Added [[Anarchy Blade]], [[Ancient Shiv]], [[Aquatic Discharge]], [[Blissful Bombardier]], [[Bloody Rupture]], [[Brimblade]], [[Brimrose Staff]], [[Brimstone Fury]], [[Burning Sea]], [[Burnt Sienna]], [[Cleansing Blaze]], [[Cosmic Kunai]], [[Diseased Pike]], [[Elemental Blaster]], [[Energy Staff]], [[The Enforcer]], [[Essence Flayer]], [[Executioner's Blade]], [[Flameburst Shortsword]], [[Grand Gar|Grand Guardian]], [[Holy Collider]], [[Icebreaker]], [[Leeching Dagger]], [[Mirror Blade]], [[Murasama]], [[Phoenix Blade]], [[Profaned Sword]], [[Purge Guzzler]], [[Sausage Maker]], [[SDFMG]], [[The Storm]], [[Stream Gouge]], [[Telluric Glare]], [[Terra-cotta]], [[Wrath of the Ancients]], and [[YinYo]].
 *Added [[Spore Knife]] as an unobtainable item.
 
 === Other ===
@@ -183,7 +183,7 @@ The '''1.1.7''' update added a variety of Godseeker Mode content, with a total o
 *[[Brimlash]] now uses 4 Unholy Cores instead of 11 [[Ashes of Calamity]].
 *[[Crimsaber]] no longer uses Breaker Blade and [[Muramasa]] in its recipe.
 *Dragon Egg (summoning) now uses 5 [[Bar of Life|Bars of Life]] and 3 Cosmilite Bars in its recipe instead of 1 Armored Shell and 15 Bars of Life.
-*[[Earth]] now uses Grand Guardian in its recipe instead of [[Majestic Guard]].
+*[[Earth]] now uses Grand Guardian in its recipe instead of [[Majestic Gar|Majestic Guard]].
 *[[Elemental Disk]] now uses [[Seashell Boomerang]] in its recipe instead of Eradicator.
 *Galaxia now uses 10 Cosmilite Bars in its recipe instead of 10 Luminite Bars.
 *[[Greatsword of Judgement]] no longer uses [[Blade of Enmity]] in its recipe.

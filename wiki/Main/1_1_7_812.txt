@@ -10,7 +10,7 @@ The '''1.1.7.812''' update made a couple of small fixes and changed [[The Absorb
 *[[Cosmic Kunai]] now internally uses the {{rare|9}} rarity, meaning it can no longer be destroyed in [[Lava]].
 
 == Fixes ==
-*Fixed some transparency errors on [[Majestic Guard]]'s sprite.
+*Fixed some transparency errors on [[Majestic Gar|Majestic Guard]]'s sprite.
 {{-}}
 {{Versions
 | show-main = yes

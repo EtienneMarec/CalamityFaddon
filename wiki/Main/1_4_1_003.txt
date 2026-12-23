@@ -131,7 +131,7 @@ The '''1.4.1.003''' update cleaned up most [[item]] [[rarity|rarities]] and sell
 | {{cc|50}}
 | {{gc|35}}
 |-
-| [[Cloud Elemental]]
+| [[Aether Valkyrie|Cloud Elemental]]
 | {{gc|2}}
 | {{value|0|1|50}}
 |-

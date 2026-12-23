@@ -46,7 +46,7 @@ The '''1.4.2.109''' update added several items, especially equipment for the [[S
 
 === Additional Changes ===
 *[[Aureus Cell]] now counts as a [[buff potion]] instead of a [[food item]].
-*[[Blood Frenzy]], [[Elysian Guard]], [[Tarragon Cloak]], and [[Tarragon Immunity]] can no longer be manually cancelled.
+*[[Blood Frenzy]], [[Elysian Gar|Elysian Guard]], [[Tarragon Cloak]], and [[Tarragon Immunity]] can no longer be manually cancelled.
 *Buffed the life regen granted by [[Bloodfin]]s.
 *Many [[debuffs]] added by the Calamity Mod no longer take debuff slots on NPCs.
 *Bosses and other enemies in [[Boss Rush]] are now vulnerable to more debuffs, including [[Spite]].

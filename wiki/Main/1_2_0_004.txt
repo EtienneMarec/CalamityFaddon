@@ -71,7 +71,7 @@ The '''1.2.0.004''' update added an icon for the mod and made several reworks an
 *Nerfed [[Gamma Fusillade]]'s damage from 184 to 154, and made its lasers last for 2.5 seconds instead of 10.
 *Decreased [[God Slayer Chestplate]]'s health boost from 250 to 150.
 *Decreased [[God Slayer Helm]]'s damage and critical strike chance boosts from 15% to 14%.
-*Nerfed [[Grand Guardian]]'s damage from 300 to 275, and its explosions now deal 33% of the weapon's damage instead of 50%.
+*Nerfed [[Grand Gar|Grand Guardian]]'s damage from 300 to 275, and its explosions now deal 33% of the weapon's damage instead of 50%.
 *Buffed [[Phangasm]]'s damage from 130 to 160.
 *[[Profaned Core]] and [[Profaned Shard]]'s tooltips now specify that they must be used at day.
 *Nerfed [[Purge Guzzler]]'s damage from 100 to 88.

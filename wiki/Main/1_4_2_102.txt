@@ -1198,7 +1198,7 @@ The '''1.4.2.102''' update retiered [[Astrum Deus]] from post-[[Plantera]] to po
 *The God's Gambit now shoots slime directly at enemies.
 *[[Goldplume Spear]] now creates feathers.
 *Nerfed [[Goobow]]'s damage from 46 to 40, but arrows fired are now accompanied by two streams of slime.
-*Nerfed [[Grand Guardian]]'s damage from 160 to 150.
+*Nerfed [[Grand Gar|Grand Guardian]]'s damage from 160 to 150.
 *Nerfed [[Greatbow of Turmoil]]'s damage from 52 to 46, but it now fires 2 additional [[Cursed Arrow|Cursed]], [[Hellfire Arrow|Hellfire]], or [[Ichor Arrow]]s instead of having any of said arrows replacing its normal ones.
 *Reworded [[Heart Rapier]]'s tooltip to say that its effects apply upon "enemy hits" instead of upon "striking enemies".
 *[[Hellion Flower Spear]] now summons petals from the sky on critical hits.

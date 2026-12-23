@@ -412,7 +412,7 @@ The '''1.4.0.001''' update, also known as the '''Astral Expansion''', overhauled
 *[[The Enforcer]]'s projectiles now deal 25% of the weapon's damage instead of randomly dealing 200 to 280 damage.
 *Buffed [[Exoblade]]'s damage from 2100 to 2500.
 *Buffed [[Forbidden Oathblade]]'s damage from 70 to 76.
-*[[Grand Guardian]]'s explosions now deal 50% of the weapon's damage instead of 33%.
+*[[Grand Gar|Grand Guardian]]'s explosions now deal 50% of the weapon's damage instead of 33%.
 *Nerfed [[Halibut Cannon]]'s base damage from 10 to 6, its damage in Hardmode from 20 to 12, and its damage post-Moon Lord from 40 to 24.
 *Buffed [[Hematemesis]]' damage from 100 to 125.
 *[[Lunic Eye]] and [[Marked Magnum]] now inflict [[Marked for Death]] for 5 seconds instead of 2.5.

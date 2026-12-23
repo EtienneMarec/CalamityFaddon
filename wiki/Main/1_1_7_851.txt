@@ -200,7 +200,7 @@ The '''1.1.7.851''' update made reworks to Calamity's [[Hardmode]] [[ore]] sets 
 *Increased Uelibloom Ore's mining requirement from 209 to 249.
 
 === Resprites ===
-*Resprited [[Grand Guardian]].
+*Resprited [[Grand Gar|Grand Guardian]].
 *Animated [[Aero Stone]] and [[Bloom Stone]].
 *Resprited [[Staff of the Mechworm]]'s Mechworm, and True Tyrant's Ultisword's Sunlight and Hyper Blade projectiles.
 *Resprited [[Reaver Rage]].

@@ -27,7 +27,7 @@ The '''1.1.7.863''' update made a series of balance changes to several of the mo
 *[[Elemental Disk]]'s main disc now hits every 6 frames instead of 4.
 *Buffed [[Galaxia]]'s damage from 290 to 325.
 *Nerfed [[Giant Tortoise Shell]]'s defense from 20 to 12.
-*[[Grand Guardian]]'s explosions and bolts now deal 50% of the weapon's damage instead of 75%.
+*[[Grand Gar|Grand Guardian]]'s explosions and bolts now deal 50% of the weapon's damage instead of 75%.
 *Nerfed [[Mangrove Chakram]]'s damage from 63 to 56, and increased its use time from 11 to 14.
 *Buffed [[Mycoroot]]'s damage from 9 to 12.
 *Summoner [[Reaver armor]]'s Reaver Orb's damage now scales with the player's summon damage.

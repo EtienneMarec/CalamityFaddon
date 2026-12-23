@@ -195,7 +195,7 @@ The '''1.4.5.004''' (or '''1.4.5.4''') update included many AI and balance chang
 *Now aims its lasers ahead of the player while it's enraged.
 
 === Enemies ===
-*[[Cloud Elemental]] no longer has buffed stats after Providence, the Profaned Goddess has been defeated.
+*[[Aether Valkyrie|Cloud Elemental]] no longer has buffed stats after Providence, the Profaned Goddess has been defeated.
 *Nerfed [[Sand Tortoise]] damage from {{dv|110|220}} to {{dv|70|140}}.
 *[[Wulfrum Drone]] and [[Wulfrum Hovercraft]] will no longer immediately fly away from the player when spawned.
 
@@ -248,7 +248,7 @@ The '''1.4.5.004''' (or '''1.4.5.4''') update included many AI and balance chang
 *Buffed [[Frequency Manipulator]], total charge consumed per-use has been decreased by 68% and prevented its charge up from being interrupted. <!--Reason for change: No one uses this to begin with, gimmick needs some help to not be a hindrance.-->
 *Buffed [[Galactus Blade]]'s damage from 110 to 135 and increased raining projectile velocity by 25%.
 *Buffed [[The God's Gambit]], yoyo now moves and fires twice as fast.
-*Nerfed [[Grand Guardian]], explosion damage now decreases by 20% on each subsequent hit.
+*Nerfed [[Grand Gar|Grand Guardian]], explosion damage now decreases by 20% on each subsequent hit.
 *Nerfed [[Heart of the Elements]]' damage boost from 8% to 5%. The player will still receive an additional 2% damage boost (+7% in total) while the Elemental minions are disabled.
 *Buffed [[Hydraulic Volt Crasher]], projectiles now benefit from [[true melee]] bonuses.
 *[[Lacerator]] no longer randomly grants 1 HP to the player upon hitting an enemy and now functions similarly to [[Bloodfire Bullet]]s, granting +2 life regeneration upon hitting an enemy, life regeneration resets after being hit by an enemy, or after 60 seconds.

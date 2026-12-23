@@ -358,7 +358,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 *Nerfed [[Bohldohr]]'s defense from 28 to 18.
 *Nerfed [[Calamity Eye]]'s defense from 24 to 12.
 *Nerfed [[Charred Slime]]'s defense from 20 to 10.
-*Nerfed [[Cloud Elemental]]'s defense from 40 to 18.
+*Nerfed [[Aether Valkyrie|Cloud Elemental]]'s defense from 40 to 18.
 *Nerfed [[Cnidrion]]'s defense from 10 to 6.
 *Nerfed [[Crimulan Blight Slime]]'s defense from 12 to 8.
 *Nerfed [[Cryo Slime]]'s defense from 12 to 8.

@@ -483,7 +483,7 @@ The '''1.3.2.001''' update contained a large amount of balance changes to the mo
 *Nerfed [[Catfish]]'s health from {{dv|400|800}} to {{dv|200|400}}, and damage from {{dv|60|120}} to {{dv|30|60}}.
 *Nerfed [[Chaos Slime]]'s health from {{dv|700|1400}} to {{dv|300|600}}, and damage from {{dv|80|160}} to {{dv|50|100}}.
 *Nerfed [[Charred Slime]]'s health from {{dv|550|1100}} to {{dv|250|500}}, and damage from {{dv|60|120}} to {{dv|40|80}}.
-*Nerfed [[Cloud Elemental]]'s damage from {{dv|50|100}} to {{dv|38|76}}.
+*Nerfed [[Aether Valkyrie|Cloud Elemental]]'s damage from {{dv|50|100}} to {{dv|38|76}}.
 *Nerfed [[Cnidrion]]'s health from {{dv|600|1200}} to {{dv|400|800}}.
 *Nerfed [[Colossal Squid]]'s ink bomb damage from {{dv|150|220|0|330}} to {{dv|65|100|0|150}}.
 *Nerfed [[Cosmic Elemental]]'s damage from {{dv|25|50}} to {{dv|20|40}}.

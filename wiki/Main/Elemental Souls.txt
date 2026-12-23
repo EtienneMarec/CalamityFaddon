@@ -18,7 +18,7 @@
 |-
 | align=center | {{item|mode=table|Cloud Elemental's Soul}}
 | align=center | [[File:Cloud Elemental (ally).png]] || Cloud Elemental
-| align=center | Varying || Dropped by the [[Cloud Elemental]] on her first kill.
+| align=center | Varying || Dropped by the [[Aether Valkyrie]] on her first kill.
 | align=center | 
 *After her HP will drop to 1, she will return into her soul state and will not respawn until either the player will rejoin the world, or will respawn after dying.
 |-

@@ -170,7 +170,7 @@ The '''1.2.4.201''' update added the [[Evil Island]] and [[Ice Tomb]] structures
 *Changed [[Calamity Eye]]'s health from {{dv|350|455}} to {{dv|250|500}}, and its damage from {{dv|82|106}} to {{dv|72|144}}.
 *Nerfed [[Chaos Slime]]'s health from {{dv|1000|1500}} to {{dv|700|1400}}, and its damage from {{dv|110|165}} to {{dv|60|160}}.
 *Nerfed [[Charred Slime]]'s health from {{dv|750|1125}} to {{dv|550|1100}}, and its damage from {{dv|80|120}} to {{dv|60|120}}.
-*Changed [[Cloud Elemental]]'s health from {{dv|7000|10,500}} to {{dv|6000|12,000}}, and buffed its contact damage from {{dv|45|67}} to {{dv|50|100}}.
+*Changed [[Aether Valkyrie|Cloud Elemental]]'s health from {{dv|7000|10,500}} to {{dv|6000|12,000}}, and buffed its contact damage from {{dv|45|67}} to {{dv|50|100}}.
 *Changed [[Cnidrion]]'s health from {{dv|900|1080}} to {{dv|600|1200}}, and nerfed its contact damage from {{dv|35|42}} to {{dv|20|40}}.
 *Nerfed [[Cosmic Elemental]]'s health from {{dv|40|60}} to {{dv|25|50}}, its damage from {{dv|35|42}} to {{dv|20|40}}, and its defense from 15 to 10.
 *Nerfed [[Crimulan Blight Slime]]'s health from {{dv|440|572}} to {{dv|170|340}}, and its damage from {{dv|65|84}} to {{dv|33|66}}.

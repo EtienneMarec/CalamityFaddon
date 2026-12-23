@@ -316,7 +316,7 @@ The '''1.4.2.105''' update reworked the [[Revengeance Mode]] AIs of most of the 
 
 === [[Enemies]] ===
 *[[Aquatic Parasite]]s, [[Aquatic Seeker]]s, [[Aquatic Urchin]]s, and [[Sea Urchin]]s are now slower and less aggressive.
-*[[Cloud Elemental]]s can now fly.
+*[[Aether Valkyrie|Cloud Elemental]]s can now fly.
 *[[Cnidrion]] now shoots water more frequently, and starts firing more erratically once it reaches 25% health instead of 10%.
 *[[Cultist]]s now respawn quicker on all difficulty modes instead of Revengeance Mode and higher.
 *[[Giant Clam]]s can no longer spawn until Desert Scourge has been defeated.
@@ -682,7 +682,7 @@ The '''1.4.2.105''' update reworked the [[Revengeance Mode]] AIs of most of the 
 *Fixed bugs that caused AI conflicts between Revengeance Mode and Eternity Mode from Fargo's Soul Mod.
 *Fixed [[Flash Round]]'s flashes spawning in the wrong place.
 *Fixed [[Fungicide]]'s orbs spawning their sub projectiles in the wrong place.
-*Fixed a bug with [[Grand Guardian]]'s projectile spawning causing issues in multiplayer.
+*Fixed a bug with [[Grand Gar|Grand Guardian]]'s projectile spawning causing issues in multiplayer.
 *Fixed [[Helium Flash]] using the {{rare|15}} rarity instead of {{rare|14}}.
 *Fixed [[Icicle Arrow]]s and [[Icy Bullet]]s spawning shards in the wrong place.
 *Fixed Infernal Spear playing its explosion sound in the wrong place.

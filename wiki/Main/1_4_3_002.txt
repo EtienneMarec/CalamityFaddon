@@ -566,7 +566,7 @@ The '''1.4.3.002''' (or '''1.4.3.2''') update included a few additions, more cha
 *Fixed difficulty changes not despawning all enemies when used.
 *Fixed [[Drataliornus]] triggering [[Phantasm]]'s extra arrows.
 *Fixed [[Elemental in a Bottle]] and [[Heart of the Elements]]' tornadoes not properly dealing summon damage.
-*Fixed [[Grand Guardian]]'s rainbow bolts not properly scaling with the player's damage.
+*Fixed [[Grand Gar|Grand Guardian]]'s rainbow bolts not properly scaling with the player's damage.
 *Fixed Jungle Dragon, Yharon not becoming chaseable properly.
 *Fixed the [[Merchant]] selling multiple [[Flare]]s if the player had both the [[Flare Gun]] and any of its upgrades.
 *Fixed The Leviathan moving too high up when lining up her charge.

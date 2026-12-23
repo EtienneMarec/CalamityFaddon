@@ -397,7 +397,7 @@ The '''1.1.7.901''' update added the [[Astral Meteor]] minibiome, along with its
 ==== Weapons ====
 *Nerfed [[Aegis Blade]]'s base damage from 12 to 9, and increased its post-Yharon damage boost.
 *Buffed [[Aeries]]' damage from 28 to 30, its Shockblast Rounds now decrease in damage less often, and its healing projectiles are now faster.
-*Aeries, [[Bloodfire Arrow]]s, [[Bloody Edge]], [[Claret Cannon]], [[Comet Quasher]], [[Diseased Pike]], [[Earth]], [[Gilded Proboscis]], [[Grand Guardian]], [[Heart Rapier]], [[Illustrious Knives]], [[Lifefruit Scythe]], [[Majestic Guard]], [[Nullification Pistol]], [[Sanguine Flare]], Shadowbolt Staff, [[Stellar Striker]], [[Terra Edge]], [[True Bloody Edge]], and [[Viscera]]'s on hit effects no longer activate on [[Target Dummy|Target Dummies]].
+*Aeries, [[Bloodfire Arrow]]s, [[Bloody Edge]], [[Claret Cannon]], [[Comet Quasher]], [[Diseased Pike]], [[Earth]], [[Gilded Proboscis]], [[Grand Gar|Grand Guardian]], [[Heart Rapier]], [[Illustrious Knives]], [[Lifefruit Scythe]], [[Majestic Gar|Majestic Guard]], [[Nullification Pistol]], [[Sanguine Flare]], Shadowbolt Staff, [[Stellar Striker]], [[Terra Edge]], [[True Bloody Edge]], and [[Viscera]]'s on hit effects no longer activate on [[Target Dummy|Target Dummies]].
 *[[Ark of the Cosmos]]' beams no longer collide with blocks, and its orbs now produce less dust.
 *Nerfed [[Ark of the Elements]]' damage from 235 to 210, its beams no longer collide with blocks, and its homing ball projectiles now last for 2 seconds instead of 2.67.
 *Buffed [[Astral Blaster]]'s damage from 47 to 125, decreased its use time from 22 to 11, increased its rarity from {{rare|5}} to {{rare|7}}, and gave it an increased critical strike chance.

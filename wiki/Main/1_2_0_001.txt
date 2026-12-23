@@ -521,7 +521,7 @@ The '''1.2.0.001''' update added the [[Polterghast]] [[boss]] and a new [[Reveng
 *[[Vulnerability Hex]] now subtracts 30% of the player's damage reduction.
 
 === Resprites ===
-*Resprited [[Ancient Crusher]], [[Axe of Purity]], Bladecrest Oathsword, [[Brimlash]], [[Brimlash Buster]], [[Cleansing Blaze]], Conclave Crossfire, [[Deathhail Staff]], [[Deathwind]], [[Devastation]], Earth, [[Elemental Blaster]], [[The Enforcer]], [[Eradicator]], [[Essence Flayer]], Excelsus, [[Executioner's Blade]], Exoblade, Forbidden Oathblade, [[Grand Guardian]], [[Greatsword of Blah]], [[Majestic Guard]], Mana Rose, [[The Obliterator]], [[Old Lord Oathsword]], [[P90]], [[Proporse Pistol]], [[SHPC]], [[Soul Piercer]], [[Stream Gouge]], True Forbidden Oathblade.
+*Resprited [[Ancient Crusher]], [[Axe of Purity]], Bladecrest Oathsword, [[Brimlash]], [[Brimlash Buster]], [[Cleansing Blaze]], Conclave Crossfire, [[Deathhail Staff]], [[Deathwind]], [[Devastation]], Earth, [[Elemental Blaster]], [[The Enforcer]], [[Eradicator]], [[Essence Flayer]], Excelsus, [[Executioner's Blade]], Exoblade, Forbidden Oathblade, [[Grand Gar|Grand Guardian]], [[Greatsword of Blah]], [[Majestic Gar|Majestic Guard]], Mana Rose, [[The Obliterator]], [[Old Lord Oathsword]], [[P90]], [[Proporse Pistol]], [[SHPC]], [[Soul Piercer]], [[Stream Gouge]], True Forbidden Oathblade.
 *Resprited [[Angel Treads]], [[Elysian Tracers]], Mana Overloader, [[Nanotech]], [[Nebulous Core]].
 *Resprited [[Demonshade Breastplate]], [[Demonshade Greaves]], [[Demonshade Helm]].
 *Resprited [[Calamitas Trophy]], [[Devourer of Gods Trophy]], [[Hive Mind Trophy]], [[Yharon Trophy]].

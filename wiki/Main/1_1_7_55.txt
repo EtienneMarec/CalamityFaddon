@@ -55,7 +55,7 @@ The '''1.1.7.55''' update reworked the [[Siren Lure and Leviathan]] and [[Cryoge
 
 === Items ===
 *Changed [[Cryo Key]]’s tooltip from “Summons the gigantic floating ice mass” to “Summons the magic of the ancient ice castle”.
-*Nerfed [[Grand Guardian]]’s damage from 360 to 320.
+*Nerfed [[Grand Gar|Grand Guardian]]’s damage from 360 to 320.
 *Nerfed [[Night's Ray]]’s damage from 26 to 21.
 *[[Profaned Shard]] now uses 15 [[Unholy Essence]]s in its recipe instead of 50.
 *[[Terra Ray]] no longer uses [[Shadowbeam Staff]] in its recipe, and it now uses 7 [[Living Shard]]s instead of 5.

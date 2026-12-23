@@ -7,7 +7,7 @@
 The '''1.1.5.095''' update added a variety weapons, reduced material costs for several recipes, and resprited various [[items]].
 
 == Additions ==
-*Added [[Cloud Elemental]] and [[Earth Elemental]].
+*Added [[Aether Valkyrie|Cloud Elemental]] and [[Earth Elemental]].
 *Added [[Augur of the Elements]], [[Barinade]], [[Celestial Claymore]], [[Clock Gatlignum]], [[Crushsaw Crasher]], [[Draconic Destruction]], [[Dragon's Breath]], [[Effervescence]], [[Elemental Shiv]], [[Excelsus]], [[Eye of the Storm]], [[Fulguration Halberd]], [[Infernal Rift]], [[Lazhar]], [[Lucrecia]], [[Nullification Pistol]], [[The Obliterator]], [[Onyx Chain Blaster]], [[Permafrost]], [[Phoenix Flame Barrage]], [[Red Sun]], [[Speed Blaster]], [[Storm Ruler]], [[Storm Saber]], [[Storm Spray]], [[Svantechnical]], [[Terra Shiv]], [[True Forbidden Oathblade]], and [[Vortexpopper]].
 *Added [[The First Shadowflame]], [[Statis' Curse]], [[Yharim's Gift]].
 *Added [[Cloudy Waifu (buff)]].

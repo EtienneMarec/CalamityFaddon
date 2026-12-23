@@ -7,7 +7,7 @@
 The '''1.1.6.17''' update reworked [[The Devourer of Gods]] and added several new [[weapons]]. It also resprited [[Jungle Dragon, Yharon]].
 
 == Additions ==
-*Added [[Aftershock]], [[Broken Biome Blade|Biome Blade]], [[Brimlash Buster]], [[Devil's Devastation]], [[Earth]], [[Earthen Pike]], [[Galaxia]], [[Majestic Guard]], [[True Biome Blade|Omega Biome Blade]], [[Triploon]], and [[Biome Blade|True Biome Blade]].
+*Added [[Aftershock]], [[Broken Biome Blade|Biome Blade]], [[Brimlash Buster]], [[Devil's Devastation]], [[Earth]], [[Earthen Pike]], [[Galaxia]], [[Majestic Gar|Majestic Guard]], [[True Biome Blade|Omega Biome Blade]], [[Triploon]], and [[Biome Blade|True Biome Blade]].
 
 == Changes ==
 === [[Bosses]] and [[Enemies]] ===

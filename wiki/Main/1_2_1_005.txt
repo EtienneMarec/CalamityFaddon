@@ -67,7 +67,7 @@ The '''1.2.0.005''' update made several changes and adjustments to the [[Bumbleb
 *Nerfed [[Gamma Fusillade]]'s damage from 75 to 70.
 *Nerfed [[Genisis]]' damage from 34 to 28.
 *Nerfed [[Golden Eagle]]'s damage from 120 to 115.
-*[[Grand Guardian]]'s on-hit effects no longer trigger when hitting The Devourer of Gods' body segments or The [[Devourer of Thots]]' body segments.
+*[[Grand Gar|Grand Guardian]]'s on-hit effects no longer trigger when hitting The Devourer of Gods' body segments or The [[Devourer of Thots]]' body segments.
 *Nerfed [[Grax]]'s damage from 500 to 450.
 *Nerfed [[Greatsword of Blah]]'s damage from 200 to 195.
 *Nerfed [[Soma Prime|Gun]]'s damage from 175 to 170.

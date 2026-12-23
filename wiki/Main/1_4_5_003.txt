@@ -460,7 +460,7 @@ The '''1.4.5.003''' (or '''1.4.5.3''') update overhauled how the [[Charging Stat
 *[[Vigorous Candle]] buff effects can no longer bypass debuffs that block life regeneration.
 *Nerfed [[Yanmei's Knife]], Kami Injection buff no longer grants bonus defense. Decreased damage boost from 30% to 15%. Increased movement speed boost from 10% to 15%. Kami Flu debuff damage over time decreased from 125 damage per second to 100 damage per second.
 *Yanmei's Knife can now trigger its on-hit effects when damaging the following:
-**[[Armored Digger]], [[Betsy]], [[Cloud Elemental]], [[Colossal Squid]], [[Cragmaw Mire]], [[Earth Elemental]], [[Eidolon Wyrm|Eidolon Wyrm (Juvenile)]], [[Everscream]], [[Giant Clam]], [[Great Sand Shark]], [[Ice Queen]], [[Mauler]], [[Mothron]], [[Mourning Wood]], [[Nuclear Terror]], [[Plaguebringer]], bees summoned by [[Plaguebringer]]s, [[Pumpking]], [[Reaper Shark]], and [[Santa-NK1]].
+**[[Armored Digger]], [[Betsy]], [[Aether Valkyrie|Cloud Elemental]], [[Colossal Squid]], [[Cragmaw Mire]], [[Earth Elemental]], [[Eidolon Wyrm|Eidolon Wyrm (Juvenile)]], [[Everscream]], [[Giant Clam]], [[Great Sand Shark]], [[Ice Queen]], [[Mauler]], [[Mothron]], [[Mourning Wood]], [[Nuclear Terror]], [[Plaguebringer]], bees summoned by [[Plaguebringer]]s, [[Pumpking]], [[Reaper Shark]], and [[Santa-NK1]].
 *Yanmei's Knife can no longer trigger its on-hit effects on Ceaseless Void or The Devourer of Gods' body segments.
 
 === Additional Changes ===

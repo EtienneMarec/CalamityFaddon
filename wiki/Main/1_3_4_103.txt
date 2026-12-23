@@ -49,7 +49,7 @@ The '''1.3.4.103''' update moved some boss attacks and servants to [[Revengeance
 
 === Resprites ===
 ==== Items ====
-*Resprited [[Bittercold Staff]], [[Demonic Pitchfork]], [[Effluvium Bow]], [[Frostspark Bullet]], [[Fungicide]], [[Glacial Crusher]], [[Grand Guardian]], [[Hellwing Staff]], [[Hyphae Rod]], [[Ice Star]], [[Icebreaker]], [[Megalodon]], [[Mortar Round]], [[Mycelial Claws]], [[Mycoroot]], [[Night's Stabber]], [[Avalanche|Permafrost]], [[Phantasmal Fury]], [[Snowstorm Staff]], [[True Night's Stabber]], [[True Paladin's Hammer]].
+*Resprited [[Bittercold Staff]], [[Demonic Pitchfork]], [[Effluvium Bow]], [[Frostspark Bullet]], [[Fungicide]], [[Glacial Crusher]], [[Grand Gar|Grand Guardian]], [[Hellwing Staff]], [[Hyphae Rod]], [[Ice Star]], [[Icebreaker]], [[Megalodon]], [[Mortar Round]], [[Mycelial Claws]], [[Mycoroot]], [[Night's Stabber]], [[Avalanche|Permafrost]], [[Phantasmal Fury]], [[Snowstorm Staff]], [[True Night's Stabber]], [[True Paladin's Hammer]].
 *Resprited [[Elemental Quiver]], [[Fungal Clump]], [[Soul of Cryogen]].
 *Resprited [[Cryogen Mask]].
 *Resprited [[Cryogen Trophy]].

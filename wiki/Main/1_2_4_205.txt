@@ -62,7 +62,7 @@ The '''1.2.4.205''' update added [[Shrine]]s and several buffs to some Godseeker
 *Resprited [[Rune of Kos]].
 
 == Fixes ==
-*Fixed [[Elysian Aegis]]' tooltip erroneously stating that the player must double tap down to activate [[Elysian Guard]] instead of using its dedicated hotkey.
+*Fixed [[Elysian Aegis]]' tooltip erroneously stating that the player must double tap down to activate [[Elysian Gar|Elysian Guard]] instead of using its dedicated hotkey.
 {{-}}
 {{Versions
 | show-main = yes

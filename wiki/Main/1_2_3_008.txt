@@ -73,7 +73,7 @@ The '''1.2.3.008''' update added a new boss known as [[THE LORDE]] and made some
 *Reduced the dust created by many projectiles.
 
 === Resprites ===
-*Resprited [[Cloud Elemental]].
+*Resprited [[Aether Valkyrie|Cloud Elemental]].
 *Resprited [[Flarewing Bow]], [[Hellwing Staff]], [[Magna Cannon]].
 
 === Fixes ===

@@ -63,7 +63,7 @@ The '''1.4.5.006''' (or '''1.4.5.6''') update is the first of two prelude versio
 *Decreased severity of boss rush [[Immunity frames]] curse from 5 seconds to 3.
 *The following melee weapons have received autoswing:
 **[[Brimlance]], [[Earthen Pike]], [[Fulguration Halberd]], [[Goldplume Spear]], [[Hellion Flower Spear]], [[Marnite Spear]], [[Sausage Maker]], [[Starnight Lance]], [[Urchin Spear]], and [[Yateveo Bloom]].
-*Increase the sword or spear size of [[Ancient Crusher]], Earthen Pike, Fulguration Halberd, [[Gauss Dagger]], [[Majestic Guard]], and [[Ultimus Cleaver]] by 50%.
+*Increase the sword or spear size of [[Ancient Crusher]], Earthen Pike, Fulguration Halberd, [[Gauss Dagger]], [[Majestic Gar|Majestic Guard]], and [[Ultimus Cleaver]] by 50%.
 *Buffed [[Aegis Blade]], explosions' damage decreases by 5% after each hit, instead of 10%.
 *Nerfed [[Arterial Assault]]'s damage from 232 to 200.
 *Nerfed [[Asgardian Aegis]]' dash length from 32 blocks to 27.
@@ -84,7 +84,7 @@ The '''1.4.5.006''' (or '''1.4.5.6''') update is the first of two prelude versio
 *Buffed [[God Slayer Cooldown]], player life regeneration is now decreased by 50% instead of capped at 0.
 *Buffed [[God's Bellows]]' velocity from 7.5 to 9 and flame lifespan from 1.5 seconds to 1.67. This effectively increases its range from 42.1875 tiles to 56.25.
 *Buffed [[Goldplume Spear]]'s projectile damage from 20% base damage to 40%.
-*Buffed [[Grand Guardian]], explosions' damage now decreases by 10% after each hit, instead of 20%.
+*Buffed [[Grand Gar|Grand Guardian]], explosions' damage now decreases by 10% after each hit, instead of 20%.
 *Rebalanced Hydraulic Volt Crasher, nerfed damage from 70 to 65, and increased stream projectile damage from 35% base damage to 80%. Now always requires [[charge]] to be used.
 *Nerfed [[Insidious Impaler]]'s damage from 390 to 350.
 *[[Laudanum]] no longer grants immunity to the [[Armor Crunch]] and [[War Cleave]] debuffs, and will now instead grant the player +15 defense when inflicted with Armor Crunch, and 10% increased damage reduction while inflicted with War Cleave.

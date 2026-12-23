@@ -459,7 +459,7 @@ The '''1.4.2.001''' update introduced the [[Sunken Sea]] biome, along with vario
 *[[Aquatic Parasite]]s, [[Aquatic Seeker]]s, [[Aquatic Urchin]]s, [[Bobbit Worm]]s, [[Soul Slurper]]s, and [[Viruling]]s now have gores.
 *Changed various essence drop rates:
 **[[Angry Nimbus]]es now have a {{dv|33%|50%}} chance to drop 1 [[Essence of Sunlight]] instead of a 50% chance to drop {{dv|1-2|1-3}}.
-**[[Cloud Elemental]]s can now drop Essences of Sunlight. 
+**[[Aether Valkyrie|Cloud Elemental]]s can now drop Essences of Sunlight. 
 **Decreased the chance for [[Cryon]]s to drop an [[Essence of Eleum]] from 100% to 33%.
 **Decreased [[Cultist Assassin]], [[Despair Stone]], [[Scryllar]], and [[Soul Slurper]]'s [[Essence of Chaos]] drop rates from a 50% chance for 1-2 to a 33% chance for 1. 
 **[[tgc:Devourer|Devourers]] no longer drop Essences of Chaos.
@@ -673,7 +673,7 @@ The '''1.4.2.001''' update introduced the [[Sunken Sea]] biome, along with vario
 *Buffed [[Biofusillade]]'s damage from 67 to 110.
 *[[Bladecrest Oathsword]]'s scythe projectiles now last for 10 seconds instead of infinitely.
 *Nerfed [[Blissful Bombardier]]'s damage from 85 to 62.
-*[[Bloodfire Arrow]]s, [[Bloody Edge]], [[Claret Cannon]], [[Earth]], [[Exoblade]], [[Grand Guardian]], [[Heart Rapier]], [[Lifehunt Scythe]], [[Majestic Guard]], [[The Mutilator]], [[Sanguine Flare]], [[Terra Edge]], [[Terratomere]], and [[Viscera]] can no longer heal off of enemies with the canGhostHeal tag set to false.
+*[[Bloodfire Arrow]]s, [[Bloody Edge]], [[Claret Cannon]], [[Earth]], [[Exoblade]], [[Grand Gar|Grand Guardian]], [[Heart Rapier]], [[Lifehunt Scythe]], [[Majestic Gar|Majestic Guard]], [[The Mutilator]], [[Sanguine Flare]], [[Terra Edge]], [[Terratomere]], and [[Viscera]] can no longer heal off of enemies with the canGhostHeal tag set to false.
 *Bloodfire Arrows now have a 33% chance to heal the player instead of a 50% chance.
 *Nerfed [[Brimblade]]'s damage from 37 to 32.
 *Nerfed [[Brimrose Staff]]'s damage from 27 to 20.

@@ -9,7 +9,7 @@ The '''1.1.7.864''' update made a series of balance changes to several of the mo
 == Changes ==
 === [[Bosses]] and [[Enemies]] ===
 *[[???]] now spawns less frequently before [[Plantera]] has been defeated, and can no longer spawn if [[The Leviathan]] is active.
-*[[Cloud Elemental]]s no longer idly produce dust, now only spawn in [[Space]], and are now rarer.
+*[[Aether Valkyrie|Cloud Elemental]]s no longer idly produce dust, now only spawn in [[Space]], and are now rarer.
 *Nerfed [[Golem]]'s fists' healths in [[Prepare to Die/Cry]] Modes from 500 to 300.
 *[[Hive Cyst|Hive]] and [[Perforator Cyst]]s are now affected by gravity.<!---Change was made due to a conflict with one of the Thorium Mod's armor set bonuses--->
 *[[Jungle Dragon, Yharon]] changes:

@@ -36,7 +36,7 @@ Its best [[modifier]] was '''Legendary'''.
 == Trivia ==
 *Its name and tooltip, as well as the "7" on its sprite (and the 777 base damage and 77 knockback), were a reference to a meme known as "7 GRAND DAD," a Taiwanese copy of ''[[wikipedia:The Flintstones: The Rescue of Dino & Hoppy|The Flintstones: The Rescue of Dino & Hoppy]]'' for the Famicom system and popularized by Vargskelethor a.k.a Joel from Vinesauce, and SiIvagunner.
 *The word "Yeet", which is present in the tooltip, is internet slang that means "to throw at high velocity".
-*It was formerly the [[rare variant]] of the [[Grand Guardian]].
+*It was formerly the [[rare variant]] of the [[Grand Gar]].
 {{-}}
 {{historical}}
 {{Challenge item}}

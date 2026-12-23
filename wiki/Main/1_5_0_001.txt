@@ -827,7 +827,7 @@ Thousands of boss changes, balance changes, fixes, and additional changes were a
 *Elemental Gauntlet no longer has a 20% chance to inflict the Glacial State debuff onto enemies.
 *Elemental Quiver no longer causes ranged projectiles to split.
 *Nerfed Elysian Aegis dash length from 29 blocks to 28 and maximum bonus HP from 40 to 30. It no longer grants 2 life regeneration. Decreased explosion damage from 210 to 160 and holy eruption damage from 140 to 105.
-**[[Elysian Guard]] now grants 40 defense instead of 20.
+**[[Elysian Gar|Elysian Guard]] now grants 40 defense instead of 20.
 *Buffed [[Elysian Wings]] flight time from 200 to 240.
 *Nerfed Elysian Tracers flight time from 200 to 180 and top movement speed from 53 mph to 49 mph.
 *[[Ethereal Talisman]] and [[Sigil of Calamitas]] no longer restore mana when damaged or reveal treasure locations.
@@ -1223,7 +1223,7 @@ Thousands of boss changes, balance changes, fixes, and additional changes were a
 *Buffed [[Gold Shortsword]]'s base damage from 11 to 22.
 *Buffed [[Goldplume Spear]]'s base damage from 23 to 38 and increased its feather projectile velocity from 5 to 8.
 *Buffed [[Golem Fist]]'s base damage from 152 to 185 and it now inflicts the [[Armor Crunch]] debuff for 3 seconds on hit.
-*Nerfed [[Grand Guardian]], it now grants enemies 10 ID static immunity frames instead of local immunity frames. Rainbow bolts now spawn from enemies instead of the player. Rainbow bolts now deal 50% less damage if they critically hit.
+*Nerfed [[Grand Gar|Grand Guardian]], it now grants enemies 10 ID static immunity frames instead of local immunity frames. Rainbow bolts now spawn from enemies instead of the player. Rainbow bolts now deal 50% less damage if they critically hit.
 *Nerfed [[Grax]]'s base damage from 500 to 472. Grax Boost no longer provides melee speed.
 *Nerfed [[Greatsword of Blah]]'s base damage from 300 to 138. Rainbow orb projectiles now spawn 50% less often.
 *Nerfed [[Greatsword of Judgement]]'s base damage from 60 to 48. Rainbow orb projectiles now spawn 50% less often.
@@ -1257,7 +1257,7 @@ Thousands of boss changes, balance changes, fixes, and additional changes were a
 *Buffed [[Light's Bane]]'s base damage from 17 to 34. It now inflicts the Shadowflame debuff for 2 seconds on hit.
 *Nerfed [[Lion Heart]]'s base damage from 700 to 323 and its explosions now deal 50% less damage if they critically hit.
 <!-- MEL:M -->
-*Buffed [[Majestic Guard]]'s base damage from 60 to 70. <!-- Now states that it has a 20% chance to do its thing in tooltip. -->
+*Buffed [[Majestic Gar|Majestic Guard]]'s base damage from 60 to 70. <!-- Now states that it has a 20% chance to do its thing in tooltip. -->
 *Buffed [[Malaise]]'s base damage from 16 to 27, its range by 50%, and it now inflicts the Shadowflame debuff for 1 second on hit.
 *Buffed Mandible Blade's base damage from 14 to 21. It now ignores 50% of most enemy defense on hit.
 *Nerfed [[Mandible Claws]]' base damage from 14 to 13, and its use time from 5 to 6.
@@ -2239,7 +2239,7 @@ Thousands of boss changes, balance changes, fixes, and additional changes were a
 *Separated Slithering Eels' main eel projectile into three segments.
 
 ==== Weapons and Ammunition ====
-*Resprited [[Absolute Zero]], Ancient Shiv, [[Axe of Purity]], [[Caustic Edge]], [[Coldheart Icicle]], [[Dragon Rage]], Evil Smasher, [[Majestic Guard]], [[Oblivion]], [[The Oracle]], [[Pwnagehammer]], [[Scourge of the Cosmos]], [[Spore Knife]], [[Storm Saber]], [[Submarine Shocker]], Swordsplosion, [[Terratomere]], Triactis' True Paladinian Mage-Hammer of Might, [[True Caustic Edge]], [[True Tyrant's Ultisword]], and [[Tyrant Yharim's Ultisword]].
+*Resprited [[Absolute Zero]], Ancient Shiv, [[Axe of Purity]], [[Caustic Edge]], [[Coldheart Icicle]], [[Dragon Rage]], Evil Smasher, [[Majestic Gar|Majestic Guard]], [[Oblivion]], [[The Oracle]], [[Pwnagehammer]], [[Scourge of the Cosmos]], [[Spore Knife]], [[Storm Saber]], [[Submarine Shocker]], Swordsplosion, [[Terratomere]], Triactis' True Paladinian Mage-Hammer of Might, [[True Caustic Edge]], [[True Tyrant's Ultisword]], and [[Tyrant Yharim's Ultisword]].
 *Resprited [[Animosity]], [[Arbalest]], [[Barinautical]], [[Blossom Flux]], [[Charged Dart Blaster]], [[Cursed Capper]], [[Dodu's Handcannon]], [[Eternal Blizzard]], [[Flarewing Bow]], [[Flurrystorm Cannon]], [[Frostbite Blaster]], Hellborn, [[Magna Striker]], [[Opal Striker]], [[Pearl God]], [[Scorpio]], [[Seadragon]], Skullmasher, Soma Prime, and Voidragon.
 *Resprited [[Acid Gun]], Aetherflux Cannon, [[Arctic Bear Paw]], [[Cryophobia]], [[Crystal Flare Staff]], [[Death Valley Duster]], [[Demonic Pitchfork]], [[Downpour]], [[Event Horizon]], [[Gleaming Magnolia]], [[Helium Flash]], [[Hell Burst]], [[Icicle Trident]], [[Infernal Rift]], [[Lashes of Chaos]], [[Mana Rose]], [[Nano Purge]], [[Nuclear Fury]], [[Plasma Rod]], [[Primordial Ancient]], [[Primordial Earth]], [[Relic of Ruin]], [[SHPC]], [[Staff of Blushie]], [[Starfall]], [[Undine's Retribution]], [[Vehemence]], [[Winter's Fury]], [[Wrath of the Ancients]], and [[Yharim's Crystal]].
 *Resprited [[Caustic Croaker Staff]], [[Deepsea Staff]], [[Entropy's Vigil]], [[Sun God Staff]], and [[Sun Spirit Staff]].

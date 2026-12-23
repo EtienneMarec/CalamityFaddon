@@ -31,7 +31,7 @@ Performing a [[stealth strike]] with Exodimus modifies the laser beam pattern to
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Trivia ==
-The item's sprite is a recolored [[Grand Guardian]].
+The item's sprite is a recolored [[Grand Gar]].
 
 {{-}}
 {{exo}}

@@ -66,7 +66,7 @@ The '''1.1.7.855''' update added the [[Ambrosial Ampoule]] and a variety of [[cr
 *[[Dank Staff]]'s Dank Creepers now hit every 7 frames.
 *[[Elemental Lance]]'s spear now hits every 3 frames, and its blue and its cyan beams now hit every 6 frames.
 *[[Fungal Clump]]'s minion now hits every 10 frames.
-*[[Grand Guardian]]'s explosions now hit every 5 frames.
+*[[Grand Gar|Grand Guardian]]'s explosions now hit every 5 frames.
 *[[Lifefruit Scythe]]'s scythe projectiles now hit every 4 frames.
 *[[Megafleet]], [[Nullification Pistol]], [[Plasma Rifle]], and [[Starfleet]]'s Plasma Explosions now hit every other frame.
 *[[Nebulous Core]]'s Nebula Dust now hits every 3 frames.

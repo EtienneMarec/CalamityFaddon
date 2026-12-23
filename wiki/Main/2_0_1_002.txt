@@ -120,7 +120,7 @@ This update also ported the mod to tModLoader v.2022.9.47, and implemented its n
 **[[Cursed Inferno]], [[Frostburn]], and [[On Fire!]] can be inflicted in any difficulty.
 **[[Brimstone Flames]] and [[Shadowflame]] are exclusive to [[Expert Mode]].
 **[[God Slayer Inferno]] and [[Holy Flames]] are exclusive to [[Revengeance Mode]].
-**[[Dragonfire]] and [[Vulnerability Hex]] are exclusive to [[Death Mode]].
+**[[Dragon Fire|Dragonfire]] and [[Vulnerability Hex]] are exclusive to [[Death Mode]].
 *All Town NPCs are now vulnerable to Sparkle Slime.
 *Added the following Town NPC names:
 **"Jeffred" and "The Cooler Arthur" for the Arms Dealer
@@ -203,7 +203,7 @@ This update also ported the mod to tModLoader v.2022.9.47, and implemented its n
 
 ==== [[Jungle Dragon, Yharon]] ====
 *No longer temporarily gains increased movement stats while transitioning into the second phase.
-*Reduced [[Dragonfire]] duration from Infernadoes from 10 seconds to 5.
+*Reduced [[Dragon Fire|Dragonfire]] duration from Infernadoes from 10 seconds to 5.
 *Reduced Dragonfire duration from contact from 8 seconds to 4.
 *Reduced Dragonfire duration from Flarenadoes from 6 seconds to 3.
 *Reduced Dragonfire duration from Flare Bombs, Flare Dusts, and Fireballs from 4 seconds to 2.
@@ -480,7 +480,7 @@ NEW
 *Resprited [[Abyss Gravel]], [[Astral Sand]] (placed only), [[Astral Stone]], and Scoria Brick.
 *Resprited [[Abyss Gravel Wall]], [[Astral Stone Wall]], [[Cosmilite Brick Wall]].
 *Resprited [[Angel Treads]].
-*Resprited [[Avertor Bonus]], [[Baguette (buff)]], [[Dragonfire]], [[Flesh Ball (buff)]].
+*Resprited [[Avertor Bonus]], [[Baguette (buff)]], [[Dragon Fire|Dragonfire]], [[Flesh Ball (buff)]].
 *Resprited [[Corpus Avertor]], [[Darklight Greatsword]], [[Gael's Greatsword]], [[Halibut Cannon]], [[Heavenly Gale]], [[Phangasm]], and [[Storm Ruler]].
 *Resprited Astral Sand falling projectile, Darklight Greatsword's dark and light sword beam projectiles, and Flesh of Infidelity's minion.
 *Resprited [[Gulper Eel]].

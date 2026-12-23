@@ -7862,9 +7862,17 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
   Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
 
-### Effets de page qui manquaient sur neuf objets du mod (23/12)
+### Liens rouges du wiki (23/12)
 
-Les deux modes. Effets notés « pas faits » dans le code, repris de leur page.
+- 83 liens vers d'anciens noms : Grand Guardian → Grand Gar, Majestic Guard → Majestic Gar, Elysian Guard → Elysian Gar, Cloud Elemental →
+  Aether Valkyrie, Dragonfire → Dragon Fire. Les pages de versions gardent l'ancien nom affiché.
+- 122 redirections vers terraria.wiki.gg pour des objets et ennemis de Terraria cités sans page (surtout versions 2.0.0 et 2.0.1).
+- Dung Defender : 44 liens vers des pages du wiki de Hollow Knight, sans équivalent ici, remis en texte simple.
+- Laissés rouges : objets d'addons ou inventés cités sans page (`docs/OBJETS_CITES.md`). Aucune page n'est orpheline.
+
+### Effets de page qui manquaient sur huit objets du mod (23/12)
+
+Les deux modes. Effets notés « pas faits » dans le code, repris de leur page. Les Shadowspectre Tracers prennent aussi ceux des Lunarspectre.
 
 - Polypebral Shield : un coup renvoie le joueur d'où il vient ; touche de ruée juste avant = ricochet vers la direction tenue, +40 dégâts
   par ricochet déjà fait ; un ennemi n'est touché qu'une fois par ruée. **[choix]** « Juste avant » = 12 images ; sans touche de ruée

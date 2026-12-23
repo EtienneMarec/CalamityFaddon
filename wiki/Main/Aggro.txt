@@ -44,7 +44,7 @@ All enemies target the player based on criteria set in their [[AI]]. Most will c
 |-
 | {{item|God Slayer armor}}|| '''+1000''' ([[God Slayer Horned Greathelm]])
 |-
-| {{item|Elysian Aegis}} || With [[Elysian Guard|guard]] activated, aggro is quickly increased to a cap of '''+1,100'''
+| {{item|Elysian Aegis}} || With [[Elysian Gar|guard]] activated, aggro is quickly increased to a cap of '''+1,100'''
 |-
 | {{item|Asgardian Aegis}} || With guard activated, aggro is quickly increased to a cap of '''+1,100'''
 |-

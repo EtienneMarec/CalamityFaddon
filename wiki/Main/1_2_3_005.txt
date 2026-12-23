@@ -61,7 +61,7 @@ The '''1.2.3.005''' update reworked some bosses in [[Death Mode]], renamed most 
 *Resprited [[Soul Harvester]].
 
 == Fixes ==
-*Fixed a sheeting error on [[Cloud Elemental]].
+*Fixed a sheeting error on [[Aether Valkyrie|Cloud Elemental]].
 *Fixed a multiplayer desync bug with [[Death]] and [[Revengeance]].
 *Fixed a sheeting error on [[Wulfrum armor]].
 *Fixed a sheeting error on Wulfrum Slime.

@@ -30,6 +30,6 @@ Below is a list of all NPCs in the Calamity Mod which have <code>canGhostHeal</c
 
 == Trivia ==
 *The name for <code>canGhostHeal</code> is in reference to [[Spectre armor]]'s healing effect while wearing the [[Spectre Hood]]. The variable was later used for many other items which had lifesteal effects.
-*[[Exoblade]], [[Grand Guardian]], [[Earth]], and [[Bloodsoaked Crasher]] are the only weapons with two distinct lifesteal effects each. [[Auric Tesla armor]]'s set bonus while wearing [[Auric Tesla Wire-Hemmed Visage]] has five distinct lifesteal effects.
+*[[Exoblade]], [[Grand Gar]], [[Earth]], and [[Bloodsoaked Crasher]] are the only weapons with two distinct lifesteal effects each. [[Auric Tesla armor]]'s set bonus while wearing [[Auric Tesla Wire-Hemmed Visage]] has five distinct lifesteal effects.
 
 {{Game mechanics}}

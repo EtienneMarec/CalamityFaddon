@@ -20,7 +20,7 @@ The '''1.2.2.007''' update made a few changes to [[The Devourer of Gods]], and a
 
 === Items ===
 *Renamed Daedalus Hat to [[Daedalus Hood]].
-*Reduced the dust on [[Grand Guardian]].
+*Reduced the dust on [[Grand Gar|Grand Guardian]].
 *Lowered the duration of [[Purge Guzzler]]'s beams.
 
 === Other ===

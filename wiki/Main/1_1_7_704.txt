@@ -3,7 +3,7 @@
 | patchname = Update 1.1.7.704
 | release = 4/13/2017
 }}
-The '''1.1.7.704''' update added a few new [[items]], along with several nerfs to [[Grand Guardian]], and a resprite.
+The '''1.1.7.704''' update added a few new [[items]], along with several nerfs to [[Grand Gar|Grand Guardian]], and a resprite.
 
 == Additions ==
 *Added [[Arch Amaryllis]], [[Chicken Cannon]], and [[Malachite]].
@@ -11,7 +11,7 @@ The '''1.1.7.704''' update added a few new [[items]], along with several nerfs t
 *Added [[Providence Trophy]].
 
 == Changes ==
-*Nerfed [[Grand Guardian]]'s damage from 320 to 300, made its explosions and bolts deal 75% of the weapon's damage, and its bolts now last for 2.5 seconds instead of 5.
+*Nerfed [[Grand Gar|Grand Guardian]]'s damage from 320 to 300, made its explosions and bolts deal 75% of the weapon's damage, and its bolts now last for 2.5 seconds instead of 5.
 
 === Resprites ===
 *Resprited [[Nano Purge]].

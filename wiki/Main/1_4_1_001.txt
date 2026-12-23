@@ -1020,7 +1020,7 @@ The '''1.4.1.001''' update rebalanced various aspects of the mod, with some focu
 *Nerfed [[Ghoulish Gouger]]'s damage from 160 to 150.
 *Buffed [[Golden Eagle]]'s damage from 145 to 160.
 *Buffed [[Goobow]]'s damage from 42 to 46, its use time from 24 to 19, but nerfed its knockback from 4.5 to 3.
-*Halved [[Grand Guardian]]'s healing effect, it can no longer heal off of The Devourer of Gods' phase 2's body segments, and it can now heal off of The Devourer of Thots.
+*Halved [[Grand Gar|Grand Guardian]]'s healing effect, it can no longer heal off of The Devourer of Gods' phase 2's body segments, and it can now heal off of The Devourer of Thots.
 *[[Grax]]'s [[Grax Boost]] no longer boosts melee critical strike chance.
 *Nerfed [[Greatsword of Blah]]'s damage from 410 to 280.
 *Buffed [[Gunk Shot]]'s damage from 25 to 30.
@@ -1039,7 +1039,7 @@ The '''1.4.1.001''' update rebalanced various aspects of the mod, with some focu
 *Buffed [[Lazinator]]'s damage from 30 to 40, but nerfed its use time from 6 to 9.
 *Nerfed [[Leviatitan]]'s damage from 93 to 80.
 *Buffed [[Magnetic Meltdown]]'s damage from 127 to 135.
-*Decreased [[Majestic Guard]]'s healing from 6 health per hit to 4.
+*Decreased [[Majestic Gar|Majestic Guard]]'s healing from 6 health per hit to 4.
 *Nerfed [[Mana Rose]]'s damage from 11 to 9.
 *Buffed [[Mangrove Chakram]]'s damage from 56 to 84.
 *Buffed [[Minigun]]'s damage from 310 to 390.

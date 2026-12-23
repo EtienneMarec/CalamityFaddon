@@ -89,7 +89,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 **[[Beam Sword]], [[Chlorophyte Claymore]], [[Chlorophyte Saber]], [[Christmas Tree Sword]], [[Death Sickle]], [[Enchanted Sword]], [[Flying Dragon]], [[Frostbrand]], [[Ice Blade]], [[Ice Sickle]], [[Influx Waver]], [[Meowmere]], [[Seedler]], [[Terra Blade]], [[True Excalibur]], and [[True Night's Edge]].
 *Gave the following items auto swing:
 **[[Deadly Sphere Staff]], [[Desert Tiger Staff]], [[Pygmy Staff]], [[Raven Staff]],  [[Stardust Cell Staff]], [[Tempest Staff]], [[Terraprisma]], [[Xeno Staff]], and the [[Tavernkeep|Tavernkeep sentries]].
-*Removed the hidden acceleration and run speed penalty on the [[Abyssal Diving Suit]], [[Flame-Licked Shell]], and [[Ursa Sergeant]] coverings, and on the [[Elysian Guard]] buff.
+*Removed the hidden acceleration and run speed penalty on the [[Abyssal Diving Suit]], [[Flame-Licked Shell]], and [[Ursa Sergeant]] coverings, and on the [[Elysian Gar|Elysian Guard]] buff.
 *[[Adamantite Throwing Axe]] can now only pierce 6 times instead of infinitely.
 *[[The Amalgam]] buff duration effect now affects the [[Plenty Satisfied]], [[Exquisitely Stuffed]], and [[Lucky]] buffs.
 *Nerfed [[Aquatic Discharge]]'s use time from 12 to 18.
@@ -107,7 +107,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *Decreased the [[Defense damage]] global ratio from 15% to 10%.
 *Buffed [[Desert Tiger Staff]]'s base damage from 41 to 49.
 *Nerfed [[Dragon's Breath]]'s right-click fire rate from 125% to 80%.
-*Updated the [[Dragonfire]] debuff:
+*Updated the [[Dragon Fire|Dragonfire]] debuff:
 **It now deals 180 damage a second to enemies, and causes players to lose 16 HP per second.
 **Rewrote its tooltip from "Losing life, reduced movement speed" to "Engulfed by roaring flames".
 **The following items now inflict Dragonfire instead of their previous debuffs:
@@ -323,7 +323,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *Clarified the exact movement speed bonus granted in the [[Falcon Blade]]'s tooltip.
 *The [[Frosty Flare]], [[Soul of Cryogen]], and [[Winter's Fury]] Frost Shard projectile now only plays its sound effect on enemy hits. Additionally, its volume has been decreased by 30%.
 *The [[Gem Tech armor]] tooltip is now collapsed by default and can be opened by pressing {{key|Left Shift}}.
-*Projectiles that restore HP to the player created by the Auric Tesla armor set bonuses, [[Burnt Sienna]], [[Enchantment|Indignant]] Enchantment, [[Grand Guardian]], and [[Silva armor]] set bonuses can now pass through tiles.
+*Projectiles that restore HP to the player created by the Auric Tesla armor set bonuses, [[Burnt Sienna]], [[Enchantment|Indignant]] Enchantment, [[Grand Gar|Grand Guardian]], and [[Silva armor]] set bonuses can now pass through tiles.
 *Increased the frame rate of the [[Heart of the Elements]] minions.
 *Calamity [[Launchers]] can now use Dry and Liquid Rockets as ammo.
 *Added the [[Luck]] stat to the [[Stat Meter]].

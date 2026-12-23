@@ -237,7 +237,7 @@ The '''1.4.2.103''' update made various optimizations to the mod in both its cod
 **Fireball now has a localNPCHitCooldown of 10 instead of 15 and penetrates 2 times instead of infinitely.
 **Now creates less dust.
 *Buffed [[Lunic Eye]]'s damage from 7 to 9, and its tooltip now reflects any damage boosts the player has that affects the weapon.
-*[[Majestic Guard]] can no longer heal off of [[Target Dummy|Target Dummies]].
+*[[Majestic Gar|Majestic Guard]] can no longer heal off of [[Target Dummy|Target Dummies]].
 *[[Margarita]] can now be used by quick heal and quick buff.
 *Buffed [[Marked Magnum]]'s damage from 3 to 4, and its tooltip now reflects any damage boosts the player has that affects the weapon.
 *Reworded [[Meowthrower]]'s tooltip to say "50% chance to not consume gel" instead of "Consumes gel at a 50% chance" for consistency with other ammo consumption tooltips.

@@ -167,7 +167,7 @@ The '''1.4.2.101''' update added a new set of items known as [[Rare item variant
 *[[Giant Clam]] now has 30% damage reduction.
 {{collapse bottom}}
 *[[Clam]]s now drop 8-12 [[Navystone]].
-*[[Cloud Elemental]]s now gain increased stats after Providence has been defeated.
+*[[Aether Valkyrie|Cloud Elemental]]s now gain increased stats after Providence has been defeated.
 *Increased [[Cryon]]'s chance to drop an [[Essence of Eleum]] from 33% to 50%.
 *[[Dune Splicer]]s can now drop [[Terra-cotta]] with a {{dv|6.67%|10%}} chance after [[Plantera]] has been defeated.
 *[[Earth Elemental]]s, [[Impious Immolator]]s, and [[Scorn Eater]]s are now vulnerable to Cursed Inferno.

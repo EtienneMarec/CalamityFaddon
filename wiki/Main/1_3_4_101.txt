@@ -85,7 +85,7 @@ The '''1.3.4.101''' update added [[Planetoids]], several [[furniture]] sets, and
 |-
 | 10%
 | [[Aquatic Parasite]] {{-}} [[Bone Serpent]] head {{-}} Brain of Cthulhu {{-}} [[Creeper]] {{-}} Crimulan Slime God {{-}} [[Cuttlefish]] {{-}} [[Derpling]] {{-}} Desert Scourge head {{-}} Eater of Worlds body {{-}} Ebonian Slime God {{-}} King Slime {{-}} [[Nymph]] {{-}}  [[Oarfish]] head
-| [[Cloud Elemental]] {{-}} [[Colossal Squid]] {{-}} [[Crab]] {{-}} Desert Scourge body {{-}} Lunatic Cultist {{-}} Moon Lord {{-}} [[Mothron]] {{-}} [[Pirate Captain]] {{-}} [[Sea Snail]] {{-}} Siren {{-}} Skeletron {{-}} Skeletron Hand {{-}} 
+| [[Aether Valkyrie|Cloud Elemental]] {{-}} [[Colossal Squid]] {{-}} [[Crab]] {{-}} Desert Scourge body {{-}} Lunatic Cultist {{-}} Moon Lord {{-}} [[Mothron]] {{-}} [[Pirate Captain]] {{-}} [[Sea Snail]] {{-}} Siren {{-}} Skeletron {{-}} Skeletron Hand {{-}} 
 |-
 | 15%
 | Astrageldon Slime {{-}} Brimstone Elemental {{-}} [[Catfish (enemy)|Catfish]] {{-}} Desert Scourge body {{-}} Eye of Cthulhu {{-}} [[Frogfish]] {{-}} [[Laserfish]] {{-}} Perforator Hive {{-}} Queen Bee {{-}} [[Viperfish]] {{-}} Wall of Flesh Eye
@@ -200,7 +200,7 @@ The '''1.3.4.101''' update added [[Planetoids]], several [[furniture]] sets, and
 
 === Resprites ===
 ==== Bosses and Enemies ====
-*Resprited [[Astral Slime]], [[Charred Slime]], [[Cloud Elemental]], Necroplasm.
+*Resprited [[Astral Slime]], [[Charred Slime]], [[Aether Valkyrie|Cloud Elemental]], Necroplasm.
 
 ==== Armor and Accessories ====
 *Resprited [[Aerospec Breastplate]], [[Aerospec Hat]], [[Aerospec Headgear]], [[Aerospec Helm]], [[Aerospec Helmet]], [[Aerospec Hood]], [[Aerospec Leggings]], [[Astral Breastplate]], [[Astral Helm]], [[Astral Leggings]].

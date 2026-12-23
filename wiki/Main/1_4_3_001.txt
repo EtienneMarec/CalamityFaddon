@@ -834,7 +834,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 *[[Armored Skeleton]], [[Hoplite]], and [[Skeleton Archer]] can no longer drop [[Bone Sword]] while [[Defiled Rune]] is active.
 *[[Blue Armored Bones]], [[Hell Armored Bones]], and [[Rusty Armored Bones]] now inflict [[Armor Crunch]] for 2 seconds.
 *Decreased [[Bohldohr]] knockback resistance from {{dv|10%|19%}} to {{dv|5%|14.5%}}. It can now drop [[Lihzahrd Brick]]s, [[Lihzahrd Power Cell]], and [[Solar Tablet Fragment]]. It can now also spawn before Plantera is defeated.
-*[[Cloud Elemental]], Cnidrion, Earth Elemental, and Plaguebringer now each have a natural spawn limit of 1.
+*[[Aether Valkyrie|Cloud Elemental]], Cnidrion, Earth Elemental, and Plaguebringer now each have a natural spawn limit of 1.
 *Defiled Rune now affects the drop rate of [[Butcher's Chainsaw]], [[Cascade]], [[Defective Sphere]], [[Harpoon]], [[Lizard Egg]], [[Money Trough]], [[Neptune's Shell]], [[Psycho Knife]], [[Shark Tooth Necklace]], [[Tally Counter]], [[Toxic Flask]], and [[Unholy Trident]].
 *Defiled Rune no longer affects the drop rate of Giant Harpy Feather if the enemies are spawned from statues.
 *Defiled Rune no longer affects the drop rate of [[Honeyed Goggles]], [[Inferno Fork]], [[Rifle Scope]], [[Shadowbeam Staff]], and [[Spectre Staff]].
@@ -1011,7 +1011,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 **[[Providence, the Profaned Goddess (Lore)]] reduces max health by 20%. Buffed its positive effect from a 1.05x damage multiplier to 1.1x.
 **[[The Devourer of Gods (Lore)]] causes the player to take 10% more damage from all sources.
 **[[Calamitas (Lore)]] now instantly kills the player while under the effects of [[Chaos State]] or [[Scarf Cooldown]].
-*[[Moon Bite]] now prevents [[lifesteal]] from [[Burnt Sienna]], [[Essence Flayer]], [[Grand Guardian]], [[Phoenix Blade]], [[Rare Elemental in a Bottle]], and [[Terra-cotta]].
+*[[Moon Bite]] now prevents [[lifesteal]] from [[Burnt Sienna]], [[Essence Flayer]], [[Grand Gar|Grand Guardian]], [[Phoenix Blade]], [[Rare Elemental in a Bottle]], and [[Terra-cotta]].
 *[[Rage Meter]] no longer resets to zero when getting hit while the meter is full.
 *Buffed [[Shardlight Pickaxe]]'s tool speed from 8 to 6.
 *Nerfed various trap damage in Revengeance and Death Mode:
@@ -1281,7 +1281,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 *[[Gelitic Blade]] swing
 *[[God Slayer armor]] dart, blaze, orb, and phantom
 *[[Golden Gun]] projectile
-*[[Grand Guardian]] swing
+*[[Grand Gar|Grand Guardian]] swing
 *[[Greentide]] swing
 *[[Hardened Honeycomb]] projectile
 *[[Heavenfallen Stardisk]] disk and energy
@@ -1478,7 +1478,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 *[[Gladiator's Locket]] minions
 *[[God Slayer armor]] mechworm
 *[[Godly Soul Artifact]] minions
-*[[Grand Guardian]] explosion and bolt
+*[[Grand Gar|Grand Guardian]] explosion and bolt
 *[[Greentide]] tooth
 *[[Heart of the Elements]] minions
 *[[Hellkite]] explosion

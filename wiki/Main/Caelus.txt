@@ -568,7 +568,7 @@ Above 7.5% altitude, normal [[Torch]]es and all [[Lamp]]s, [[Lanterns]] and [[Ca
 | Clouds will stop generating and [[Aero Slime]]s will stop spawing.
 |-
 | 7.5%
-| The sun fully fades to white, the player begins losing breath, [[Harpy|Harpies]], [[Wyvern]]s, [[Sunskater]]s, and [[Cloud Elemental]]s will stop spawning, and [[tgc:Hair Dyes#Types|Depth Hair Dye]] starts dying the player's hair black.
+| The sun fully fades to white, the player begins losing breath, [[Harpy|Harpies]], [[Wyvern]]s, [[Sunskater]]s, and [[Aether Valkyrie]]s will stop spawning, and [[tgc:Hair Dyes#Types|Depth Hair Dye]] starts dying the player's hair black.
 |-
 | 0%
 | Bottom of the subworld.

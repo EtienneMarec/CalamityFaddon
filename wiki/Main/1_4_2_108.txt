@@ -13,7 +13,7 @@ The '''1.4.2.108''' update expanded upon [[Fishing]] by adding in several new it
 *Added [[Bloodstained Glove]], [[Electrician's Glove]], [[Fantasy Talisman]], [[Filthy Glove]], and [[Vampiric Talisman]].
 *Added [[Dragoon Drizzlefish]], [[Sea's Searing]], [[Spadefish]], and [[Sparkling Empress]].
 *Added [[Aldebaran Alewife]], [[Auric Tesla Bar]], [[Bloodfin]], [[Brimlish]], [[Brimstone Crate]], [[Brimstone Fish]], [[Chaotic Fish]], [[Coastal Demonfish]], [[Coralskin Foolfish]], [[Crag Bullhead]], [[Glimmering Gemfish]], [[Greenwave Loach]], [[Prismatic Guppy]], [[Scarred Angelfish]], [[Shadowfish]], [[Slurpfish]], [[Solar Veil]], [[Stat Meter]], [[Stuffed Fish]], [[Sunken Crate]], and [[Sunken Sailfish]].
-*Added [[Abyssal Madness]], [[Abyssal Madness Cooldown]], [[Blood Frenzy]], [[Blood Frenzy Cooldown]], [[Bloodflare Soul Cooldown]], [[Elysian Guard]], [[Tarragon Cloak]], [[Tarragon Cloak Cooldown]], [[Tarragon Immunity]], and [[Tarragon Immunity Cooldown]].
+*Added [[Abyssal Madness]], [[Abyssal Madness Cooldown]], [[Blood Frenzy]], [[Blood Frenzy Cooldown]], [[Bloodflare Soul Cooldown]], [[Elysian Gar|Elysian Guard]], [[Tarragon Cloak]], [[Tarragon Cloak Cooldown]], [[Tarragon Immunity]], and [[Tarragon Immunity Cooldown]].
 *Added [[Serpent's Bite]].
 *Added [[Radiating Crystal]] and [[Rusted Jingle Bell]].
 *Added [[Astral Clay]], [[Astral Snow]], [[Celestial Remains]], and [[Novae Slag]].

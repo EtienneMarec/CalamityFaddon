@@ -41,7 +41,7 @@ The '''1.2.0.003''' update made changes to the buy prices for most late [[Hardmo
 **[[Profaned Shard]]s are now sold for {{pc|10}} instead of {{pc|1}}.
 
 === Resprites ===
-*Resprited [[Aftershock]], [[Crimsaber]], [[Earthen Pike]], [[Ichor Spear]], [[Majestic Guard]], [[Pwnagehammer]], [[Red Sun]], and [[Slag Magnum]].
+*Resprited [[Aftershock]], [[Crimsaber]], [[Earthen Pike]], [[Ichor Spear]], [[Majestic Gar|Majestic Guard]], [[Pwnagehammer]], [[Red Sun]], and [[Slag Magnum]].
 *Resprited [[Hemagrape|Blood Orange]], [[Dragonfruit]], [[Sambucus Fruit|Elderberry]], and [[Miracle Fruit]].
 *Resprited hearts granted by the Hemagrape|Blood Orange, Dragonfruit, Elderberry, and Miracle Fruit.
 *Resprited [[Mourningstar]]'s projectile.

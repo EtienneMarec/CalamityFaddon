@@ -118,7 +118,7 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 *[[The Torch God]] now only deals 1 damage in all difficulties. However, its projectiles will always inflict one of eight debuffs:
 **[[Brimstone Flames]] for 5 seconds
 **[[Cursed Inferno]] for 5 seconds
-**[[Dragonfire]] for 5 seconds
+**[[Dragon Fire|Dragonfire]] for 5 seconds
 **[[God Slayer Inferno]] for 2.5 seconds
 **[[Holy Flames]] for 5 seconds
 **[[On Fire!]] for 10 seconds
@@ -271,7 +271,7 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 *Renamed Blighted Eyes (buff) to [[Entropy's Vigil (buff)]]
 *Renamed Cadance to [[Cadance's Grace]]
 *Renamed Devourer Cart (buff) to [[The Cart of Gods (buff)]]
-*Renamed Dragon Fire to [[Dragonfire]].
+*Renamed Dragon Fire to [[Dragon Fire|Dragonfire]].
 *Renamed Marked to [[Marked for Death]]
 *Renamed Redtide Sword to [[Urchin Mace]].
 *Renamed Seabow to [[Reed Blowgun]].

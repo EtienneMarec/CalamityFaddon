@@ -272,7 +272,7 @@ The '''1.2.1.001''' update overhauled the [[Supreme Calamitas]] fight and added 
 *Nerfed [[Ghoulish Gouger]]'s damage from 250 to 100.
 *Nerfed [[Gilded Proboscis]]' damage from 280 to 240.
 *Buffed [[Golden Eagle]]'s damage from 58 to 88.
-*Nerfed [[Grand Guardian]]'s damage from 275 to 200.
+*Nerfed [[Grand Gar|Grand Guardian]]'s damage from 275 to 200.
 *Nerfed [[Greatsword of Blah]]'s damage from 350 to 200.
 *Nerfed [[Greatsword of Judgement]]'s damage from 100 to 66.
 *Renamed THIS WEAPON IS A REFERENCE TO WARFRAME OH MAH GAWD to [[Soma Prime|Gun]], and nerfed its damage from 550 to 200.
