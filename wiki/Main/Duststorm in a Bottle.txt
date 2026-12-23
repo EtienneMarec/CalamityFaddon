@@ -21,6 +21,8 @@ The '''Duststorm in a Bottle''' is a craftable [[Hardmode]] [[Bombs|bomb]] that 
 
 Performing a [[stealth strike]] with the Duststorm in a Bottle causes more dust clouds to be spawned, as well as increasing the duration of the clouds.
 
+In Calamity++, holding left-click before the throw generates stealth, but the bottle shatters sooner, and in the hand of the player if held for too long. Its stealth strike leaks dust clouds for a few seconds.
+
 {{Modifier|Spy}}
 
 == Crafting ==

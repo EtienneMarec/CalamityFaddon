@@ -32,6 +32,8 @@
 
 The '''Greentide''' is a [[Hardmode]] [[broadsword]] with autoswing, which is dropped by the [[Leviathan and Anahita]]. Upon striking an enemy with it, teeth will rain from the sky towards the cursor's position. Each tooth will inflict the [[Poisoned]] and [[Venom]] [[debuffs]] for 5 seconds.
 
+In Calamity++, it launches four teeth and a stronger piercing one with each swing, and hits with the blade create two jaws that close on the enemy closest to the cursor.
+
 {{modifier|melee}}
 
 == Trivia ==

@@ -27,6 +27,8 @@ The '''Profaned Partisan''' is a craftable Godseeker Mode [[javelin]] that is an
 
 Performing a [[stealth strike]] with the Profaned Partisan will cause the next spear thrown to periodically spawn small Profaned Spears that fly alongside the main spear. Profaned Spears bounce and home onto enemies after colliding with a block.
 
+In Calamity++, the spear splits into small spears when it hits an enemy. The one of its stealth strike stays in the enemy for 10 seconds, during which the other spears shatter into exploding stars.
+
 {{Modifier|rogue}}
 
 == Crafting ==

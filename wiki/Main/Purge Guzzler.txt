@@ -33,6 +33,8 @@
 
 The '''Purge Guzzler''' is a Godseeker Mode [[magic gun]] dropped by [[Providence, the Profaned Goddess]]. It fires a spread of 3 holy beams, which can pierce two enemies. Each enemy hit spawns an explosion which inflicts the [[On Fire!]] [[debuff]].
 
+In Calamity++, it fires a barrage of holy rays that converge into two sweeping beams.
+
 {{Modifier|magic}}
 
 == Crafting ==

@@ -37,6 +37,8 @@ Performing a [[stealth strike]] with the Deep Wounder will cause the next hatche
 
 This weapon deals 500% damage to [[Amazon]] and [[Amazon Prime]].
 
+In Calamity++, the hatchet of its stealth strike sticks to enemies and releases water projectiles, which then fly at the closest enemy.
+
 {{Modifier|rogue}}
 
 == Notes ==

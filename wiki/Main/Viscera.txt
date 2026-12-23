@@ -20,6 +20,8 @@ The '''Viscera''' is a craftable Godseeker Mode [[wand]]. It acts similarly to t
 
 The beam's base healing value is 1, which gets multiplied by 1.4 for each time it bounces off of tiles or hits an enemy. The beam can only bounce or pierce 9 times, therefore capping the max healing per beam at about 8.
 
+In Calamity++, it fires a barrage of piercing beams, each stronger than the one before, and the last one explodes. The first enemy hit by each beam releases blood orbs that shorten [[Potion Sickness]].
+
 {{Modifier|magic}}
 
 == Crafting ==

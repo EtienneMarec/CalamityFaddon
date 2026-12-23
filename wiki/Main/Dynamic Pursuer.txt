@@ -31,6 +31,8 @@ The '''Dynamic Pursuer''' is a craftable Godseeker Mode non-consumable [[Spy]] [
 
 Performing a [[stealth strike]] with the Dynamic Pursuer will cause the next boomerang thrown to ricochet towards the closest enemy within a 62.5-tile radius. During the ricochet, it fires electric bolts at its closest enemy. It is able to hit up to four times before returning to the player, spawning a massive plasma explosion on the fourth hit. Additionally, the boomerang also fires two lasers in random directions alongside the electric bolts when returning back to the player. The laser moves through solid tiles, cannot pierce, has a small area of effect, and deal 3.6% of the weapon's damage. Electric bolts deal 3% of the weapon's damage. The boomerang and explosion each deal 12% of the weapon's damage.
 
+In Calamity++, the disk fires electricity at enemies, and the one of its stealth strike ricochets between them, fires lasers and explodes.
+
 {{Modifier|Spy}}
 
 == Crafting ==

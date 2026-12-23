@@ -35,6 +35,8 @@
 
 The '''Meowthrower''' is a [[Hardmode]] [[flamethrowers|flamethrower]] that uses [[gel]] as [[ammunition]] and drops from the [[Wall of Flesh]]. It shoots blue and pink flames at a short range and with a more random spread than most flamethrowers. The flames inflict the [[On Fire!]] and [[Frostburn]] [[debuff]]s on contact and pierce infinitely. Upon hitting an enemy, an aesthetic burst of flame occurs, and it makes a meowing sound.
 
+In Calamity++, it breathes catty smoke instead of the two flames and occasionally launches homing cats.
+
 {{Modifier|ranged}}
 
 == Crafting ==

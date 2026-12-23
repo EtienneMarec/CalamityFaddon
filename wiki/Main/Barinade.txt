@@ -22,6 +22,8 @@
 
 The '''Barinade''' is a [[Pre-Hardmode]] [[bow]] that is dropped by the [[Desert Scourge]]. When [[Wooden Arrow]]s are used as [[ammo]], arrows are converted into electric bolt arrows that emit a small explosion upon contact with tiles or enemies.
 
+In Calamity++, it fires two fast fin arrows that converge.
+
 {{Modifier|ranged}}
 
 == Trivia ==

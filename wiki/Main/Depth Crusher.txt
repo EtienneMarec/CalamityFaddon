@@ -29,6 +29,8 @@
 
 The '''Depth Crusher''' is a [[Pre-Hardmode]] [[hammer]] that is dropped by [[Moray Eel]]s. When swung, it releases aesthetic water droplet particles and inflicts the [[Crush Depth]] [[debuff]] upon striking enemies.
 
+In Calamity++, the hammer is thrown: it ricochets off tiles and enemies, and releases water energy when it hits a tile.
+
 {{modifier|harvest}}
 
 == Crafting ==

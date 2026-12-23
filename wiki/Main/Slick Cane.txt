@@ -19,6 +19,8 @@ The '''Slick Cane''' is a [[Hardmode]] [[rogue weapon]] that is purchased from t
 
 Performing a [[stealth strike]] with the Slick Cane will cause the next cane to have a 1/15 chance to force the enemy hit to drop one to three gold coins.
 
+In Calamity++, it increases movement speed by 20% while held, and its stealth strike makes shadow hands attack the enemy.
+
 {{Modifier|rogue}} However, '''Frenzying''' may be a better choice for gathering money.
 
 == Notes ==

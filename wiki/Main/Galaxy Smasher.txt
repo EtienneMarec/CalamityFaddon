@@ -32,6 +32,8 @@
 
 The '''Galaxy Smasher''' is a craftable Godseeker Mode [[boomerang]]. It is the direct upgrade to the [[Stellar Contempt]]. It repeatedly throws high velocity hammers at a short range, which can pass through tiles. Upon contact with a target, the hammer will inflict the [[God Slayer Inferno]] and summon five Nebula lasers to strike at the target's position, inflicting the [[Frostburn]] and [[On Fire!]] [[debuff]]s.
 
+In Calamity++, the hammer is affected by gravity and returns after a hit. Consecutive hits summon more and more cosmic shards, and the eighth one makes the next strike far more powerful.
+
 {{modifier|meleealt}}
 
 == Crafting ==

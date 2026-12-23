@@ -17,6 +17,8 @@
 
 The '''Speed Blaster''' is a craftable [[Hardmode]] [[Ranged weapons|ranged weapon]] that acts as a direct upgrade to the vanilla [[Paintball Gun]]. It fires in rapid bursts of six paintballs, and like the Paintball Gun, it does not consume ammo, making it a very reliable weapon. Its high damage potential is somewhat offset by the gravity effect drop and relatively low projectile velocity.
 
+In Calamity++, it fires a continuous stream of paintballs, and right-clicking ejects a stream of paint that propels the player, with a 5 second cooldown. During the cooldown, the gun fires faster and more accurately.
+
 {{Modifier|ranged}}
 
 == Crafting ==

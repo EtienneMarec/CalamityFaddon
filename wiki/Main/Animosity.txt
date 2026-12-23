@@ -22,6 +22,8 @@
 
 The '''Animosity''' is a [[Hardmode]] [[gun]] dropped by [[Calamitas]]. Its left click attack is slow but accurate and fires a [[High Velocity Bullet|high velocity]] shot that does heavy damage. Its right click attack is fast and fires a rapid burst of three shots.
 
+In Calamity++, left-clicking fires a tight shotgun blast that inflicts [[Brimstone Flames]], and right-clicking a powerful round that inflicts [[Marked for Death]].
+
 {{Modifier|ranged}}
 
 == Notes ==

@@ -22,6 +22,8 @@ The '''Contaminated Bile''' is a craftable [[Pre-Hardmode]] [[bombs|bomb]]. It f
 
 Performing a [[stealth strike]] with the Contaminated Bile will cause the resulting flask to form a larger and longer-lasting explosion.
 
+In Calamity++, its flask leaves a lingering cloud, and its stealth strike makes sulphuric bubbles rise from it.
+
 {{Modifier|rogue}}
 
 == Crafting ==

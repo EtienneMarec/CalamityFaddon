@@ -27,6 +27,8 @@ The '''Mirror Blade''' is a Godseeker Mode [[broadsword]] that autoswings. It is
 
 If an enemy is struck by the blade, the amount of contact damage that enemy deals is added to the weapon's damage. It cannot deal more than 750 damage.
 
+In Calamity++, hitting an enemy or a hostile projectile summons up to 10 mirror shards that orbit the player. Holding right-click gathers them into a shield.
+
 {{modifier|melee}}
 
 == Notes ==

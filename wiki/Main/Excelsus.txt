@@ -41,6 +41,8 @@
 
 The '''Excelsus''' is a Godseeker Mode [[broadsword]] that is dropped by [[The Devourer of Gods]]. When swung, three spinning energy swords are thrown from the blade at slightly varying speeds and velocities. They can be blue, pink, or both blue and pink, however they all function identically. They can pierce two enemies before dissipating on the third and slow down when hitting tiles. Striking an enemy directly with the sword will cause a fountain of five fast gravity-affected lasers to spray into the air from the point of contact. All of the Excelsus's projectiles inflict the [[Frostburn]] [[debuff]] for 10 seconds.
 
+In Calamity++, it is swung in a combo of three: a close-range slash, a slash that launches a projectile, and a last one that launches an exploding projectile at the cursor.
+
 {{modifier|melee}}
 
 == Crafting ==

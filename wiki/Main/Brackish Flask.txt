@@ -37,6 +37,8 @@ The '''Brackish Flask''' is a [[Hardmode]] [[Bombs|bomb]] (Although can be obtai
 
 Performing a [[stealth strike]] with the Brackish Flask causes it to deal 85% damage and release a large brackish spear spike upwards from the point of impact, that acts similarly to [[Atlantis]], going through walls and enemies dealing 85% damage. Additionally, other projectiles spawned by the weapon will deal 42.5% damage.
 
+In Calamity++, the flask returns to the player. It glows after a short while, and hitting an enemy at that moment releases four water spears; its stealth strike creates six of them and a vortex that heals players.
+
 {{Modifier|rogue}}
 
 == Notes ==

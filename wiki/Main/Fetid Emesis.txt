@@ -30,6 +30,8 @@
 }}
 The '''Fetid Emesis''' is a Godseeker Mode [[gun]] that is dropped by [[Mauler]]s. It rapidly fires bullets and has a small chance of firing a slow-moving rotten chunk that sticks to enemies, damaging them and inflicting the [[Sulphuric Poisoning]] debuff.
 
+In Calamity++, it fires faster and faster until its barrel overheats, then vomits a spread of fetid chunks and has to cool down before firing again.
+
 {{Modifier|ranged}}
 
 == Crafting ==

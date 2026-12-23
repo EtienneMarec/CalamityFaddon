@@ -19,6 +19,8 @@ The '''Blazing Star''' is a craftable [[Hardmode]] [[Spy]] [[boomerang]] that ca
 
 Performing a [[stealth strike]] with Blazing Stars will cause all of the stars in the stack to be thrown at once, and will cause all of the aforementioned stars to each deal 155% damage and pierce infinitely.
 
+In Calamity++, it cannot be stacked: a single glaive ricochets between enemies, and can hit the same one again after bouncing off a tile. Its stealth strike shreds the first enemy hit and creates rings of orbiting glaives.
+
 {{Modifier|none}}
 
 == Crafting ==

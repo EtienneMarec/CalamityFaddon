@@ -29,6 +29,8 @@ The '''Molten Amputator''' is a Godseeker Mode [[Spy]] [[boomerang]] that drops 
 
 Performing a [[stealth strike]] with the Molten Amputator will cause the next scythe thrown to occasionally release Molten Globs as it travels. Additionally, enemies will release more globs when they are hit.
 
+In Calamity++, it throws scythes that linger at the cursor, and right-clicking recalls them, with heavy damage to the enemies they are in. With enough stealth, right-clicking empowers the next 30 scythes instead.
+
 {{Modifier|Spy}}
 
 == Crafting ==

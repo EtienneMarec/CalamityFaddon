@@ -26,6 +26,8 @@ The '''Meteor Fist''' is a craftable [[Pre-Hardmode]] [[Bombs|bomb]] that fires 
 
 Performing a [[stealth strike]] with the Meteor Fist will cause the next fist thrown to bounce between enemies up to four times before exploding.
 
+In Calamity++, it fires a rocket fist that seeks the cursor and accelerates. Its stealth strike accelerates at once and drops a meteorite on the enemy.
+
 {{Modifier|rogue}}
 
 == Crafting ==

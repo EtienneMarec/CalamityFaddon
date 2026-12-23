@@ -35,6 +35,8 @@
 
 The '''Flak Toxicannon''' is a [[Hardmode]] [[ranged weapon]] that drops from [[Flak Crab]]s. When used, it fires sulphur cross blasts that explode after traveling a short distance or after contacting a block or [[enemy]]. When a sulphur cross explodes, it releases up to three acid rain droplets that damage enemies. Attempting to fire this weapon to the side or below will cause the Flak Toxicannon to not fire at all. Unlike most ranged weapons, the Flak Toxicannon does not require ammo to fire.
 
+In Calamity++, it uses rockets as ammo to fire a toxic shell, which bursts into a cone of sludge at the position of the cursor.
+
 {{Modifier|ranged}}
 
 == Crafting ==

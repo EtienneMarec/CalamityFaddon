@@ -25,6 +25,8 @@
 }}
 The '''Hellborn''' is a [[Hardmode]] [[gun]] that drops from the [[Brimstone Elemental]]. The gun fires three to five bullets per shot in an uneven spread. If [[Musket Ball]]s are used as [[ammo]], they are transformed into explosive bullets that can damage the player. The gun itself also deals contact damage to enemies, an uncommon property for a ranged weapon that it shares with weapons such as [[Marnite Bayonet]] and [[Helstorm]]. If the gun touches an enemy, a massive explosion is created, and the gun gains increased damage, fire rate, and knockback for 10 seconds. The contact damage from the gun is 10 times greater than the damage of the bullets. Enemies that take contact damage from the gun will be inflicted with the [[On Fire!]] debuff.
 
+In Calamity++, holding left-click twirls the gun, which damages nearby enemies and loads up to 12 rounds. Holding right-click uses one round to fire a giant energy sphere with a strong recoil.
+
 {{Modifier|ranged}}
 
 == Notes ==

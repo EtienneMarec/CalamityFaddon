@@ -26,6 +26,8 @@ The '''Sealed Singularity''' is a craftable Godseeker Mode [[bombs|bomb]] that h
 
 Performing a [[stealth strike]] with the Sealed Singularity causes the black hole to last 8 seconds and pull enemies from farther away.
 
+In Calamity++, holding left-click before the throw generates stealth but burns the fuse, and the bomb explodes in the hand of the player if held for too long. When its field collapses, the singularity seeks the strongest enemy it hit.
+
 {{Modifier|rogue}}
 
 == Crafting ==

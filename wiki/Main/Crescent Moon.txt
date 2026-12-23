@@ -26,6 +26,8 @@
 
 The '''Crescent Moon''' is a craftable Godseeker Mode [[flail]] that auto-swings. The flail passes through tiles. When swung, it leaves behind homing crescent moons that deal 40% of the weapon's base damage. It behaves similarly to the [[Solar Eruption]].
 
+In Calamity++, the flail releases its homing moons at the end of its path. Spinning it by holding left-click generates Starbursts; with 20 of them, the flail can explode and summon Scorpius.
+
 {{modifier|meleealtlate}}
 
 == Crafting ==

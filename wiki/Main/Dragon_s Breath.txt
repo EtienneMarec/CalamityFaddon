@@ -29,6 +29,8 @@
 
 The '''Dragon's Breath''' is a Godseeker Mode [[gun]] that is dropped by [[Jungle Dragon, Yharon]]. When left clicking with the weapon, it fires a spread of 6 bullets, followed by a spread of 6 fast exploding Dragon's Breath rounds, both in even spreads. Right clicking shoots two rounds of three bullets and three Dragon's Breath rounds in a more random spread.
 
+In Calamity++, it is held and fires blasts of Dragonfire faster and faster. After firing for long enough, it uses a cartridge of energy to shoot a beam that consumes no ammo, then returns to its first fire rate.
+
 {{Modifier|ranged}}
 
 == Trivia ==

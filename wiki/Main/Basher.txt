@@ -19,6 +19,8 @@
 
 The '''Basher''' is a craftable [[Pre-Hardmode]] [[true melee]] [[broadsword]] with autoswing. On hit, it inflicts the [[Irradiated]] [[debuff]] onto enemies.
 
+In Calamity++, each hit also knocks the player back.
+
 {{modifier|melee}}
 
 == Crafting ==

@@ -44,6 +44,8 @@ The '''Supernova''' is a craftable Godseeker Mode [[Spy]] [[Bombs|bomb]]. It thr
 
 Performing a [[stealth strike]] with the Supernova will release Supernova energies along the trajectory of the bomb and continues until the bomb explodes.
 
+In Calamity++, holding left-click generates stealth and right-clicking throws the bomb without it. The bomb tracks enemies, returns to the player if it finds none, and its explosion drags in weak enemies.
+
 {{Modifier|Spy}}
 
 == Crafting ==

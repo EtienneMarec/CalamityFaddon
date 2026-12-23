@@ -25,6 +25,8 @@
 
 Performing a [[stealth strike]] with the Equanimity will cause the next boomerang thrown to release additional light and dark shards.
 
+In Calamity++, the disk ricochets between enemies and confuses them, with homing light shards and piercing dark shards in turn. Its stealth strike causes an explosion with every ricochet.
+
 {{Modifier|Spy}}
 
 == Crafting ==

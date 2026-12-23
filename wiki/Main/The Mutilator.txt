@@ -17,6 +17,8 @@
 }}
 '''The Mutilator''' is a Godseeker Mode [[broadsword]]. It does not fire a projectile, but striking an enemy below 20% life will cause a "bloodsplosion" to occur that spawns multiple [[heart]]s. As with most [[Bloodstone]] weapons, it has very high damage for its tier and swings quickly compared to other similar swords.
 
+In Calamity++, its hits increase its own damage, and at full charge they cause an explosion of blood orbs, which shorten [[Potion Sickness]] instead of healing.
+
 {{modifier|melee}}
 
 == Crafting ==

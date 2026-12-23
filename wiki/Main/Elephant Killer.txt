@@ -21,6 +21,8 @@ Like the Magnum and Lightning Hawk, it uses [[Magnum Rounds]] as ammunition, whi
 
 Once a boss is spawned, the Elephant Killer is only fireable three times until the boss is defeated.
 
+In Calamity++, it is a rogue weapon: throwing it restores 25% of the maximum stealth on hit, and right-clicking spends 10% of it to fire a shot that always critically strikes. Its stealth strike fires a spectral elephant that empowers the shots passing through it.
+
 {{Modifier|none}}
 
 == Crafting ==

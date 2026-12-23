@@ -25,6 +25,8 @@
 
 The '''Phantasmal Fury''' is a craftable Godseeker Mode [[wand]] that is an upgraded version of the [[Spectre Staff]]. The main shot leaves a trail of smaller bolts similar to the Spectre Staff. These bolts quickly home in on enemies within range. When the main shot impacts an enemy or block, it explodes into 8 bolts.
 
+In Calamity++, it casts a vortex of homing souls around the player, which repels enemies and flies towards the cursor after a few seconds.
+
 {{Modifier|magic}}
 
 == Crafting ==

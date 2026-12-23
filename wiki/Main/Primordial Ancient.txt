@@ -23,6 +23,8 @@
 
 The '''Primordial Ancient''' is a craftable Godseeker Mode [[Spell tomes|spell tome]]. As a direct upgrade to the [[Primordial Earth]], it fires large blasts of dust at an incredibly high velocity and rate, and to a relatively far distance. The dust blasts can pass through tiles and will pierce five enemies before bursting upon hitting the sixth.
 
+In Calamity++, it casts five sand blasts that converge at the cursor and create a giant explosion. Cast at full mana without [[Mana Sickness]], it also gives a buff to the player and to the allies it hits.
+
 {{Modifier|magic}}
 
 == Crafting ==

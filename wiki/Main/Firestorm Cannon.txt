@@ -26,6 +26,8 @@ The Firestorm Cannon has two firing modes, both of which [[Autoswing|have auto-u
 *Left click will fire a constant but inaccurate stream of piercing flares; sometimes firing two flares at once. These flares disappear very quickly after sticking to a tile.
 *Right click fires an inaccurate spread of four or five flares. These flares do not pierce but last a bit longer when sticking to tiles. These flares deal 140% of the weapon's damage.
 
+In Calamity++, it builds up heat while it fires. Too much of it makes the weapon unusable for a short time and sets the player on fire; right-clicking puts it away without losing the heat.
+
 {{Modifier|ranged}}
 
 [[File:Firestorm Cannon (demo).gif|frame|right|Both attacks, left then right click.]]

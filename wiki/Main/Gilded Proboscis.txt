@@ -26,6 +26,8 @@
 
 The '''Gilded Proboscis''' is a [[Hardmode]] Mode [[spear]] that is dropped from [[The Magnificent Lightning Avian]]. It [[Lifesteal|heals]] the player for 1 HP each time it deals damage.
 
+In Calamity++, left-clicking charges a thrust that is stronger the longer it is held, and right-clicking dashes forward with an upward strike. It steals life in proportion to the damage and always critically strikes.
+
 {{modifier|meleealtlate}}
 {{-}}
 {{Master Template Weapons

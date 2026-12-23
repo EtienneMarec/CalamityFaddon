@@ -31,6 +31,8 @@
 
 The '''Oblivion''' is a [[Hardmode]] [[Yoyos|yoyo]] dropped by [[Calamitas]]. While in use, it fires brimstone lasers at nearby enemies which deal half of the yoyo's damage. Both the lasers and the yoyo inflict [[Brimstone Flames]].
 
+In Calamity++, it releases homing hellblasts, faster as the yoyo hits enemies. At full charge, it bursts into brimstone darts, or shatters for heavy damage if it hits an enemy.
+
 {{modifier|meleealt}}
 
 == Crafting ==

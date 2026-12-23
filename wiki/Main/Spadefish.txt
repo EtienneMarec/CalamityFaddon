@@ -16,6 +16,8 @@
 
 The '''Spadefish''' is a [[Pre-Hardmode]] [[pickaxe]] that can be [[Fishing|fished up]] in the [[Underground]] Layer with a 2.5% chance. It can mine up to {{item|Gold Ore}} and {{item|Platinum Ore}}. Though it has a very low pickaxe power, its [[mining speed]] is higher than most other pickaxes of its tier.
 
+In Calamity++, it is a rogue weapon that is thrown at enemies. Shift-right-clicking it in the inventory allows it to break tiles.
+
 {{Modifier|harvest}}
 
 == Trivia ==

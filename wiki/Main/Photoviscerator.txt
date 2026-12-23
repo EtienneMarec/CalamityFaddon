@@ -42,6 +42,8 @@ When the Photoviscerator's flames, flares, and sparks hit an enemy, they will in
 *[[Frostburn]] (2.5 seconds)
 *[[On Fire!]] (3 seconds)
 
+In Calamity++, it emits a continuous beam that inflicts Miracle Blight, and right-clicking fires homing exo flares that stick to enemies.
+
 {{Modifier|ranged}}
 
 == Crafting ==

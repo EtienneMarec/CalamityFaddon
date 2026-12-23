@@ -22,6 +22,8 @@
 }}
 The '''Lacerator''' is a craftable Godseeker Mode [[Yoyos|yoyo]] made from [[Bloodstone Core]]s. It grants +2 life regeneration upon hitting an enemy which resets after being hit by an enemy, or after 60 seconds.
 
+In Calamity++, its hits conjure a bloody saw that grows stronger the more often the yoyo hits. The edge of the saw tears blood orbs out of enemies, which shorten [[Potion Sickness]].
+
 {{modifier|meleealtlate}}
 
 == Crafting ==

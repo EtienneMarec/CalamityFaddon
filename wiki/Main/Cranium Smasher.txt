@@ -26,6 +26,8 @@ The '''Cranium Smasher''' is a [[Hardmode]] [[Bombs|bomb]] that drops from the [
 
 Performing a [[stealth strike]] with the Cranium Smasher causes it to deal 175% damage and fire a disk that will explode on enemy hits and can pierce nine enemies before disappearing on its next impact. This disk will explode on contact with blocks.
 
+In Calamity++, it alternates between piercing disks that roll and explosive ones, and its stealth strike embeds into the enemy and explodes several times.
+
 {{Modifier|rogue}}
 {{-}}
 {{Master Template Weapons

@@ -20,6 +20,8 @@ It exclusively uses [[Explosive Shotgun Shell]]s as [[ammo]], which can be bough
 
 Once a boss is spawned, the Hydra is only fireable once until the boss is defeated or until it despawns after the player is killed.
 
+In Calamity++, it fires three blood globs that inflict [[Venom]] and grows a gun head every 3 seconds, up to three. Left-clicking makes the heads fire, and right-clicking launches them as explosives.
+
 {{Modifier|none}}
 
 == Crafting ==

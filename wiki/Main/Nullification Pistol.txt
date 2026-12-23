@@ -32,6 +32,8 @@ The '''Nullification Pistol''' is a [[Hardmode]] [[Ranged weapons|ranged weapon]
 *Increase [[defense]] by 5
 *Decrease defense by 5
 
+In Calamity++, it does not alter enemies. Right-clicking swaps between positive energy, which splits into three piercing beams, and negative energy, which fires rapidly and homes in; each mode weakens with use and recovers when swapped.
+
 {{Modifier|ranged}}
 
 == Crafting ==

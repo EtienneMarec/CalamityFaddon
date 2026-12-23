@@ -22,6 +22,8 @@
 
 The '''Downpour''' is a [[Hardmode]] [[wand]] dropped by the [[Aquatic Scourge]]; it can be considered an indirect upgrade to the [[Storm Spray]]. It fires a stream of water that, at evenly spaced points throughout, drips extra streams of water downward.
 
+In Calamity++, it fires a stream of sand instead of water, which falls after hitting an enemy and explodes when it expires.
+
 {{Modifier|magic}}
 
 {{-}}

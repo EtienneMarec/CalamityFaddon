@@ -21,6 +21,8 @@
 }}
 }}The '''Shadethrower''' is a craftable [[Pre-Hardmode]] [[flamethrowers|flamethrower]] that is also dropped by [[The Hive Mind]]. It fires multiple dark flame-like particles that have infinite piercing but with limited range.
 
+In Calamity++, it spits clouds of shade that inflict Brain Rot.
+
 {{Modifier|ranged}}
 
 == Crafting ==

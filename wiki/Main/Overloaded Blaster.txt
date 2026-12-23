@@ -28,6 +28,8 @@
 }}
 The '''Overloaded Blaster''' is a [[Pre-Hardmode]] [[Flamethrowers|flamethrower]] that is dropped by [[The Slime God]]. It fires a spray of 5 small projectiles in a wide, random spread. The projectiles bounce once off of tiles, then fall to the ground once they bounce.
 
+In Calamity++, it fires slime pearls that bounce off walls at high speed. Once they come to a stop, they overload: they deal 60% more damage, but no longer pierce.
+
 {{Modifier|ranged}}
 
 == Notes ==

@@ -29,6 +29,8 @@ The '''Toxicant Twister''' is a Godseeker Mode [[boomerang]] that drops from tie
 
 Performing a [[stealth strike]] with the Toxicant Twister causes the resulting boomerang to release dust blasts in their path.
 
+In Calamity++, it throws four disks that swirl around the cursor. Its stealth strike swirls in a wider range and creates a vortex of homing raindrops.
+
 {{Modifier|rogue}}
 
 {{-}}

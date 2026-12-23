@@ -33,6 +33,8 @@
 
 The '''Leviatitan''' is a [[Hardmode]] [[gun]] which is dropped by the [[Leviathan and Anahita]]. It converts [[Musket Ball]]s into sea water blasts, with a 1/4 chance of firing a poisonous sea water blast instead, which inflicts both the [[Poisoned]] and [[Venom]] [[debuffs]] onto enemies.
 
+In Calamity++, it fires fast aqua blasts, with a homing aberration that lowers the defense of enemies every six shots, and right-clicking vomits a meteor that explodes on hit.
+
 {{Modifier|ranged}}
 
 == Trivia ==

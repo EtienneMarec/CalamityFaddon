@@ -20,6 +20,8 @@
 
 The '''Greatsword of Judgement''' is a craftable Godseeker Mode [[broadsword]] that autoswings. Upon swinging the sword, a small and infinitely piercing white orb is fired, which slowly homes into a nearby enemy. Every one-tenth of a second, two larger white orbs are fired out on either side of the small orb, which travels a short distance before disappearing on enemy hit or after one second. After one second passes, the small orb dissipates, and homing white rain rapidly drop down every one-tenth of a second for the following ten seconds at the location of the projectile's death. The rain pierces once, homes through tiles, and lasts two seconds. If ten seconds have not passed since the last projectile's death, the next orb will only change where the rain will spawn.
 
+In Calamity++, it fires a piercing energy wave that releases homing stars as it flies, and hits with the blade summon two stronger stars.
+
 {{modifier|melee}}
 
 == Crafting ==

@@ -25,6 +25,8 @@
 
 The '''Cleansing Blaze''' is a craftable Godseeker Mode [[flamethrowers|flamethrower]]. It shoots purple flames that deal great damage due to the high fire rate. Any enemy hit will be inflicted with the [[God Slayer Inferno]] debuff.
 
+In Calamity++, its flames also pass through tiles.
+
 {{Modifier|ranged}}
 
 == Crafting ==

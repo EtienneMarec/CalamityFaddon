@@ -21,6 +21,8 @@ The '''Svantechnical''' is a craftable Epilogue [[developer]] [[gun]]. It fires 
 
 Holding right click will use its "zoom" ability, which scrolls the viewing area of the screen in the direction of the cursor.
 
+In Calamity++, it fires three energy bolts that split into beams tracking the cursor and ignore 200 points of defense.
+
 {{Modifier|ranged}}
 
 [[File:Svantechnical (demo).gif|frame|Svantechnical being used to attack two dummies at once.]]

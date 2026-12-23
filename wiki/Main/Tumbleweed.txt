@@ -21,6 +21,8 @@
 
 The '''Tumbleweed''' is a craftable [[Hardmode]] [[flail]]. It functions like a normal flail, but it cannot be dragged by holding the mouse button. Once the flail contacts an enemy, the chain will break, releasing a rolling tumbleweed that can pierce many enemies before disappearing.
 
+In Calamity++, spinning it creates a small dust storm around the flail.
+
 {{modifier|meleealt}}
 
 === Used in ===

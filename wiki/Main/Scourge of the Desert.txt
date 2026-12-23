@@ -24,6 +24,8 @@ The '''Scourge of the Desert''' is a [[javelin]] dropped by the [[Desert Scourge
 
 Performing a [[stealth strike]] with the Scourge of the Desert causes the next javelin thrown to be less affected by gravity, pierce up to 19 enemies, and gain 20% more damage per enemy hit up to a maximum of +200% of the weapon's base damage.
 
+In Calamity++, the javelin burrows through the ground and launches itself at enemies, and its stealth strike throws three javelins that burrow several times.
+
 {{Modifier|Spy}}
 
 == Crafting ==

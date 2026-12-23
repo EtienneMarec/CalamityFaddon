@@ -23,6 +23,8 @@
 
 The '''Wingman''' is a [[Hardmode]] [[magic gun]] that auto-fires sets of three overlapping laser beams which do not pierce enemies. It is dropped by [[tgc:King_Slime|King Slime]] and two are required to craft the [[Alpha Ray]].
 
+In Calamity++, it summons two Wingmen that orbit the player and fire lasers at the cursor. Right-clicking while firing makes them launch grenades.
+
 {{Modifier|magic}}
 
 == Crafting ==

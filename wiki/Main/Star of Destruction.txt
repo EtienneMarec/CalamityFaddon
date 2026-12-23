@@ -22,6 +22,8 @@ The '''Star of Destruction''' is a craftable [[Hardmode]] [[Bombs|bomb]]. It aut
 
 Performing a [[stealth strike]] with the Star of Destruction will cause the next mine thrown to always burst into 16 bolts regardless of the amount of enemies hit.
 
+In Calamity++, it throws a fan of cosmic bolts that merge into a star. The star slowly follows the cursor and explodes on an enemy, or with more damage when it runs out of time.
+
 {{Modifier|Spy}}
 
 == Crafting ==

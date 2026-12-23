@@ -25,6 +25,8 @@ The '''Eclipse's Fall''' is a craftable Godseeker Mode [[javelin]] which is an u
 
 Performing a [[stealth strike]] with the Eclipse's Fall will cause the next spear thrown to not pierce but latch onto enemies for ten seconds similarly to Daybreak, and constantly summon one to two spears from above every 1/12th of a second. The spear will not continuously damage after it has been stuck to the target. The smaller spears will do 22% damage and knockback.
 
+In Calamity++, the javelin shatters into fragments of light on hit. Its stealth strike gathers them into a spear that is stronger with more fragments.
+
 {{Modifier|rogue}}
 
 == Crafting ==

@@ -21,6 +21,8 @@
 
 The '''Mantis Claws''' are a [[Hardmode]] [[melee weapon]] that autoswings. They are dropped from [[Mantis Shrimp]]s once [[Plantera]] is defeated and act similarly to the [[Fetid Baghnakhs]], having a very short range but extremely fast speed. Mantis Claws additionally create a small explosion on enemy hits. However, the explosion deals no damage and is purely visual.
 
+In Calamity++, right-clicking forms a bubble in front of the player, which then snaps and blasts enemies with a water jet.
+
 {{modifier|melee}}
 
 == Notes ==

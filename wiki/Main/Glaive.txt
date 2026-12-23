@@ -21,6 +21,8 @@ The '''Glaive''' is a [[Pre-Hardmode]] [[Spy]] [[boomerang]] sold by the [[Bandi
 
 Performing a [[stealth strike]] with the Glaive will cause the next boomerang thrown to travel 80% faster and not bounce off of enemies.
 
+In Calamity++, it cannot be stacked: a single glaive ricochets between enemies. Its stealth strike shreds the first enemy hit and surrounds it with orbiting glaives.
+
 {{Modifier|none}}
 
 == Crafting ==

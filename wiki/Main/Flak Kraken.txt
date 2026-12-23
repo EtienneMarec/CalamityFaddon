@@ -20,6 +20,8 @@
 
 The '''Flak Kraken''' is a unique craftable [[Hardmode]] [[ranged weapon]]. It summons a yellow reticle at the cursor's location that deals constant damage to any enemy within it, piercing infinitely. Similarly to other weapons such as the [[Phantasm]], the Flak Kraken will "spin up" the longer the fire button is held, increasing its damage per second and area of effect.
 
+In Calamity++, it fires pairs of flak shells that burst at the position of the cursor into cones of ink shrapnel.
+
 {{Modifier|nokbalt}}
 
 == Crafting ==

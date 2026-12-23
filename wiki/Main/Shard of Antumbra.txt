@@ -22,6 +22,8 @@
 
 Performing a [[stealth strike]] with a Shard of Antumbra will cause it to release slowly spinning homing stars as it travels. These stars will slowly move in the direction the spear was traveling when they spawned, until they slowly fade or an enemy is nearby.
 
+In Calamity++, the javelin sticks into enemies and tiles and opens a rift nearby, then teleports to it and attacks again. Its stealth strike opens several rifts.
+
 {{Modifier|none}}
 
 == Crafting ==

@@ -26,6 +26,8 @@
 
 The '''Seadragon''' is a craftable Godseeker Mode [[Guns|gun]] that is an upgrade to the [[Megalodon]]. It rapidly fires bullets, with every other shots turning into a stream of water that does not consume ammo. Every 18 shots, it will instead fire a homing rocket that explodes into fire shards, which also does not consume ammo.
 
+In Calamity++, it has a magazine of 50 rounds, alternating bullets and water jets. The jets summon small fish around the player, which swarm the cursor during the reload.
+
 {{Modifier|ranged}}
 
 == Crafting ==

@@ -22,6 +22,8 @@ The '''Spear of Destiny''' is a craftable [[Hardmode]] [[javelin]] that also has
 
 Performing a [[stealth strike]] with the Spear of Destiny will cause all three spears to aggressively home, ignore tiles, and pierce two additional times.
 
+In Calamity++, it alternates between three small homing spears and one piercing lance, and its stealth strike throws a holy lance that explodes on hit.
+
 {{Modifier|rogue}}
 
 == Crafting ==

@@ -36,6 +36,8 @@
 
 '''The Obliterator''' is a Godseeker Mode [[yoyo]] dropped by [[The Devourer of Gods]]. Unlike other yoyos, The Obliterator ignores NPC [[immunity frames]], allowing it to rapidly bounce off of enemies and inflict much more damage than its damage stat would indicate. If enemies are nearby, The Obliterator will rapidly fire nebula lasers which do 25% less damage than the yoyo itself. The nebula lasers inflict the [[Frostburn]] and [[On Fire!]] [[debuff]]s.
 
+In Calamity++, it occasionally dashes through nearby enemies, and hits with its counterweight start another dash at once.
+
 {{modifier|meleealtlate}}
 
 == Crafting ==

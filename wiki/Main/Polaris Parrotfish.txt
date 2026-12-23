@@ -21,6 +21,8 @@
 
 The '''Polaris Parrotfish''' is a non-consumable [[ranged weapon]] that can be fished up in the [[Astral Infection]]. When used, it fires deadly lasers which will increase in power the more shots you hit. If the laser damages an enemy, the player will be granted the '''Polaris Boost''' [[buff]], which increases the player's defense by 2, Damage Reduction by 1%, and life regen by 1. After the player has hit an [[enemy]] ten times without losing the Polaris Boost buff, the laser will boost in power. After the first boost, lasers will split into several smaller lasers. After the second boost, lasers will home in on enemies and explode. If the player is hit or holds a different item, the player loses the Polaris Boost buff and any boosts to the weapon.
 
+In Calamity++, it fires colorful star shots that ignore 15 points of defense, faster when the player is close to an enemy, and does not grant the Polaris Boost.
+
 {{Modifier|ranged}}
 
 == Trivia ==

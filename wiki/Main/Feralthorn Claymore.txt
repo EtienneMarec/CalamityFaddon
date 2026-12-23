@@ -24,6 +24,8 @@
 
 The '''Feralthorn Claymore''' is a craftable [[Hardmode]] [[broadsword]] that autoswings. Upon hitting an enemy, two pillars of thorns will rise up from random locations around the player, striking enemies from below but not piercing through them. The blade itself inflicts the [[Venom]] debuff.
 
+In Calamity++, the thorns sprout from the enemies that are hit instead of rising around the player.
+
 {{modifier|melee}}
 
 == Crafting ==

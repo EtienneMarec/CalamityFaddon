@@ -42,6 +42,8 @@ Striking an enemy with the Ultisword itself has a 50% chance to grant the [[Tyra
 
 On enemies, these combined debuffs cause the target to be unable to regenerate health and lose 106 health per second. In [[Revengeance Mode|Revengeance]] and [[Death Mode]], they will also lose 20% damage reduction.
 
+In Calamity++, it fires blazing, hyper and sunlight blades instead of one projectile chosen at random.
+
 {{modifier|melee}}
 
 == Projectile Types ==

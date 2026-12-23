@@ -24,6 +24,8 @@ The '''Stormfront Razor''' is a craftable [[Hardmode]] non-consumable [[dagger]]
 
 Performing a [[stealth strike]] with the Stormfront Razor causes the resulting dagger to move much faster and release a lot more sparks.
 
+In Calamity++, the knife summons lightning on hit, and the one of its stealth strike is faster and summons several bolts.
+
 {{Modifier|rogue}}
 
 == Crafting ==

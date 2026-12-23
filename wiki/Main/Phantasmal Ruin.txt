@@ -28,6 +28,8 @@ The '''Phantasmal Ruin''' is a craftable Godseeker Mode non-consumable [[javelin
 
 Performing a [[stealth strike]] with the Phantasmal Ruin will cause the next spear thrown to release a trail of translucent spear clones instead of lost souls and at a faster pace. The spear clones home onto enemies and fade away over time.
 
+In Calamity++, it throws a large lance that explodes into spirits, and its stealth strike pierces twice and summons many more of them.
+
 {{Modifier|Spy}}
 
 == Crafting ==

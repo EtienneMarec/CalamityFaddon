@@ -19,6 +19,8 @@ The '''Cinquedea''' is a [[Pre-Hardmode]] non-consumable [[dagger]] sold by the 
 
 Performing a [[stealth strike]] with the Cinquedea will cause the next dagger thrown to home in on nearby enemies after striking an enemy.
 
+In Calamity++, the daggers of its stealth strike stick into enemies before launching forward.
+
 {{Modifier|Spy}}
 
 == Crafting ==

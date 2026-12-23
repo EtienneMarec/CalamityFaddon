@@ -26,6 +26,8 @@
 
 '''Neptune's Bounty''' is a craftable Godseeker Mode [[broadsword]] that autoswings. It is a direct upgrade to the [[Abyss Blade]] and the final upgrade to the [[Depth Crusher]]. When swung, it fires a small trident that pierces infinitely and regularly rains more small tridents under itself as it travels. The small spawned tridents deal 50% of the weapon's damage, home in on enemies, do not pierce enemies, and burst into a water explosion on contact, dealing additional damage to nearby enemies equal to the projectile itself. Both projectiles burst into damaging water explosions upon impact with tiles. Neptune's Bounty and all its projectiles inflict the [[Crush Depth]] [[debuff]].
 
+In Calamity++, the sword is thrown: it spins, sprays water energy, and flies towards enemies for twice the damage once it starts falling.
+
 {{modifier|melee}}
 
 == Crafting ==

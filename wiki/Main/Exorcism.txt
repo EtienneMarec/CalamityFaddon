@@ -21,6 +21,8 @@ The '''Exorcism''' is a craftable [[Hardmode]] [[Bombs|bomb]]. It automatically 
 
 Performing a [[stealth strike]] with the Exorcism will cause the next cross thrown to be fully charged with 115% damage, and hallowed stars additionally fall from the sky when the cross explodes, each dealing 57.5% damage.
 
+In Calamity++, the cross is thrown into the sky and falls at the cursor a moment later. It impales the enemies it hits and ends in a cross-shaped explosion.
+
 {{Modifier|rogue}}
 
 == Crafting ==

@@ -22,6 +22,8 @@
 
 The '''Hellkite''' is a craftable [[Hardmode]] [[broadsword]] that auto-swings and is the direct upgrade to the [[Fiery Greatsword]]. It is larger than most other swords of its tier, and upon hitting an enemy it inflicts the [[On Fire!]] [[debuff]] and summons a damaging geyser of flame on top of each target struck, dealing additional damage.
 
+In Calamity++, it is slow and heavy, and holding right-click charges a slash that always critically strikes.
+
 {{modifier|melee}}
 
 == Crafting ==
