@@ -28,6 +28,7 @@
 ===Recipe===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 ==Notes==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the slash opens a rift orbited by scythes instead of releasing souls, and right-click launches a barrage of homing scythes, as in the Calamity Mod.
 *When the secondary fire is used, the damage, use time, and velocity are changed to 290, 16, and 18 respectively.
 **[[Modifiers]] are unable to properly affect these values as a result.
 {{-}}{{Master Template Weapons

@@ -21,7 +21,7 @@
 
 The '''Pole Warper''' is a craftable Godseeker Mode [[summon weapon]]. It summons a pair of Warper Magnet minions that orbit around the player. When an enemy is found, the magnets disperse, pause for a brief moment, then charge at the target. Whilst using the item itself, the magnets independently circle around themselves and will not charge if enemies are nearby.
 
-The weapon consumes 1.25 units of [[charge]] per use and has a maximum charge of 250.
+The weapon consumes 1.25 units of [[charge]] per use and has a maximum charge of 250. In Calamity++, the weapon does not use charge.
 
 {{Modifier|summon}}
 

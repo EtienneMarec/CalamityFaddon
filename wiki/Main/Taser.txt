@@ -23,13 +23,16 @@
 
 The '''Taser''' is a craftable [[Pre-Hardmode]] [[ranged weapon]]. When used, a slow hook is fired from the edge of the weapon, attempting to attach to the first enemy it hits and inflicting the [[Electrified]] [[debuff]]. After a short time has passed, the hook returns to the player, hitting any targets it contacts without sticking to them.
 
-The weapon consumes 0.05 units of [[charge]] per use and has a maximum charge of 50.
+The weapon consumes 0.05 units of [[charge]] per use and has a maximum charge of 50. In Calamity++, the weapon does not use charge.
 
 {{Modifier|nokbalt}}
 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, left-click rapidly fires stunning bolts, and right-click shoots the hook, which ends with a shock explosion, as in the Calamity Mod.
 
 == Trivia ==
 *A real-life [[wikipedia:Taser|taser]] fires two barbed darts attached by very thin copper wires.

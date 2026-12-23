@@ -25,7 +25,7 @@
 
 The '''Phaseslayer''' is a craftable unique Godseeker Mode [[melee weapon]]. When used, a long red laser blade is created that deals continuous contact damage to enemies. The blade always points towards the player's cursor and deals increased damage the faster and farther the blade is swung, encouraging the player to manually swing the blade. Swinging the blade fast enough will cause additional homing sword beams to fire, which deals 15% damage and pierces twice.
 
-The weapon consumes 0.005 units of [[charge]] for each frame the weapon is held (totaling 0.12 units of charge per use) and has a maximum charge of 250. Each time a homing sword beam is fired, 0.1 unit of charge is depleted. After charge is dropped below 25.0% (62.5 units), the blade shrinks and damage decreases by 10%.
+The weapon consumes 0.005 units of [[charge]] for each frame the weapon is held (totaling 0.12 units of charge per use) and has a maximum charge of 250. Each time a homing sword beam is fired, 0.1 unit of charge is depleted. After charge is dropped below 25.0% (62.5 units), damage decreases by 10%. {{Todo|1=The blade does not shrink yet.}} In Calamity++, the weapon does not use charge.
 
 {{modifier|meleealt}}
 

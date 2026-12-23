@@ -37,6 +37,7 @@ Right-clicking with the weapon will cause the player to lift it into the air as 
 {{Modifier|rogue}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the dumbbell is thrown and bounces, dropping weights with each bounce, and flexing increases the damage of the next attack up to five times, as in the Calamity Mod.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 
 == Trivia ==

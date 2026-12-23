@@ -15,6 +15,9 @@ from gen_items import clean_text  # noqa: E402
 from wiki_index import ROOT, pick_mode  # noqa: E402
 
 PAGES = [
+    # Armes refaites le 23/12 (Common/Legacy/FullFandomOldWeapons.cs)
+    "Eradicator", "Frequency Manipulator", "Gauss Rifle", "Heavy Laser Rifle", "Matter Modulator", "Taser", "Deep Sea Dumbbell",
+    "Death's Ascension",
     # Phrases d'ambiance
     "Yharon Soul Fragment", "Blood Bath", "The Dance of Light", "Yharim's Crystal", "Phosphorescent Gauntlet", "Storm Ruler",
     "Halibut Cannon", "Auric Ore", "Cosmilite Bar", "Essence of Chaos", "Rock", "Celestial Onion",

@@ -3259,6 +3259,17 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikihive Tainted` : la roquette tombe à tes pieds, des abeilles ennemies en sortent, elle part vers la souris quand tu la touches.
       Puis `/wikihive` pour remettre le hasard.
 
+## 284. Arsenal de Draedon : charge et anciennes armes (Full Fandom)
+
+- [ ] `/wikigive Pulse Pistol, Phaseslayer, Hydraulic Volt Crasher` : la charge est affichée et baisse ; à 0, l'arme ne marche plus ; elle se
+      recharge à la Charging Station.
+- [ ] `/wikigive Gauss Rifle, Heavy Laser Rifle, Matter Modulator, Taser` : grosse explosion bleue ; deux rayons orange ; matière qui rebondit
+      vers un ennemi ; grappin qui reste une seconde dans l'ennemi. Le clic droit ne fait rien.
+- [ ] `/wikigive Frequency Manipulator, Eradicator` : la lance tourne deux fois autour de toi, puis part ; le disque passe les murs et tire des
+      lasers. En furtif : explosion ; le disque se plante dans l'ennemi et tire partout.
+- [ ] `/wikigive Deep Sea Dumbbell, Death's Ascension` : l'haltère frappe de près et lâche deux poids, clic droit sans effet ; la faux sort des
+      âmes violettes (soin) et bleues (dégâts), clic droit : cinq entailles en éventail.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

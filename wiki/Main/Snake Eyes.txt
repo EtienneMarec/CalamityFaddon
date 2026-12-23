@@ -21,7 +21,7 @@
 
 The '''Snake Eyes''' is a craftable Godseeker Mode [[summon weapon]]. It summons an orb that chases nearby enemies at high speed, moving in a square pattern around all the targets it can detect, and shooting at the nearest one with a laser beam. It will travel through blocks to reach its target and will change its formation if the minion is targeted at a specific enemy. When idle, it floats up and down above the player's head.
 
-The weapon consumes 1 unit of [[charge]] per use and has a maximum charge of 190.
+The weapon consumes 1 unit of [[charge]] per use and has a maximum charge of 190. In Calamity++, the weapon does not use charge.
 
 {{Modifier|summon}}
 

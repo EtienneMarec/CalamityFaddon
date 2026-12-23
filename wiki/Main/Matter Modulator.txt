@@ -17,7 +17,7 @@
 
 The '''Matter Modulator''' is a craftable [[Hardmode]] [[ranged weapon]]. When used, it fires a spread of three to five unstable matter. Before bouncing, the matter will do 67% less damage to enemies but will infinitely pierce targets. After the projectile bounces off a solid block once, it speeds up and turns to a nearby target. The matter can not bounce more than once nor can it infinitely pierce after bouncing.
 
-The weapon consumes 0.075 units of [[charge]] per use and has a maximum charge of 85.
+The weapon consumes 0.075 units of [[charge]] per use and has a maximum charge of 85. In Calamity++, the weapon does not use charge.
 
 {{Modifier|ranged}}
 
@@ -25,6 +25,9 @@ The weapon consumes 0.075 units of [[charge]] per use and has a maximum charge o
 === Recipe ===
 {{schematic|tier2}} {{schematic|tooltip}}
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the weapon is a bow that fires three plasma drops, or a high-speed plasma arrow once charged, as in the Calamity Mod.
+
 == Trivia ==
 *The Matter Modulator is a reference to the [https://fallout.fandom.com/wiki/Q-35_matter_modulator weapon of the same name] from ''[[wikipedia:Fallout: New Vegas|Fallout: New Vegas]]''.
 {{-}}

@@ -17,7 +17,7 @@
 
 The '''Pulse Pistol''' is a craftable [[Pre-Hardmode]] [[magic gun]]. When used, it fires a pink gravity-defying pulse that disappears on tile impact. If the pulse hits a target, it is able to redirect to another target, and pierce up to two enemies before disappearing on the third. This magic gun uses 6 mana.
 
-The weapon consumes 0.1 units of [[charge]] per use and has a maximum charge of 50.
+The weapon consumes 0.1 units of [[charge]] per use and has a maximum charge of 50. In Calamity++, the weapon does not use charge.
 
 {{Modifier|magicnokb}}
 

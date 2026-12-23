@@ -20,7 +20,7 @@ The '''Frequency Manipulator''' is a craftable [[Hardmode]] [[javelin]]. When us
 
 Performing a [[stealth strike]] with the Frequency Manipulator causes the resulting javelin to deal 90% damage and massively increase its area of effect.
 
-The weapon consumes 0.004 units of [[charge]] per use and has a maximum charge of 85.
+The weapon consumes 0.004 units of [[charge]] per use and has a maximum charge of 85. In Calamity++, the weapon does not use charge.
 
 {{Modifier|Spy}}
 
@@ -28,6 +28,9 @@ The weapon consumes 0.004 units of [[charge]] per use and has a maximum charge o
 === Recipe ===
 {{schematic|tier2}} {{schematic|tooltip}}
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the weapon is a regenerating grenade that tracks enemies and bursts into eight pulse orbs, which come back to the player and form the grenade again, as in the Calamity Mod.
+
 {{-}}
 {{Draedon's Arsenal}}
 {{Master Template Weapons

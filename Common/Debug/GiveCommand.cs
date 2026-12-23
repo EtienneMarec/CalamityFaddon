@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using CalamityFandom.Common.WikiData;
+using CalamityMod;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ID;
@@ -12,7 +13,8 @@ namespace CalamityFandom.Common.Debug
     /// <summary>
     /// Test command: "/wikigive Leeching Dagger, Bloody Rupture, ..." gives every named item (English wiki
     /// names, redirects included). A line of docs/TESTS.md can be pasted as is: the "Lot ... :" prefix,
-    /// the final period and the text in parentheses are ignored. Stackable items are given by 99.
+    /// the final period and the text in parentheses are ignored. Stackable items are given by 99, weapons that use charge
+    /// are full.
     /// </summary>
     public class GiveCommand : ModCommand
     {
@@ -57,7 +59,10 @@ namespace CalamityFandom.Common.Debug
                     continue;
                 }
                 Item sample = ContentSamples.ItemsByType[type];
-                caller.Player.QuickSpawnItem(caller.Player.GetSource_FromThis(), type, sample.maxStack > 1 ? Math.Min(sample.maxStack, 99) : 1);
+                Item item = new(type, sample.maxStack > 1 ? Math.Min(sample.maxStack, 99) : 1);
+                if (item.type >= ItemID.Count && item.Calamity().UsesCharge)
+                    item.Calamity().Charge = item.Calamity().MaxCharge;
+                caller.Player.QuickSpawnItem(caller.Player.GetSource_FromThis(), item, item.stack);
                 given++;
             }
             caller.Reply($"{given} objet(s) donné(s).", Color.LightGreen);

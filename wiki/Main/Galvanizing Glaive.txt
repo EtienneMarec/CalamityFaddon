@@ -19,7 +19,7 @@
 
 The '''Galvanizing Glaive''' is a craftable [[Hardmode]] [[spear]]. When used, the player swings a spear around similarly to the [[Ghastly Glaive]], and releases five gauss energy projectiles, each dealing 40% of the weapon's damage. If the target is struck by the spear itself, there is a 1/12 chance per hit for an energy flux to spawn on the enemy which inflicts continuous damage.
 
-The weapon consumes 0.075 units of [[charge]] per use and has a maximum charge of 135.
+The weapon consumes 0.075 units of [[charge]] per use and has a maximum charge of 135. In Calamity++, the weapon does not use charge.
 
 {{modifier|meleealt}}
 

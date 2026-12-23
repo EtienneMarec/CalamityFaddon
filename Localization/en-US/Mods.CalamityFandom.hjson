@@ -7939,6 +7939,17 @@ Projectiles: {
 	HiveBlast.DisplayName: Hive Blast
 	HiveGlob.DisplayName: Plague Glob
 	HiveCloud.DisplayName: Hive Cloud
+	LegacyEradicator.DisplayName: Eradicator
+	LegacyFrequencyManipulator.DisplayName: Frequency Manipulator
+	LegacyFrequencyEnergy.DisplayName: Homing Energy
+	LegacyFrequencyBlast.DisplayName: Frequency Blast
+	LegacyGaussBlast.DisplayName: Gauss Blast
+	LegacyGaussExplosion.DisplayName: Gauss Explosion
+	LegacyHeavyLaser.DisplayName: Heavy Laser
+	LegacyUnstableMatter.DisplayName: Unstable Matter
+	LegacyTaserHook.DisplayName: Taser Hook
+	LegacyHealingSoul.DisplayName: Phantasmal Spirit
+	LegacyDeathRip.DisplayName: Death's Rip
 	LegacyDestructionStar.DisplayName: Star of Destruction
 	LegacyDestructionBolt.DisplayName: Destruction Bolt
 	LegacyMoltenAmputator.DisplayName: Molten Amputator

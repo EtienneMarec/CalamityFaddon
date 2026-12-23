@@ -21,7 +21,7 @@ The '''Wave Pounder''' is a craftable Godseeker Mode [[bombs|bomb]]. When used, 
 
 Performing a [[stealth strike]] with the Wave Pounder causes the resulting explosion to dramatically increase in size, allowing it to shake the screen.
 
-The weapon consumes 0.5 units of [[charge]] per use and has a maximum charge of 190.
+The weapon consumes 0.5 units of [[charge]] per use and has a maximum charge of 190. In Calamity++, the weapon does not use charge.
 
 {{Modifier|rogue}}
 

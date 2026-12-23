@@ -19,7 +19,7 @@ The amount of charge depleted in one single use and the maximum charge for each 
 | rowspan="5" style="border-bottom: 1px solid #CCCCCC;" | 50
 |-
 | {{item|Pulse Pistol}}
-| 0.05
+| 0.1
 |-
 | {{item|Star Swallower Containment Unit}}
 | 0.08
@@ -31,7 +31,7 @@ The amount of charge depleted in one single use and the maximum charge for each 
 | style="border-bottom: 1px solid #CCCCCC;" | 0.08
 |-
 | {{item|Frequency Manipulator}}
-| 0.0125
+| 0.004
 | rowspan="5" style="border-bottom: 1px solid #CCCCCC;" | 85
 |-
 | {{item|Gauss Pistol}}
@@ -92,19 +92,23 @@ The amount of charge depleted in one single use and the maximum charge for each 
 |-
 | {{item|Phaseslayer}}
 | 0.12
-| rowspan="4" style="border-bottom: 0;" | 250
+| rowspan="5" style="border-bottom: 0;" | 250
 |-
 | {{item|Pole Warper}}
 | 1.25
 |-
 | {{item|Pulse Rifle}}
-| 0.3
+| 0.24
 |-
 | {{item|Tesla Cannon}}
 | 0.9
+|-
+| {{item|The Anomaly's Nanogun}}
+| 0.8 (primary)<br/>0.375 (secondary)
 |}
 
 == Notes ==
+*In Calamity++, only the [[Gauss Dagger]], [[Gauss Pistol]], [[Gatling Laser]] and Seeking Mechanisms use charge: the other weapons of this list work without it, as in the Calamity Mod. In the [[Fandom Accuracy|Full Fandom]] mode, all of them need it.
 *The Gatling Laser, Hydraulic Volt Crasher, and Phaseslayer use 0.0075, 0.002, and 0.005 charge per frame respectively. The values above are equal to the amount of charge used multiplied with the amount of use time of these weapons.
 {{-}}
 {{Game mechanics}}

@@ -22,7 +22,7 @@
 
 The '''Heavy Laser Rifle''' is a craftable Godseeker Mode [[ranged weapon]]. When used, two small orange beams are fired that each create a small dust explosion when contacting a block or enemy. The beam is incredibly accurate.
 
-The weapon consumes 0.125 units of [[charge]] per use and has a maximum charge of 190.
+The weapon consumes 0.125 units of [[charge]] per use and has a maximum charge of 190. In Calamity++, the weapon does not use charge.
 
 {{Modifier|ranged}}
 
@@ -30,6 +30,9 @@ The weapon consumes 0.125 units of [[charge]] per use and has a maximum charge o
 === Recipe ===
 {{schematic|tier4}} {{schematic|tooltip}}
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the weapon fires a spread of lasers, and holding right-click charges an energy spear that impales enemies, as in the Calamity Mod.
 
 == Trivia ==
 *The Heavy Laser Rifle is a reference to the [https://fallout.fandom.com/wiki/Laser_rifle Laser Rifle] from the ''[[wikipedia:Fallout (series)|Fallout]]'' series, and uses the same firing sound effect as the ''[[wikipedia:Fallout New Vegas|Fallout: New Vegas]]'' incarnation.

@@ -18,7 +18,7 @@
 
 The '''Gauss Rifle''' is a craftable [[Hardmode]] [[ranged weapon]]. When used, it fires a high velocity stream of blue particles, exploding on impact with an enemy or blocks. It consumes [[charge]] on use.
 
-The weapon consumes 0.1125 units of [[charge]] per use and has a maximum charge of 135.
+The weapon consumes 0.1125 units of [[charge]] per use and has a maximum charge of 135. In Calamity++, the weapon does not use charge.
 
 {{Modifier|ranged}}
 
@@ -26,6 +26,9 @@ The weapon consumes 0.1125 units of [[charge]] per use and has a maximum charge 
 === Recipe ===
 {{schematic|tier3}} {{schematic|tooltip}}
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the weapon is a rapid-fire railgun whose shots leave a magnetic implosion that pulls in weak enemies, and right-click charges an energy beam, as in the Calamity Mod.
+
 == Trivia ==
 *The Gauss Rifle is a reference to the [https://fallout.fandom.com/wiki/Gauss_rifle Gauss Rifle] from the ''[[wikipedia:Fallout (series)|Fallout]]'' series, and uses the same firing sound effect.
 {{-}}

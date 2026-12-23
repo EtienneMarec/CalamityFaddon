@@ -20,7 +20,7 @@ The '''Tracking Disk''' is a craftable [[Pre-Hardmode]] [[Spy]] [[boomerang]]. W
 
 Performing a [[stealth strike]] with the Tracking Disk causes the resulting disk to travel 500% faster, often causing it to crash into a wall. The disk will also shatter once it hits an enemy, no matter what amount of damage it has sustained previously.
 
-The weapon consumes 0.08 units of [[charge]] per use and has a maximum charge of 50.
+The weapon consumes 0.08 units of [[charge]] per use and has a maximum charge of 50. In Calamity++, the weapon does not use charge.
 
 {{Modifier|Spy}}
 

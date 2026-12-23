@@ -7856,3 +7856,20 @@ Données : `HiveRockets.cs` ; images des roquettes : `fandom_sprites/`, réunies
 - Modèle `Modifier` : `Spy` et `Rogue` avec majuscule sont acceptés (47 pages d'armes affichaient « Please input a valid value »).
 - `UserGrahkon/Sandbox` : brouillon d'un utilisateur du Fandom, resté parmi les pages, qui s'affichait dans les listes d'épées. **[choix]** Redirigé vers
   Zweihandromeda, l'objet qu'il décrivait. Sa suppression en ligne revient à l'utilisateur.
+
+### Arsenal de Draedon : charge et huit armes refaites (`Common/Legacy/ArsenalCharge.cs`, `FullFandomOldWeapons.cs`, 23/12)
+
+Full Fandom seulement ; Calamity++ garde les armes de Calamity, sans charge. **À confirmer par l'utilisateur** : Calamity a retiré la charge de ses armes.
+
+- Charge : 21 armes, maximum et coût de la page de chaque arme (la page Charge, qui se trompait pour Pulse Pistol, Frequency Manipulator et Pulse Rifle, est corrigée).
+  Le reste (formule de dégâts, infobulle, station) existe toujours dans Calamity. Une arme fabriquée est vide ; `/wikigive` la donne pleine.
+- Pulse Turret Remote : 1 par usage (page Charge ; la page de l'arme ne donnait pas de chiffre).
+- Hydraulic Volt Crasher et Phaseslayer : coût par image tant que l'arme est sortie ; l'arme se range quand la charge est vide.
+- **[technique]** Phaseslayer sous 25 % : -10 % de dégâts, mais la lame ne rétrécit pas (`{{Todo}}` sur la page).
+- Gauss Rifle, Heavy Laser Rifle, Matter Modulator, Taser, Frequency Manipulator, Eradicator : code de Calamity 2.0.1.005 adapté, valeurs de la page.
+  **[choix]** Le clic droit de Calamity (charge, lance, grappin) ne fait rien : aucune de ces pages n'en parle.
+- **[choix]** Heavy Laser Rifle et Gauss Rifle : son du Phalanx Surge (l'ancien n'existe plus) et `MechGaussRifle`.
+- Deep Sea Dumbbell : frappe de près, 2 poids à 5 % des dégâts par ennemi touché, Crush Depth 2 s. **[choix]** Crush Depth = `HadopelagicPressure`, le débuff
+  que Calamity donne déjà aux poids. Clic droit : aucun dégât, aucun bonus.
+- Death's Ascension : 3 à 5 âmes par coup, violettes (2 à 5 PV) ou bleues (10 % des dégâts), une chance sur deux. **[choix]** 30 âmes au plus à la fois ;
+  12 degrés entre deux entailles du clic droit ; entaille du même genre que l'Exoblade, violette, sans son débuff (20 % des dégâts du clic droit).

@@ -41,6 +41,7 @@ Performing a [[stealth strike]] with the Eradicator causes the next boomerang th
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the disk tears space towards the nearest enemy instead of firing nebula lasers, as in the Calamity Mod.
 *Despite the boomerang traveling through tiles, it cannot fire lasers to enemies through them.
 
 {{-}}

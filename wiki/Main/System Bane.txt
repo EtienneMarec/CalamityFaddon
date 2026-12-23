@@ -20,7 +20,7 @@ The '''System Bane''' is a craftable [[Hardmode]] [[Spiky Balls|spiky ball]]. Wh
 
 Performing a [[stealth strike]] with the System Bane causes the resulting machine to emit a large pulsating electric field that releases lightning into enemies within it.
 
-The weapon consumes 0.085 units of [[charge]] per use and has a maximum charge of 135.
+The weapon consumes 0.085 units of [[charge]] per use and has a maximum charge of 135. In Calamity++, the weapon does not use charge.
 
 {{Modifier|rogue}}
 
