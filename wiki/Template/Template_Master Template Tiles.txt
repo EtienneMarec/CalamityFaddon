@@ -25,11 +25,11 @@
 |-
 
 !style="padding: 0.2em 0.5em" |{{trl|Hardmode}}
-|style="padding: 0.2em 0.5em" colspan=1 | {{trl|Astral Ore}}{{•}}{{trl|Catastrophe Clay Ore}}{{•}}{{trl|Charred Ore}}{{•}}{{trl|Cryonic Ore}}{{•}}{{trl|Hallowed Ore}}{{•}}{{trl|Life Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Meld Ore}}{{•}}{{trl|Perennial Ore}}{{•}}{{trl|Scoria Ore}}{{•}}{{trl|Shatterite Ore}} {{tota}}{{•}}{{trl|Apocalyptic Ore}}{{•}}{{trl|Verdantium Ore}}
+|style="padding: 0.2em 0.5em" colspan=1 | {{trl|Abyss Ore}}{{•}}{{trl|Astral Ore}}{{•}}{{trl|Catastrophe Clay Ore}}{{•}}{{trl|Charred Ore}}{{•}}{{trl|Cryonic Ore}}{{•}}{{trl|Hallowed Ore}}{{•}}{{trl|Life Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Meld Ore}}{{•}}{{trl|Perennial Ore}}{{•}}{{trl|Shatterite Ore}} {{tota}}{{•}}{{trl|Apocalyptic Ore}}{{•}}{{trl|Verdantium Ore}}
 |-
 
 !style="padding: 0.2em 0.5em" |Godseeker Mode
-|style="padding: 0.2em 0.5em" colspan=1 | {{trl|Auric Ore}}{{•}}{{trl|Bloodstone Ore}}{{•}}{{trl|Cosmilite Slag}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Debris Ore}}{{•}}{{trl|Elemental Ore}}{{•}}{{trl|Esseric Cake}}{{•}}{{trl|Esseric Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Exodium Cluster}}{{•}}{{trl|Flahium Slag}}{{•}}{{trl|Frozen Hellstone}}{{•}}{{trl|Haunted Ore}}{{•}}{{trl|Natrisodic Cluster}} {{tota}}{{•}}{{trl|Primordial Ore}}{{•}}{{trl|Shadowspec Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Stiriatic Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Thorium Ore}}{{•}}{{trl|Uelibloom Ore}}
+|style="padding: 0.2em 0.5em" colspan=1 | {{trl|Auric Ore}}{{•}}{{trl|Bloodstone Ore}}{{•}}{{trl|Cosmilite Slag}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Debris Ore}}{{•}}{{trl|Elemental Ore}}{{•}}{{trl|Esseric Cake}}{{•}}{{trl|Esseric Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Exodium Cluster}}{{•}}{{trl|Flahium Slag}}{{•}}{{trl|Frozen Hellstone}}{{•}}{{trl|Haunted Ore}}{{•}}{{trl|Natrisodic Cluster}} {{tota}}{{•}}{{trl|Primordial Ore}}{{•}}{{trl|Shadowspec Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Stiriatic Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Tarragon Ore}}{{•}}{{trl|Thorium Ore}}
 |}
 
 <!-------------------- FURNITURE -------------------->

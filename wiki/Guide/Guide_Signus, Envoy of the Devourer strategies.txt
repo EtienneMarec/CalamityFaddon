@@ -38,7 +38,7 @@ A lot of open space is a major help with avoiding all of Signus' attacks in gene
 *Rogue users will find the [[Vampiric Talisman]] an invaluable accessory for its damage boost and life steal.
 
 === Weapons ===
-Weapons made from [[Uelibloom Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight. Drops from Providence are also viable options.
+Weapons made from [[Tarragon Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight. Drops from Providence are also viable options.
 ==== Melee ====
 *The [[Terratomere]]'s range, homing, and DPS should make the fight fairly straight-forward.
 **The [[True Biome Blade]] is also an extremely powerful weapon that can deal large amount of DPS.
@@ -48,7 +48,7 @@ Weapons made from [[Uelibloom Bar]]s or [[Bloodstone Core]]s are typically the b
 *Other powerful true melee choices include the [[Devil's Sunrise]] and [[Holy Collider]].
 
 ==== Ranged ====
-*The [[Pristine Fury]] can easily shred Signus as long as you can lead its primary fire. However this is a [[legendary weapon]] so could be difficult to obtain.
+*The [[Pristine Annihilation]] can easily shred Signus as long as you can lead its primary fire. However this is a [[legendary weapon]] so could be difficult to obtain.
 *The [[Seadragon]] along with [[Bloodfire Bullet]]s can decimate Signus and his Cosmic Lanterns.
 *The [[Shredder]] or even the [[S.D.M.G.]] can deal solid damage.
 *The [[Arterial Assault]] can absolutely shred Signus and his Cosmic Lanterns.

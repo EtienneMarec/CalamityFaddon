@@ -38,7 +38,7 @@ However, Lunar armors are likely still effective.
 **It also provides several passive Rogue bonuses.
 
 === Weapons ===
-The weapons made from [[Uelibloom Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight.
+The weapons made from [[Tarragon Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight.
 ==== Melee ====
 *The [[Holy Collider]]'s colossal damage output and large area of effect makes very quick work of the boss.
 *The [[True Biome Blade]]'s range, homing, and DPS should make the fight fairly straight-forward for Melee users in Phase 1.

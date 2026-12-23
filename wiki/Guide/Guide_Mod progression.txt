@@ -13,7 +13,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 *Acquire ~50 [[Delicious Meat]] and eat it immediately.
 
 ==== Pre-boss exploration ====
-*Aside from mining for [[Ores]], [[Wulfrum Metal Scrap]]s and [[Energy Core]]s are the first materials the player should look for to create armor and weapons.
+*Aside from mining for [[Ores]], [[Wulfrum Bar]]s and [[Energy Core]]s are the first materials the player should look for to create armor and weapons.
 *All [[Biomes]] and the majority of [[Events]] have unique content added to each of them, so be sure to check through them for items that may be useful.
 *The [[Dungeon]]'s [[Skeletron]] requirement is lifted, meaning it can be safely explored before defeating it.
 **[[Arsenic Ore]] will generate in small patches within it which can be smelted into [[Dubious Plating]] which can then be used to make a powerful set of early game Draedon's arsenal weaponry.
@@ -155,7 +155,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 
 === Post-Plantera boss progression ===
 *[[Polyphemalus]] can now be challenged by using the [[Fused Eye]] at night.
-*The [[Great Sand Shark]] may now spawn during a [[Sandstorm]] or be challenged using the [[Sandstorm's Core]], providing [[Grand Scale]]s that are used to craft items.
+*The [[Great Sand Shark]] may now spawn during a [[Sandstorm]] or be challenged using the [[Sandstorm's Core]], providing [[Parched Scale]]s that are used to craft items.
 *The [[Armored Digger]] may appear in the Cavern layer, posing as a possibly dangerous threat.
 **It drops [[Draedon's Remote]], which summons the Mechanical Boss trio with buffed stats.
 *[[Solar Veil]]s are now dropped by certain enemies during a [[Solar Eclipse]], even if the player has not defeated Calamitas.
@@ -168,7 +168,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 *Defeating Astrum Aureus causes the Astral enemies to gain increased stats and drop unique weapons.
 **The Astral [[Biome Chest]] also unlocks in the [[Dungeon]], providing the Spy class its own unique weapon, the [[Heavenfallen Stardisk]].
 **In Revengeance Mode the [[Starlight Fuel Cell]] is dropped, which increases the damage of Adrenaline Mode by 15% and increases how much damage reduction the player gains when hit while the meter is full by 5%.
-*After Golem is defeated, the player may visit the [[Abyss]] again to mine for [[Scoria Ore]] for the [[Hydrothermic armor|Hydrothermic set]].
+*After Golem is defeated, the player may visit the [[Abyss]] again to mine for [[Abyss Ore]] for the [[Hydrothermic armor|Hydrothermic set]].
 **The [[Miracle Fruit]] can be obtained from Jungle Planetoides.
 **The [[Rift Reeler]] becomes available, which is exceptionally useful for obtaining potion ingredients and other useful items.
 **Several plague-related enemies including the [[Plaguebringer]] miniboss also begin to spawn in the [[Jungle]], providing [[Plague Cell Canister]]s.
@@ -181,8 +181,8 @@ This is a guide intended to give a rough outline of progression through the Cala
 **Ravager drops the [[Infernal Blood]] in Revengeance Mode, which is the third and final Rage upgrade, increasing the duration of the Rage Mode buff by 1 second.
 **The defeat of the Lunatic Cultist allows for Effulgent Feathers to be crafted, and the [[Jungle Dragon Egg]] that is used to summon [[Jungle Dragon, Yharon]], although it is highly recommended that the Player waits to fight him until [[The Devourer of Gods]] has been defeated.
 **Although the first three are not strictly necessary for mod progression, they are recommended to be fought in the order of [[Boss Progression|Calamity's boss progression]] and the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod].
-*Before fighting the [[Moon Lord]], the player can use a [[Titan Heart]] at the [[Astral Beacon]] to summon and fight [[Astrum Deus]].
-**Defeating Astrum Deus allows the player to mine the [[Astral Ore]] at the meteor in the biome and craft weapons.
+*Before fighting the [[Moon Lord]], the player can use a [[Titan Heart]] at the [[Astral Beacon]] to summon and fight [[Astral Deus]].
+**Defeating Astral Deus allows the player to mine the [[Astral Ore]] at the meteor in the biome and craft weapons.
 **The player can also insert the [[Bloody Vein]] into the Astral Beacon to summon a [[Ethereal Core]], boosting the player's mana by 50.
 
 == Godseeker Mode ==
@@ -210,7 +210,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 **Optionally the player can challenge Providence at night time, which will make the fight significantly harder but have additional drops.
 
 === Post-[[Providence, the Profaned Goddess]] ===
-*[[Uelibloom Ore]] is now available, allowing the Player to obtain [[Tarragon armor]].
+*[[Tarragon Ore]] is now available, allowing the Player to obtain [[Tarragon armor]].
 *The items in the Underworld Schematic can now be crafted, including the next Codebreaker component, the [[Voltage Regulation System]], which allows the decryption of the final schematic, [[Encrypted Schematic (Ice)]].
 **The Encrypted Schematic (Ice) is in the [[Ice Bio-center Lab]], which can be located with the [[Yellow Seeking Mechanism]] and contains recipes for post-[[Devourer of Gods]] weapons and the last Codebreaker component. 
 *An [[Sambucus Fruit]] can now be obtained from the [[Dye Trader]] which increases the player's max life by 25 HP.
@@ -246,7 +246,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 *Yharon will drop [[Drew's Wings]], allowing the player to trade off sprinting abilities with a massive boost to flight time and acceleration.
 *[[Auric Ore]] is now available underground, allowing the player to obtain [[Auric Tesla armor]] as well as many new weapons.
 **A [[Dragonfruit]] can now be obtained from Sky Crates while a [[Wyvern]] is currently active, which will permanently increase the player's health by a final 25.
-*The [[Murasama]], a powerful true Melee weapon located in the Underworld Bio-center Lab, can now be swung.
+*The [[Graydron]], a powerful true Melee weapon located in the Underworld Bio-center Lab, can now be swung.
 *The gateway to the [[Dragon's Aerie]] opens on the surface of the Jungle.
 *At midnight, the [[Twisted Tyrant, Bizhaarim]] may come for a player who wears the full Auric Tesla armor. He is a superboss: be ready before night falls.
 *The final Codebreaker component, the [[The Codebreaker|Auric Quantum Cooling Cell]] can be crafted, allowing the player to contact Draedon and challenge the [[Exo Mechs]].

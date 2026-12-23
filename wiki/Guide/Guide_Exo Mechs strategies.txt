@@ -42,8 +42,8 @@ The weapons made from [[Auric Bar]]s or dropped by [[Jungle Dragon, Yharon]] are
 *The [[Ark of the Cosmos]]'s range, homing projectiles, and high DPS make it an all-around good choice for this fight.
 *The [[Dragon Pow]] is a highly powerful all-around option, but is especially useful against Ares, as the summoned projectiles will hit and pierce all of his body components.
 *The [[The Burning Sky|Burning Sky]] is also a decently powerful option that works particularly well against Artemis and Apollo due to its non-wielded nature and high fire rate.
-*The [[Murasama]] is powerful against Ares and Thanatos, but is impractical against Artemis and Apollo due to its short range.
-**''It should be noted, though, that Ares only takes 40% damage from the Murasama''.
+*The [[Graydron]] is powerful against Ares and Thanatos, but is impractical against Artemis and Apollo due to its short range.
+**''It should be noted, though, that Ares only takes 40% damage from the Graydron''.
 *The [[Dragon Rage]] can easily destroy Thanatos in seconds when he is coiled and vulnerable, but is impractical against the other mechs due to its short range.
 *The [[The Enforcer|Enforcer]] is similarly powerful against Thanatos, but is impractical to use due to its short range.
 *[[Violence]] performs very well against all mechs.

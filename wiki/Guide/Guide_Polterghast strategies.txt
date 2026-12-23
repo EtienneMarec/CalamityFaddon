@@ -41,7 +41,7 @@ You can use [[Dungeon Wall Unsafe|Dungeon Walls Unsafe]] purchased from the Clot
 **It also provides several passive Rogue bonuses.
 
 === Weapons ===
-The weapons made from [[Uelibloom Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight.
+The weapons made from [[Tarragon Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight.
 ==== Melee ====
 *The [[True Tyrant's Ultisword]]'s high DPS should make the fight fairly straight-forward for Melee users, as the short range is mitigated by Polterghast generally staying close to the player.
 *The [[Mourningstar]] can do insane DPS and shred the boss, but its short range makes it a dangerous choice. 

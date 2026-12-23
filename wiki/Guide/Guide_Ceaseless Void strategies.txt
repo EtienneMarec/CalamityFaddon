@@ -43,7 +43,7 @@ As with any arena, life regeneration stations such as [[Campfire]]s and [[Heart 
 *The [[Moonstone Crown]] boosts rogue velocity and allows for additional projectiles during the fight, which can be helpful for rogues.
 
 === Weapons ===
-The weapons made from [[Uelibloom Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight, although pre-[[Providence]]-tier weapons are also viable. Additionally, if you have defeated the [[Storm Weaver]] and/or [[Signus, Envoy of the Devourer]], their drops may also serve useful in this fight.
+The weapons made from [[Tarragon Bar]]s or [[Bloodstone Core]]s are typically the best options for the fight, although pre-[[Providence]]-tier weapons are also viable. Additionally, if you have defeated the [[Storm Weaver]] and/or [[Signus, Envoy of the Devourer]], their drops may also serve useful in this fight.
 ==== Melee ====
 
 *The [[Ark of the Elements]] is a viable choice due to its homing projectiles.

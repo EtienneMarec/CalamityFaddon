@@ -43,7 +43,7 @@ The weapons made from [[Auric Bar]]s or dropped by [[Jungle Dragon, Yharon]] are
 
 ==== Melee ====
 *Anything with an 'on hit' effect will perform incredibly well against the Hypnos Plugs due to their large number.
-*The [[Murasama]]'s range and high DPS make it an all-around good choice for this fight, but it is especially useful in Phase 1, as it can hit all plugs at once.
+*The [[Graydron]]'s range and high DPS make it an all-around good choice for this fight, but it is especially useful in Phase 1, as it can hit all plugs at once.
 *The [[Dragon Rage]] is incredibly powerful against Hypnos' plugs, as it deals incredible damage and procs it's on hit effect near-constantly due to the amount of targets.
 *The [[Dragon Pow]] is excellent at destroying the plugs in the first phase, but struggles to deal consistent damage in Phase 2.
 *The [[The Enforcer|Enforcer]] is excellent, if risky, due to the frequency Hypnos enters melee range in both stages of the fight.

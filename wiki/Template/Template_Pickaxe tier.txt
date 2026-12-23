@@ -8,7 +8,7 @@
 -->{{#ifexpr:{{{1}}} < 180|{{item|mode=image|Adamantite Ore}}{{item|mode=image|Titanium Ore}}|<!--
 -->{{#ifexpr:{{{1}}} < 200|{{item|mode=image|Hallowed Ore}}|<!--
 -->{{#ifexpr:{{{1}}} < 210|{{item|mode=image|Chlorophyte Ore}}|<!--
--->{{#ifexpr:{{{1}}} < 225|{{item|mode=image|Scoria Ore}}|<!--
+-->{{#ifexpr:{{{1}}} < 225|{{item|mode=image|Abyss Ore}}|<!--
 -->{{#ifexpr:{{{1}}} < 250|{{item|mode=image|Tarragon Ore}}|<!--
 -->{{#ifexpr:{{{1}}} < 275|{{item|mode=image|Auric Ore}}|<!--
 -->{{#ifexpr:{{{1}}} < 300|{{item|mode=image|Pitchblende}}|<!--

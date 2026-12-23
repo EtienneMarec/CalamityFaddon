@@ -95,7 +95,7 @@ It is recommended to fight Ravager in a flat area with plenty of room. Having a 
 *Rogue users will find the [[Dark God's Sheath]], [[Moonstone Crown]], and [[Vampiric Talisman]] useful to boost their damage output.
 
 === Weapons ===
-Weapons that are either dropped by [[Providence, the Profaned Goddess]] or made from [[Uelibloom Bar]]s are typically the best choices for this fight.
+Weapons that are either dropped by [[Providence, the Profaned Goddess]] or made from [[Tarragon Bar]]s are typically the best choices for this fight.
 ==== Melee ====
 *The [[True Biome Blade]] is an excellent option with homing and high single target damage.
 *The [[Solar Flare]] or [[Verdant]] are capable of dealing immense damage against Ravager at the cost of short range. This can be somewhat mitigated with the use of the[[Yoyo Bag]].

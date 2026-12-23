@@ -33,7 +33,7 @@ This fight requires a lot of space to easily avoid the Brimstone Elemental’s a
 *Ranged players should use the [[Ranger Emblem]] to help in boosting damage output.
 *Magic players should use the [[Mana Flower]] and the [[Celestial Cuffs]] to quickly recover mana.
 *Summoners can boost their minion damage with the [[Summoner Emblem]] and the [[Spirit Glyph]].
-*Rogue users will find the [[Rogue Emblem]] and the [[Raider's Talisman]] useful to boost their damage output.
+*Rogue users will find the [[Spy Emblem]] and the [[Raider's Talisman]] useful to boost their damage output.
 *The [[Ornate Shield]] is a good accessory to use when paired with Daedalus armor.
 
 === Weapons ===
@@ -112,7 +112,7 @@ However, Lunar armors will work just as well.
 *Rogue users will find the [[Dark God's Sheath]] and [[Moonstone Crown]] useful to boost their damage output.
 
 === Weapons ===
-The weapons made from [[Uelibloom Bar]]s and drops from Providence are typically the best options for the fight.
+The weapons made from [[Tarragon Bar]]s and drops from Providence are typically the best options for the fight.
 ==== Melee ====
 *The [[True Biome Blade]] is an excellent option with homing and high single target damage.
 *The [[Solar Flare]] or [[Verdant]] provide good DPS against the Brimstone Elemental at the cost of lesser range.

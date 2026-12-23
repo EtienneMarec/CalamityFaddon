@@ -54,7 +54,7 @@ Strong vertical mobility is a great asset for this fight as well as good horizon
 **Note that using the quick mana button or [[Mana Regeneration Potion|Mana Regeneration Potions]] can remove the need for a Mana Flower, saving an accessory slot.
 *Summoners should use the [[Hallowed Rune]] for the stat boosts it provides alongside secondary damage with its stars, [[Nuclear Rod]] and [[Jelly-Charged Battery]] for its additional minion effects.
 **A [[Apprentice's Scarf|Sentry accessory]] is also helpful if using sentries.
-*Rogue users will find the [[Rogue Emblem]], [[Old Die]], [[Corrosive Spine]] and the [[Raider's Talisman]] useful to boost their damage output.
+*Rogue users will find the [[Spy Emblem]], [[Old Die]], [[Corrosive Spine]] and the [[Raider's Talisman]] useful to boost their damage output.
 **The [[Electrician's Glove]], [[Mirage Mirror]] and [[Ruin Medallion]] should be used for stealth-focused builds.
 
 === Weapons ===
@@ -159,7 +159,7 @@ Strong vertical mobility is a great asset for this fight as well as good horizon
 *The [[Destroyer Emblem]] provides a decent damage boost for all classes.
 
 === Weapons ===
-The weapons made from [[Uelibloom Bar]]s and drops from Providence are typically the best options for the fight.
+The weapons made from [[Tarragon Bar]]s and drops from Providence are typically the best options for the fight.
 
 ==== Melee ====
 *The [[True Biome Blade]] is an excellent option with homing and high single target damage.
