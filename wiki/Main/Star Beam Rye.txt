@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts max mana by 50, magic damage by 8%,<br/>and reduces mana usage by 10%<br/>Reduces defense by 6% and life regen by 1
+| tooltip = {{mode|Boosts max mana by 50, magic damage by 8%,<br/>and reduces mana usage by 10%<br/>Reduces defense by 6% and life regen by 1|<br/>Increases Mana regeneration, even while using an item<br/>Magic weapons deal 0.9x damage<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 7
 | use = 17

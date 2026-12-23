@@ -7,7 +7,7 @@
 | knockback = 3.5
 | damagetype = Rogue
 | rare = 14
-| tooltip = When the sun goes dark, you will know judgement<br/>Summons spears from the sky on hit<br/>Stealth strikes impale enemies and summon a constant barrage of spears over time
+| tooltip = {{mode|When the sun goes dark, you will know judgement<br/>Summons spears from the sky on hit<br/>Stealth strikes impale enemies and summon a constant barrage of spears over time|<br/>Throws a javelin that shatters into fragments of primordial light upon enemy hits<br/>If more than 20 fragments exist, the oldest fragments will seek out enemies to attack<br/>Stealth strikes coalesce fragments into Spear of Obscuration, gaining power based on the number of fragments<br/>Spear of Obscuration will pierce though any enemy hit by Eclipse's Fall<br/>'When the sun goes dark, all will know terror'}}
 | sell = {{value|0|28}}
 | velocity = {{mode|15|32}}
 | stack = 1

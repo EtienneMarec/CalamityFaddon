@@ -3,7 +3,7 @@
 |type = Potion
 | use = 30
 |stack = 9999
-|tooltip = Alien power pulses inside its layers<br/>Consuming it does something that cannot be reversed
+|tooltip = {{mode|Alien power pulses inside its layers<br/>Consuming it does something that cannot be reversed|<br/>Permanently increases the number of covering slots<br/>Enables Demon Heart's covering slot instead in Master Mode<br/>Alien power pulses inside its layers}}
 |rare = 10
 |consumable = yes
 |sell = No value

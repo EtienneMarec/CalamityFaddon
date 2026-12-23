@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 7% increased damage reduction and +3 defense while in the crimson
+| tooltip = {{mode|7% increased damage reduction and +3 defense while in the crimson|<br/>Increases defense by 3 while in the crimson<br/>Grants immunity to [[Burning Blood]]}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | stack = 1

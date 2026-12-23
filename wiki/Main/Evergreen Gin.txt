@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Multiplies all sickness and water-related debuff damage by 1.5 and increases damage reduction by 5%<br/>Reduces life regen by 1
+| tooltip = {{mode|Multiplies all sickness and water-related debuff damage by 1.5 and increases damage reduction by 5%<br/>Reduces life regen by 1|<br/>50% increased Water and Sickness debuff damage<br/>50% decreased Electric and Heat debuff damage<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 7
 | use = 17

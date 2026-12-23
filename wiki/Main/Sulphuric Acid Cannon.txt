@@ -4,7 +4,7 @@
 | damage = {{mode|144|550}}
 | damagetype = Ranged
 | knockback = 6
-| tooltip = Fires an acidic shot that sticks to enemies and dissolves them
+| tooltip = {{mode|Fires an acidic shot that sticks to enemies and dissolves them|<br/>Fires homing Acid Rockets<br/>Acid Rockets stick to enemies and explode into toxic mist after a short delay}}
 | use = {{mode|18|35}}
 | auto = yes
 | hardmode = yes

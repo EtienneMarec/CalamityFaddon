@@ -9,7 +9,7 @@
 | auto = yes
 | use = 19
 | velocity = 15
-| tooltip = Fires an essence spear clone that turns into a portal to summon more clones<br/>Ignores immunity frames
+| tooltip = {{mode|Fires an essence spear clone that turns into a portal to summon more clones<br/>Ignores immunity frames|<br/>Summons a portal that the spear crosses through<br/>Shortly after going through the portal, portals appear near the mouse that release copies of the spear's cutting edge<br/>Enemies hit by the copies create lacerations in space, revealing a cosmic background}}
 | hardmode = yes
 | postml = yes
 | debuff = God Slayer Inferno

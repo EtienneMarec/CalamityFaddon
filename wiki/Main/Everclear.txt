@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts damage by 25%<br/>Reduces life regen by 10 and defense by 30%
+| tooltip = {{mode|Boosts damage by 25%<br/>Reduces life regen by 10 and defense by 30%|<br/>25% increased damage<br/>Reduces life regen by 5 HP/s and defense by 30%<br/>Counts as 2 alcohols for Alcohol Poisoning<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 7
 | use = 17

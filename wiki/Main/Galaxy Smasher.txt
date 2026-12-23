@@ -7,7 +7,7 @@
 | knockback = {{mode|9|14}}
 | damagetype = Melee
 | rare = 14
-| tooltip = Explodes and summons death lasers on enemy hits
+| tooltip = {{mode|Explodes and summons death lasers on enemy hits|<br/>Throws a heavy, gravity-affected hammer that will return to you after striking an enemy<br/>Consecutive hits summon more and more cosmic shards<br/>After hitting eight times, the hammer supercharges itself with galactic energies,<br/>delivering an apocalyptic strike that reverberates through space and time}}
 | sell = {{value|0|36}}
 | velocity = 18
 | stack = 1

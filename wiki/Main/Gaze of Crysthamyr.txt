@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Mount Summon
 | stack = 1
-| tooltip = Summons a shadow dragon
+| tooltip = {{mode|Summons a shadow dragon|<br/>Summons a rideable shadow dragon mount<br/>Hold UP to ascend faster}}
 | rare = 14
 | use = 20
 | buff = Gaze of Crysthamyr (buff) | bufflink = no

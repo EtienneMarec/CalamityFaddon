@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | defense = {{mode|36|0}}
-| tooltip = 35% decreased movement speed<br/>Enemies take damage when they hit you<br/>You move faster and lose 18 defense for 3 seconds if you take damage<br/>Temporary immunity to lava
+| tooltip = {{mode|35% decreased movement speed<br/>Enemies take damage when they hit you<br/>You move faster and lose 18 defense for 3 seconds if you take damage<br/>Temporary immunity to lava|<br/>Grants immunity to knockback<br/>Pressing the assigned hotkey will activate a parry, encasing you in rocks<br/>Being hit shortly after encasement will implode the rocks<br/>Upon implosion, a ring of brimstone hellfire is launched outwards and you receive 90% DR for that hit<br/>After imploding, this damage reduction effect goes on cooldown<br/>Damage parried whilst on cooldown summons weaker brimstone flames, and will not be reduced}}
 | stack = 1
 | rare = 5
 | hardmode = yes

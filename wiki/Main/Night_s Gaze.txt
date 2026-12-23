@@ -10,7 +10,7 @@
 | auto = yes
 | use = 19
 | velocity = 30
-| tooltip = Strike your foes with this spear of the night<br/>Throws a spear that shatters when it hits an enemy<br/>Stealth strikes cause the spear to summon homing stars as it flies
+| tooltip = {{mode|Strike your foes with this spear of the night<br/>Throws a spear that shatters when it hits an enemy<br/>Stealth strikes cause the spear to summon homing stars as it flies|<br/>Throws a spear that shatters into star fragments on impact and generates Starbursts<br/>Stealth strikes conjure an image of Lyra to deal immense damage in an area<br/>Right Click to consume 20 Starbursts and immediately perform a stealth strike, regardless of your current Stealth<br/>This strike calls all star fragments to attack the damaged foe and inflicts Voidfrost<br/>Consuming Starbursts with Vega allows using stealth for 10 seconds, even without spy armor<br/>'The final song of a misunderstood genius... or just a madman'}}
 | hardmode = yes
 | postml = yes
 | debuff = Moon Burnt

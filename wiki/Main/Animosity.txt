@@ -10,7 +10,7 @@
 | rare = 7
 | velocity = {{mode|11|6.5}}
 | sell = {{value|0|12}}
-| tooltip = 50% chance to not consume ammo<br/>Fires a powerful sniper round<br/>Right click to fire a burst of bullets
+| tooltip = {{mode|50% chance to not consume ammo<br/>Fires a powerful sniper round<br/>Right click to fire a burst of bullets|<br/>Fires a shotgun blast with a tight spread which is imbued with [[Brimstone Flames]]<br/>Press Right Click to fire a powerful brimstone round that causes enemies to become [[Marked]]}}
 | hardmode = yes
 | element1 = Fire
 | element2 = Unholy

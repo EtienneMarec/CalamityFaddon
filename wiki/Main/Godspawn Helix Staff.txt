@@ -8,7 +8,7 @@
 | knockback = 1.25
 | mana = 10
 | use = 19
-| tooltip = Summons blighted probes to protect you
+| tooltip = {{mode|Summons blighted probes to protect you|<br/>Uses 1 minion slot<br/>Summons astral probes that spread the [[Astral Infection]]}}
 | buff = Astral Probe (buff) |bufflink = no
 | bufftip = The astral blight probe will protect you
 | rare = 9

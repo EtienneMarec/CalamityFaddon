@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = 70
 | mana = 15
-| tooltip = "If you're seeing this, you lost the game"
+| tooltip = {{mode|"If you're seeing this, you lost the game"|<br/>Fires [[Dragon Fire]] beams of total annihilation}}
 | knockback = {{mode|0|0.25}}
 | velocity = 30
 | use = 10

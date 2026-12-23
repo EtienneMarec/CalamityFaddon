@@ -7,7 +7,7 @@
 | knockback = 3.5
 | auto = yes
 | stack = 1
-| tooltip = 90% chance to not consume gel<br/>Fires a spread of rainbow flames
+| tooltip = {{mode|90% chance to not consume gel<br/>Fires a spread of rainbow flames|<br/>Charges up to spew rainbow flames and pairs of homing chromatic flares<br/>Uses gel for ammo<br/>50% chance to save ammo}}
 | rare = 11
 | velocity = {{mode|10|9}}
 | sell = {{value|0|22}}

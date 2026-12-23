@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 10% increased ranged damage, 5% increased ranged critical strike chance, and 20% reduced ammo usage<br/>5 increased defense, 2 increased life regen, and 15% increased pick speed
+| tooltip = {{mode|10% increased ranged damage, 5% increased ranged critical strike chance, and 20% reduced ammo usage<br/>5 increased defense, 2 increased life regen, and 15% increased pick speed|<br/>12% increased ranged damage, 7% increased ranged critical strike chance and 20% reduced ammo usage<br/>Pressing the assigned hotkey will automatically swap the order of ammos in your ammo slots<br/>The ammo type swapped depends on the ammo of the weapon you are holding}}
 | rare = 8
 | sell = {{value|0|12}}
 | stack = 1

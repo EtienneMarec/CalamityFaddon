@@ -3,7 +3,7 @@
 | rare = 14
 | stack = 1
 | use = 45
-| tooltip = An imitation of the egg that bore the loyal guardian of the tyrant king<br/>Summons Jungle Dragon, Yharon when used in the jungle<br/>Not consumable
+| tooltip = {{mode|An imitation of the egg that bore the loyal guardian of the tyrant king<br/>Summons Jungle Dragon, Yharon when used in the jungle<br/>Not consumable|<br/>Summons Yharon, Dragon of Rebirth<br/>Enrages outside the fire walls<br/>Not consumable<br/>'A symbol of the Dragon watching over and waiting for you.'}}
 | hardmode = yes
 | postml = yes
 | sell = No value

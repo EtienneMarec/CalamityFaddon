@@ -3,7 +3,7 @@
 | rare = 4
 | use = 45
 | stack = 1
-| tooltip = It looks corrupted<br/>Summons the Slime God<br/>Not consumable
+| tooltip = {{mode|It looks corrupted<br/>Summons the Slime God<br/>Not consumable|<br/>Summons the Slime God<br/>Not consumable<br/>'Writhing and bloated with the pus of Gods long dead.'}}
 | sell = No value
 }}
 The '''Overloaded Sludge''' is a craftable [[Pre-Hardmode]] item used to [[Summoning items|summon]] [[The Slime God]] [[boss]] anywhere at any time.

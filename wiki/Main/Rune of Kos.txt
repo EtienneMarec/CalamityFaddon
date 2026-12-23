@@ -4,7 +4,7 @@
 | rare = 12
 | use = 45
 | stack = 1
-| tooltip = A relic of the profaned flame<br/>Contains the power hunted relentlessly by the sentinels of the cosmic devourer<br/>When used in certain areas of the world, it will unleash them<br/>Not consumable
+| tooltip = {{mode|A relic of the profaned flame<br/>Contains the power hunted relentlessly by the sentinels of the cosmic devourer<br/>When used in certain areas of the world, it will unleash them<br/>Not consumable|<br/>An ornate sigil of the Profaned Flame<br/>Hatred yet burns upon its brow<br/>Such power attracts otherworldly beings<br/>Not consumable}}
 | hardmode = yes
 | postml = yes
 | sell = No value

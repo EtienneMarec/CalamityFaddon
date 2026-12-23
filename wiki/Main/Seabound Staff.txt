@@ -7,7 +7,7 @@
 | use = 34
 | auto = yes
 | mana = 10
-| tooltip = Summons a brittle star to fight for you
+| tooltip = {{mode|Summons a brittle star to fight for you|<br/>Uses 1 minion slot<br/>Summons a small brittle starfish that will dash through enemies until it shatters<br/>Starfish will quickly regenerate after shattering<br/>Holding Right Click will swap starfish between dashing and circling you<br/>When the starfish are circling, each one provides you with 3 defense}}
 | buff = Brittle Star (buff) | bufflink = no
 | bufftip = The brittle star will protect you
 | rare = 2

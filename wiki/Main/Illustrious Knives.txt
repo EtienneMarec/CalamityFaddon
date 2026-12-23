@@ -8,7 +8,7 @@
 | velocity = 9
 | use = 11
 | stack = 1
-| tooltip = Throws a flurry of homing knives that can heal the user and restore their mana
+| tooltip = {{mode|Throws a flurry of homing knives that can heal the user and restore their mana|<br/>Throws a barrage of fast-moving homing knives that heal the user}}
 | auto = yes
 | rare = 16
 | sell = {{value|0|40}}

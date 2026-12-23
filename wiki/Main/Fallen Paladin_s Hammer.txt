@@ -18,7 +18,7 @@
 | debuffduration2 = 3 seconds (Explosion)
 | debuffchance2 = 100%
 | debufftip2 = Slowly losing life
-| tooltip = Explodes on enemy hits
+| tooltip = {{mode|Explodes on enemy hits|<br/>Throws a heavy, gravity-affected hammer that will explode and return to you after striking an enemy<br/>After returning three times, a homing spectral hammer is summoned with devastating impact}}
 | hardmode = yes
 | element1 = Unholy
 | element2 = Fire

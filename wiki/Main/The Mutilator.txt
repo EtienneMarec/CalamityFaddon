@@ -7,7 +7,7 @@
 | velocity = 10
 | knockback = 8
 | stack = 1
-| tooltip = Striking an enemy below 20% life will trigger a bloodsplosion<br/>Bloodsplosions cause hearts to drop that can be picked up to heal you
+| tooltip = {{mode|Striking an enemy below 20% life will trigger a bloodsplosion<br/>Bloodsplosions cause hearts to drop that can be picked up to heal you|<br/>Striking enemies empowers The Mutilator, increasing its damage<br/>At full charge, striking enemies causes a blood orb explosion<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]}}
 | rare = 12
 | sell = {{value|0|24}}
 | hardmode = yes

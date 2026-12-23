@@ -6,7 +6,7 @@
 | knockback = 9
 | use = {{mode|25|60}}
 | velocity = 15
-| tooltip = Releases a blazing fork which stays near the mouse and shreds enemies, racking up Violence Points that can be used for strong attacks
+| tooltip = {{mode|Releases a blazing fork which stays near the mouse and shreds enemies, racking up Violence Points that can be used for strong attacks|<br/>A demonic pitchfork, cursed to cause endless bloodshed<br/>Left Click commands the trident to follow your cursor and shred enemies with devastating speed<br/>Right Click throws the trident, violently tearing through enemies with immense power and inflicting [[Vulnerability Hex]]}}
 | rare = 15
 | sell = {{value|0|30}}
 | element1 = Fire

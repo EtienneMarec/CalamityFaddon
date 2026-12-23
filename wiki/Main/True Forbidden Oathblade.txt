@@ -19,7 +19,7 @@
 | element3 = Unholy
 | auto = yes
 | stack = 1
-| tooltip = Fires a spread of demonic scythes and critical hits cause shadowflame explosions
+| tooltip = {{mode|Fires a spread of demonic scythes and critical hits cause shadowflame explosions|<br/>Throw a twisted blade that impales, immolates, and slows enemies<br/>Up to four blades can impale an enemy at a time, with further hits launching the previous impaled blades<br/>Press Right Click to enter a stance where you can use Left Click to perform a devastating slash<br/>While in the stance, you gain life and flight time regeneration and your dashes have a shorter cooldown<br/>The devastating slash must recharge after being used<br/>Striking an impaled enemy with the devastating slash launches all blades and readies another slash}}
 | rare = 8
 | sell = {{value|0|16}}
 | hardmode = yes

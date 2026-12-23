@@ -9,7 +9,7 @@
 | use = 20
 | stack = 1
 | auto = yes
-| tooltip = Enemies that are hit by the yoyo will have their life drained<br/>A very agile yoyo<br/>Someone thought this was a viable weapon against DoG at one point lol
+| tooltip = {{mode|Enemies that are hit by the yoyo will have their life drained<br/>A very agile yoyo<br/>Someone thought this was a viable weapon against DoG at one point lol|<br/>Reach: 40 tiles<br/>Speed: 48<br/>Infinite throw duration<br/>Striking enemies conjures a bloody saw to shred them<br/>The saw does more damage the more often the yoyo hits, and fades away when not striking enemies<br/>Enemies touching the edge of the sawblade get blood orbs torn out of them<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]<br/>The direction of the saw's spin depends on which direction you originally threw the yoyo}}
 | rare = 12
 | sell = {{value|0|24}}
 | hardmode = yes

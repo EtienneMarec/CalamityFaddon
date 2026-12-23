@@ -3,7 +3,7 @@
 | stack = 1
 | auto = yes
 | damagetype = Ranged
-| tooltip = Laser weapon used by heavy infantry units in Yharim's army<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Laser weapon used by heavy infantry units in Yharim's army<br/>Current Charge: [CHARGE]|<br/>Fires a spread of lasers<br/>Holding Right Click charges the weapon, allowing it to thrust forward and impale enemies with an energy spear<br/>Holding Left Click when firing the charge attack will launch you forward at high speeds and deal extra damage<br/>Using the charged attack has a short cooldown<br/>'There was much call from Yharim's forces for close range armaments.<br/>A laser lance with which to gore their foes was met with thunderous applause.'}}
 | damage = {{mode|185|175}}
 | knockback = 4
 | rare = a

@@ -8,7 +8,7 @@
 | critical = 12%
 | knockback = 5
 | velocity = 8
-| tooltip = Stealth strikes home in after hitting an enemy
+| tooltip = {{mode|Stealth strikes home in after hitting an enemy|<br/>Stealth strikes stick into enemies before launching forward, slicing everything}}
 | rare = 3
 | buy = {{value|0|9}}
 | sell = {{value|0|0|80}}

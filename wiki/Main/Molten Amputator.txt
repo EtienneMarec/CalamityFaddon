@@ -6,7 +6,7 @@
 | damage = {{mode|166|200}}
 | knockback = {{mode|9|2}}
 | velocity = 21
-| tooltip = Throws a scythe that emits molten globs on enemy hits<br/>Stealth strikes spawn molten globs periodically in flight and more on-hit
+| tooltip = {{mode|Throws a scythe that emits molten globs on enemy hits<br/>Stealth strikes spawn molten globs periodically in flight and more on-hit|<br/>Throw a spinning scythe that lingers at your cursor<br/>Right Click to recall all existing scythes<br/>Recalling a scythe while it's on an enemy rends them for massive damage<br/>Right Click with sufficient stealth to empower the next 30 scythes and greatly increase attack speed<br/>You cannot recall scythes thrown while empowered}}
 | rare = 12
 | stack = 1
 | sell = {{value|0|24}}

@@ -5,7 +5,7 @@
 | use = 55
 | velocity = 16
 | knockback = {{mode|5|8}}
-| tooltip = A long device, used in the tuning of some rather... original machines.<br/>Swings a spear around and then throws it<br/>On collision, the spear releases a burst of homing energy<br/>Stealth strikes release more energy and explode on collision<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|A long device, used in the tuning of some rather... original machines.<br/>Swings a spear around and then throws it<br/>On collision, the spear releases a burst of homing energy<br/>Stealth strikes release more energy and explode on collision<br/>Current Charge: [CHARGE]|<br/>A regenerating grenade that will track enemies and burst into 8 pulse orbs<br/>Pulse orbs will return to you and reform the grenade, hitting anything in their path<br/>Stealth strikes throw the grenade at high speeds and burst into twice as many orbs}}
 | stack = 1
 | auto = yes
 | rare = a

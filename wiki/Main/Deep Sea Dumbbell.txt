@@ -11,7 +11,7 @@
 | sell = {{value|0|26}}
 | use = 24
 | stack = 1
-| tooltip = Swings a dumbbell that hits and flings weights with each attack<br/>Right click to flex
+| tooltip = {{mode|Swings a dumbbell that hits and flings weights with each attack<br/>Right click to flex|<br/>Throws a dumbbell that bounces and flings weights with each bounce<br/>Press Right Click to flex, increasing the damage of your next attack up to 5 times damage<br/>Flexes can hit enemies directly}}
 | hardmode = yes
 | postml = yes
 | debuff = Crush Depth

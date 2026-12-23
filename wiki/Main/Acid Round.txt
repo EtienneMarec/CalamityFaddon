@@ -6,7 +6,7 @@
 | stack = 9999
 | knockback = 1.5
 | rare = 8
-| tooltip = Explodes into acid that inflicts the plague<br/>Does more damage the higher the target's defense
+| tooltip = {{mode|Explodes into acid that inflicts the plague<br/>Does more damage the higher the target's defense|<br/>Spreads the [[Plague]] on hit and ignores 10% of enemy defense}}
 | debuff = Plague
 | debufftip = Rotting from the inside
 | debuffchance = 100%

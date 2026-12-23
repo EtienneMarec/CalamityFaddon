@@ -7,7 +7,7 @@
 | knockback = 5
 | damagetype = summon
 | mana = 10
-| tooltip = Shadows dream of endless fire, flames devour and embers swoop<br/>Summons a lantern turret to fight for you
+| tooltip = {{mode|Shadows dream of endless fire, flames devour and embers swoop<br/>Summons a lantern turret to fight for you|<br/>Summons a sentry<br/>Summons a lantern that swarms your enemies with flames<br/>'Shadows dream of endless fire, flames devour and embers swoop'}}
 | debuff = Brimstone Flames
 | debufftip = Rapid health loss
 | debuffduration = 3 seconds

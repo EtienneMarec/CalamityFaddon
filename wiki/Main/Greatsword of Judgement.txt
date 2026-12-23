@@ -8,7 +8,7 @@
 | knockback = 7
 | auto = yes
 | stack = 1
-| tooltip = A pale white sword from a forgotten land<br/>You can hear faint yet comforting whispers emanating from the blade<br/>'No matter where you may be you are never alone<br/>I shall always be at your side, my lord'<br/>Fires a white orb that emits white rain on death for a time
+| tooltip = {{mode|A pale white sword from a forgotten land<br/>You can hear faint yet comforting whispers emanating from the blade<br/>'No matter where you may be you are never alone<br/>I shall always be at your side, my lord'<br/>Fires a white orb that emits white rain on death for a time|<br/>Fires a piercing energy wave that releases homing stars as it flies<br/>Hits with the blade summon two stronger stars from behind you}}
 | rare = 10
 | sell = {{value|0|20}}
 | hardmode = yes

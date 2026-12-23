@@ -4,7 +4,7 @@
 | type2 = Crafting material
 | damagetype = Melee
 | damage = {{mode|279|2080}}
-| tooltip = Fires a spread of spinning blades<br/>Summons laser fountains on hit
+| tooltip = {{mode|Fires a spread of spinning blades<br/>Summons laser fountains on hit|<br/>Swings a blade forged from the Devourer's maw in a 3-swing combo<br/>The first swing only hits close range<br/>The second swing additionally launches Faith Incinerator<br/>The third swing unleashes Divinity Devourer at your cursor, exploding for massive damage}}
 | use = 14
 | knockback = 8
 | velocity = 12

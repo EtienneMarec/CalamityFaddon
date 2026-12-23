@@ -11,7 +11,7 @@
 | hardmode = yes
 | postml = yes
 | rare = 15
-| tooltip = 80% chance to not consume ammo
+| tooltip = {{mode|80% chance to not consume ammo|<br/>After revving up, rapidly fire bullets<br/>When you stop firing you will release a barrage of auric bullets<br/>Auric bullets aggressively home in on enemies, ignore 50 points of defense, and inflict Auric Rebuke<br/>Constantly consumes ammo while in use<br/>95% chance to save ammo}}
 | sell = {{value|0|2}}
 | element1 = Stab
 }}

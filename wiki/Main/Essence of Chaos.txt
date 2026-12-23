@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Crafting material
 | stack = 9999
-| tooltip = The essence of chaotic creatures
+| tooltip = {{mode|The essence of chaotic creatures|<br/>The essence of desolate creatures}}
 | rare = 5
 | sell = {{value|0|0|40}}
 | hardmode = yes

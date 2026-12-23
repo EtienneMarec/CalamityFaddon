@@ -6,7 +6,7 @@
 | knockback = 10
 | velocity = {{mode|12|10}}
 | hardmode = yes
-| tooltip = Uses Explosive Shotgun Shells<br/>Can be used once per boss battle
+| tooltip = {{mode|Uses Explosive Shotgun Shells<br/>Can be used once per boss battle|<br/>Fires a spread of 3 blood globs imbued with [[Venom]]<br/>Grows a gun-head every 3 seconds, up to a maximum of 3 heads<br/>Press Left Click to command any existing heads to fire<br/>Press Right Click to launch the heads for powerful explosive damage<br/>Fusion of heavy machinery and Lernaean blood}}
 | rare = 8
 | stack = 1
 | sell = {{value|0|16}}

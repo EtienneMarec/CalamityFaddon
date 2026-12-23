@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Causes most ranged weapons to sometimes release acid droplets from the sky
+| tooltip = {{mode|Causes most ranged weapons to sometimes release acid droplets from the sky|<br/>Ranged hits increase the effectiveness of [[Irradiated]]<br/>[[Irradiated]] damage over time scales off of your ranged damage and crit chance<br/>On kill, enemies burst, spreading [[Irradiated]]<br/>Taking damage causes the curio to explode in retaliation}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | debuffchance = 100%

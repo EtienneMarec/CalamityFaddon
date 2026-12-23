@@ -8,7 +8,7 @@
 | velocity = 6
 | auto = yes
 | stack = 1
-| tooltip = Fires a blood beam that heals you on enemy hits<br/>The more tiles and enemies the beam bounces off of or travels through the more healing the beam does
+| tooltip = {{mode|Fires a blood beam that heals you on enemy hits<br/>The more tiles and enemies the beam bounces off of or travels through the more healing the beam does|<br/>Fires a rapid barrage of piercing blood beams<br/>The first enemy struck by each beam will burst into blood orbs<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]<br/>Each successive beam in the barrage deals more damage<br/>The last beam of the barrage instead explodes upon hitting an enemy}}
 | rare = 12
 | sell = {{value|0|24}}
 | hardmode = yes

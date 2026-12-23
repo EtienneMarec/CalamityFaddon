@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip =  +2 max minions, does not stack with downgrades<br/>7% minion damage<br/>Minion attacks spawn astral explosions and inflict several debuffs
+| tooltip =  {{mode|+2 max minions, does not stack with downgrades<br/>7% minion damage<br/>Minion attacks spawn astral explosions and inflict several debuffs|<br/>Increases your max number of minions by 2, and summon damage by 7%<br/>Minion attacks spawn astral explosions and inflict several debuffs<br/>Grants immunity to [[Irradiated]]<br/>Does not stack with downgrades}}
 | sell = {{value|0|12}}
 | stack = 1
 | rare = 8

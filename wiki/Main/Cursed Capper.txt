@@ -7,7 +7,7 @@
 | use = {{mode|10|16}}
 | stack = 1
 | velocity = {{mode|14|12}}
-| tooltip = Fires cursed bullets
+| tooltip = {{mode|Fires cursed bullets|<br/>Alternates between firing bullets imbued with fire and ice<br/>Any bullet type can be imbued when fired from this gun}}
 | rare = 4
 | sell = {{mode|{{value|0|2|40}}|{{value|0|2|0|0}}}}
 | auto = yes

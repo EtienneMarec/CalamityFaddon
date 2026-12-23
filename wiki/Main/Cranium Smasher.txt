@@ -8,7 +8,7 @@
 | auto = yes
 | stack = 1
 | rare = 8
-| tooltip = Throws disks that roll on the ground, occasionally launches an explosive disk<br/>Stealth strikes launch an explosive disk that can pierce several enemies
+| tooltip = {{mode|Throws disks that roll on the ground, occasionally launches an explosive disk<br/>Stealth strikes launch an explosive disk that can pierce several enemies|<br/>Alternates between throwing piercing, rolling disks and explosive disks<br/>Stealth strikes embed into the hit foe, exploding multiple times}}
 | sell = {{value|0|16}}
 | velocity = 20
 | hardmode = yes

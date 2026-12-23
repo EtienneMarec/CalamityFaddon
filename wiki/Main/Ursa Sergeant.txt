@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = 15% reduced movement speed<br/>Immune to Astral Infection and Feral Bite<br/>Increased regeneration at lower health
+| tooltip = {{mode|15% reduced movement speed<br/>Immune to Astral Infection and Feral Bite<br/>Increased regeneration at lower health|<br/>Attacks maul enemies with astral claw swipes that inflict [[Astral Infection]]<br/>Taking damage reduces the cooldown, but inflicts you with [[Astral Infection]]<br/>Enemy kills also reduce the cooldown<br/>Swipes will be translucent and silent if visibility is disabled}}
 | sell = {{value|0|2|40}}
 | rare = 4
 | stack = 1

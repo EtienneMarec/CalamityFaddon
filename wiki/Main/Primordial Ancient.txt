@@ -8,7 +8,7 @@
 | velocity = 8
 | mana = {{mode|20|104}}
 | use = {{mode|18|72}}
-| tooltip = An ancient relic from an ancient land<br/>Casts a gigantic blast of dust
+| tooltip = {{mode|An ancient relic from an ancient land<br/>Casts a gigantic blast of dust|<br/>Casts five primordial sand blasts that converge at your cursor after a moment and create a giant explosion<br/>Casting this spell at max mana while without mana sickness will cause it to give you and any player it hits the Aeolian Earth buff}}
 | rare = 14
 | stack = 1
 | sell = {{value|0|36}}

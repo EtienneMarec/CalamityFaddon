@@ -7,7 +7,7 @@
 | damage = {{mode|90|114}}
 | velocity = {{mode|9|3}}
 | use = 25
-| tooltip = Fires short-range tridents<br/>Hitting enemies will inflict the crush depth debuff<br/>The lower the enemies' defense, the more damage they take from this debuff
+| tooltip = {{mode|Fires short-range tridents<br/>Hitting enemies will inflict the crush depth debuff<br/>The lower the enemies' defense, the more damage they take from this debuff|<br/>Tosses a spinning abyssal sword that slices through enemies and releases water energy upon hitting a tile<br/>The sword will fly towards enemies after a ricochet, dealing 2x damage}}
 | debuff = Crush Depth
 | debuffduration = 5 seconds (Contact)<br/>2 seconds (Trident)
 | debufftip = Aquatic pressure

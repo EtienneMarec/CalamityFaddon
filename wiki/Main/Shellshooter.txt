@@ -7,7 +7,7 @@
 | critical = 19%
 | knockback = 6
 | use = 70
-| tooltip = Converts wooden arrows into slow, powerful shells
+| tooltip = {{mode|Converts wooden arrows into slow, powerful shells|<br/>Fires slow but powerful arrows<br/>Converts wooden arrows into heavy piercing seashells}}
 | rare = 2
 | stack = 1
 | velocity = {{mode|1.5|2.5}}

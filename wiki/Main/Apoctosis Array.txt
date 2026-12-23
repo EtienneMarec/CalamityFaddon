@@ -4,7 +4,7 @@
 | damagetype = magic
 | damage = {{mode|99|40}}
 | mana = {{mode|12|14}}
-| tooltip = Fires ion blasts that speed up and then explode<br/>Damage scales with how full your mana is<br/>Using Astral Injection reduces the effectiveness of the mana boost
+| tooltip = {{mode|Fires ion blasts that speed up and then explode<br/>Damage scales with how full your mana is<br/>Using Astral Injection reduces the effectiveness of the mana boost|<br/>Rapidly fires an array of ion blasts with heavy armor penetration that accelerate and explode<br/>Press Right Click to charge the blaster, restoring your mana until it reaches max<br/>The more mana you restore, the stronger the arrow is when you release it<br/>Charging for 90% of your max mana or more will reach max power<br/>Holding this weapon disables the pickup of stars}}
 | debuff = Brimstone Flames
 | debuffchance = 100%
 | debuffduration = 2 seconds

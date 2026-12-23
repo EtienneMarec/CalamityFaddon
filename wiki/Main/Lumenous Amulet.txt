@@ -3,7 +3,7 @@
 | stack = 1
 | rare = 7
 | sell = {{value|0|9|60}}
-| tooltip = Attacks inflict the Crush Depth debuff<br/>Grants immunity to the Crush Depth debuff<br/>While in the abyss you gain 25% increased max life<br/>Provides a moderate amount of light in the abyss
+| tooltip = {{mode|Attacks inflict the Crush Depth debuff<br/>Grants immunity to the Crush Depth debuff<br/>While in the abyss you gain 25% increased max life<br/>Provides a moderate amount of light in the abyss|<br/>60% increased Water debuff damage<br/>Slowly accrue up to three different abyssal spirits<br/>Dash to disperse the spirits and have them attack enemies<br/>When dispersed below 50% life, the spirits support you instead<br/>The spirits appear in order and have different effects based on color:<br/>Explodes on impact and inflicts [[Crush Depth]] / Heals for 8 HP<br/>Pierces enemies and inflicts [[Hellfire]] / Increases defense by 10 temporarily<br/>Hits multiple times and inflicts Hadopelagic Pressure / Heals 5% of max HP<br/>Spirits are transparent and silent when visibility is toggled off}}
 | debuff = Crush Depth
 | debuffduration = 2, 4, or 6 seconds
 | debuffchance = 100%

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | stack = 1
-| tooltip = Spy projectiles give lifesteal on crits<br/>12% increased Spy damage
+| tooltip = {{mode|Spy projectiles give lifesteal on crits<br/>12% increased Spy damage|<br/>Spy critical strikes steal enemy life<br/>Stealth strikes grant 15% critical strike chance and increased lifesteal to non-stealth strikes for 10 seconds<br/>Stealth strikes inflict [[Water Leech]] and [[Armor Crunch]], and deal 8% more damage<br/>'Possessing the talisman makes you yearn for blood'}}
 | rare = 7
 | sell = {{value|0|9|60}}
 | hardmode = yes

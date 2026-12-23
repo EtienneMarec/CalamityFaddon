@@ -10,7 +10,7 @@
 | velocity = {{mode|12|6}}
 | auto = yes
 | use = {{mode|24|4}}
-| tooltip = Fires several barrages of bullets<br/>Right click to zoom out
+| tooltip = {{mode|Fires several barrages of bullets<br/>Right click to zoom out|<br/>Fires a trinity of energy bolts that split into beams that track your cursor<br/>Ignores 200 points of enemy Defense<br/>80% chance to save ammo<br/>'The age old balance of trading damage for frames'}}
 | hardmode = yes
 | postml = yes
 | epilogue = yes

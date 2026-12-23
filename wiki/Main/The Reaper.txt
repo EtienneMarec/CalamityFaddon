@@ -7,7 +7,7 @@
 | knockback = 4
 | velocity = {{mode|20|10}}
 | rare = 13
-| tooltip = Slice ‘n dice<br/>Stealth strikes throw four at once
+| tooltip = {{mode|Slice ‘n dice<br/>Stealth strikes throw four at once|<br/>Throws a scythe that cuts through enemies<br/>Deposits unstable isotopes on hit, which create delayed nuclear explosions when they decay<br/>Stealth strikes are thrown into the sky and fall upon enemies a few seconds later<br/>On hit, stealth strikes create a focused deluge of acid rain}}
 | sell = {{mode|{{value|0|26}}|{{value|0|35|0|0}}}}
 | use = {{mode|21|50}}
 | stack = 1

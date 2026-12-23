@@ -2,7 +2,7 @@
 | type = Covering
 | rare = 15
 | stack = 1
-| tooltip = Loyalty<br/>For each Fiery Draconid you have summoned, you gain 1 minion slot
+| tooltip = {{mode|Loyalty<br/>For each Fiery Draconid you have summoned, you gain 1 minion slot|<br/>Summoned Fiery Draconids cost one less minion slot<br/>'Once everything has crumbled to dust, what will be left of the world you created?'}}
 | hardmode = yes
 | postml = yes
 | sell = {{value|0|30}}

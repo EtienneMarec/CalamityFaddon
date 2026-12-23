@@ -10,7 +10,7 @@
 | sell = {{value|0|0|80}}
 | use = 23
 | stack = 1
-| tooltip = A relic of the ancient underworld<br/>Critical hits cause lava explosions
+| tooltip = {{mode|A relic of the ancient underworld<br/>Critical hits cause lava explosions|<br/>A slow but powerful blade that sets enemies ablaze and has substantial knockback}}
 | debuff = On Fire!
 | debuffchance = 100%
 | debuffduration = {{mode|10 seconds (Critical hits)|3 seconds}}

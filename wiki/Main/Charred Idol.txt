@@ -3,7 +3,7 @@
 | rare = 5
 | use = 45
 | stack = 1
-| tooltip = Use at your own risk<br/>Summons the Brimstone Elemental when used in the brimstone crags<br/>Not consumable
+| tooltip = {{mode|Use at your own risk<br/>Summons the Brimstone Elemental when used in the brimstone crags<br/>Not consumable|<br/>Summons the Brimstone Elemental when used in the Brimstone Crag<br/>Enrages outside the Brimstone Crag<br/>Not consumable<br/>'Anything under her gaze shall be scorched beyond recognition.'}}
 | hardmode = yes
 | sell = No value
 }}

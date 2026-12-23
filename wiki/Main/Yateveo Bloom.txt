@@ -7,7 +7,7 @@
 | knockback = 3
 | velocity = 10
 | rare = 2
-| tooltip = A synthesis of jungle flora<br/>Creates blooming roses with each swing<br/>Right click to throw a powerful rose spear<br/>Attacks explode with numerous petals
+| tooltip = {{mode|A synthesis of jungle flora<br/>Creates blooming roses with each swing<br/>Right click to throw a powerful rose spear<br/>Attacks explode with numerous petals|<br/>A synthesis of jungle flora<br/>Throws a powerful rose flail<br/>Press Right Click to stab with a flower spear}}
 | sell = {{value|0|0|40}}
 | stack = 1
 | debuff = Poisoned

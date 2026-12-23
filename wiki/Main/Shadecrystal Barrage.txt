@@ -1,7 +1,7 @@
 {{item infobox
 | type = Weapon
 | type2 = Crafting material
-| tooltip = Summons rapid fire shadecrystals, can shoot two crystals at once
+| tooltip = {{mode|Summons rapid fire shadecrystals, can shoot two crystals at once|<br/>Summons bursts of shadecrystals that can home in on enemies}}
 | damage = 23
 | damagetype = magic
 | mana = {{mode|4|40}}

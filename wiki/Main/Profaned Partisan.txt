@@ -8,7 +8,7 @@
 | rare = 12
 | sell = {{value|0|24}}
 | use = 17
-| tooltip = Fires an unholy spear that explodes on death<br/>Stealth strikes spawn smaller spears to fly along side it
+| tooltip = {{mode|Fires an unholy spear that explodes on death<br/>Stealth strikes spawn smaller spears to fly along side it|<br/>Throws a profaned spear that splits into miniature spears upon hitting an enemy<br/>Stealth strikes remain impaled in an enemy for 10 seconds<br/>While an enemy is impaled, all spears that strike them instead shatter into exploding stars}}
 | velocity = 6
 | auto = yes
 | hardmode = yes

@@ -6,7 +6,7 @@
 | damage = {{mode|182|190}}
 | mana = {{mode|20|120}}
 | velocity = {{mode|12|6}}
-| tooltip = Casts a phantasmal bolt that explodes into more bolts
+| tooltip = {{mode|Casts a phantasmal bolt that explodes into more bolts|<br/>Casts a vortex of homing souls around you that repels enemies and will fly towards your cursor after a few seconds}}
 | knockback = {{mode|7.5|20}}
 | rare = 13
 | sell = {{value|0|28}}

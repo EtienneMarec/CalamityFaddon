@@ -7,7 +7,7 @@
 | velocity = 1
 | mana = 78
 | stack = 1
-| tooltip = Summons a colossal vortex around the player while held<br/>Nearby enemies are sucked into the vortex and are attacked by a flurry of exo tentacles
+| tooltip = {{mode|Summons a colossal vortex around the player while held<br/>Nearby enemies are sucked into the vortex and are attacked by a flurry of exo tentacles|<br/>Press Left Click to release a barrage of vortices that race towards enemies<br/>Press Right Click to cast a gigantic vortex in front of you with a bias towards the mouse<br/>When enemies are near the vortex, it sends multiple fast-moving smaller vortices towards them<br/>Releasing Right Click fires the vortex towards the mouse if enough time has passed<br/>Damage scales based on how long the vortex was held out<br/>Struck enemies are completely consumed by Miracle Blight}}
 | rare = 15
 | sell = {{value|0|30}}
 | proj = Subsuming Vortex Vortex.png

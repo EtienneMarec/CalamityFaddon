@@ -7,7 +7,7 @@
 | mana = {{mode|15|60}}
 | use = 16
 | velocity = 20
-| tooltip = Releases a volley of venomous fangs and spit
+| tooltip = {{mode|Releases a volley of venomous fangs and spit|<br/>Charges up and fires a slithering beam of radiation<br/>If fully charged, instead fires a huge spread of short range fangs}}
 | debuff = Sulphuric Poisoning
 | debuffchance = 100%
 | debuffduration = 1 seconds (Spit)<br/>3 seconds (Fang)

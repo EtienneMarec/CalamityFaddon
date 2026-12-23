@@ -8,7 +8,7 @@
 | velocity = {{mode|6.5|5}}
 | auto = yes
 | stack = 1
-| tooltip = 33% chance to not consume gel<br/>Fires a large spread of bouncing slime
+| tooltip = {{mode|33% chance to not consume gel<br/>Fires a large spread of bouncing slime|<br/>Converts gel into a spread of energized slime pearls that overload when they come to a stop<br/>Overloaded slime pearls deal 60% more damage but no longer pierce<br/>Slime pearls bounce off of walls at very high speed<br/>Uses gel for ammo<br/>25% chance to save ammo}}
 | rare = 4
 | debuff = Slime (debuff)
 | debufftip = You are dripping slime

@@ -5,7 +5,7 @@
 | damage = {{mode|155|162}}
 | mana = {{mode|42|54}}
 | stack = 1
-| tooltip = Fires five randomized beams of elemental energy at the cursor<br/>On enemy and tile hits, beams either explode into a big flash,<br/>summon an additonal laser from the sky,<br/>or split into energy orbs<br/>Its majesty inspires a stroke of unparalleled genius
+| tooltip = {{mode|Fires five randomized beams of elemental energy at the cursor<br/>On enemy and tile hits, beams either explode into a big flash,<br/>summon an additonal laser from the sky,<br/>or split into energy orbs<br/>Its majesty inspires a stroke of unparalleled genius|<br/>Fires five randomized rays of exo-energy towards the cursor<br/>Enemy and tile hits either cause a big flash explosion, an additional laser from the sky, or split into energy orbs<br/>Struck enemies are liquified by Miracle Blight<br/>'Its majesty inspires a stroke of unparalleled genius'}}
 | knockback = 7.5
 | velocity = 6
 | rare = 15

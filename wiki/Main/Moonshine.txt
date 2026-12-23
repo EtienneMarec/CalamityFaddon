@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Increases defense by 10 and damage reduction by 5%<br/>Reduces life regen by 1
+| tooltip = {{mode|Increases defense by 10 and damage reduction by 5%<br/>Reduces life regen by 1|<br/>Increases maximum health by 25%<br/>Attacks always take at least half your defense worth of defense damage<br/>Defense damage takes three times as long to recover<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 8
 | use = 17

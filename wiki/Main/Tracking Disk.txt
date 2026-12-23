@@ -5,7 +5,7 @@
 | use = 41
 | velocity = {{mode|10|8}}
 | knockback = 3
-| tooltip = A weapon that, as it flies, processes calculations and breaks<br/>Releases a flying disk that breaks<br/>Stealth strikes allow the disk to break faster<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|A weapon that, as it flies, processes calculations and breaks<br/>Releases a flying disk that breaks<br/>Stealth strikes allow the disk to break faster<br/>Current Charge: [CHARGE]|<br/>Releases a flying disk that fires lasers at nearby enemies<br/>Lasers do not directly damage enemies, but instead apply a stacking laser burn effect<br/>Once hit by enough lasers or sufficient time has passed, laser burn will deal direct damage<br/>The disk gains acceleration as it returns to the player<br/>Stealth strikes toss two disks that can fire at multiple different targets from farther range}}
 | stack = 1
 | auto = yes
 | rare = a

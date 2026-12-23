@@ -6,7 +6,7 @@
 | auto = yes
 | knockback = 6.5
 | use = 34
-| tooltip = Explodes into poisonous seawater blasts<br/>Stealth strikes summon a brackish spear spike
+| tooltip = {{mode|Explodes into poisonous seawater blasts<br/>Stealth strikes summon a brackish spear spike|<br/>Throws a flask of magic white water at the cursor that glows after a short while<br/>Flasks that hit enemies while glowing release four water spears that converge back on the flask's position<br/>If the flask hits an enemy or gets too far, it will return to the owner<br/>Stealth strikes create six water spears and summon a swirling whitewater vortex that heals players and knocks back enemies<br/>Allies that enter the vortex will heal for twice as long}}
 | hardmode = yes
 | velocity = {{mode|12|6}}
 | debuff = Venom

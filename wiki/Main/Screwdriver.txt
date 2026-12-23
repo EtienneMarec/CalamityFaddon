@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Multiplies piercing projectile damage by 1.05<br/>Reduces life regen by 1
+| tooltip = {{mode|Multiplies piercing projectile damage by 1.05<br/>Reduces life regen by 1|<br/>Greatly increases tile and wall placement range and speed<br/>Greatly reduces damage dealt<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 6
 | use = 17

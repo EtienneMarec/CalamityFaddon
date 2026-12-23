@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts all damage stats by 8% but lowers defense by 10%<br/>Increases immune time after being struck
+| tooltip = {{mode|Boosts all damage stats by 8% but lowers defense by 10%<br/>Increases immune time after being struck|<br/>For 5 seconds after a stealth strike, all damage increased by 25%, but stealth strike damage reduced by 25%<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 4
 | use = 17

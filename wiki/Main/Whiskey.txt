@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts damage and knockback by 4% and critical strike chance by 2%<br/>Reduces defense by 5%
+| tooltip = {{mode|Boosts damage and knockback by 4% and critical strike chance by 2%<br/>Reduces defense by 5%|<br/>Provides between -15% and 15% damage to the held weapon's class<br/>Each class tracks this boost individually<br/>This boost lowers the longer you hold weapons of the same class, taking 10 seconds to fully decay<br/>This boost recharges when holding weapons of a different class, taking 5 seconds to fully recharge<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 4
 | use = 17

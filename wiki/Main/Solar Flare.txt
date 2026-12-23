@@ -6,7 +6,7 @@
 | attduration = {{infinity}}
 | damagetype = melee
 | knockback = 7.5
-| tooltip = Emits large holy explosions on hit<br/>A very agile yoyo
+| tooltip = {{mode|Emits large holy explosions on hit<br/>A very agile yoyo|<br/>Reach: 42.5 tiles<br/>Speed: 54<br/>Infinite throw duration<br/>An ever burning yoyo that constantly charges power<br/>Direct hits greatly increase the charge and release profaned energy that scales with charge level<br/>At maximum charge, the yoyo unleashes a volley of homing stars that gain damage the farther they travel<br/>Stars with maximum damage let off an additional explosion on hit<br/>'It burns, but you hold it close to your heart. Clarity and purpose fill your soul'}}
 | rare = 12
 | use = 20
 | stack = 1

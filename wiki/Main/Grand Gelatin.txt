@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 10% increased movement and jump speed<br/>5% reduced stealth cost<br/>+20 max life and mana<br/>Standing still boosts life and mana regen
+| tooltip = {{mode|10% increased movement and jump speed<br/>5% reduced stealth cost<br/>+20 max life and mana<br/>Standing still boosts life and mana regen|<br/>12% increased movement speed and jump speed<br/>Using a healing potion creates a cleansing aura which lasts for 30 seconds<br/>Entering the aura removes all debuffs one time and grants +2 HP/s life regen}}
 | rare = 5
 | sell = {{value|0|4|80}}
 | stack = 1

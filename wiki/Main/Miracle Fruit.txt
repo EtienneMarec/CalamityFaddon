@@ -1,7 +1,7 @@
 {{item infobox
 | type = Potion
 | consumable = yes
-| tooltip = Refreshing and cool, perhaps even a bit minty<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed
+| tooltip = {{mode|Refreshing and cool, perhaps even a bit minty<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed|<br/>Permanently increases maximum life by 25<br/>Can only be used once and requires the max amount of Life Fruits consumed<br/>Refreshing and cool, perhaps even a bit minty}}
 | hardmode = yes
 | rare = 8
 | stack = 1

@@ -2,7 +2,7 @@
 | type = Covering
 | rare = 14
 | stack = 1
-| tooltip = Power<br/>Creates a cosmilite orbital
+| tooltip = {{mode|Power<br/>Creates a cosmilite orbital|<br/>Multiplies all damage by 1.3x, but at the cost of taking 20% increased damage<br/>'Don the mask of arrogance, and dance by your lonesome. Once the ball has gone quiet, you'll be the last man standing.'}}
 | hardmode = yes
 | postml = yes
 | sell = {{value|0|28}}

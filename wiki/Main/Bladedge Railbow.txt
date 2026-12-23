@@ -11,7 +11,7 @@
 | velocity = 16
 | use = {{mode|26|28}}
 | hardmode = yes
-| tooltip = Fires 4 arrows at once<br/>Fires 2 additional leaves
+| tooltip = {{mode|Fires 4 arrows at once<br/>Fires 2 additional leaves|<br/>Fires a spread of 4 arrows and 2 leaves at once}}
 | proj = Leaf (projectile).gif
 | projcaption = Leaf
 | element1 = Poison

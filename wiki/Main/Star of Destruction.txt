@@ -6,7 +6,7 @@
 | knockback = 10
 | damagetype = Spy
 | rare = 9
-| tooltip = Fires a huge destructive mine that explodes into destruction bolts<br/>Amount of bolts scales with enemies hit, up to 16<br/>Stealth strikes always explode into the max amount of bolts
+| tooltip = {{mode|Fires a huge destructive mine that explodes into destruction bolts<br/>Amount of bolts scales with enemies hit, up to 16<br/>Stealth strikes always explode into the max amount of bolts|<br/>Throws a fan of cosmic bolts that meld together into a star of destruction<br/>The explosive star will slowly follow your cursor until it expires or hits an enemy<br/>Upon running out of time, the star will burst into a huge explosion that deals increased damage<br/>Stealth strikes throw additional bolts that converge into a faster star that can pierce, exploding on every hit}}
 | sell = {{value|0|19}}
 | velocity = {{mode|5|12}}
 | stack = 1

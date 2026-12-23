@@ -10,7 +10,7 @@
 | velocity = 18
 | rare = 14
 | sell = {{value|0|28}}
-| tooltip = Rain death upon your foes!<br/>Casts a storm of nebula lasers from the sky
+| tooltip = {{mode|Rain death upon your foes!<br/>Casts a storm of nebula lasers from the sky|<br/>Tears space in two with Hyperdeath Rift Ripper}}
 | hardmode = yes
 | postml = yes
 | debuff = On Fire!

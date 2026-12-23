@@ -7,7 +7,7 @@
 | use = 34
 | auto = yes
 | velocity = {{mode|14.5|12}}
-| tooltip =  Fires an enormous ghost lance that emits lost souls as it flies<br/>Explodes into tormented souls on enemy hits<br/>Stealth strikes continuously leave spectral clones in their wake
+| tooltip =  {{mode|Fires an enormous ghost lance that emits lost souls as it flies<br/>Explodes into tormented souls on enemy hits<br/>Stealth strikes continuously leave spectral clones in their wake|<br/>Fires a large ghost lance that explodes into spirits on enemy hits<br/>Stealth strikes pierce twice and summon many spirits from the depths on the first hit}}
 | hardmode = yes
 | postml = yes
 | stack = 1

@@ -14,7 +14,7 @@
 | debuffchance = 100%
 | debuffduration = 2 seconds
 | debufftip = Defense reduced by 20
-| tooltip = Throws three spears with the outer two having homing capabilities<br/>Stealth strikes cause all three spears to home in, ignore tiles, and pierce more
+| tooltip = {{mode|Throws three spears with the outer two having homing capabilities<br/>Stealth strikes cause all three spears to home in, ignore tiles, and pierce more|<br/>Cycles between throwing 3 small homing spears and throwing a single piercing lance<br/>Stealth strikes throw a high-velocity holy lance that explodes on hit}}
 | element1 = Holy
 | element2 = Stab
 }}

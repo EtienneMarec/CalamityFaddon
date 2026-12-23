@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = A tangy, tart flavor with a somewhat earthen touch<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed
+| tooltip = {{mode|A tangy, tart flavor with a somewhat earthen touch<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed|<br/>Permanently increases maximum life by 25<br/>Can only be used once and requires the max amount of Life Fruits consumed<br/>A tangy, tart flavor with a somewhat earthen touch}}
 | hardmode = yes
 | postml = yes
 | consumable = yes

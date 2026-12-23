@@ -2,7 +2,7 @@
 | type = Covering	
 | rare = 11
 | stack = 1
-| tooltip = Knowledge<br/>Boosts melee speed by 10%, ranged velocity by 25%, Spy damage by 15%, max minions by 2, and reduces mana cost by 15%
+| tooltip = {{mode|Knowledge<br/>Boosts melee speed by 10%, ranged velocity by 25%, Spy damage by 15%, max minions by 2, and reduces mana cost by 15%|<br/>Grants immunity to [[Whispering Death]]<br/>20% increased melee speed<br/>1.15x specialist ranged damage<br/>25% reduced mana usage<br/>+2 maximum sentries<br/>10% increased spy attack speed<br/>'Don't speak of your desires to the shadows, they listen.'}}
 | hardmode = yes
 | postml = yes
 | sell = {{value|0|22}}

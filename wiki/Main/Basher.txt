@@ -4,7 +4,7 @@
 | damage = {{mode|30|65}}
 | knockback = 7
 | use = 25
-| tooltip = Inflicts irradiated on enemy hits
+| tooltip = {{mode|Inflicts irradiated on enemy hits|<br/>Swings a rotten club while knocking you back in the process}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | debuffchance = 100%

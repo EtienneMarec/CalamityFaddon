@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Explodes and splits into homing terra shards on death
+| tooltip = {{mode|Explodes and splits into homing terra shards on death|<br/>An extremely powerful magic bullet blessed with nature's essence that becomes unstable when multiple are nearby<br/>Carries a teardrop along with it which on impact will detach and crash down upon the hit enemy and burst<br/>All bullet and teardrop hits have 18 armor penetration<br/>'Focus. Breathe. Just one more shot, and the violence will fade away...'}}
 | damage = {{mode|9|18}}
 | damagetype = ranged
 | stack = 9999

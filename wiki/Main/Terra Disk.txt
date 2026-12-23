@@ -9,7 +9,7 @@
 | stack = 1
 | velocity = 12
 | use = 15
-| tooltip = Throws a disk that has a chance to generate several disks if enemies are near it<br/>A max of three disks can be active at a time<br/>Stealth strikes travel slower and are rapidly orbited by the smaller disks
+| tooltip = {{mode|Throws a disk that has a chance to generate several disks if enemies are near it<br/>A max of three disks can be active at a time<br/>Stealth strikes travel slower and are rapidly orbited by the smaller disks|<br/>Throws a disk that has a chance to generate several disks if enemies are near it<br/>Stealth strikes shred enemies and are rapidly orbited by the smaller disks}}
 | auto = yes
 | hardmode = yes
 | proj = Mini Terra Disk.png

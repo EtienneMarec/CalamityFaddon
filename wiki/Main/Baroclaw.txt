@@ -7,7 +7,7 @@
 | element = Poison
 | element2 = Water
 | element1 = Unholy
-| tooltip = 10 defense<br/>Press {{key|Baroclaw}} to summon two large claws that drag the nearest enemy inwards<br/>Enemies held by the claws remain trapped for 5 seconds
+| tooltip = {{mode|10 defense<br/>Press {{key|Baroclaw}} to summon two large claws that drag the nearest enemy inwards<br/>Enemies held by the claws remain trapped for 5 seconds|<br/>10% increased damage and 5% increased damage reduction<br/>Attackers take high damage and are inflicted with [[Armor Crunch]] and [[Crush Depth]]}}
 | rare = 1
 | sell = {{value|0|0|30}}
 }}

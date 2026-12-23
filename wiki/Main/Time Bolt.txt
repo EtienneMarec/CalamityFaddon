@@ -4,7 +4,7 @@
 | stack = 1
 | auto = yes
 | damagetype = Rogue
-| tooltip = There should be no boundary to human endeavor.<br/>Stealth strikes can hit more enemies and create a larger time field
+| tooltip = {{mode|There should be no boundary to human endeavor.<br/>Stealth strikes can hit more enemies and create a larger time field|<br/>Throws a temporal knife that causes Time Distortion around enemies<br/>Stealth strikes can hit more enemies and create a larger time field<br/>'Every maid needs a knife, and every knife needs a cutting board'}}
 | damage = {{mode|432|303}}
 | knockback = 4
 | rare = 13

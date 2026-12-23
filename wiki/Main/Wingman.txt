@@ -8,7 +8,7 @@
 | mana = {{mode|12|8}}
 | knockback = {{mode|3|1.5}}
 | velocity = 25
-| tooltip = Fires a concentrated laser beam
+| tooltip = {{mode|Fires a concentrated laser beam|<br/>Spawns two Wingmen which orbit you and fire lasers at your cursor<br/>Press Right Click while firing to order the Wingmen to launch grenades<br/>Grenades have a cooldown which is shortened if the Wingmen are fully revved up}}
 | rare = 8
 | sell = {{value|0|16}}
 | use = 15

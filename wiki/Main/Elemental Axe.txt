@@ -8,7 +8,7 @@
 | mana = 10
 | knockback = 5
 | use = 14
-| tooltip = Summons an elemental axe to fight for you
+| tooltip = {{mode|Summons an elemental axe to fight for you|<br/>Uses 1 minion slot<br/>Summons a possessed, celestial axe to fight for you}}
 | buff = Elemental Axe (buff) | bufflink= no
 | bufftip = The elemental axe will protect you
 | auto = yes

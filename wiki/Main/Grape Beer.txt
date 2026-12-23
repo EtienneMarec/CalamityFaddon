@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Reduces defense by 3% and movement speed by 5%
+| tooltip = {{mode|Reduces defense by 3% and movement speed by 5%|<br/>Bullets, Arrows, Darts, and Rockets gain homing<br/>Projectiles deal less damage the further the enemy is<br/>This reaches a minimum of 0.25x damage at 75 tiles away<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | hheal = 100
 | mheal = 100

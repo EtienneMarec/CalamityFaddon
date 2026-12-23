@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = 15% reduced movement speed and 5% damage reduction<br/>Taking a hit will make you move very fast for a short time
+| tooltip = {{mode|15% reduced movement speed and 5% damage reduction<br/>Taking a hit will make you move very fast for a short time|<br/>10% reduced dash velocity<br/>Taking a hit restores dash velocity and reduces defense for 3 seconds}}
 | sell = {{value|0|0|20}}
 | defense = 6
 | stack = 1

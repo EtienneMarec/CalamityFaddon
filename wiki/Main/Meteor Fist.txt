@@ -14,7 +14,7 @@
 | debufftip = Slowly losing life
 | debuffduration = 2 seconds
 | debuffchance = 100%
-| tooltip = Fires a fist that explodes<br/>Stealth strikes make the fist ricochet between enemies up to 4 times
+| tooltip = {{mode|Fires a fist that explodes<br/>Stealth strikes make the fist ricochet between enemies up to 4 times|<br/>Fires a wired-guided rocket fist that seeks the cursor and accelerates over time<br/>Stealth strikes immediately start accelerating and drop a meteorite on the struck enemy}}
 | proj = Meteor Fist (projectile).png
 | projcaption = Meteor Fist
 | element1 = Fire

@@ -6,7 +6,7 @@
 | knockback = 4.5
 | use = 30
 | velocity = {{mode|15|12}}
-| tooltip = Throws a flask of sickly green, irradiated bile which explodes on collision<br/>Stealth strikes make the explosion much more violent and powerful
+| tooltip = {{mode|Throws a flask of sickly green, irradiated bile which explodes on collision<br/>Stealth strikes make the explosion much more violent and powerful|<br/>Throws a flask of [[Irradiated]] bile which shatters and lingers in a cloud<br/>Stealth strikes cause sulphuric bubbles to quickly rise from the cloud}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | debuffchance = 100%

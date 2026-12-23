@@ -7,7 +7,7 @@
 | damagetype = Ranged
 | use = {{mode|18|30}}
 | velocity = 7.5
-| tooltip = Spews astral flames that travel in star-shaped patterns<br/>60% chance to not consume gel
+| tooltip = {{mode|Spews astral flames that travel in star-shaped patterns<br/>60% chance to not consume gel|<br/>Spews a nebula stream which forms a star shaped pattern and spreads the [[Astral Infection]]<br/>Uses gel for ammo}}
 | debuff = Astral Infection (debuff)
 | debuffchance = 100%
 | debuffduration = 5 seconds

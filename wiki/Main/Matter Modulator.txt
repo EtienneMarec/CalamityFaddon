@@ -5,7 +5,7 @@
 | use = {{mode|33|14}}
 | velocity = 7
 | knockback = {{mode|11|0.8}}
-| tooltip = Using extra mass gained from collision with solid materials, it causes extra damage<br/>Fires a burst of unstable matter that does significant damage after striking a tile<br/>Before striking a tile, the matter pierces infinitely but deals little damage<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Using extra mass gained from collision with solid materials, it causes extra damage<br/>Fires a burst of unstable matter that does significant damage after striking a tile<br/>Before striking a tile, the matter pierces infinitely but deals little damage<br/>Current Charge: [CHARGE]|<br/>Fires three gravity-affected plasma drops which dissolve through foes<br/>Holding Left Click quickly charges the bow, firing a high-speed plasma arrow<br/>Plasma arrows will detonate after impact, creating stronger explosions if stuck into tiles<br/>Holding Right Click will repeatedly fire uncharged shots<br/>'The elegance of holofibre is unmatched.<br/>However, mechanical tension may have produced more consistent results.'}}
 | stack = 1
 | auto = yes
 | rare = a

@@ -5,7 +5,7 @@
 | sell = {{value|0|26}}
 | hardmode = yes
 | postml = yes
-| tooltip = A grisly trophy from the ultimate predator<br/>15% increased damage<br/>Increases armor penetration by 15</br>Summons a smart Reaper Shark to protect you <br/> It can be controlled directly with the cursor while a summoning weapon is held, and will benefit from all minion bonuses
+| tooltip = {{mode|A grisly trophy from the ultimate predator<br/>15% increased damage<br/>Increases armor penetration by 15</br>Summons a smart Reaper Shark to protect you <br/> It can be controlled directly with the cursor while a summoning weapon is held, and will benefit from all minion bonuses|<br/>20% increased damage<br/>Increases armor penetration by 30<br/>'A grisly trophy from the ultimate predator'}}
 | buff=Reaper Shark (buff) | bufflink = no
 | bufftip=The Reaper Shark awaits your command
 | damage = 200

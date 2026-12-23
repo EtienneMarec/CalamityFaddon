@@ -9,7 +9,7 @@
 | auto = yes
 | use = {{mode|18|22}}
 | velocity = {{mode|9|8}}
-| tooltip = 70% chance to not consume gel
+| tooltip = {{mode|70% chance to not consume gel|<br/>Fires a concentrated blast of superheated cosmic plasma that explodes and can ricochet off blocks<br/>Shots aggressively home in on enemies after being ricocheted<br/>Consecutive hits cause larger explosions<br/>Uses gel for ammo}}
 | hardmode = yes
 | image2 = God's Bellows (tank).png
 | image2caption = Equipped tank

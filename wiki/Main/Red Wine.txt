@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Reduces life regen by 1
+| tooltip = {{mode|Reduces life regen by 1|<br/>10% increased vertical speed<br/>25% reduced flight time<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | hheal = 200
 | rare = 4

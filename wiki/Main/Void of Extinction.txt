@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = No longer cursed<br/>Drops brimstone fireballs from the sky occasionally<br/>15% increase to all damage<br/>Brimstone fire rains down while invincibility is active<br/>Temporary immunity to lava, greatly reduces lava burn damage, and 25% increased damage while in lava
+| tooltip = {{mode|No longer cursed<br/>Drops brimstone fireballs from the sky occasionally<br/>15% increase to all damage<br/>Brimstone fire rains down while invincibility is active<br/>Temporary immunity to lava, greatly reduces lava burn damage, and 25% increased damage while in lava|<br/>Critical strikes curse enemies with Bane that greatly scales off of your critical strike chance<br/>When critically hit, enemies spread all debuffs they are afflicted with that are weaker than your Bane to nearby enemies<br/>Critical strikes deal an additional 3% damage per debuff on the enemy<br/>Equip this covering to view your current Bane damage}}
 | rare = 8
 | expert = yes
 | sell = {{value|0|12}}

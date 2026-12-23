@@ -10,7 +10,7 @@
 | use = 14
 | auto = yes
 | hardmode = yes
-| tooltip = Throws a dark/light boomerang that confuses enemies<br/>The boomerang will create light shards upon hitting enemies when thrown out, and will fire homing dark shards when returning<br/>Stealth strikes cause the boomerang to create both dark and light shards whenever one type would be created
+| tooltip = {{mode|Throws a dark/light boomerang that confuses enemies<br/>The boomerang will create light shards upon hitting enemies when thrown out, and will fire homing dark shards when returning<br/>Stealth strikes cause the boomerang to create both dark and light shards whenever one type would be created|<br/>Throws a boomerang that ricochets between enemies and makes them [[Confused]]<br/>Enemy hits alternate summoning homing light shards or piercing dark shards<br/>Stealth strikes cause an alternating explosion of light or dark on every ricochet, empowering the opposite color of shard}}
 | velocity = {{mode|30|3}}
 | proj = Dark Shard (projectile).png
 | projcaption = Dark Shard

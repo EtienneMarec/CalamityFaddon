@@ -9,7 +9,7 @@
 | auto = yes
 | use = 21
 | velocity = {{mode|12|3}}
-| tooltip = Fires a trident that rains additional tridents as it travels<br/>Hitting enemies will inflict the crush depth debuff<br/>The lower the enemies' defense, the more damage they take from this debuff
+| tooltip = {{mode|Fires a trident that rains additional tridents as it travels<br/>Hitting enemies will inflict the crush depth debuff<br/>The lower the enemies' defense, the more damage they take from this debuff|<br/>Tosses a spinning abyssal sword which constantly sprays water energy<br/>Once the blade begins falling, it will redirect itself towards enemies with increased velocity and 2x damage}}
 | debuff = Crush Depth
 | debuffduration = 5 seconds (Contact) <br/>3 seconds (Trident)
 | debufftip = Aquatic pressure

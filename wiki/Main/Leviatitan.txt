@@ -6,7 +6,7 @@
 | use = {{mode|9|18}}
 | knockback = 5
 | auto = yes
-| tooltip = Converts musket balls into toxic and normal water blasts
+| tooltip = {{mode|Converts musket balls into toxic and normal water blasts|<br/>Fires high velocity aqua blasts<br/>Releases homing aberrations that shred enemy defense every six shots<br/>Right Click to vomit a meteor that explodes on hit<br/>'The L in LMG stands for Leviathan'}}
 | stack = 1
 | rare = 7
 | sell = {{value|0|12}}

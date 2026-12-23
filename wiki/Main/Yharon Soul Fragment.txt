@@ -3,7 +3,7 @@
 | type = Crafting material
 | stack = 9999
 | rare = 15
-| tooltip = A shard of the soul of a godlike phoenix
+| tooltip = {{mode|A shard of the soul of a godlike phoenix|<br/>A shard of a draconic Auric Soul}}
 | sell = {{value|0|45}}
 | hardmode = yes
 | postml = yes

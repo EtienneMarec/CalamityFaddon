@@ -10,7 +10,7 @@
 | rare = 17
 | sell = {{value|0|30}}
 | velocity = 12
-| tooltip = "Yes, Im still overpowered, do you think im any less than that you fool?"
+| tooltip = {{mode|"Yes, Im still overpowered, do you think im any less than that you fool?"|<br/>'Yes, it's still overpowered'}}
 | hardmode = yes
 | postml = yes
 | epilogue

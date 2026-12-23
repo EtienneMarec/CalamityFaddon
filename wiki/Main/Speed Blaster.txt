@@ -4,7 +4,7 @@
 | damagetype = Ranged
 | damage = 26
 | use = {{mode|24|10}}
-| tooltip = Shoots a string of paint blasts
+| tooltip = {{mode|Shoots a string of paint blasts|<br/>Rapidly fires phosphorescent paintball shots<br/>Press Right Click to eject a powerful paint stream of a different color<br/>Using this ability rapidly propels you in the direction you are moving<br/>This ability has a 5 second cooldown<br/>During this cooldown, you fire more rapidly with greater accuracy}}
 | knockback = 2.25
 | auto = yes
 | stack = 1

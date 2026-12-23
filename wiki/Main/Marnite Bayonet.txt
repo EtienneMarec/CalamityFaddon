@@ -6,7 +6,7 @@
 | use = 28
 | knockback = 2.25
 | stack = 1
-| tooltip = The gun damages enemies that touch it
+| tooltip = {{mode|The gun damages enemies that touch it|<br/>Enemies behind you are struck by high-knockback hardlight quills<br/>Backstabbers Beware!}}
 | rare = 1
 | velocity = 22
 | sell = {{value|0|0|20}}

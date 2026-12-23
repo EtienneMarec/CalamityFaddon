@@ -4,7 +4,7 @@
 | rare = 8
 | use = 45
 | stack = 1
-| tooltip = Calls in the airborne jungle abomination<br/>Summons the Plaguebringer Goliath when used in the jungle<br/>Not consumable
+| tooltip = {{mode|Calls in the airborne jungle abomination<br/>Summons the Plaguebringer Goliath when used in the jungle<br/>Not consumable|<br/>Summons the Plaguebringer Goliath when used in the Jungle<br/>Enrages outside the Jungle<br/>Not consumable<br/>'Radio capable of emitting a frequency recognized by the Plague nanovirus.'}}
 | hardmode = yes
 | sell = No value
 }}	

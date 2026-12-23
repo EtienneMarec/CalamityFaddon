@@ -10,7 +10,7 @@
 | stack = 1
 | rare = 3
 | sell = {{value|0|0|80}}
-| tooltip = Fires crystals that explode and slow enemies down<br/>This weapon scales with all your damage stats at once
+| tooltip = {{mode|Fires crystals that explode and slow enemies down<br/>This weapon scales with all your damage stats at once|<br/>Fires crystals that explode and inflict [[Vaporfied]]<br/>This weapon scales with the average of all your damage stats}}
 | debuff = Vaporfied
 | debufftip = Vaporizing senses and mind
 | debuffchance = 100%

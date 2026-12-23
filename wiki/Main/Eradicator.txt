@@ -5,7 +5,7 @@
 | damagetype = Rogue
 | knockback = 7
 | velocity = 10.5
-| tooltip = Throws a disk that fires lasers at nearby enemies<br/>Stealth strikes stick to enemies and unleash a barrage of lasers in all directions
+| tooltip = {{mode|Throws a disk that fires lasers at nearby enemies<br/>Stealth strikes stick to enemies and unleash a barrage of lasers in all directions|<br/>Throws a disk that tears space in the direction of the nearest enemy<br/>Stealth strikes stick to enemies and unleash God's Bane Doombeam Array}}
 | rare = 14
 | sell = {{value|0|28}}
 | auto = yes

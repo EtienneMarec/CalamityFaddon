@@ -7,7 +7,7 @@
 | auto = yes
 | knockback = 4.5
 | mana = {{mode|22|14}}
-| tooltip = Emits three beams of holy energy in a tight spread
+| tooltip = {{mode|Emits three beams of holy energy in a tight spread|<br/>Fires a barrage of holy rays that converge into two massive sweeping beams<br/>'Baptism by holy fire'}}
 | rare = 12
 | stack = 1
 | sell = {{value|0|24}}

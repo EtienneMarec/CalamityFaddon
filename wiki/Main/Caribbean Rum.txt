@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts life regen by 2, movement speed by 10% and wing flight time by 20%<br/>Makes you floaty and reduces defense by 10%
+| tooltip = {{mode|Boosts life regen by 2, movement speed by 10% and wing flight time by 20%<br/>Makes you floaty and reduces defense by 10%|<br/>Increases move speed by 25%<br/>Reduces your gravity by 50%<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 7
 | use = 17

@@ -11,7 +11,7 @@
 | auto = yes
 | stack = 1
 | mana = 15
-| tooltip = Casts a spread of astral blight stars at the mouse cursor
+| tooltip = {{mode|Casts a spread of astral blight stars at the mouse cursor|<br/>Casts a spread of astral stars from the sky that converge at the cursor and spread the [[Astral Infection]]}}
 | rare = 9
 | sell = {{value|0|19}}
 | hardmode = yes

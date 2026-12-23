@@ -6,7 +6,7 @@
 | use = {{mode|21|9}}
 | knockback = {{mode|2.25|0.5}}
 | velocity = {{mode|15|10}}
-| tooltip = It carries the mark of the Northern Star<br/>Projectile hits grant buffs to the weapon and the player<br/>Buffs are removed on hit
+| tooltip = {{mode|It carries the mark of the Northern Star<br/>Projectile hits grant buffs to the weapon and the player<br/>Buffs are removed on hit|<br/>Rapidly fires an array of colorful star shots<br/>Firing speed increases the closer you are to an enemy<br/>Ignores 15 points of enemy Defense<br/>'It carries the mark of the Northern Star'}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | stack = 1

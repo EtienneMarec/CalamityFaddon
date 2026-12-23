@@ -5,7 +5,7 @@
 | damage = {{mode|125|78}}
 | knockback = 8
 | velocity = 12
-| tooltip = Releases a rolling tumbleweed on hit
+| tooltip = {{mode|Releases a rolling tumbleweed on hit|<br/>Throws a tumbleweed flail<br/>Spinning tumbleweeds brew a localized dust storm<br/>Launched tumbleweeds detach from their chain upon striking an enemy and roll forwards}}
 | use = 20
 | auto = yes
 | rare = 7

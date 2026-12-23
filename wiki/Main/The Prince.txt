@@ -7,7 +7,7 @@
 | use = 21
 | velocity = 23.5
 | knockback = 4.25
-| tooltip = Casts a holy fireball that explodes into 6 flames<br/>So you're telling me that the prince exploded, and then turned into a flower?<br/>-Dain, the sailor druid
+| tooltip = {{mode|Casts a holy fireball that explodes into 6 flames<br/>So you're telling me that the prince exploded, and then turned into a flower?<br/>-Dain, the sailor druid|<br/>Casts a holy fireball that explodes into six homing flames<br/>'So you're telling me that the prince exploded, and then turned into a flower?'<br/>-Dain, the sailor druid}}
 | rare = 12
 | sell = {{value|0|24}}
 | stack = 1

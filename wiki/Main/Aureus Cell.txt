@@ -4,7 +4,7 @@
 | use = 17
 | type2 = Crafting material
 | stack = 9999
-| tooltip = Grants increased mana regeneration and magic power
+| tooltip = {{mode|Grants increased mana regeneration and magic power|<br/>Grants the Magic Power and Mana Regeneration buffs}}
 | mheal = 200
 | consumable = yes
 | rare = 7

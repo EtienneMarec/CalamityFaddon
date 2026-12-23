@@ -11,7 +11,7 @@
 | auto = yes
 | use = 30
 | velocity = {{mode|5.5|8}}
-| tooltip = 50% chance to not consume gel<br/>Fires blue and pink flames that emit meows on enemy hits
+| tooltip = {{mode|50% chance to not consume gel<br/>Fires blue and pink flames that emit meows on enemy hits|<br/>Cooks your foes to purrfection with catty smoke<br/>Occasionally launches homing feline entities<br/>Uses gel for ammo}}
 | hardmode = yes
 | debuff = On Fire!
 | debuffchance = 100%

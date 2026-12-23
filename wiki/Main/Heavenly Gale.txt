@@ -9,7 +9,7 @@
 | auto = yes
 | use = 11
 | velocity = 12
-| tooltip = Converts wooden arrows into gilded exo arrows<br/>Arrows rain down from above the cursor which rapidly gust sideways upon enemy hits<br/>Upon gusting, a large slash is created, trailed by heavenly lightning.
+| tooltip = {{mode|Converts wooden arrows into gilded exo arrows<br/>Arrows rain down from above the cursor which rapidly gust sideways upon enemy hits<br/>Upon gusting, a large slash is created, trailed by heavenly lightning.|<br/>Fires a rapid stream of supercharged exo-crystals<br/>Holding the bow and waiting for some time before firing causes the crystals to become more powerful<br/>If the crystals are sufficiently powerful enough they will summon torrents of exo-lightning above whatever target they hit<br/>Enemies struck with Exo-lightning are atomized by Miracle Blight}}
 | hardmode = yes
 | postml = yes
 | debuff = Exo Freeze

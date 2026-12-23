@@ -10,7 +10,7 @@
 | velocity = {{mode|17|12}}
 | auto = yes
 | stack = 1
-| tooltip = Casts cosmic tentacles to spear your enemies<br/>Can randomly fire a brimstone tentacle for immense damage
+| tooltip = {{mode|Casts cosmic tentacles to spear your enemies<br/>Can randomly fire a brimstone tentacle for immense damage|<br/>Casts a spread of dark cosmic tentacles to skewer your enemies<br/>Tentacles will aim at your cursor and lash out three times before disappearing}}
 | rare = 9
 | sell = {{value|0|19}}
 | hardmode = yes

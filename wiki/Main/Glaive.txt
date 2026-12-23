@@ -8,7 +8,7 @@
 | velocity = 10
 | knockback = 3
 | use = 14
-| tooltip = Stacks up to 3<br/>Stealth strikes are super fast and pierce infinitely
+| tooltip = {{mode|Stacks up to 3<br/>Stealth strikes are super fast and pierce infinitely|<br/>Tosses a ricocheting glaive<br/>Stealth strikes shred the first enemy they hit and provide a ring of high-knockback orbiting glaives}}
 | rare = 3
 | stack = 3
 | buy = {{gc|3}}

@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = +20 max mana<br/>Standing still boosts mana regen
+| tooltip = {{mode|+20 max mana<br/>Standing still boosts mana regen|<br/>Using a healing potion spawns a blue aura that lasts for 30 seconds<br/>Walking into the aura removes all debuffs one time}}
 | rare = 1
 | sell = {{value|0|0|20}}
 | stack = 1

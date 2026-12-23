@@ -17,7 +17,7 @@
 | rare = 2
 | sell = {{value|0|0|40}}
 | use = 26
-| tooltip = Inflicts poison and venom on enemy hits
+| tooltip = {{mode|Inflicts poison and venom on enemy hits|<br/>Inflicts [[Poisoned]] on enemy hits}}
 | element1 = Poison
 | element2 = Slash
 }}

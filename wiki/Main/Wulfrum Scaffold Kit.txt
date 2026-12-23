@@ -2,7 +2,7 @@
 | type = Tool
 | stack = 1
 | research = 1
-| tooltip = "Jet upwards like a samurai"<br/>Consumes one Wulfrum Metal Scrap to jet the player upwards<br/>As you are moved upwards, up to 40 temporary blocks are placed
+| tooltip = {{mode|"Jet upwards like a samurai"<br/>Consumes one Wulfrum Metal Scrap to jet the player upwards<br/>As you are moved upwards, up to 40 temporary blocks are placed|<br/>Places down temporary metal scaffolding. Uses up Wulfrum Bar for 40 tiles built<br/>Scaffold needs to be adjacent to a solid tile to be placed down<br/>'For when you need something built fast and don't need it to last.'}}
 | use = 25
 | rare = 1
 | sell = {{value|0|0|10}}

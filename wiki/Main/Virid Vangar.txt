@@ -5,7 +5,7 @@
 | knockback = 5
 | mana = 10
 | use = {{mode|14|24}}
-| tooltip = Summons a gar to float behind you<br/>The gar will slash at enemies in front of you, inflicting Poisoned
+| tooltip = {{mode|Summons a gar to float behind you<br/>The gar will slash at enemies in front of you, inflicting Poisoned|<br/>Uses 1 minion slot<br/>Alternates between summoning axes and swords, both laced with a powerful poison<br/>Axes orbit the player, dealing high damage at a close range<br/>Swords chase down enemies with extreme precision, tearing them to shreds<br/>All weapons inflict Sage Poison, which becomes more powerful the more weapons are summoned<br/>When all minion slots are full, Left Click again to spin up a flurry of slashes aimed at your cursor<br/>This ability has a five-second cooldown that requires holding this item<br/>Press the assigned hotkey while holding this item to change the rotation direction}}
 | rare = 12
 | sell = {{value|0|24}}
 | stack = 1

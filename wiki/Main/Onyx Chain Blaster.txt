@@ -1,7 +1,7 @@
 {{item infobox
 | type = Weapon
 | type2 = Crafting material
-| tooltip = 50% chance to not consume ammo<br/>Fires a spread of bullets and an onyx shard
+| tooltip = {{mode|50% chance to not consume ammo<br/>Fires a spread of bullets and an onyx shard|<br/>Fires a spread of bullets and an onyx shard<br/>50% chance to save ammo}}
 | damagetype = Ranged
 | damage = {{mode|40|58}}
 | use = 15

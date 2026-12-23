@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Can hit up to three times<br/> Breaks into ice shards on last impact
+| tooltip = {{mode|Can hit up to three times<br/> Breaks into ice shards on last impact|<br/>Once shot, bullets rapidly decelerate<br/>Critical hits cause a flash freeze, dealing additional damage based on your crit chance and freezing enemies}}
 | damage = {{mode|10|9}}
 | damagetype = ranged
 | stack = 9999

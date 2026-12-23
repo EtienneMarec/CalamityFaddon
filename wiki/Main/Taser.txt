@@ -5,7 +5,7 @@
 | use = {{mode|28|8}}
 | velocity = {{mode|15|6}}
 | knockback = 280
-| tooltip = A slow, simple electric weapon, meant only for low ranking guards.<br/>Shoots a hook that attaches to enemies and electrocutes them before returning<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|A slow, simple electric weapon, meant only for low ranking guards.<br/>Shoots a hook that attaches to enemies and electrocutes them before returning<br/>Current Charge: [CHARGE]|<br/>Press Left Click to rapidly fire stunning bolts with high knockback<br/>Press Right Click to shoot a hook that attaches to enemies and rapidly electrocutes them<br/>After electrocuting an enemy enough, the hook will create a shock explosion before returning to you<br/>Successful hook attacks have a short cooldown that is applied unless the hook kills an enemy<br/>Ignores 10 points of enemy Defense}}
 | debuff = Electrified
 | debufftip = You cannot move
 | debuffchance = 100%

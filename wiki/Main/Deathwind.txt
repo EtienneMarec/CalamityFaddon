@@ -4,7 +4,7 @@
 | damagetype = Ranged
 | damage = {{mode|248|1500}}
 | knockback = 5
-| tooltip = Fires a spread of 4 arrows<br/>Wooden arrows are converted into nebula arrows
+| tooltip = {{mode|Fires a spread of 4 arrows<br/>Wooden arrows are converted into nebula arrows|<br/>Charges up God's Bane Doombeam<br/>Channelling the weapon causes it to charge up Hyperdeath Rift instead<br/>While charging Hyperdeath Rift, the bow's turning speed is slowed down<br/>Always critically strikes, with critical strike chance increasing critical strike damage}}
 | rare = 14
 | sell = {{value|0|28}}
 | debuff = Frostburn

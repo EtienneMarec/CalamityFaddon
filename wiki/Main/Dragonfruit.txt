@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Though somewhat bland, what taste can be described is unlike any other experienced<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed
+| tooltip = {{mode|Though somewhat bland, what taste can be described is unlike any other experienced<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed|<br/>Permanently increases maximum life by 25<br/>Can only be used once and requires the max amount of Life Fruits consumed<br/>Though somewhat bland, what taste can be described is unlike any other experienced}}
 | hardmode = yes
 | postml = yes
 | stack = 1

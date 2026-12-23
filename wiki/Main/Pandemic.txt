@@ -11,7 +11,7 @@
 | reach = 28.125
 | attduration = {{infinity}}
 | auto = yes
-| tooltip = Fires plague seekers when enemies are near<br/>A very agile yoyo
+| tooltip = {{mode|Fires plague seekers when enemies are near<br/>A very agile yoyo|<br/>Reach: 30 tiles<br/>Speed: 24<br/>Duration: 15 seconds<br/>Each unique enemy struck that is infected with [[Plague]] increases the yoyo's size, power, and airtime<br/>Refreshes [[Plague]] duration if a target is already infected<br/>Counterweights inflict [[Plague]] and move twice as fast}}
 | debuff = Plague
 | debufftip = Rotting from the inside
 | debuffchance = 100%

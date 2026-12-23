@@ -7,7 +7,7 @@
 | knockback = {{mode|8|13}}
 | auto = yes
 | stack = 1
-| tooltip = Contains the power of an ancient drake<br/>Summons flame geyser explosions on enemy hits
+| tooltip = {{mode|Contains the power of an ancient drake<br/>Summons flame geyser explosions on enemy hits|<br/>An ancient blade created during the Draconic Era by Azafure's finest forgemaster<br/>Swings a slow and heavy blade with powerful knockback<br/>Holding Right Click will begin charging a strengthened swing<br/>Releasing Right Click while fully charged will unleash a devastating slash that always critically strikes<br/>'Feel the strength of a blade forged through passion'}}
 | rare = 7
 | sell = {{value|0|12}}
 | hardmode = yes

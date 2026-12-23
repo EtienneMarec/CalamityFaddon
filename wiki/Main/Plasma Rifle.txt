@@ -5,7 +5,7 @@
 | auto = yes
 | knockback = 4
 | mana = 40 (primary)<br/>10 (secondary)
-| tooltip = Fires a plasma blast that explodes<br/>Right click to fire plasma bolts
+| tooltip = {{mode|Fires a plasma blast that explodes<br/>Right click to fire plasma bolts|<br/>Fires an explosive plasma blast with pinpoint accuracy<br/>Press Right Click to rapidly fire non-explosive blasts}}
 | rare = 12
 | sell = {{value|0|24}}
 | use = {{mode|8|40}}

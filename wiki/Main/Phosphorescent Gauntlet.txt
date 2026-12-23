@@ -7,7 +7,7 @@
 | use = 39
 | velocity = 1
 | critical = 14%
-| tooltip = Mythical tool of the forsaken fishron used to vaporize half of the universe's creators.<br/>Releases rapid sulphurous punches<br/>On use, you lunge in the direction of the mouse<br/>On collision, you are knocked back
+| tooltip = {{mode|Mythical tool of the forsaken fishron used to vaporize half of the universe's creators.<br/>Releases rapid sulphurous punches<br/>On use, you lunge in the direction of the mouse<br/>On collision, you are knocked back|<br/>Releases rapid sulphurous punches<br/>On use, you lunge in the direction of the mouse<br/>On collision, you are knocked back}}
 | rare = 13
 | sell = {{value|0|26}}
 | stack = 1

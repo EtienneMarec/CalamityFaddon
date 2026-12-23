@@ -10,7 +10,7 @@
 | auto = yes
 | use = 24
 | velocity = 10
-| tooltip = Fires a demonic scythe and critical hits cause shadowflame explosions
+| tooltip = {{mode|Fires a demonic scythe and critical hits cause shadowflame explosions|<br/>Throw a sharp blade that impales, burns, and slows enemies<br/>Up to three blades can impale an enemy at a time, with further hits launching the previous impaled blades<br/>Press Right Click to enter a stance where you can use Left Click to perform a powerful slash<br/>The powerful slash must recharge after being used<br/>Striking an impaled enemy with the powerful slash launches all blades and readies another slash}}
 | hardmode = yes
 | debuff = On Fire!
 | debuffchance = 100%

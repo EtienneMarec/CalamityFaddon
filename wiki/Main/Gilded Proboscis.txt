@@ -10,7 +10,7 @@
 | auto = yes
 | use = {{mode|19|65}}
 | velocity = 13
-| tooltip = Heals the player on hit
+| tooltip = {{mode|Heals the player on hit|<br/>Steals life proportional to the damage dealt to foes<br/>Left Click to charge up a precise thrust<br/>The thrust begins weak, but becomes more powerful the longer it's held<br/>Right Click to dash forward with a mighty upstrike<br/>The distance you dash depends on if you are moving with or against the dash<br/>Always critically strikes, with critical strike chance increasing critical strike damage}}
 | hardmode = yes
 | postml = yes
 | proj = Gilded Proboscis Spear.png

@@ -5,7 +5,7 @@
 | use = {{mode|32|8}}
 | velocity = {{mode|27|7}}
 | knockback = {{mode|30|7}}
-| tooltip = A large and slow weapon, the concussive force of its projectiles do well in clearing large groups<br/>Fires a devastating high velocity blast with absurd knockback<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|A large and slow weapon, the concussive force of its projectiles do well in clearing large groups<br/>Fires a devastating high velocity blast with absurd knockback<br/>Current Charge: [CHARGE]|<br/>A magnet powered energy railgun that fires rapidly, creating lingering magnetic implosions that pull in weak enemies on hit<br/>Only one implosion can exist at a time<br/>Press Right Click to begin charging a devastating energy beam that always crits and will fire once ready<br/>This charge attack can not be interrupted once started and has a long cooldown<br/>'Many soldiers underestimate the destructive capabilities of magnetism.<br/>This railgun has reliably pulled in skeptics of its crushing efficiency.'}}
 | stack = 1
 | auto = yes
 | rare = a

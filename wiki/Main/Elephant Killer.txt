@@ -5,7 +5,7 @@
 | use = {{mode|19|38}}
 | knockback = {{mode|8|3}}
 | velocity = {{mode|12|15}}
-| tooltip = Uses Magnum Rounds<br/>Can be used thrice per boss battle
+| tooltip = {{mode|Uses Magnum Rounds<br/>Can be used thrice per boss battle|<br/>Can be tossed to gain 25% of max stealth on hit<br/>Right Click to spend 10% of max stealth and fire the gun with increased damage<br/>All gun shots always critically strike, with critical strike chance increasing critical strike damage<br/>Stealth strikes fire a Spectral Elephant from the gun<br/>Any gun shots that pass through the Spectral Elephant are redirected and greatly empowered<br/>Natural stealth generation and stealth damage is disabled when holding this weapon<br/>'Why's my gun called the Elephant Killer?<br/>...<br/>Don't worry about it'}}
 | rare = 10
 | stack = 1
 | sell = {{value|0|20}}

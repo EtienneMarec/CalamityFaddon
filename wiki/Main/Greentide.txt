@@ -8,7 +8,7 @@
 | use = 23
 | knockback = 7
 | velocity = {{mode|18|10}}
-| tooltip = Summons teeth from the sky on hit
+| tooltip = {{mode|Summons teeth from the sky on hit|<br/>Launches a spread of four teeth with one stronger piercing tooth in the center<br/>Hitting with the blade creates two jaws of teeth to chomp on the enemy closest to your cursor}}
 | debuff = Poisoned
 | debufftip = Slowly losing life
 | debuffchance= 100%

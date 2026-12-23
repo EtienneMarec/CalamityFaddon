@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = {{mode|14|16}}
 | mana = {{mode|8|7}}
-| tooltip = Fires a spray of water that drips extra trails of water
+| tooltip = {{mode|Fires a spray of water that drips extra trails of water|<br/>Fires an explosive stream of sand that falls after hitting an enemy<br/>The explosion only occurs when the projectile expires}}
 | knockback = {{mode|2|1}}
 | velocity = {{mode|10|11}}
 | rare = 2

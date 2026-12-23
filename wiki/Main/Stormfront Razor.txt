@@ -10,7 +10,7 @@
 | velocity = {{mode|7|8.2}}
 | knockback = 7
 | use = 14
-| tooltip = Throws a throwing knife that leaves sparks as it travels.<br/>Stealth strikes cause the knife to be faster and leave a huge shower of sparks as it travels
+| tooltip = {{mode|Throws a throwing knife that leaves sparks as it travels.<br/>Stealth strikes cause the knife to be faster and leave a huge shower of sparks as it travels|<br/>Throws a knife that summons lightning on hit<br/>Stealth strikes cause the knife to be faster and summon multiple lightning bolts on hit<br/>'Strike and stem the flow'}}
 | critical = 12%
 | rare = 5
 | sell = {{value|0|4|80}}

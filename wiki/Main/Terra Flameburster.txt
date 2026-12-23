@@ -1,7 +1,7 @@
 {{item infobox
 | type = Weapon
 | type2 = Crafting material
-| tooltip = 80% chance to not consume gel
+| tooltip = {{mode|80% chance to not consume gel|<br/>Charges up to emit a stream of energized flames and pairs of homing wildfire flares<br/>Uses gel for ammo<br/>50% chance to save ammo}}
 | damagetype = ranged
 | damage = 43
 | use = {{mode|15|8}}

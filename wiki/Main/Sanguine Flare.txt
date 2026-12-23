@@ -1,5 +1,5 @@
 {{item infobox
-| tooltip = Fires a blast of sanguine flares that drain enemy life
+| tooltip = {{mode|Fires a blast of sanguine flares that drain enemy life|<br/>Charges up a sanguine flare that gains power over time<br/>When striking an enemy, this flare causes a bloodsplosion and splits into blood orbs<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]}}
 | damage = {{mode|143|1050}}
 | damagetype = magic
 | mana = {{mode|22|36}}

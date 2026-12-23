@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = It has a distinctly sweet flavor and a strong aroma<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed
+| tooltip = {{mode|It has a distinctly sweet flavor and a strong aroma<br/>Permanently increases maximum life by 25<br/>Can only be used if the max amount of life fruit has been consumed|<br/>Permanently increases maximum life by 25<br/>Can only be used once and requires the max amount of Life Fruits consumed<br/>It has a distinctly sweet flavor and a strong aroma}}
 | hardmode = yes
 | rare = 6
 | stack = 1

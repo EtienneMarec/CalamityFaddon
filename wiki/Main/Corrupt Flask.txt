@@ -2,7 +2,7 @@
 | type = Covering
 | type2 = Crafting material
 | stack = 1
-| tooltip = 7% increased damage reduction and +3 defense while in the corruption
+| tooltip = {{mode|7% increased damage reduction and +3 defense while in the corruption|<br/>Increases defense by 3 while in the corruption<br/>Grants immunity to Brain Rot}}
 | rare = 2
 | sell = {{value|0|0|40}}
 }}

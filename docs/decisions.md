@@ -6815,6 +6815,11 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
 - Un objet dont le jeu fait plus ou autre chose que sa page (Dragon Rage, Helium Flash, Illustrious Knives, Nucleogenesis...) garde
   le texte de Calamity tant que son fonctionnement n'est pas refait.
 - **[technique]** Une infobulle remplacée perd aussi le détail des debuffs (Left Control) que Calamity ajoute pour son propre texte.
+- **[choix]** 269 pages donnaient l'infobulle de Full Fandom comme si elle valait partout. Quand le jeu en affiche une autre en Calamity++, la page
+  donne maintenant les deux : `{{mode|texte de la page|<br/>texte du jeu}}`, écrit par `tools/gen_plus_tooltips.py` d'après le relevé de l'auto-test
+  (touche = « the assigned hotkey », valeurs du moment retirées). Un objet porté pour Full Fandom (Night's Gaze) prend en Calamity++ le texte de l'objet
+  de Calamity qui le remplace (Vega). Les pages où le jeu diffère aussi en Full Fandom ne sont pas touchées : l'objet y reste à refaire.
+- **[technique]** `wiki_index.py` ignore les champs de plus de 300 caractères : la limite porte sur la valeur Full Fandom seule.
 - Lignes de nos objets qui manquaient : Jewel Core, Uncharged Flahium, Digital Cheese Spear.
 
 ### Alcools (23/12)

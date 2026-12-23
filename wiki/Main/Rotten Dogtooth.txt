@@ -4,7 +4,7 @@
 | stack = 1
 | rare = 1
 | sell = {{value|0|0|20}}
-| tooltip = Makes Stealth strikes inflict Armor Crunch, deal 10% more damage and cost 1 less unit of stealth.
+| tooltip = {{mode|Makes Stealth strikes inflict Armor Crunch, deal 10% more damage and cost 1 less unit of stealth.|<br/>Stealth strikes inflict Crumbling and deal 8% more damage}}
 | debuff = Armor Crunch
 | debuffchance = 100%
 | debuffduration = 3 seconds (Stealth strikes)

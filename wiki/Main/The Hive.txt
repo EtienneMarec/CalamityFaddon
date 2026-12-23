@@ -8,7 +8,7 @@
 | rare = 8
 | sell = {{value|0|16}}
 | auto = yes
-| tooltip = Launches a variety of rockets
+| tooltip = {{mode|Launches a variety of rockets|<br/>Launches a wide spread of 4 missiles that explode on contact with enemies and tiles<br/>Charging the launcher decreases the spread and increases the velocity of the missile barrage<br/>Fully charging the launcher will cause it to fire a [[Plague]] nuke to decimate a massive area on impact}}
 | use = {{mode|21|34}}
 | velocity = 13
 | hardmode = yes

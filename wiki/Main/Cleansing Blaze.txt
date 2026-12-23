@@ -10,7 +10,7 @@
 | auto = yes
 | use = {{mode|12|24}}
 | velocity = {{mode|14|11}}
-| tooltip = 90% chance to not use gel
+| tooltip = {{mode|90% chance to not use gel|<br/>Unleashes a torrent of [[God Slayer Inferno]] which can pass through tiles<br/>Uses gel for ammo}}
 | hardmode = yes
 | postml = yes
 | debuff = God Slayer Inferno

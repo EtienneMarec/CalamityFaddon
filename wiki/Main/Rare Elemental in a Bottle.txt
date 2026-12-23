@@ -3,7 +3,7 @@
 | type = Covering
 | type2 = Crafting material
 | rare = 5
-| tooltip = Summons a sand elemental to heal you<br/>;D
+| tooltip = {{mode|Summons a sand elemental to heal you<br/>;D|<br/>Summons an oasis elemental to assist you<br/>The elemental fires healing orbs that restore 10 health while you are damaged<br/>The elemental has reduced opacity if visibility is disabled}}
 | sell = {{value|0|4|80}}
 | stack = 1
 | hardmode = yes

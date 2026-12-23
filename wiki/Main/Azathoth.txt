@@ -14,7 +14,7 @@
 | hardmode = yes
 | postml = yes
 | epilogue = yes
-| tooltip = Fires cosmic orbs that blast nearby enemies with lasers<br/>A very agile yoyo<br/>Destroy the universe in the blink of an eye
+| tooltip = {{mode|Fires cosmic orbs that blast nearby enemies with lasers<br/>A very agile yoyo<br/>Destroy the universe in the blink of an eye|<br/>Reach: 55 tiles<br/>Speed: 60<br/>Infinite throw duration<br/>Fires cosmic orbs that blast nearby enemies with lasers<br/>'Destroy the universe in the blink of an eye'}}
 | proj = Azathoth Yoyo.png
 | projcaption = Azathoth
 | proj2 = Cosmic Orb.png

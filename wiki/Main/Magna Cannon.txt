@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = {{mode|26|25}}
 | mana = {{mode|12|0}}
-| tooltip = Fires a concentrated blast of energy
+| tooltip = {{mode|Fires a concentrated blast of energy|<br/>Charges up a rapid fire burst of crystal bolts<br/>Charging for longer increases the number of bolts fired<br/>Fully charged shots fire an even longer and more rapid burst}}
 | knockback = {{mode|3.5|2.5}}
 | velocity = 12
 | rare = 2

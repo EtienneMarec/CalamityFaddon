@@ -7,7 +7,7 @@
 | use = 29
 | auto = yes
 | mana = 10
-| tooltip = Summons a corro slime to fight for you
+| tooltip = {{mode|Summons a corro slime to fight for you|<br/>Uses 1 minion slot<br/>Summons a blighted slime to fight for you}}
 | buff = Corroslime (buff) | bufflink= no
 | bufftip = The corroslime will protect you
 | rare = 4

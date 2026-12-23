@@ -5,7 +5,7 @@
 | damage = {{mode|47|110}}
 | knockback = {{mode|5|4}}
 | velocity = {{mode|12|14}}
-| tooltip = Explodes into a dust cloud<br/>Stealth strikes form a more intense and longer lasting dust cloud
+| tooltip = {{mode|Explodes into a dust cloud<br/>Stealth strikes form a more intense and longer lasting dust cloud|<br/>Disables normal stealth generation<br/>Throws a bottle filled with high-pressure dust that shatters on impact with a target or after a short delay<br/>Hold Left Click to generate stealth, but cause the bottle to shatter sooner<br/>Stealth strikes cause the bottle to leak dust clouds around it for a few seconds instead of shattering<br/>Will shatter in your hand if charged for too long}}
 | use = 24
 | rare = 7
 | stack = 1

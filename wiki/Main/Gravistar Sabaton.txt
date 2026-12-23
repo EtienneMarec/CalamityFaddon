@@ -2,7 +2,7 @@
 |{{item infobox
 | stack = 1
 | type = Covering
-| tooltip = Tap the DOWN key to increase your fall speed for 5 seconds<br/>This has a 8 second cooldown<br/>Striking the ground with increased fall speed will cause an astral explosion
+| tooltip = {{mode|Tap the DOWN key to increase your fall speed for 5 seconds<br/>This has a 8 second cooldown<br/>Striking the ground with increased fall speed will cause an astral explosion|<br/>6% increased movement speed, 20% increased jump speed, and negates fall damage<br/>Hold DOWN to increase your maximum fall speed<br/>Pressing the assigned hotkey while midair charges up a superspeed slam over 0.33 seconds<br/>While falling, you ram through enemies and don't take contact damage<br/>Once you hit the ground, you create an explosion at your feet<br/>The explosion scales in both damage and size the longer you slam for<br/>Temporary 40% increased jump speed after slamming into the ground}}
 | debuff = Astral Infection (debuff)
 | debuffchance = 100%
 | debuffduration = 4 seconds (Explosion)

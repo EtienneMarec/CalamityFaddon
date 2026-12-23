@@ -10,7 +10,7 @@
 | use = {{mode|5|3}}
 | stack = 1
 | velocity = {{mode|16|2}}
-| tooltip = 50% chance to not consume ammo<br/>Fires streams of water every other shot<br/>Fires a homing rocket every 18 shots, which explodes into fire shards on death
+| tooltip = {{mode|50% chance to not consume ammo<br/>Fires streams of water every other shot<br/>Fires a homing rocket every 18 shots, which explodes into fire shards on death|<br/>Loads a 50 round magazine of alternating bullets and pressurized water jets<br/>Water jets summon small fish that swim around you<br/>When all bullets are fired, summoned fish swarm the cursor while you reload<br/>66% chance to save ammo}}
 | debuff = On Fire!
 | debuffchance = 100%
 | debuffduration = 3-6 seconds (Fire shards)

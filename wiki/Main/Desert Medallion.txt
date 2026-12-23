@@ -4,7 +4,7 @@
 | rare = 2
 | use = 45
 | stack = 1
-| tooltip = The desert sand stirs...<br/>Summons the Desert Scourge<br/>Not consumable
+| tooltip = {{mode|The desert sand stirs...<br/>Summons the Desert Scourge<br/>Not consumable|<br/>Summons the Desert Scourge when used in the Desert<br/>Enrages outside the Desert<br/>Not consumable<br/>'The Scourge seeks for another meal.'}}
 | sell = No value
 }}	
 |{{item drops infobox

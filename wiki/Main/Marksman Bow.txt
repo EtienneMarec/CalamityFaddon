@@ -10,7 +10,7 @@
 | stack = 1
 | use = {{mode|18|15}}
 | auto = yes
-| tooltip = Fires three arrows at once<br/>Wooden arrows are converted into Marksman Arrows that can ricochet off coins
+| tooltip = {{mode|Fires three arrows at once<br/>Wooden arrows are converted into Marksman Arrows that can ricochet off coins|<br/>Fires three arrows at once<br/>Wooden arrows are converted into Jester's arrows}}
 | velocity = 10
 | hardmode = yes
 | proj = Marksman Arrow.png

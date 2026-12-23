@@ -8,7 +8,7 @@
 | sell = {{value|0|17}}
 | use = 46
 | stack = 1
-| tooltip = Fires charged Reaper Sharks that explode into water<br/>Does extra damage to enemies shot at point-blank range
+| tooltip = {{mode|Fires charged Reaper Sharks that explode into water<br/>Does extra damage to enemies shot at point-blank range|<br/>Fires charged Reaper Sharks that cause water explosions}}
 | hardmode = yes
 | postml = yes
 | element1 = Water

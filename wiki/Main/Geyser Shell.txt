@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Ammunition
-| tooltip = Shoots out little flak hermits which propel themselves towards enemies<br/>'Little acid buggy'
+| tooltip = {{mode|Shoots out little flak hermits which propel themselves towards enemies<br/>'Little acid buggy'|<br/>Summons a little flak hermit}}
 | damage = 19
 | damagetype = ranged
 | stack = 9999

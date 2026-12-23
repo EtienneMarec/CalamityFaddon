@@ -2,7 +2,7 @@
 | type = Weapon
 | damage = 100
 | damagetype = magic
-| tooltip = The savage mauling that fits in your pocket<br/>Fires spiritual claws that ignore walls and confuse enemies
+| tooltip = {{mode|The savage mauling that fits in your pocket<br/>Fires spiritual claws that ignore walls and confuse enemies|<br/>Fires spiritual claws that ignore walls<br/>'The savage mauling that fits in your pocket'}}
 | mana = 18
 | use = 28
 | knockback = 10

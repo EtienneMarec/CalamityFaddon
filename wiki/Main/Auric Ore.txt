@@ -3,7 +3,7 @@
 | type = Block
 | type2 = Ore
 | type3 = Crafting material
-| tooltip = Laced with the dormant power of a deity
+| tooltip = {{mode|Laced with the dormant power of a deity|<br/>Infused with long lost draconic energies}}
 | placeable = yes
 | consumable = yes
 | auto = yes

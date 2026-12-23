@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Pet Summon
 | stack = 1
-| tooltip = Delicious... don't think about the specifics, though
+| tooltip = {{mode|Delicious... don't think about the specifics, though|<br/>Calls Akato, son of Yharon, to your side}}
 | rare = 15
 | use = 19
 | buff = Exquisitely Stuffed | bufflink = no

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Summoning
 | stack = 1
-| tooltip = Summons the Martian Madness<br/>Not consumable
+| tooltip = {{mode|Summons the Martian Madness<br/>Not consumable|<br/>Summons the Martian Madness}}
 | rare = 8
 | use = 20
 | buy = {{value|2|50}}

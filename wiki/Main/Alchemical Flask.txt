@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Inflicts the player with the Plague debuff<br/>2% increased damage
+| tooltip = {{mode|Inflicts the player with the Plague debuff<br/>2% increased damage|<br/>All attacks inflict the [[Plague]] and reduces damage taken from the [[Plague]] by 50%<br/>Projectiles spawn plague seekers on enemy hits<br/>Releases plague bees and douses you in [[Honey]] when damaged}}
 | sell = {{value|0|12}}
 | rare = 8
 | stack = 1

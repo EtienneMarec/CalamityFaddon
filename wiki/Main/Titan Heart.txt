@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Crafting material
 | type2 = Summoning
-| tooltip = Also used at the Astral Beacon
+| tooltip = {{mode|Also used at the Astral Beacon|<br/>Can be offered up at the Astral Beacon}}
 | sell = {{value|0|1}}
 | rare = 4
 | stack = 9999

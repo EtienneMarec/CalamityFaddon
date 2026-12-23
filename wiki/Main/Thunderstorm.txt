@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = {{mode|132|890}}
 | mana = {{mode|50|90}}
-| tooltip = Make it rain
+| tooltip = {{mode|Make it rain|<br/>Discharges a high-voltage stream which bursts into 5 balls of lightning on hit<br/>Each ball lightning emits two additional lightning bolts before exploding}}
 | knockback = 2
 | velocity = {{mode|6|16}}
 | rare = 12

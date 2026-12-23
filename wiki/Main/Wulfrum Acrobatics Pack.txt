@@ -1,7 +1,7 @@
 {{item infobox
 | stack = 1
 | type = Covering
-| tooltip = While powered, allows for infinite jumping<br/>Each subsequent jump without landing requires an increasingly narrow<br/>window for when the jump can occur
+| tooltip = {{mode|While powered, allows for infinite jumping<br/>Each subsequent jump without landing requires an increasingly narrow<br/>window for when the jump can occur|<br/>Provides a wulfrum slingshot grappling hook<br/>This slingshot's stats scale with your equipped hook<br/>If the hook has special effects, the slingshot also benefits from them<br/>The slingshot allows for advanced rope-swinging physics<br/>Hold UP or DOWN to retract or extend the slingshot's rope<br/>Automatically grapples nearby walls if a lethal fall is detected<br/>This safety feature won't activate if DOWN is held<br/>8% increased movement speed}}
 | rare = 1
 | sell = {{value|0|0|20}}
 }}

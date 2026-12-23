@@ -3,7 +3,7 @@
 | type = Covering
 | type2 = Crafting material
 | stack = 1
-| tooltip = Minions release an irradiated aura on enemy hits<br/>+1 max minion
+| tooltip = {{mode|Minions release an irradiated aura on enemy hits<br/>+1 max minion|<br/>Increases your max number of minions by 1<br/>Minions release an [[Irradiated]] aura on enemy hits<br/>Grants immunity to [[Irradiated]]}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | debuffchance = 100%

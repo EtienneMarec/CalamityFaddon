@@ -5,7 +5,7 @@
 | use = {{mode|10|63}}
 | knockback = {{mode|0|0.25}}
 | auto = yes
-| tooltip = Fires an energy reticle that becomes more powerful over time
+| tooltip = {{mode|Fires an energy reticle that becomes more powerful over time|<br/>Fires pairs of abyssal flak shells that explode into wide cones of ink shrapnel<br/>Abyssal flak shells burst when they reach the cursor's position<br/>Direct hits with the flak shell will deal reduced shrapnel damage}}
 | stack = 1
 | rare = 7
 | velocity = {{mode|30|15}}

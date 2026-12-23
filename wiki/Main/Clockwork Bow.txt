@@ -10,7 +10,7 @@
 | auto = yes
 | velocity = 10
 | use = 5
-| tooltip = Launches cogs
+| tooltip = {{mode|Launches cogs|<br/>Hold Left Click to load up to six precision bolts<br/>The more precision bolts are loaded, the harder they hit}}
 Repeated attacks build up damage and fire an occasional precision blast
 | hardmode = yes
 | postml = yes

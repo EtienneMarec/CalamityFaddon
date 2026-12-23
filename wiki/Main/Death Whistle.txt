@@ -4,7 +4,7 @@
 | damage = 140
 | mana = 10
 | stack = 1
-| tooltip = Plays a melancholous tune that scares away enemies
+| tooltip = {{mode|Plays a melancholous tune that scares away enemies|<br/>Summons the Meatmetal Sans<br/>Not consumable<br/>'One of the few sounds the flesh golem still recognizes.'}}
 | knockback = 5
 | velocity = 20
 | sell = {{value|0|5}}

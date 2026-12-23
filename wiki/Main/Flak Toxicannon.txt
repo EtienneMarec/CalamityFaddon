@@ -7,7 +7,7 @@
 | knockback = {{mode|7|0.25}}
 | use = 16
 | velocity = 9
-| tooltip = Fires angled shots in the direction of the cursor<br/>Can only be shot in a cone direction above the player<br/>High IQ required
+| tooltip = {{mode|Fires angled shots in the direction of the cursor<br/>Can only be shot in a cone direction above the player<br/>High IQ required|<br/>Fires a toxic shell that explodes into a cone of radioactive sludge<br/>Toxic shells burst when they reach the cursor's position<br/>Direct hits with the toxic shell will reduce the damage dealt by the sludge<br/>Uses rockets for ammo}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | debuffchance = 100%

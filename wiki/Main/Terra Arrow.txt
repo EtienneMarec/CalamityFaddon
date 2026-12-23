@@ -4,7 +4,7 @@
 | damagetype = Ranged
 | knockback = 1.5
 | stack = 9999
-| tooltip = Travels incredibly quickly and explodes into more arrows when it hits a certain velocity
+| tooltip = {{mode|Travels incredibly quickly and explodes into more arrows when it hits a certain velocity|<br/>Fires an energy arrow that quickly splits into two arrows<br/>These arrows ignore 8 points of defense}}
 | consumable = True
 | rare = 7
 | sell = {{value|0|0|0|20}}

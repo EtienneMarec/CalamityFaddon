@@ -10,7 +10,7 @@
 | auto = yes
 | use = 30
 | velocity = 5.5
-| tooltip = 66% chance to not consume gel
+| tooltip = {{mode|66% chance to not consume gel|<br/>Spits clouds of shade which afflict enemies with Brain Rot<br/>Uses gel for ammo}}
 | image2 = Shadethrower (tank).png
 | image2caption = Equipped tank
 | element1 = Unholy

@@ -4,7 +4,7 @@
 | rare = 3
 | stack = 1
 | sell = {{value|0|0|80}}
-| tooltip = Attacks inflict the Crush Depths debuff<br/>Grants immunity to the Crush Depth debuff<br/>While in the abyss you gain 10% increased max life
+| tooltip = {{mode|Attacks inflict the Crush Depths debuff<br/>Grants immunity to the Crush Depth debuff<br/>While in the abyss you gain 10% increased max life|<br/>Slowly accumulate up to eight spirit orbs that follow you<br/>Spirits disperse when dashing<br/>If below 50% life, they will heal you, otherwise they will attack nearby enemies<br/>35% increased Water debuff damage<br/>Spirit orbs are transparent and silent if visibility is disabled}}
 | debuff = Crush Depth
 | debuffduration = 2, 4, or 6 seconds
 | debuffchance = 100%

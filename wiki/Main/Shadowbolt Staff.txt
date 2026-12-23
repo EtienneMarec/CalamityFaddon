@@ -5,7 +5,7 @@
 | damage = {{mode|250|285}}
 | mana = {{mode|20|72}}
 | velocity = {{mode|6|5}}
-| tooltip = The more tiles and enemies the beam bounces off of or travels through the more damage the beam does
+| tooltip = {{mode|The more tiles and enemies the beam bounces off of or travels through the more damage the beam does|<br/>Fires a shadow beam that creates a platform to redirect itself back at enemies for increased damage}}
 | knockback = {{mode|8|5}}
 | rare = 13
 | sell = {{value|0|28}}

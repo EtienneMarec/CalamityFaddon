@@ -8,7 +8,7 @@
 | sell={{value|0|0|0|12}}
 | rare=3
 | velocity=13
-| tooltip = Explodes into fire shards
+| tooltip = {{mode|Explodes into fire shards|<br/>Explosive arrows that burst into weak flaming Brimstone Shards}}
 | hardmode = yes
 | listcat = arrows
 | debuff = On Fire!

@@ -8,7 +8,7 @@
 | use = 37
 | knockback = 6
 | auto = yes
-| tooltip = EViL! sMaSH eVIL! SmAsh...ER!<br/>For every enemy you kill this hammer gains stat bonuses<br/>These bonuses stack until a cap is reached<br/>The bonus stacks will reset if you select a different item<br/>The bonus stacks will be reduced by 1 every time you get hit
+| tooltip = {{mode|EViL! sMaSH eVIL! SmAsh...ER!<br/>For every enemy you kill this hammer gains stat bonuses<br/>These bonuses stack until a cap is reached<br/>The bonus stacks will reset if you select a different item<br/>The bonus stacks will be reduced by 1 every time you get hit|<br/>Channels a powerful hammer strike with the capability to crush all evil<br/>Striking a tile with the hammer strike will cause an explosion and push you back<br/>Striking enemies inflicts Smashed Evil on both the user and target<br/>Charging strikes increases damage, explosion radius, and Smashed Evil duration<br/>'EViL! sMaSH eVIl! SmAsh... ER!'}}
 | hardmode = yes
 | stack =  1
 | element1 = Holy

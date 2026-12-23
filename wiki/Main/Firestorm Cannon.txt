@@ -10,7 +10,7 @@
 | use = 9
 | velocity = 5.5
 | stack = 1
-| tooltip = 70% chance to not consume flares<br/>Right click to fire a spread of flares
+| tooltip = {{mode|70% chance to not consume flares<br/>Right click to fire a spread of flares|<br/>Fires a rapid barrage of flares that builds up a searing heat in the weapon<br/>Firing for too long overheats the weapon, leaving it unusable for a short period and setting you [[On Fire!]]<br/>Press Right Click to put away the weapon, which preserves its heat<br/>33% chance to save ammo<br/>'What could go wrong?'}}
 | debuff = On Fire!
 | debuffchance = 100%
 | debufftip = Losing life

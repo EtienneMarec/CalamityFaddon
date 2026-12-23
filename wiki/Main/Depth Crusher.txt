@@ -9,7 +9,7 @@
 | damagetype = melee
 | damage = {{mode|36|48}}
 | knockback = {{mode|5.25|7.25}}
-| tooltip = Hitting enemies will inflict the crush depth debuff<br/>The lower the enemies' defense, the more damage they take from this debuff<br/>Right click to use without hammering down walls
+| tooltip = {{mode|Hitting enemies will inflict the crush depth debuff<br/>The lower the enemies' defense, the more damage they take from this debuff<br/>Right click to use without hammering down walls|<br/>Tosses a heavy abyssal crusher that releases water energy upon hitting a tile<br/>The crusher will ricochet off of tiles and enemies}}
 | debuff = Crush Depth
 | debuffchance = 100%
 | debuffduration = 3 seconds

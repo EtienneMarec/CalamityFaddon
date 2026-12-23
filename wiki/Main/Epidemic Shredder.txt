@@ -10,7 +10,7 @@
 | use = 15
 | auto = yes
 | hardmode = yes
-| tooltip = Contrary to its name, it will probably cause an epidemic if used incorrectly<br/>Throws a plagued boomerang that releases plague seekers when it hits tiles or enemies<br/>Stealth strikes cause the boomerang to release plague seekers constantly as it travels
+| tooltip = {{mode|Contrary to its name, it will probably cause an epidemic if used incorrectly<br/>Throws a plagued boomerang that releases plague seekers when it hits tiles or enemies<br/>Stealth strikes cause the boomerang to release plague seekers constantly as it travels|<br/>Throws an infected boomerang that releases [[Plague]] seekers when it hits tiles or enemies<br/>Stealth strikes cause the boomerang to release [[Plague]] seekers constantly as it travels<br/>Contrary to its name, it will probably cause an epidemic if used incorrectly}}
 | debuff = Plague
 | debuffduration = 4 seconds (Boomerang)<br/>3 seconds (Plague seekers)
 | debufftip = You are rotting from the inside

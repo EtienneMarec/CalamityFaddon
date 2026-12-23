@@ -8,7 +8,7 @@
 | velocity = {{mode|20|10}}
 | auto = yes
 | stack = 1
-| tooltip = Summons brimstone geysers on hit<br/>Right click to throw like a javelin that explodes on hit
+| tooltip = {{mode|Summons brimstone geysers on hit<br/>Right click to throw like a javelin that explodes on hit|<br/>Summons geysers of [[Brimstone Flames]] on hit<br/>Press Right Click to throw the sword like a javelin that explodes on hit}}
 | rare = 5
 | sell = {{value|0|7|20}}
 | hardmode = yes

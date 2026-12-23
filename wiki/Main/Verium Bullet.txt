@@ -2,7 +2,7 @@
 | type = Ammunition
 | damage = 9
 | damagetype = ranged
-| tooltip = There is no escape!<br/>Homes in after striking an enemy
+| tooltip = {{mode|There is no escape!<br/>Homes in after striking an enemy|<br/>Marks enemies on hit, dealing extra damage after a short time<br/>This damage stacks based on how many bolts hit the enemy<br/>'There is no escape...'}}
 | stack = 9999
 |consumable = yes
 | knockback = 1.25

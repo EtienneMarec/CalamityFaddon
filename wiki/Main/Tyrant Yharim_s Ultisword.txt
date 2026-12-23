@@ -8,7 +8,7 @@
 | knockback = {{mode|5.50|8}}
 | auto = yes
 | stack = 1
-| tooltip = Fires homing blazing blades<br/>Gives the player the tyrant's fury buff on enemy hits<br/>This buff increases melee damage by 30% and melee crit chance by 10%
+| tooltip = {{mode|Fires homing blazing blades<br/>Gives the player the tyrant's fury buff on enemy hits<br/>This buff increases melee damage by 30% and melee crit chance by 10%|<br/>Fires homing, blazing blades}}
 | buff = Tyrant's Fury
 | duration = 3 seconds
 | bufftip=30% increased melee damage and 10% increased melee crit chance

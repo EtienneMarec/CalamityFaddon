@@ -5,7 +5,7 @@
 | damage = {{mode|128|100}}
 | damagetype = Summon
 | knockback = 5
-| tooltip = Summons a profaned energy turret to fight for you
+| tooltip = {{mode|Summons a profaned energy turret to fight for you|<br/>Summons a sentry<br/>Summons a friendly immolator that will float towards you<br/>Immolators rapidly fire homing flares of [[Holy Flames]] at nearby enemies, before continuing to float near you again<br/>After firing, Immolators will fire one healing bolt at you for every 4 summon slots you have<br/>'They might be a bit clingy, but at least they're warm'}}
 | mana = {{mode|10|100}}
 | rare = 11
 | sell = {{value|0|22}}

@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | stack = 1
-| tooltip = The inside of the cloak is full of teeth...<br/>Allows you to dodge attacks
+| tooltip = {{mode|The inside of the cloak is full of teeth...<br/>Allows you to dodge attacks|<br/>Pressing the assigned hotkey consumes 25% of your maximum stealth to teleport, rendering you invulnerable<br/>If you dodge something while invulnerable, you instantly gain full stealth<br/>Teleportation is disabled while Chaos State is active<br/>Stealth generates 15% faster<br/>'The inside of the cloak is full of teeth...'}}
 The dodge has a 70 second cooldown<br/>This cooldown is shared with all other dodges and reflects<br/>Provides 10% increased movement speed<br/>Stealth generates 20% faster while moving
 | rare = 12
 | sell = {{value|0|24}}

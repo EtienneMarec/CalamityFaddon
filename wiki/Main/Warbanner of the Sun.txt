@@ -2,7 +2,7 @@
 |{{item infobox
 | image = Warbanner of the Sun.gif
 | type = Covering
-| tooltip = Increases melee damage, true melee damage and melee speed the closer you are to enemies<br/>Max boost is 20% increased melee damage, true melee damage and melee speed
+| tooltip = {{mode|Increases melee damage, true melee damage and melee speed the closer you are to enemies<br/>Max boost is 20% increased melee damage, true melee damage and melee speed|<br/>Multiplies all damage based on how close you are to enemies<br/>Maximum damage boost is 1.15x, minimum damage boost is 0.85x<br/>Emit a blazing aura that burns and repels nearby enemies with [[Holy Flames]]<br/>Enemies take increasing damage the closer they are to you and the longer they are near you<br/>Effects are transparent and silent if visibility is disabled}}
 | stack = 1
 | rare = 11
 | hardmode = yes

@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Greatly increased minion speed...
+| tooltip = {{mode|Greatly increased minion speed...|<br/>While using the Momentum Capacitor,<br/>your top speed will continuously and uncontrollably increase<br/>This effect only works if there are no bosses alive}}
 | buy = {{value|0|60}}
 | sell = {{value|0|7|20}}
 | rare = 5

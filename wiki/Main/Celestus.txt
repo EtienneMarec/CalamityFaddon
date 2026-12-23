@@ -8,7 +8,7 @@
 | velocity = 25
 | stack = 1
 | rare = 15
-| tooltip = Throws a disk that splits into multiple disks on enemy hits<br/>Stealth strikes reverse direction and home in on enemies after returning to the player
+| tooltip = {{mode|Throws a disk that splits into multiple disks on enemy hits<br/>Stealth strikes reverse direction and home in on enemies after returning to the player|<br/>Throws a high-velocity scythe that splits into multiple phantom scythes on enemy hits<br/>Stealth strikes reverse direction and home in on enemies after returning to the player<br/>Struck enemies are decimated by Miracle Blight}}
 | sell = {{value|0|30}}
 | hardmode = yes
 | postml = yes

@@ -314,7 +314,8 @@ def parse_page(text):
         name, params = split_params(extract_template(text, m.start()))
         info["infobox"] = name.lower()
         info["type"] = params.get("type", "").strip() or None
-        info["fields"] = {k: v for k, v in params.items() if len(v) < 300}
+        # {{mode}} : seule la valeur Full Fandom compte dans la limite
+        info["fields"] = {k: v for k, v in params.items() if len(pick_mode(v, "fandom")) < 300}
     info["addons"] = sorted({a.strip() for a in re.findall(r"\{\{\s*addon\s*\|([^}|]+)", text, re.I)})
     info["fantags"] = sorted({a.strip() for a in re.findall(r"\{\{\s*fantag\s*\|([^}|]+)", text, re.I)})
     info["categories"] = sorted({c.strip() for c in re.findall(r"\[\[Category:([^\]|]+)", text)})

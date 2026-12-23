@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Summons an aether valkyrie to fight for you
+| tooltip = {{mode|Summons an aether valkyrie to fight for you|<br/>Summons a Cloud Elemental to fight for you<br/>The elemental has reduced opacity if visibility is disabled}}
 | sell = {{value|0|4|80}}
 | rare = 5
 | damage = 45

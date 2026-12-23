@@ -14,7 +14,7 @@
 | velocity = 30
 | sell = {{value|0|40}}
 | use = 80
-| tooltip = Throws an ultra high velocity spear, which creates more projectiles that home in<br/>The spear creates a Vermillion Blast upon hitting an enemy<br/>Stealth strikes grant summon a star of projectiles upon hitting an enemy<br/>"It all comes tumbling down tumbling down tumbling down."
+| tooltip = {{mode|Throws an ultra high velocity spear, which creates more projectiles that home in<br/>The spear creates a Vermillion Blast upon hitting an enemy<br/>Stealth strikes grant summon a star of projectiles upon hitting an enemy<br/>"It all comes tumbling down tumbling down tumbling down."|<br/>Throws an ultra high velocity spear, which leaves a trail of homing bullets<br/>The spear creates a Scarlet Blast upon hitting an enemy<br/>Stealth strikes grant you lifesteal and summon a star of projectiles upon hitting an enemy<br/>'Divine Spear "Spear the Gungnir"'}}
 | proj = Scarlet Bullet.png
 | projcaption = Vermillion Bullet
 | element1 = Fire

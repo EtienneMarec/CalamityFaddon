@@ -1,7 +1,7 @@
 {{item infobox
 | type = Mount Summon
 | stack = 1
-| tooltip = Summons an angry dog mount
+| tooltip = {{mode|Summons an angry dog mount|<br/>Summons a rideable Angry Dog mount}}
 | rare = 3
 | use = 20
 | buff = Angry Dog (buff) | bufflink = no

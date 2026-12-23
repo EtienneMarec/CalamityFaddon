@@ -11,7 +11,7 @@
 | velocity = 16
 | auto = yes
 | use = 6
-| tooltip = 40% chance to not consume ammo<br/>Has a chance to release rotten chunks instead of bullets
+| tooltip = {{mode|40% chance to not consume ammo<br/>Has a chance to release rotten chunks instead of bullets|<br/>Fires an accelerating stream of bullets until the barrel overheats<br/>When the barrel overheats, a spread of fetid chunks is vomited out<br/>After firing, the gun must cool back down before it can be used again<br/>66% chance to save ammo}}
 | debuff = Sulphuric Poisoning
 | debuffchance = 100%
 | debuffduration = 1 second (Chunk)

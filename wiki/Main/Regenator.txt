@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | defense = {{mode|10|0}}
-| tooltip = Reduces max HP by 50% but greatly improves life regeneration
+| tooltip = {{mode|Reduces max HP by 50% but greatly improves life regeneration|<br/>Your health cannot exceed 50% of its maximum<br/>Increases length of invincibility after taking damage<br/>Provides powerful special life regen to heal you for 7.5 HP/s<br/>All normal life regen is negated and converted into damage}}
 | stack = 1
 | rare = 7
 | hardmode = yes

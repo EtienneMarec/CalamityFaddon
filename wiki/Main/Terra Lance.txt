@@ -10,7 +10,7 @@
 | auto = yes
 | use = 17
 | velocity = 11
-| tooltip = Fires a lance beam
+| tooltip = {{mode|Fires a lance beam|<br/>Fires a botanic energy beam}}
 | hardmode = yes
 | proj = Terra Lance Spear.png
 | projcaption = Terra Lance

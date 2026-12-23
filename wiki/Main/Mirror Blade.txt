@@ -10,7 +10,7 @@
 | auto = yes
 | use = 11
 | velocity = 9
-| tooltip = The amount of contact damage an enemy does is added to this weapons' damage<br/>You must hit an enemy with the blade to trigger this effect
+| tooltip = {{mode|The amount of contact damage an enemy does is added to this weapons' damage<br/>You must hit an enemy with the blade to trigger this effect|<br/>Striking an enemy or a hostile projectile summons up to 10 orbiting mirror shards<br/>Any shards above 10 instead seek out enemies<br/>Holding Right Click coalesces the orbiting mirror shards into a shield<br/>'A blade taken from your own reflection within the Ceaseless Void'}}
 | hardmode = yes
 | postml = yes
 | proj = Mirror Blast.png

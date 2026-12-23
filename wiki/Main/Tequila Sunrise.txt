@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts damage, damage reduction, and knockback by 7%, crit chance by 3%, and defense by 10 during daytime<br/>Reduces life regen by 1
+| tooltip = {{mode|Boosts damage, damage reduction, and knockback by 7%, crit chance by 3%, and defense by 10 during daytime<br/>Reduces life regen by 1|<br/>Greatly increases natural life regeneration after suffering a damaging debuff<br/>50% increased damage taken from debuffs<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 8
 | use = 17

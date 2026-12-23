@@ -10,7 +10,7 @@
 | auto = yes
 | velocity = {{mode|14|15}}
 | use = {{mode|26|24}}
-| tooltip = Converts wooden arrows into electric bolt arrows that explode
+| tooltip = {{mode|Converts wooden arrows into electric bolt arrows that explode|<br/>Fires two converging high-velocity fin arrows that easily soar through the air}}
 | proj = Bolt Arrow.png
 | projcaption = Bolt Arrow
 | element1 = Water

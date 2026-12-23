@@ -9,7 +9,7 @@
 | velocity = {{mode|6|5.5}}
 | knockback = {{mode|7|8}}
 | stack = 1
-| tooltip = A pale white sword from a forgotten land<br/>You can hear faint yet comforting whispers emanating from the blade<br/>'No matter where you may be you are never alone<br/>I shall always be at your side, my lord'<br/>Fires a rainbow blade that emits rainbow rain on death for a time
+| tooltip = {{mode|A pale white sword from a forgotten land<br/>You can hear faint yet comforting whispers emanating from the blade<br/>'No matter where you may be you are never alone<br/>I shall always be at your side, my lord'<br/>Fires a rainbow blade that emits rainbow rain on death for a time|<br/>Fires piercing energy waves and summons four homing stars near your cursor<br/>Hits with the blade summon two beams from the sky<br/>'No matter where you may be you are never alone'}}
 | rare = 14
 | sell = {{value|0|28}}
 | hardmode = yes

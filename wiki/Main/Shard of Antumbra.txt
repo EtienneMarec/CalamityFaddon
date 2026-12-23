@@ -11,7 +11,7 @@
 | rare = 9
 | sell = {{value|0|0|20}}
 |velocity = {{mode|24|14}}
-|tooltip = Stealth strikes leave homing stars in their wake
+|tooltip = {{mode|Stealth strikes leave homing stars in their wake|<br/>Throws a cosmic javelin that sticks into enemies and tiles, creating a small rift nearby on enemy hits<br/>After hitting a target, it will charge with energy and teleport to the rift, aiming itself at the nearest target<br/>Stealth strikes create a multitude of rifts to spawn additional javelins upon teleporting}}
 | proj = Empyrean Star.png
 | projcaption = Empyrean Star
 | element1 = Dark

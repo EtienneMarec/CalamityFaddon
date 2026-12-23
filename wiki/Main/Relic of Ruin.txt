@@ -7,7 +7,7 @@
 | velocity = 30
 | use = 35
 | stack = 1
-| tooltip = Casts a spread of Profaned Arrows which reduce enemy defense
+| tooltip = {{mode|Casts a spread of Profaned Arrows which reduce enemy defense|<br/>Casts a spread of sand blades}}
 | rare = 11
 | sell = {{value|0|22}}
 | hardmode = yes

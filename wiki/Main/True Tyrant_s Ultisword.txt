@@ -7,7 +7,7 @@
 | knockback = {{mode|7.5|9}}
 | auto = yes
 | stack = 1
-| tooltip = Fires blazing, hyper, and sunlight blades<br/>Gives the player the tyrant's fury buff on enemy hits<br/>This buff increases melee damage by 30% and melee crit chance by 10%
+| tooltip = {{mode|Fires blazing, hyper, and sunlight blades<br/>Gives the player the tyrant's fury buff on enemy hits<br/>This buff increases melee damage by 30% and melee crit chance by 10%|<br/>Fires blazing, hyper, and sunlight blades}}
 | buff = Tyrant's Fury
 | bufftip=30% increased melee damage and 10% increased melee crit chance
 | duration = 5 seconds

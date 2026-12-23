@@ -4,7 +4,7 @@
 | type2 = Crafting material
 | damagetype = Spy
 | damage = {{mode|16|12}}
-| tooltip = Gains velocity over time<br/>Stealth strikes gain damage as they damage enemies
+| tooltip = {{mode|Gains velocity over time<br/>Stealth strikes gain damage as they damage enemies|<br/>A javelin that will burrow through the ground and launch itself at enemies<br/>Stealth strikes throw three javelins that will burrow multiple times}}
 | use = 19
 | knockback = 3.5
 | velocity = 12

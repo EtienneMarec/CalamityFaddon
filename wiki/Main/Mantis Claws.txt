@@ -4,7 +4,7 @@
 | damagetype = Melee
 | damage = {{mode|88|75}}
 | knockback = {{mode|7|0.25}}
-| tooltip = Explodes on enemy hits
+| tooltip = {{mode|Explodes on enemy hits|<br/>Rapidly swing a mantis claw which slashes foes in short range<br/>Press Right Click to form a pressurized bubble in front of you<br/>Once fully formed, the bubble is instantly snapped down on, blasting foes with a water jet<br/>'It's just that shrimple'}}
 | rare = 7
 | sell = {{value|0|12}}
 | stack = 1

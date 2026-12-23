@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts damage by 6% and critical strike chance by 2%<br/>Reduces life regen by 1 and defense by 5%
+| tooltip = {{mode|Boosts damage by 6% and critical strike chance by 2%<br/>Reduces life regen by 1 and defense by 5%|<br/>25% increased Typeless debuff damage<br/>50% decreased elemental debuff damage<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 6
 | use = 17

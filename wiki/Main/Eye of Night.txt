@@ -8,7 +8,7 @@
 | use = 29
 | mana = 10
 | knockback = 1
-| tooltip = Summons a diseased eyeball that attaches to enemies and inflict cursed flames
+| tooltip = {{mode|Summons a diseased eyeball that attaches to enemies and inflict cursed flames|<br/>Uses 1 minion slot<br/>Summons a diseased eyeball that fires cells which attach to enemies}}
 | buff = Eye of Night (buff) | bufflink = no
 | bufftip = It eerily watches
 | debuff = Cursed Inferno

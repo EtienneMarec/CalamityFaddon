@@ -9,7 +9,7 @@
 | auto = yes
 | use = 10
 | velocity = 28
-| tooltip = 50% chance to not consume ammo<br/>Fires a storm of bullets and onyx shards
+| tooltip = {{mode|50% chance to not consume ammo<br/>Fires a storm of bullets and onyx shards|<br/>Fires a storm of bullets and onyx shards<br/>50% chance to save ammo}}
 | hardmode = yes
 | postml = yes
 | proj = Onyx Blaster (projectile).png

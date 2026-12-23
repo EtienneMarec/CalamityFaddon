@@ -7,7 +7,7 @@
 | use = 24
 | velocity = 20
 | knockback = yes
-| tooltip = Cool sword
+| tooltip = {{mode|Cool sword|<br/>Fires beams that generate tornadoes where they strike<br/>Tornadoes suck enemies in<br/>'Only a storm can fell a greatwood'}}
 | auto = no
 | stack = 1
 | hardmode = yes

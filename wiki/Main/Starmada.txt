@@ -7,7 +7,7 @@
 | rare = 14
 | sell = {{value|0|36}}
 | use = {{mode|27|70}}
-| tooltip = Fires a barrage of stars and plasma blasts
+| tooltip = {{mode|Fires a barrage of stars and plasma blasts|<br/>Left Click fires a spread of starshots<br/>Right Click fires a concussive short range starburst<br/>Starshots can be accelerated by firing when the starburst goes off<br/>Perfect timing reduces spread, increases damage, and adds a stacking weapon power buff<br/>Imperfect timing still increases damage, but heavily increases spread and reduces weapon power<br/>The weapon power buff strengthens both starshots and the concussive starburst<br/>Uses fallen stars, 50% chance to save ammo<br/>'Et toi, et moi'}}
 | velocity = {{mode|16|12}}
 | stack = 1
 | hardmode = yes

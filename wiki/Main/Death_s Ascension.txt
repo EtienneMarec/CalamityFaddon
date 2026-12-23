@@ -5,7 +5,7 @@
 | use = {{mode|30|24}}
 | knockback = 9
 | velocity = 24
-| tooltip = You can feel the hands of Death himself onto yours<br/>Left Click to perform a true melee slash that rips souls out of hit enemies<br/>Right click to fire a spread of five deadly slashes
+| tooltip = {{mode|You can feel the hands of Death himself onto yours<br/>Left Click to perform a true melee slash that rips souls out of hit enemies<br/>Right click to fire a spread of five deadly slashes|<br/>Performs powerful soul-infused swings that creates a rift orbited by scythes on enemy hits<br/>Press Right Click to launch a barrage of homing scythes<br/>The rift will fire scythes along with you<br/>'It feels just right in your grip...<br/>But the hands that wield it are not yours'}}
 | auto = yes
 | stack = 1
 | research = 1

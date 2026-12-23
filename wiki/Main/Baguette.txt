@@ -5,7 +5,7 @@
 | stack = 9999
 | consumable = yes
 | use = 17
-| tooltip = Minor improvements to all stats<br/>Boosts the effects of Red Wine<br/>{{color|je suis Monte|#FCE391}}
+| tooltip = {{mode|Minor improvements to all stats<br/>Boosts the effects of Red Wine<br/>{{color|je suis Monte|#FCE391}}|<br/>Minor improvements to all stats<br/>Goes well with Red Wine<br/>'je suis Monte'}}
 | buff = Baguette (buff) |bufflink = no
 | duration = 5 minutes
 | bufftip = I knew... ~Veine

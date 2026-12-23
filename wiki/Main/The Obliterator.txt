@@ -12,7 +12,7 @@
 | use = 20
 | attduration = {{infinity}}
 | auto = yes
-| tooltip = Ruins nearby enemies with death lasers<br/>An exceptionally agile yoyo
+| tooltip = {{mode|Ruins nearby enemies with death lasers<br/>An exceptionally agile yoyo|<br/>Reach: 45 tiles<br/>Speed: 54<br/>Infinite throw duration<br/>Occasionally performs a miniature Dimensional Drive at nearby foes<br/>Counterweight hits instantly begin another Dimensional Drive}}
 | hardmode = yes
 | postml = yes
 | debuff = On Fire!

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = The Dark God’s void<br/>+20 maximum stealth<br/>20% increased Spy crit chance in space<br/>Stealth strikes launch dark meteor blasts<br/>Spy projectile velocity is doubled
+| tooltip = {{mode|The Dark God’s void<br/>+20 maximum stealth<br/>20% increased Spy crit chance in space<br/>Stealth strikes launch dark meteor blasts<br/>Spy projectile velocity is doubled|<br/>+10 maximum stealth<br/>Stealth generation is boosted while moving if not attacking<br/>Stealth strikes only expend 50% of your max stealth<br/>6% increased spy damage and spy crit chance}}
 | sell = {{value|0|16}}
 | element1 = Magic
 | element2 = Dark

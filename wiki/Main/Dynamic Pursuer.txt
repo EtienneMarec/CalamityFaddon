@@ -6,7 +6,7 @@
 | knockback = 3
 | velocity = {{mode|25|17}}
 | extraUpdates = 1
-| tooltip =  A weapon that, as it flies, processes calculations and fires electricity<br/>Releases a flying disk that fires electricity at nearby enemies<br/>Stealth strikes allow the disk to ricochet multiple times and unleash an electric explosion, then fire inaccurate lasers while returning
+| tooltip =  {{mode|A weapon that, as it flies, processes calculations and fires electricity<br/>Releases a flying disk that fires electricity at nearby enemies<br/>Stealth strikes allow the disk to ricochet multiple times and unleash an electric explosion, then fire inaccurate lasers while returning|<br/>Throws a calculation-processing disk that fires electricity at enemies<br/>Stealth strikes allows the disk to ricochet to other targets, fire lasers, and unleash an explosion<br/>If the disk cannot find a new target to ricochet to, it will pursue the original target instead}}
 | stack = 1
 | research = 1
 | auto = yes

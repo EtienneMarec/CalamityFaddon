@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts life regen by 2 and movement speed by 10%<br/>Reduces defense by 5%
+| tooltip = {{mode|Boosts life regen by 2 and movement speed by 10%<br/>Reduces defense by 5%|<br/>15% increased non-minion summon damage<br/>15% decreased minion damage<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 4
 | use = 17

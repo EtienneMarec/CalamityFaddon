@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts damage by 15%, movement speed by 10%, melee speed by 15% and crit chance by 7% during a Blood Moon<br/>Reduces life regen by 2 and defense by 4%
+| tooltip = {{mode|Boosts damage by 15%, movement speed by 10%, melee speed by 15% and crit chance by 7% during a Blood Moon<br/>Reduces life regen by 2 and defense by 4%|<br/>Increases enemy spawn rates by 7x<br/>Greatly reduces piercing weapon effectiveness<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 7
 | use = 17

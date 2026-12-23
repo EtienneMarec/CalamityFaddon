@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = {{mode|31|24}}
 | mana = {{mode|10|12}}
-| tooltip = Drenches your foes in blood<br/>"Whose blood will be spilt in the Bloodbath? Who will the victors be? How many will survive? Good luck..."
+| tooltip = {{mode|Drenches your foes in blood<br/>"Whose blood will be spilt in the Bloodbath? Who will the victors be? How many will survive? Good luck..."|<br/>Drenches your foes in blood}}
 | knockback = 5.75
 | rare = 3
 | sell = {{value|0|0|80}}

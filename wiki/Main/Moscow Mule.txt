@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts damage and knockback by 9% and critical strike chance by 3%<br/>Reduces life regen by 2
+| tooltip = {{mode|Boosts damage and knockback by 9% and critical strike chance by 3%<br/>Reduces life regen by 2|<br/>50% increased knockback, all attacks inflict heavy knockback<br/>Reduces the effectiveness of piercing weapons<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 8
 | use = 17

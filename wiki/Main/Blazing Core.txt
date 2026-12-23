@@ -3,7 +3,7 @@
 | image = Blazing Core.gif
 | type = Covering
 | stack = 1
-| tooltip = The searing core of the profaned goddess<br/>10% damage reduction<br/>Being hit creates a miniature sun that lingers, dealing damage to nearby enemies<br/>The sun will slowly drag enemies into it<br/>Only one sun can be active at once<br/>Provides a moderate amount of light in the Abyss
+| tooltip = {{mode|The searing core of the profaned goddess<br/>10% damage reduction<br/>Being hit creates a miniature sun that lingers, dealing damage to nearby enemies<br/>The sun will slowly drag enemies into it<br/>Only one sun can be active at once<br/>Provides a moderate amount of light in the Abyss|<br/>Grants immunity to knockback<br/>Pressing the assigned hotkey will activate a parry, encasing you in luminous profaned crystal<br/>Being hit shortly after encasement will shatter the crystal<br/>Upon shattering, holy stars spiral outwards and damage taken is negated<br/>After shattering, this damage reduction effect goes on cooldown<br/>Damage parried whilst on cooldown summons additional healing stars, and will not be reduced<br/>The searing core of the Profaned Goddess}}
 | rare = 12
 | sell = {{value|0|24}}
 | proj = Blazing Sun.gif

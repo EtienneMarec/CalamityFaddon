@@ -7,7 +7,7 @@
 | use = 19
 | velocity = 28
 | knockback = {{mode|6.75|7.5}}
-| tooltip = Fires a spread of demonic scythes<br/>Pitchforks rise from the underworld to skewer your foes<br/>Critical hits cause shadowflame explosions
+| tooltip = {{mode|Fires a spread of demonic scythes<br/>Pitchforks rise from the underworld to skewer your foes<br/>Critical hits cause shadowflame explosions|<br/>Throw a demonic blade that impales, immolates, and slows enemies<br/>Up to five blades can impale an enemy at a time, with further hits launching the previous impaled blades<br/>Press Right Click to enter a stance where you can use Left Click to perform a colossal, devastating slash<br/>While in the stance, you gain life and flight time regeneration and your dashes have a shorter cooldown<br/>The devastating slash must recharge after being used<br/>Striking an impaled enemy with the devastating slash launches all blades and readies another slash<br/>The final enemy hit with a devastating slash has a death mark applied to them<br/>When you exit the stance, the death mark explodes for massive damage}}
 | auto = yes
 | stack =  1
 | hardmode = yes

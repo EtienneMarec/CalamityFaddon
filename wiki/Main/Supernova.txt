@@ -8,7 +8,7 @@
 | velocity = 16
 | stack = 1
 | rare = 15
-| tooltip = Creates a massive explosion on impact<br/>Explodes into spikes and homing energy<br/>Stealth strikes release energy as they fly
+| tooltip = {{mode|Creates a massive explosion on impact<br/>Explodes into spikes and homing energy<br/>Stealth strikes release energy as they fly|<br/>Disables normal stealth generation<br/>Hold Left Click to generate stealth, or hold Right Click to toss the bomb without generating stealth<br/>Tosses a smart bomb that locks onto and tracks targets<br/>If no target is found it will return to you<br/>Each bomb creates a miniature Miracle Blight supernova that drags in weak enemies and chases strong enemies<br/>Stealth strikes create a blast that shakes the foundations of reality itself}}
 | sell = {{value|0|30}}
 | hardmode = yes
 | postml = yes

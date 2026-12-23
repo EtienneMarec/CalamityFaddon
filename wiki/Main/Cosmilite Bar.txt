@@ -12,7 +12,7 @@
 | auto = true
 | hardmode = yes
 | postml = yes
-| tooltip = A chunk of highly-resistant cosmic steel
+| tooltip = {{mode|A chunk of highly-resistant cosmic steel|<br/>A chunk of durable and highly resilient cosmic steel}}
 }}
 {{item drops infobox
 | [[Disgusting Creature: Dron]]|40-50|100%

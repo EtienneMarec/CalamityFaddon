@@ -10,7 +10,7 @@
 | stack = 1
 | use = 19
 | velocity = 12
-| tooltip = Creates brimstone explosions on enemy hits
+| tooltip = {{mode|Creates brimstone explosions on enemy hits|<br/>Creates an explosion of [[Brimstone Flames]] on enemy hits}}
 | hardmode = yes
 | debuff = Brimstone Flames
 | debufftip = Rapid health loss

@@ -10,7 +10,7 @@
 | use = 22
 | auto = yes
 | hardmode = yes
-| tooltip = Throws an abyssal hatchet that inflicts Armor Crunch and Marked for Death to the enemies it hits<br/>Stealth strikes cause the hatchet to be thrown faster and trail water, inflicting Crush Depth in addition to the other debuffs
+| tooltip = {{mode|Throws an abyssal hatchet that inflicts Armor Crunch and Marked for Death to the enemies it hits<br/>Stealth strikes cause the hatchet to be thrown faster and trail water, inflicting Crush Depth in addition to the other debuffs|<br/>Throws an abyssal hatchet<br/>Stealth strikes cause the hatchet to stick to struck enemies, releasing a barrage of water projectiles<br/>Water projectiles launch at the closest enemy after a brief delay}}
 | velocity = {{mode|14|17}}
 | debuff = Armor Crunch
 | debufftip = Your armor is shredded

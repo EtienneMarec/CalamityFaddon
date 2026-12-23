@@ -6,7 +6,7 @@
 | knockback = {{mode|6.5|3}}
 | mana = {{mode|15|8}}
 | use = 20
-| tooltip = Fires a bouncing brimstone fireball that splits into homing fireballs upon collision with water
+| tooltip = {{mode|Fires a bouncing brimstone fireball that splits into homing fireballs upon collision with water|<br/>Conjures a massive fireball that hovers near you and incinerates foes with [[Brimstone Flames]]<br/>Holding the fireball for too long causes it to burn out<br/>This sets you alight with [[Brimstone Flames]] and gives a long delay before another can be cast}}
 | velocity = {{mode|15|5}}
 | auto = yes
 | stack = 1

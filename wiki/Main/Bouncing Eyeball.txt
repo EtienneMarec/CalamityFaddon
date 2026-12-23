@@ -4,7 +4,7 @@
 | stack = 1
 | auto = yes
 | damagetype = Spy
-| tooltip = Throws an eyeball that bounces off of surfaces.<br/>Critical chance is doubled during a blood moon<br/>Stealth strikes cause the eyeballs to move much faster and bounce more energetically
+| tooltip = {{mode|Throws an eyeball that bounces off of surfaces.<br/>Critical chance is doubled during a blood moon<br/>Stealth strikes cause the eyeballs to move much faster and bounce more energetically|<br/>Throws an eyeball that bounces off of surfaces<br/>Stealth strikes cause the eyeballs to move much faster and bounce more energetically<br/>Knockback is much stronger during a blood moon}}
 | damage = 45
 | knockback = 3.50
 | velocity = 10

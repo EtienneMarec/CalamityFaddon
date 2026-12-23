@@ -7,7 +7,7 @@
 | knockback = 40
 | damagetype = Rogue
 | rare = 16
-| tooltip = Annihilates anything it touches with one large swing<br/>Takes 10 seconds to charge, each 10% of charge will release homing 75 energy blades <br/>Holding it uncharged will rapidly heal you<br/>Stealth strikes will release 575 energy blades on hit<br/>'She smothered them in Her hatred'
+| tooltip = {{mode|Annihilates anything it touches with one large swing<br/>Takes 10 seconds to charge, each 10% of charge will release homing 75 energy blades <br/>Holding it uncharged will rapidly heal you<br/>Stealth strikes will release 575 energy blades on hit<br/>'She smothered them in Her hatred'|<br/>Throws a scythe which rapidly forms a swarm of nanoblack tesselations from hard light<br/>Nanoblack tesselations each emit an instantaneous zero-point energy strike<br/>Zero-point energy strikes have 150 armor penetration and will target bosses whenever possible<br/>Release Left Click just as the scythe begins returning to carve through the enemy closest to your cursor at light speed<br/>Light-speed carves have 150 armor penetration. If timed in a 4-frame window, they supercrit with +100% critical strike chance<br/>Right Click with sufficient stealth to massively increase attack speed for a short time<br/>Scythes thrown during flurries emit supercharged energy strikes but cannot be returned manually<br/>'She smothered them in Her hatred.'}}
 | sell = {{value|0|200}}
 | velocity = 27
 | stack = 1

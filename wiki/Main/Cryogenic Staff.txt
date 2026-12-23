@@ -7,7 +7,7 @@
 | use = 24
 | knockback = 4
 | damagetype = summon
-| tooltip = Summons an animated ice construct to protect you<br/>Fire rate and range increase the longer it targets an enemy
+| tooltip = {{mode|Summons an animated ice construct to protect you<br/>Fire rate and range increase the longer it targets an enemy|<br/>Summons a sentry<br/>Summons an ice construct to unleash the cold upon your enemies<br/>Fire rate and range increase the longer it targets an enemy}}
 | rare = 11
 | buy = {{value|0|48}}
 | sell = {{value|0|7|20}}

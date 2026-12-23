@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = {{mode|150|140}}
 | mana = {{mode|20|40}}
-| tooltip = Baptism by holy fire<br/>Casts a barrage of fire from the sky
+| tooltip = {{mode|Baptism by holy fire<br/>Casts a barrage of fire from the sky|<br/>Casts a barrage of [[Dragon Fire]] from the sky<br/>'Baptism by draconic fire'}}
 | knockback = 3.5
 | velocity = 30
 | rare = 15

@@ -9,7 +9,7 @@
 | rare = 3
 | sell = {{value|0|0|80}}
 | stack = 1
-| tooltip = Just looking at it makes you feel ill...<br/>Hurls a heavy metallic abomination that shatters on impact<br/>Stealth strikes cause the object to release spikes as it travels
+| tooltip = {{mode|Just looking at it makes you feel ill...<br/>Hurls a heavy metallic abomination that shatters on impact<br/>Stealth strikes cause the object to release spikes as it travels|<br/>Hurls a heavy metal ball that shatters into shards and spiky balls on impact<br/>Stealth strikes cause the ball to impale hit enemies, piercing them with extra shards when it breaks<br/>'This has to hurt'}}
 | proj = Metal Shards.png
 | projcaption = Metal Shards
 | proj2 = Spiky Ball.png

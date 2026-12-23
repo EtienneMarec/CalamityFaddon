@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | defense = {{mode|3|0}}
-| tooltip = +10 maximum stealth<br>Enemies are less likely to target you<br>'If you're cuter, monsters won't hit you as hard.'
+| tooltip = {{mode|+10 maximum stealth<br>Enemies are less likely to target you<br>'If you're cuter, monsters won't hit you as hard.'|<br/>Wow.... It looks at me with its hollow eyes full of curiosity}}
 | rare = {{mode|3|2}}
 | element1 = Holy
 | sell = {{mode|{{value|0|100}}|{{value|0|0|40|0}}}}

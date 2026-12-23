@@ -6,7 +6,7 @@
 | damage = 300
 | knockback = 4
 | use = 18
-| tooltip = People wanted the moon, let's bring the moon to them.<br/>Fires a whip sword that summons homing crescent moons
+| tooltip = {{mode|People wanted the moon, let's bring the moon to them.<br/>Fires a whip sword that summons homing crescent moons|<br/>Throws a lunar flail that releases homing moons at the apex of its path<br/>Holding Left Click spins the flail around you, generating Starbursts<br/>With 20 Starbursts, hold Left Click again after throwing the flail to cause it to explode<br/>Instead of releasing moons, this explosion summons Scorpius to do immense damage and inflict Voidfrost<br/>'Lunacy derived from genius'}}
 | debuff = Nightwither | bufflink = yes
 | debuffchance = 100%
 | debuffduration = 4 seconds (Flail)<br/> 3 seconds (Moons)

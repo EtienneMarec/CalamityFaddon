@@ -13,7 +13,7 @@
 | debuffduration = 3 seconds (Aura, Explosion)<br/>2 seconds (Lightning bolts)
 | consumable = yes
 | rare = 8
-| tooltip = Throws a grenade that explodes into a burst of lightning<br/>Stealth strikes cause the grenade to leave an electrifying aura when it explodes
+| tooltip = {{mode|Throws a grenade that explodes into a burst of lightning<br/>Stealth strikes cause the grenade to leave an electrifying aura when it explodes|<br/>Direct hits from the weapon grant stealth<br/>Non-stealth strikes do not consume stealth when fully charged<br/>Holding a stealth strike charge beyond its limit rapidly drains stealth<br/>Stealth strikes ricochet between multiple enemies, ending in a strong impact<br/>'A high-tech explosive with devastating power... If only you could figure out how to arm it'<br/>'At least you can throw it really hard!'}}
 | sell = {{value|0|0|20}}
 | use = 17
 | velocity = {{mode|12.5|12}}

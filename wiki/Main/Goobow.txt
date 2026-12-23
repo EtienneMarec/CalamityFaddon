@@ -9,7 +9,7 @@
 | auto = yes
 | velocity = 12
 | use = 22
-| tooltip = Fires two streams of slime
+| tooltip = {{mode|Fires two streams of slime|<br/>Addtionally fires two streams of damaging slime}}
 | debuff = Slime (debuff)
 | debuffchance = 100%
 | debuffduration = 30 seconds (Slime streams)

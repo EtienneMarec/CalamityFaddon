@@ -3,7 +3,7 @@
 | stack = 999
 | rare = 5
 | hardmode = yes
-| tooltip = Minor improvements to all stats
+| tooltip = {{mode|Minor improvements to all stats|<br/>Summons the Aquatic Scourge when used in the Sulphurous Sea<br/>Enrages outside the Sulphurous Sea<br/>Not consumable<br/>'Large bait for a large catch. Beware the monsters of the seas.'}}
 | buff = Well Fed
 | duration = 15 minutes
 | bufftip = Minor improvements to all stats<br/>{{expert|Minor improvements to all stats and increased life regeneration}}

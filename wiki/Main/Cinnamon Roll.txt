@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Boosts mana regeneration rate and multiplies all fire-based debuff damage by 1.5<br/>Reduces defense by 10%
+| tooltip = {{mode|Boosts mana regeneration rate and multiplies all fire-based debuff damage by 1.5<br/>Reduces defense by 10%|<br/>Greatly increases dash speed<br/>Greatly reduces dash distance<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
 | rare = 8
 | use = 17

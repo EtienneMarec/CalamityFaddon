@@ -1,7 +1,7 @@
 {{dedicated|GearsofWon|Patreon Donator}}
 {{item infobox
 | type = Covering
-| tooltip = Show me the night sky<br/>30% increased arrow damage<br/>Arrows are trailed by homing shadow arrows and void particles
+| tooltip = {{mode|Show me the night sky<br/>30% increased arrow damage<br/>Arrows are trailed by homing shadow arrows and void particles|<br/>5% increased ranged critical strike chance<br/>Summons a ring of four void fields to orbit you<br/>Arrows that pass through these fields gain a 75% damage boost and double speed<br/>'Filled with a substance darker than the night sky'}}
 | rare = 13
 | sell = {{value|0|4}}
 | stack = 1

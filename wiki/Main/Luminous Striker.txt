@@ -10,7 +10,7 @@
 | use = {{mode|29|37}}
 | auto = yes
 | hardmode = yes
-| tooltip = Send the stars back to where they belong<br/>Throws a stardust javelin trailed by rising stardust shards<br/>Explodes into additional stardust shards upon hitting enemies<br/>Stealth strikes cause the stardust shards to fly alongside the javelin instead of rising
+| tooltip = {{mode|Send the stars back to where they belong<br/>Throws a stardust javelin trailed by rising stardust shards<br/>Explodes into additional stardust shards upon hitting enemies<br/>Stealth strikes cause the stardust shards to fly alongside the javelin instead of rising|<br/>Cycles between throwing 3 small homing spears and throwing a single piercing lance<br/>Stealth strikes throw a high-velocity reality shattering lance that explodes on hit}}
 | velocity = {{mode|20|10}}
 | proj = Luminous Shard.png
 | projcaption = Stardust Shard

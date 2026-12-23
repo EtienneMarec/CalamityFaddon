@@ -7,7 +7,7 @@
 | sell = {{value|0|12}}
 | stack = 1
 | auto = yes
-| tooltip = Summons thorns on enemy hits
+| tooltip = {{mode|Summons thorns on enemy hits|<br/>Sprouts thorns from enemies on hit}}
 | use = 12
 | hardmode = yes
 | debuff = Venom

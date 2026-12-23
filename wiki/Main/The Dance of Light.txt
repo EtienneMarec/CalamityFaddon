@@ -10,7 +10,7 @@
 | velocity = 14
 | auto = yes
 | stack = 1
-| tooltip = Barrages enemies with a hailstorm of Light Blades<br/>'I said ooh, I'm blinded by the lights'
+| tooltip = {{mode|Barrages enemies with a hailstorm of Light Blades<br/>'I said ooh, I'm blinded by the lights'|<br/>Barrages enemies with a hailstorm of Light Blades<br/>'And in a flash of light, nothing remains'}}
 | rare = 16
 | sell = {{value|0|40}}
 | hardmode = yes

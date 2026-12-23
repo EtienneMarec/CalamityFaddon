@@ -3,7 +3,7 @@
 | stack = 1
 | rare = 0
 | sell = {{value|0|0|0|1}}
-| tooltip = The first object Xeroc ever created
+| tooltip = {{mode|The first object Xeroc ever created|<br/>When the battle was finally over, the dust having just began to settle<br/>Where even the stone refused the course of time, there sat a monk<br/>Who dared to question history and stare into fate<br/>'What is the true price of the past being ever eternal?<br/>Why must our future forever haunt us?'}}
 | use = 14
 | consumable = yes
 | placeable = yes

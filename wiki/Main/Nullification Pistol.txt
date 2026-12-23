@@ -11,7 +11,7 @@
 | auto = yes
 | use = {{mode|20|18}}
 | velocity = {{mode|25|8}}
-| tooltip = Is it nullable or not? Let's find out!<br/>Fires a fast null bullet that distorts NPC stats
+| tooltip = {{mode|Is it nullable or not? Let's find out!<br/>Fires a fast null bullet that distorts NPC stats|<br/>Fires discrete bolts of polarized energy. Right Click to swap modes<br/>Positive energy splits into three piercing beams<br/>Negative energy shoots rapidly and homes in on enemies<br/>All shots blow away enemies at close range<br/>Each mode weakens with continuous use and resets to full power when swapped<br/>'Weaponizing alien tech? Now that's what I like to hear!'}}
 | hardmode = yes
 | element1 = Magic
 | element2 = Electricity
