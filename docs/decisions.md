@@ -7170,6 +7170,8 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
     Dans `wiki/` : les 56 `[[spell tome]]` (classe d'armes) visent `[[Spell tomes|...]]` et les 3 « Spell Tome » des
     pages de versions (objet de Terraria) `tgc:Spell Tome`, « Spell Tome » restant l'objet de Terraria ; le lien « Music
     Boxes on the vanilla wiki » de Music Boxes vise `tgc:`.
+  - **[technique 23/12]** Entre deux redirections, le titre déjà en ligne est gardé (`CASE_KEPT`, 10 titres) : un lien de plus dans `wiki/`
+    inversait le choix et le titre gardé n'existait pas en ligne.
   - **[technique 21/12]** Même réécriture pour les liens rouges `[[...]]` qui ne diffèrent d'un titre existant que par
     la casse (« Silva Armor », « Statigel Armor », « Hydrothermic Armor » des changelogs → « ... armor ») : 8 liens. Ils
     ne vont pas dans `case_removed.json` (rien à supprimer en ligne). Lien rouge « Augur of the Elements » de Template:Master
