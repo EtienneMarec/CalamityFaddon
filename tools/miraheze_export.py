@@ -712,6 +712,12 @@ def dpl_defaults(out):
 CASE_LINK = re.compile(r"\[\[(\s*)([^\]|#{}\n]+?)(\s*)(#[^\]|\n]*)?(\|[^\]\n]*)?\]\]")
 
 
+# titre déjà en ligne entre deux redirections à égalité près : sans cette liste, un lien de plus dans wiki/ inverse le choix et
+# le titre gardé n'existe pas en ligne (23/12)
+CASE_KEPT = {"Apprentice armor", "Ataxia armor", "Eidolon Wyrm (adult)", "Eidolon Wyrm (juvenile)", "Fishing power", "Grarble Armor",
+             "Light pet", "Mechanical bosses", "Music box", "Stardust armor"}
+
+
 def dedupe_case(out):
     """Titres qui ne diffèrent que par la casse (« Wulfrum Armor » / « Wulfrum armor », redirections du Fandom, pages
     perdues, « X coverings »...) : TitleKey (08/12) rend les suggestions de recherche insensibles à la casse, les deux
@@ -743,7 +749,7 @@ def dedupe_case(out):
         m = REDIRECT.match(out[title])
         target = re.split(r"[#|]", m.group(1))[0].split(":")[-1] if m else ""
         same = pattern(title)[1:] == pattern(target)[1:len(pattern(title))]
-        return (uses.get(title, 0), same, -sum(c.isupper() for c in title))
+        return (title in CASE_KEPT, uses.get(title, 0), same, -sum(c.isupper() for c in title))
 
     removed = {}
     for titles in groups.values():
