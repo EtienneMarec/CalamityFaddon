@@ -21,7 +21,7 @@
 {{item drops infobox
 | [[Plantera]] | 1 | 10%
 }}
-The '''Venus Flytrap''' is a [[Hardmode]] [[spear]] dropped by [[Plantera]]. It inflicts Accelerated Photosynthesis on every hit, which massively slows enemies down.
+The '''Venus Flytrap''' is a [[Hardmode]] [[spear]] dropped by [[Plantera]]. It inflicts [[Accelerated Photosynthesis]] on every hit, which massively slows enemies down.
 {{modifier|melee}}
 {{-}}
 {{Master Template Weapons

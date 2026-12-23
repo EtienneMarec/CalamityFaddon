@@ -4,7 +4,7 @@
 | tooltip = Massively reduced movement speed
 }}
 
-{{info request}}
+'''Accelerated Photosynthesis''' is a [[debuff]] that lowers movement speed by 90%. It affects both players and enemies, but bosses are not slowed. The [[Venus Flytrap]] inflicts it for 3 seconds on every hit.
 
 == Causes ==
 === From Calamity Items ===

@@ -1,38 +1,23 @@
-Gem Sword
+{{item infobox
+| type = Weapon
+| damage = 45
+| damagetype = Melee
+| knockback = 2
+| use = 24
+| velocity = 12
+| auto = yes
+| stack = 1
+| tooltip = Shoots gems at the closest mob
+| rare = 2
+| sell = {{value|0|1}}
+}}
 
-Statistics
-{| class="fandom-table"
-!Type
-|[[Weapon]]
-|-
-!Damage
-|45
-|-
-![[Knockback]]
-|2 '''(Very Weak)'''
-|-
-![[File:Gem Sword.png|thumb|
+The '''Gem Sword''' is a [[broadsword]] that is always dropped by the [[Gem Devourer]]. Every swing shoots a gem that deals 70% of the sword's damage. The gem flies towards the closest enemy within 50 blocks of the player, or towards the cursor if there is none.
 
-*
-
-]]
-|
-|-
-![[Use time]]
-|24 <small>Fast</small>
-|-
-!Tooltip
-|shoots gems at the closest mob
-|-
-!
-|
-|-
-!
-|
-|-
-!
-|
-|-
-!
-|
-|}
+{{modifier|melee}}
+{{-}}
+{{Master Template Weapons
+| show-main = yes
+| show-melee = yes
+}}
+[[Category:Broadswords]]
