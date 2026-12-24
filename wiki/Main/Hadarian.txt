@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Hadarian AI
 | damage = {{element|Magic}} {{dv|50|100}} (pre-[[Astrum Aureus]])<br/>{{element|Magic}} {{dv|80|160}} (post-[[Astrum Aureus]])
-| life = {{dv|330|660}} (pre-[[Astrum Aureus]])<br/>{{dv|490|980}} (post-[[Astrum Aureus]])
-| defense = 8 (pre-[[Astrum Aureus]])<br/>18 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|330|660}}|{{dv|360|720}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|490|980}}|{{dv|540|1,080}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|8|18}} (pre-[[Astrum Aureus]])<br/>{{mode|18|28}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|25%|32.5%}} (pre-[[Astrum Aureus]])<br/>{{dv|35%|41.5%}} (post-[[Astrum Aureus]])
 | banner = yes

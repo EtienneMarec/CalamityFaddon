@@ -2,9 +2,9 @@
 | type = Flying Enemy
 | environment = Astral Infection
 | name = Astral Probe
-| damage = {{dv|20|40}} (Contact pre-[[Astrum Aureus]])<br/>{{dv|36|56}} (Laser pre-[[Astrum Aureus]])<br/>{{dv|30|60}} (Contact post-[[Astrum Aureus]])<br/>{{dv|48|80}} (Laser post-[[Astrum Aureus]])
-| life = {{dv|50|100}} (pre-[[Astrum Aureus]])<br/>{{dv|70|140}} (post-[[Astrum Aureus]])
-| defense = 10 (pre-[[Astrum Aureus]])<br/>20 (post-[[Astrum Aureus]])
+| damage = {{mode|{{dv|20|40}}|0}} (Contact pre-[[Astrum Aureus]])<br/>{{dv|36|56}} (Laser pre-[[Astrum Aureus]])<br/>{{dv|30|60}} (Contact post-[[Astrum Aureus]])<br/>{{dv|48|80}} (Laser post-[[Astrum Aureus]])
+| life = {{mode|{{dv|50|100}}|{{dv|120|240}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|70|140}}|{{dv|180|360}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|10|20}} (pre-[[Astrum Aureus]])<br/>{{mode|20|30}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|5%|14.5%}} (pre-[[Astrum Aureus]])<br/>{{dv|15%|23.5%}} (post-[[Astrum Aureus]])
 | ai = Astral Probe AI

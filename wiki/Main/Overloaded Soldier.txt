@@ -3,7 +3,7 @@
 | ai = Overloaded Soldier AI
 | environment = Underground
 | environment2 = Dungeon
-| life = {{dv|135|270}} (pre-[[Moon Lord]])<br/>{{dv|1800|3600}} (Godseeker Mode)
+| life = {{mode|{{dv|135|270}}|{{dv|300|600}}}} (pre-[[Moon Lord]])<br/>{{mode|{{dv|1800|3600}}|{{dv|3,000|6,000}}}} (Godseeker Mode)
 | damage = {{element|Dark}} {{dv|42|84}} (pre-[[Moon Lord]])<br/>{{element|Dark}} {{dv|84|168}} (Godseeker Mode)
 | defense = 18
 | dr = 15%

@@ -3,8 +3,8 @@
 | type2 = Aquatic
 | ai = Eutrophic Ray AI
 | environment = Sunken Sea
-| damage = {{dv|40|boost=0.2}} (in [[Pre-Hardmode]])<br/>{{dv|100|boost=0.2}} (in [[Hardmode]])
-| life = {{dv|150|300}} (in [[Pre-Hardmode]])<br/>{{dv|500|1000}} (in [[Hardmode]])
+| damage = {{mode|{{dv|40|boost=0.2}}|{{dv|20|40}}}} (in [[Pre-Hardmode]])<br/>{{mode|{{dv|100|boost=0.2}}|{{dv|50|100}}}} (in [[Hardmode]])
+| life = {{mode|{{dv|150|300}}|{{dv|200|400}}}} (in [[Pre-Hardmode]])<br/>{{dv|500|1000}} (in [[Hardmode]])
 | banner = yes
 | defense = 15
 | dr = 5%

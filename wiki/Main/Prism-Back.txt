@@ -3,8 +3,8 @@
 | environment = Sunken Sea
 | ai = Prism-Back AI
 | damage = {{element|Water}} {{dv|20|boost=0.25}} (in [[Pre-Hardmode]])<br/>{{element|Water}} {{dv|40|boost=0.25}} (in [[Hardmode]] and when above one in [[Pre-Hardmode]])<br/>{{element|Stab}} {{dv|80|boost=0.25}} (when above one in [[Hardmode]])
-| life = {{dv|350|700}} (in [[Pre-Hardmode]])<br/>{{dv|1000|2000}} (in [[Hardmode]])
-| defense = 10 (in [[Pre-Hardmode]])<br/>25 (in [[Hardmode]])<br/>
+| life = {{mode|{{dv|350|700}}|{{dv|500|1,000}}}} (in [[Pre-Hardmode]])<br/>{{dv|1000|2000}} (in [[Hardmode]])
+| defense = {{mode|10|15}} (in [[Pre-Hardmode]])<br/>25 (in [[Hardmode]])<br/>
 | dr = 25%
 | knockback = {{dv|85%|86.5%}}
 | banner = yes

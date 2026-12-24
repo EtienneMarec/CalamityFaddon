@@ -3,7 +3,7 @@
 | environment = Acid Rain
 | ai = Acid Eel AI
 | damage = {{dv|20|40}} (Tier 1)<br/>{{dv|50|100}} (Tier 2)<br/>{{dv|100|200}} (Tier 3)
-| life = {{dv|80|160}} (Tier 1)<br/>{{dv|240|480}} (Tier 2)<br/>{{dv|3,300|6,600}} (Tier 3)
+| life = {{mode|{{dv|80|160}}|{{dv|45|90}}}} (Tier 1)<br/>{{mode|{{dv|240|480}}|{{dv|180|360}}}} (Tier 2)<br/>{{mode|{{dv|3,300|6,600}}|{{dv|2,000|4,000}}}} (Tier 3)
 | defense = 4 (Tiers 1 & 2)<br/>20 (Tier 3)
 | dr = 5% (Tier 3)
 | knockback = 10% (Tiers 1 & 2)<br/>30% (Tier 3)

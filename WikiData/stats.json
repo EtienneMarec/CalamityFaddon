@@ -7287,11 +7287,11 @@
   },
   "DesertScourgeBody": {
    "page": "Desert Scourge.txt",
-   "lifeRatio": 87.5
+   "lifeRatio": 83.33333
   },
   "DesertScourgeTail": {
    "page": "Desert Scourge.txt",
-   "lifeRatio": 87.5
+   "lifeRatio": 83.33333
   },
   "PrimordialWyrmBody": {
    "page": "Adult Eidolon Wyrm.txt",
@@ -10253,11 +10253,11 @@
   },
   "DevourerofGodsBody": {
    "page": "The Devourer of Gods.txt",
-   "lifeRatio": 1.185
+   "lifeRatio": 1.16941
   },
   "DevourerofGodsTail": {
    "page": "The Devourer of Gods.txt",
-   "lifeRatio": 1.185
+   "lifeRatio": 1.16941
   },
   "ProfanedEnergyLantern": {
    "page": "Profaned Energy.txt",
@@ -10713,31 +10713,6 @@
    320000,
    384000
   ],
-  "AstrumAureus": [
-   89200,
-   142720,
-   171200
-  ],
-  "BrimstoneElemental": [
-   41000,
-   65600,
-   78720
-  ],
-  "CalamitasClone": [
-   55500,
-   75000,
-   90000
-  ],
-  "Catastrophe": [
-   9200,
-   18400,
-   22050
-  ],
-  "Cataclysm": [
-   11000,
-   22000,
-   26400
-  ],
   "DarkEnergy": [
    6000,
    12000,
@@ -11182,36 +11157,6 @@
    160,
    168
   ],
-  "AstrumAureus": [
-   80,
-   176,
-   198,
-   209
-  ],
-  "BrimstoneElemental": [
-   60,
-   96,
-   120,
-   136
-  ],
-  "CalamitasClone": [
-   70,
-   112,
-   128,
-   136
-  ],
-  "Catastrophe": [
-   65,
-   130,
-   150,
-   162
-  ],
-  "Cataclysm": [
-   60,
-   120,
-   138,
-   148
-  ],
   "CeaselessVoid": [
    150,
    300,
@@ -11651,6 +11596,1147 @@
    306,
    340,
    357
+  ]
+ },
+ "fullStages": {
+  "AcidEel": [
+   {
+    "after": "",
+    "life": [
+     80,
+     160,
+     160
+    ],
+    "damage": [
+     20,
+     40,
+     40,
+     40
+    ],
+    "defense": 4
+   },
+   {
+    "after": "AquaticScourge",
+    "life": [
+     240,
+     480,
+     480
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ]
+   },
+   {
+    "after": "Polterghast",
+    "life": [
+     3300,
+     6600,
+     6600
+    ],
+    "damage": [
+     100,
+     200,
+     200,
+     200
+    ],
+    "defense": 20
+   }
+  ],
+  "Rimehound": [
+   {
+    "after": "",
+    "life": [
+     50,
+     100,
+     100
+    ],
+    "damage": [
+     10,
+     20,
+     20,
+     20
+    ],
+    "defense": 4
+   },
+   {
+    "after": "Cryogen",
+    "life": [
+     1000,
+     2000,
+     2000
+    ],
+    "damage": [
+     60,
+     120,
+     120,
+     120
+    ],
+    "defense": 10
+   }
+  ],
+  "Aries": [
+   {
+    "after": "",
+    "life": [
+     300,
+     600,
+     600
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ],
+    "defense": 14
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     450,
+     900,
+     900
+    ],
+    "damage": [
+     85,
+     170,
+     170,
+     170
+    ],
+    "defense": 24
+   }
+  ],
+  "AstralProbe": [
+   {
+    "after": "",
+    "life": [
+     50,
+     100,
+     100
+    ],
+    "damage": [
+     20,
+     40,
+     40,
+     40
+    ],
+    "defense": 10
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     70,
+     140,
+     140
+    ],
+    "damage": [
+     30,
+     60,
+     60,
+     60
+    ],
+    "defense": 20
+   }
+  ],
+  "AstralSlime": [
+   {
+    "after": "",
+    "life": [
+     200,
+     400,
+     400
+    ],
+    "damage": [
+     40,
+     80,
+     80,
+     80
+    ],
+    "defense": 8
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     310,
+     620,
+     620
+    ],
+    "damage": [
+     65,
+     130,
+     130,
+     130
+    ],
+    "defense": 18
+   }
+  ],
+  "AstralachneaGround": [
+   {
+    "after": "",
+    "life": [
+     500,
+     1000,
+     1000
+    ],
+    "damage": [
+     55,
+     110,
+     110,
+     110
+    ],
+    "defense": 20
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     750,
+     1500,
+     1500
+    ],
+    "damage": [
+     90,
+     180,
+     180,
+     180
+    ],
+    "defense": 30
+   }
+  ],
+  "AstralachneaWall": [
+   {
+    "after": "",
+    "life": [
+     500,
+     1000,
+     1000
+    ],
+    "damage": [
+     55,
+     110,
+     110,
+     110
+    ],
+    "defense": 20
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     750,
+     1500,
+     1500
+    ],
+    "damage": [
+     90,
+     180,
+     180,
+     180
+    ],
+    "defense": 30
+   }
+  ],
+  "AstrumAureus": [
+   {
+    "after": "",
+    "life": [
+     89200,
+     142720,
+     171200
+    ],
+    "damage": [
+     80,
+     176,
+     198,
+     209
+    ],
+    "defense": 40
+   },
+   {
+    "after": "MoonLord",
+    "life": [
+     243750,
+     390000,
+     468000
+    ]
+   }
+  ],
+  "Atlas": [
+   {
+    "after": "",
+    "life": [
+     1200,
+     2400,
+     2400
+    ],
+    "damage": [
+     70,
+     140,
+     161,
+     173
+    ],
+    "defense": 40
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     1600,
+     3200,
+     3200
+    ],
+    "damage": [
+     100,
+     200,
+     230,
+     248
+    ],
+    "defense": 50
+   },
+   {
+    "after": "LunaticCultist",
+    "life": [
+     2400,
+     4800,
+     4800
+    ],
+    "damage": [
+     150,
+     300,
+     345,
+     372
+    ],
+    "defense": 75
+   }
+  ],
+  "AureusSpawn": [
+   {
+    "after": "",
+    "life": [
+     3000,
+     3000,
+     3000
+    ],
+    "defense": 10
+   },
+   {
+    "after": "MoonLord",
+    "life": [
+     8250,
+     8250,
+     8250
+    ]
+   }
+  ],
+  "SightseerSpitter": [
+   {
+    "after": "",
+    "life": [
+     430,
+     860,
+     860
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ],
+    "defense": 20
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     640,
+     1280,
+     1280
+    ],
+    "damage": [
+     85,
+     170,
+     170,
+     170
+    ],
+    "defense": 30
+   }
+  ],
+  "Brimling": [
+   {
+    "after": "",
+    "life": [
+     2000,
+     2000,
+     2000
+    ],
+    "defense": 0
+   },
+   {
+    "after": "Providence",
+    "life": [
+     26000,
+     26000,
+     26000
+    ]
+   }
+  ],
+  "BrimstoneElemental": [
+   {
+    "after": "",
+    "life": [
+     41000,
+     65600,
+     78720
+    ],
+    "damage": [
+     60,
+     96,
+     120,
+     136
+    ],
+    "defense": 15
+   },
+   {
+    "after": "Providence",
+    "life": [
+     205000,
+     328000,
+     393600
+    ],
+    "damage": [
+     180,
+     288,
+     360,
+     414
+    ],
+    "defense": 60
+   }
+  ],
+  "CalamitasClone": [
+   {
+    "after": "",
+    "life": [
+     55500,
+     75000,
+     90000
+    ],
+    "damage": [
+     70,
+     112,
+     128,
+     136
+    ],
+    "defense": 25
+   },
+   {
+    "after": "Providence",
+    "life": [
+     150000,
+     190000,
+     220000
+    ],
+    "damage": [
+     240,
+     336,
+     384,
+     408
+    ],
+    "defense": 75
+   }
+  ],
+  "Catastrophe": [
+   {
+    "after": "",
+    "life": [
+     9200,
+     18400,
+     22050
+    ],
+    "damage": [
+     65,
+     130,
+     150,
+     162
+    ],
+    "defense": 10
+   },
+   {
+    "after": "Providence",
+    "life": [
+     18400,
+     36800,
+     44100
+    ],
+    "damage": [
+     195,
+     390,
+     448,
+     483
+    ],
+    "defense": 30
+   }
+  ],
+  "Cataclysm": [
+   {
+    "after": "",
+    "life": [
+     11000,
+     22000,
+     26400
+    ],
+    "damage": [
+     60,
+     120,
+     138,
+     148
+    ],
+    "defense": 10
+   },
+   {
+    "after": "Providence",
+    "life": [
+     22000,
+     44000,
+     52800
+    ],
+    "damage": [
+     170,
+     340,
+     391,
+     421
+    ],
+    "defense": 80
+   }
+  ],
+  "InfernalCongealment": [
+   {
+    "after": "",
+    "life": [
+     250,
+     500,
+     500
+    ],
+    "damage": [
+     40,
+     80,
+     80,
+     80
+    ],
+    "defense": 10
+   },
+   {
+    "after": "Providence",
+    "life": [
+     3500,
+     7000,
+     7000
+    ],
+    "damage": [
+     80,
+     160,
+     160,
+     160
+    ],
+    "defense": 20
+   }
+  ],
+  "RenegadeWarlock": [
+   {
+    "after": "",
+    "life": [
+     80,
+     160,
+     160
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ],
+    "defense": 16
+   },
+   {
+    "after": "Providence",
+    "life": [
+     3000,
+     6000,
+     6000
+    ],
+    "damage": [
+     100,
+     200,
+     200,
+     200
+    ],
+    "defense": 30
+   }
+  ],
+  "DespairStone": [
+   {
+    "after": "",
+    "life": [
+     120,
+     240,
+     240
+    ],
+    "damage": [
+     40,
+     80,
+     80,
+     80
+    ],
+    "defense": 38
+   },
+   {
+    "after": "Providence",
+    "life": [
+     3000,
+     6000,
+     6000
+    ],
+    "damage": [
+     80,
+     160,
+     160,
+     160
+    ],
+    "defense": 50
+   }
+  ],
+  "EutrophicRay": [
+   {
+    "after": "",
+    "life": [
+     150,
+     300,
+     300
+    ],
+    "damage": [
+     40,
+     80,
+     96,
+     105
+    ],
+    "defense": 15
+   },
+   {
+    "after": "Hardmode",
+    "life": [
+     500,
+     1000,
+     1000
+    ],
+    "damage": [
+     100,
+     200,
+     240,
+     264
+    ]
+   }
+  ],
+  "FlakCrab": [
+   {
+    "after": "",
+    "life": [
+     300,
+     600,
+     600
+    ]
+   },
+   {
+    "after": "AquaticScourge",
+    "life": [
+     300,
+     600,
+     600
+    ]
+   },
+   {
+    "after": "Polterghast",
+    "life": [
+     4125,
+     8250,
+     8250
+    ]
+   }
+  ],
+  "FusionFeeder": [
+   {
+    "after": "",
+    "life": [
+     400,
+     800,
+     800
+    ],
+    "damage": [
+     45,
+     90,
+     90,
+     90
+    ],
+    "defense": 12
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     600,
+     1200,
+     1200
+    ],
+    "damage": [
+     65,
+     130,
+     130,
+     130
+    ],
+    "defense": 22
+   }
+  ],
+  "Hadarian": [
+   {
+    "after": "",
+    "life": [
+     330,
+     660,
+     660
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ],
+    "defense": 8
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     490,
+     980,
+     980
+    ],
+    "damage": [
+     80,
+     160,
+     160,
+     160
+    ],
+    "defense": 18
+   }
+  ],
+  "Astraglomerate": [
+   {
+    "after": "",
+    "life": [
+     470,
+     940,
+     940
+    ],
+    "damage": [
+     55,
+     110,
+     110,
+     110
+    ],
+    "defense": 15
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     700,
+     1400,
+     1400
+    ],
+    "damage": [
+     90,
+     180,
+     180,
+     180
+    ],
+    "defense": 25
+   }
+  ],
+  "Glomerling": [
+   {
+    "after": "",
+    "life": [
+     150,
+     300,
+     300
+    ],
+    "damage": [
+     30,
+     60,
+     60,
+     60
+    ],
+    "defense": 0
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     220,
+     440,
+     440
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ],
+    "defense": 8
+   }
+  ],
+  "Mantis": [
+   {
+    "after": "",
+    "life": [
+     340,
+     680,
+     680
+    ],
+    "damage": [
+     55,
+     110,
+     110,
+     110
+    ],
+    "defense": 6
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     510,
+     1020,
+     1020
+    ],
+    "damage": [
+     85,
+     170,
+     170,
+     170
+    ],
+    "defense": 16
+   }
+  ],
+  "Nova": [
+   {
+    "after": "",
+    "life": [
+     230,
+     460,
+     460
+    ],
+    "damage": [
+     45,
+     90,
+     90,
+     90
+    ],
+    "defense": 15
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     350,
+     700,
+     700
+    ],
+    "damage": [
+     75,
+     150,
+     150,
+     150
+    ],
+    "defense": 25
+   }
+  ],
+  "OverloadedSoldier": [
+   {
+    "after": "",
+    "life": [
+     135,
+     270,
+     270
+    ],
+    "damage": [
+     42,
+     84,
+     84,
+     84
+    ],
+    "defense": 18
+   },
+   {
+    "after": "MoonLord",
+    "life": [
+     1800,
+     3600,
+     3600
+    ],
+    "damage": [
+     84,
+     168,
+     168,
+     168
+    ]
+   }
+  ],
+  "PrismBack": [
+   {
+    "after": "",
+    "life": [
+     350,
+     700,
+     700
+    ],
+    "defense": 10
+   },
+   {
+    "after": "Hardmode",
+    "life": [
+     1000,
+     2000,
+     2000
+    ],
+    "defense": 25
+   }
+  ],
+  "Scryllar": [
+   {
+    "after": "",
+    "life": [
+     90,
+     180,
+     180
+    ],
+    "damage": [
+     50,
+     100,
+     100,
+     100
+    ],
+    "defense": 18
+   },
+   {
+    "after": "Providence",
+    "life": [
+     2500,
+     5000,
+     5000
+    ],
+    "damage": [
+     90,
+     180,
+     180,
+     180
+    ],
+    "defense": 30
+   }
+  ],
+  "ScryllarRage": [
+   {
+    "after": "",
+    "life": [
+     50,
+     100,
+     100
+    ],
+    "damage": [
+     65,
+     130,
+     130,
+     130
+    ],
+    "defense": 10
+   },
+   {
+    "after": "Providence",
+    "life": [
+     1500,
+     3000,
+     3000
+    ],
+    "damage": [
+     110,
+     220,
+     220,
+     220
+    ],
+    "defense": 20
+   }
+  ],
+  "Skyfin": [
+   {
+    "after": "",
+    "life": [
+     70,
+     140,
+     140
+    ],
+    "damage": [
+     12,
+     24,
+     24,
+     24
+    ],
+    "defense": 6
+   },
+   {
+    "after": "AquaticScourge",
+    "life": [
+     220,
+     440,
+     440
+    ],
+    "damage": [
+     38,
+     76,
+     76,
+     76
+    ]
+   },
+   {
+    "after": "Polterghast",
+    "life": [
+     3025,
+     6050,
+     6050
+    ],
+    "damage": [
+     88,
+     176,
+     176,
+     176
+    ],
+    "defense": 18
+   }
+  ],
+  "SightseerCollider": [
+   {
+    "after": "",
+    "life": [
+     310,
+     620,
+     620
+    ],
+    "damage": [
+     38,
+     76,
+     76,
+     76
+    ],
+    "defense": 16
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     460,
+     920,
+     920
+    ],
+    "damage": [
+     58,
+     116,
+     116,
+     116
+    ],
+    "defense": 26
+   }
+  ],
+  "SoulSlurper": [
+   {
+    "after": "",
+    "life": [
+     60,
+     120,
+     120
+    ],
+    "damage": [
+     30,
+     60,
+     60,
+     60
+    ],
+    "defense": 30
+   },
+   {
+    "after": "Providence",
+    "life": [
+     2000,
+     4000,
+     4000
+    ],
+    "damage": [
+     60,
+     120,
+     120,
+     120
+    ],
+    "defense": 45
+   }
+  ],
+  "StellarCulex": [
+   {
+    "after": "",
+    "life": [
+     210,
+     420,
+     420
+    ],
+    "damage": [
+     55,
+     110,
+     110,
+     110
+    ],
+    "defense": 18
+   },
+   {
+    "after": "AstrumAureus",
+    "life": [
+     320,
+     640,
+     640
+    ],
+    "damage": [
+     90,
+     180,
+     180,
+     180
+    ],
+    "defense": 28
+   }
+  ],
+  "Trilobite": [
+   {
+    "after": "",
+    "life": [
+     300,
+     600,
+     600
+    ],
+    "defense": 15
+   },
+   {
+    "after": "AquaticScourge",
+    "life": [
+     300,
+     600,
+     600
+    ],
+    "defense": 15
+   },
+   {
+    "after": "Polterghast",
+    "life": [
+     4125,
+     8250,
+     8250
+    ],
+    "defense": 30
+   }
   ]
  }
 }

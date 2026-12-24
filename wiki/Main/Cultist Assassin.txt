@@ -4,7 +4,7 @@
 | environment2 = Dungeon
 | ai = Fighter AI
 | damage = {{element|Dark}} {{dv|50|100}} (pre-[[Providence]])<br/>{{element|Dark}} {{dv|100|200}} (post-[[Providence]])
-| life = {{dv|80|160}} (pre-[[Providence]])<br/>{{dv|3,000|6,000}} (post-[[Providence]])
+| life = {{mode|{{dv|80|160}}|{{dv|300|600}}}} (pre-[[Providence]])<br/>{{dv|3,000|6,000}} (post-[[Providence]])
 | defense = 16 (pre-[[Providence]])<br/>30 (Post-[[Providence]])
 | knockback = {{dv|75%|77.5%}}
 | money = {{value|0|0|10}}

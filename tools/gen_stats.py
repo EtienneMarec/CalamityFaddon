@@ -148,8 +148,8 @@ def read_boxes(classes, npcs, full_npcs, full_life, full_damage, full_damage2):
     """Boss et serviteurs decrits par les autres infobox d'une page, ou dont les degats ont une ligne par attaque."""
     todo = {k: v for k, v in json.load(open(BOXES, encoding="utf-8")).items() if not k.startswith("_")}
     for title, boxes in todo.items():
-        file = re.sub(r"[:/]", "_", title.replace("'", "_s")).replace(", ", "_ ") + ".txt"
-        with open(os.path.join(ROOT, "wiki", "Main", file), encoding="utf-8") as fh:
+        file = os.path.basename(page_path(title))
+        with open(page_path(title), encoding="utf-8") as fh:
             found = npc_boxes(fh.read())
         for index, targets in boxes.items():
             fields = {k: pick_mode(v, "fandom") for k, v in found[int(index)].items()}
@@ -175,6 +175,59 @@ def read_boxes(classes, npcs, full_npcs, full_life, full_damage, full_damage2):
                     defense = pick_row(raw, label, False)
                     if defense and defense[0] != npcs.get(cls, {}).get("defense", code["defense"]):
                         full_npcs.setdefault(cls, {"page": file})["defense"] = defense[0]
+
+
+# Etiquette d'une ligne -> palier (Common/WikiData/WikiStages.cs) ; la derniere qui convient l'emporte en jeu
+STAGES = [(r"pre-|\bTiers? 1\b|^$", ""), (r"Astrum Aureus", "AstrumAureus"), (r"Providence", "Providence"), (r"Cryogen", "Cryogen"),
+          (r"Lunatic Cultist", "LunaticCultist"), (r"Moon Lord|Godseeker", "MoonLord"), (r"Hardmode", "Hardmode"),
+          (r"Tier 2", "AquaticScourge"), (r"Tier 3", "Polterghast")]
+
+
+def stage_values(raw, damage):
+    """[(palier, valeurs)] d'un champ a paliers ; pour les degats, le contact seulement."""
+    found = rows(raw)
+    if damage and any(re.search("contact", label, re.I) for _, label in found):
+        found = [r for r in found if re.search("contact", r[1], re.I)]
+    out = {}
+    for value, label in found:
+        label = re.sub(r"[()\[\]]|\bcontact\b", "", label, flags=re.I).strip()
+        if re.search("Ray Phase", label):  # attaque ou Calamity multiplie deja la defense
+            continue
+        stage = next((name for pattern, name in STAGES if re.search(pattern, label, re.I)), None)
+        if stage is None:
+            print("palier inconnu :", label)
+            continue
+        out.setdefault(stage, dv_levels(value))
+    if out and "" not in out:  # ennemi qui n'existe qu'a partir du deuxieme palier de l'Acid Rain
+        out[""] = out[next(iter(out))]
+    return out
+
+
+def read_stages(classes):
+    """Classe -> liste de paliers {after, life, damage, defense}, dans l'ordre ou ils se debloquent."""
+    order = [name for _, name in STAGES]
+    result = {}
+    for title, boxes in json.load(open(BOXES, encoding="utf-8"))["_stages"].items():
+        with open(page_path(title), encoding="utf-8") as fh:
+            found = npc_boxes(fh.read())
+        for index, targets in boxes.items():
+            fields = {k: pick_mode(v, "fandom") for k, v in found[int(index)].items()}
+            for target in targets:
+                cls, *skip = target.split("-")
+                assert cls in classes, f"npc_boxes.json : classe inconnue {cls} ({title})"
+                stages = result.setdefault(cls, {})
+                for key in ("life", "damage", "defense"):
+                    if key in skip or not fields.get(key):
+                        continue
+                    for name, values in stage_values(fields[key], key == "damage").items():
+                        value = values[0] if key == "defense" else values[:3] if key == "life" else values
+                        if value != [0, 0, 0, 0]:
+                            stages.setdefault(name, {}).setdefault(key, value)
+    return {cls: [{"after": name, **stages[name]} for name in order if name in stages] for cls, stages in result.items()}
+
+
+def page_path(title):
+    return os.path.join(ROOT, "wiki", "Main", re.sub(r"[:/]", "_", title.replace("'", "_s")).replace(", ", "_ ").replace("(", "_").replace(")", "_") + ".txt")
 
 
 def number(raw):
@@ -438,29 +491,36 @@ def main():
         if m and m.group(1) != cls:
             shares_name[cls] = m.group(1)
             code_life[cls] = npc_code(text)["life"]
+    def near(cls, owner):
+        """Vie de la tête / vie du segment dans le code, si elles sont presque égales (segment qui la suit), sinon None."""
+        path = classes.get(owner, (None,))[0]
+        if not path or not re.search(r"Body|Tail|Arm|Segment|Serpent\d", cls):
+            return None
+        head = npc_code(open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace").read())["life"]
+        if code_life[cls] == head:
+            return 1
+        return head / code_life[cls] if code_life[cls] and head and abs(code_life[cls] / head - 1) <= 0.3 else None
+
     for layer in (npcs, full_npcs):
         for cls, owner in shares_name.items():
             ratio = layer.get(owner, {}).get("lifeRatio")
             if ratio is not None and "lifeRatio" not in layer.get(cls, {}):
-                layer.setdefault(cls, {"page": layer[owner]["page"]})["lifeRatio"] = ratio
+                layer.setdefault(cls, {"page": layer[owner]["page"]})["lifeRatio"] = round(ratio * (near(cls, owner) or 1), 5)
 
     for cls, owner in shares_name.items():
         # Un segment dont le code donne presque la même vie que la tête la suit ; une variante avec sa propre vie la garde
-        path = classes.get(owner, (None,))[0]
-        if owner not in full_life or not path or not re.search(r"Body|Tail|Arm|Segment|Serpent\d", cls):
-            continue
-        head = npc_code(open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace").read())["life"]
-        if code_life[cls] == head or code_life[cls] and head and abs(code_life[cls] / head - 1) <= 0.3:
+        if owner in full_life and near(cls, owner):
             full_life.setdefault(cls, full_life[owner])
 
     with open(os.path.join(ROOT, "data", "stats_full_only.json"), "w", encoding="utf-8") as fh:
         json.dump(full_only_fields, fh, ensure_ascii=False, indent=0)
 
+    stages = read_stages(classes)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump({"_generated_by": "tools/gen_stats.py", "items": items, "npcs": npcs,
                    "fullItems": full_items, "fullNpcs": full_npcs, "fullLife": full_life,
-                   "fullDamage": full_damage, "fullDamagePhase2": full_damage2}, fh, indent=1, ensure_ascii=False)
+                   "fullDamage": full_damage, "fullDamagePhase2": full_damage2, "fullStages": stages}, fh, indent=1, ensure_ascii=False)
 
     def fmt(v):
         return "-" if v is None else f"{v:g}"

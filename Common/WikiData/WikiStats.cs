@@ -54,6 +54,8 @@ namespace CalamityFandom.Common.WikiData
             public Dictionary<string, int[]> FullDamage { get; set; } = new();
             /// <summary>Contact damage of the second phase (Storm Weaver without armor, last phase of the Devourer of Gods).</summary>
             public Dictionary<string, int[]> FullDamagePhase2 { get; set; } = new();
+            /// <summary>Values that change with the progress of the world (WikiStages): applied only in Full Fandom mode.</summary>
+            public Dictionary<string, WikiStages.Stage[]> FullStages { get; set; } = new();
         }
 
         public static Dictionary<string, ItemStats> Items { get; private set; } = new();
@@ -82,10 +84,25 @@ namespace CalamityFandom.Common.WikiData
                 var balance = JsonSerializer.Deserialize<StatsFile>(Mod.GetFileBytes("Balance/stats.json"), options);
                 Overlay(balance.Items, balance.Npcs);
             }
-            // The life by difficulty is an exact value: the ratio would multiply it a second time
-            foreach (string name in LifeByDifficulty.Keys)
-                if (NPCs.TryGetValue(name, out var npc))
+            WikiStages.Pages = file.FullStages;
+            WikiStages.Stages = FandomMode.IsFull ? file.FullStages : new();
+            foreach (var (name, stages) in WikiStages.Stages)
+            {
+                if (stages[0].Life is int[] life)
+                    LifeByDifficulty[name] = life;
+                if (stages[0].Damage is int[] damage)
+                    DamageByDifficulty[name] = damage;
+                if (stages[0].Defense is int defense)
+                    Overlay(new(), new() { [name] = new NPCStats { Defense = defense } });
+            }
+            // The values by difficulty are exact: a ratio would multiply them a second time
+            foreach (var (name, npc) in NPCs)
+            {
+                if (LifeByDifficulty.ContainsKey(name))
                     npc.LifeRatio = null;
+                if (DamageByDifficulty.ContainsKey(name))
+                    npc.DamageRatio = null;
+            }
         }
 
         private static void Overlay(Dictionary<string, ItemStats> items, Dictionary<string, NPCStats> npcs)
@@ -124,6 +141,8 @@ namespace CalamityFandom.Common.WikiData
             LifeByDifficulty = new();
             DamageByDifficulty = new();
             DamagePhase2 = new();
+            WikiStages.Stages = new();
+            WikiStages.Pages = new();
         }
 
         /// <summary>Wiki rarity (Terraria numbering extended by Calamity) to the in-game identifier.</summary>
@@ -217,14 +236,14 @@ namespace CalamityFandom.Common.WikiData
         public override void SetDefaults(NPC npc)
         {
             if (!BossRushEvent.BossRushActive)
-                npc.lifeMax = WikiStats.LifeByDifficulty[npc.ModNPC.Name][0];
+                npc.lifeMax = WikiStages.Life(npc.ModNPC.Name)[0];
         }
 
         public override void ApplyDifficultyAndPlayerScaling(NPC npc, int numPlayers, float balance, float bossAdjustment)
         {
             if (!Main.expertMode || BossRushEvent.BossRushActive)
                 return;
-            int[] life = WikiStats.LifeByDifficulty[npc.ModNPC.Name];
+            int[] life = WikiStages.Life(npc.ModNPC.Name);
             double value = CalamityMod.World.CalamityWorld.revenge ? life[2] : life[1];
             if (Main.masterMode)
                 value *= 1.5;
@@ -241,6 +260,11 @@ namespace CalamityFandom.Common.WikiData
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) =>
             lateInstantiation && entity.ModNPC is { Mod.Name: "CalamityMod" } && WikiStats.NPCs.ContainsKey(entity.ModNPC.Name);
 
-        public override void SetDefaults(NPC npc) => WikiStats.Apply(npc, WikiStats.NPCs[npc.ModNPC.Name]);
+        public override void SetDefaults(NPC npc)
+        {
+            WikiStats.Apply(npc, WikiStats.NPCs[npc.ModNPC.Name]);
+            if (WikiStages.Defense(npc.ModNPC.Name) is int defense)
+                npc.defense = defense;
+        }
     }
 }

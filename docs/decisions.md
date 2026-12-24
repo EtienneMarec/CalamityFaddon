@@ -8011,8 +8011,22 @@ sa page, et leurs serviteurs n'avaient rien. `npc_boxes.json` dit quelle infobox
   Dragonfolly x1,17 (multiplicateurs de Calamity réglés d'après la page).
 - **[choix]** Une valeur unique sur la page (Cryogen's Shield : 1400 de vie) vaut dans toutes les difficultés. Une valeur absente en Normal (Cosmic Mine) : la moitié
   de la première donnée.
-- **[choix]** Brimstone Elemental, Calamitas, Astrum Aureus : valeurs d'avant Providence ou Moon Lord, Calamity n'ayant plus de second palier.
+- Brimstone Elemental, Calamitas et ses frères, Astrum Aureus : voir la section suivante (paliers).
 - **[technique]** Pas repris : la vie du cœur du Slime God (intouchable), celle des morceaux du Perforator moyen (la page donne le total), Dark Heart (blague), le Ravager.
 - **Boss Rush** (tous les modes) : la vie de la page ne s'y applique plus. Calamity y donne une autre vie à ses boss, et le ratio de la page la multipliait (87,5 fois
   pour le Desert Scourge).
 - **Clone du Polterghast** (tous les modes) : il recevait la vie du boss entier (x5,6) parce qu'il porte son nom. Calamity++ : 62 500 comme Calamity ; Full : 35 000.
+
+### Paliers des ennemis et de trois boss (`npc_boxes.json` → `_stages`, `Common/WikiData/WikiStages.cs`, 24/12)
+
+Full Fandom seulement. Une trentaine de pages donnent d'autres valeurs (vie, contact, défense) après un boss, en Hardmode ou à un Tier plus avancé de l'Acid Rain.
+`gen_stats.py` n'en lisait aucune. Comme dans Calamity, le palier est lu à l'apparition de l'ennemi.
+- Boss : Brimstone Elemental, Calamitas, Cataclysm et Catastrophe après Providence ; Astrum Aureus (vie) et Aureus Spawn après le Moon Lord. Calamity a retiré ces
+  paliers depuis 2022, Full Fandom les retrouve.
+- Atlas : troisième palier après le Lunatic Cultist (2400 de vie, 150 de contact, 75 de défense), inventé par le Fandom.
+- Une ligne absente à un palier garde la valeur du palier précédent. « Tier 2 » = Aquatic Scourge vaincu, « Tier 3 » = Polterghast vaincu, comme dans Calamity.
+- **[choix]** Tout reste en Full Fandom, comme pour les boss (à trancher avec eux). Les pages donnent les deux valeurs avec `{{mode}}`.
+- **[technique]** Pas repris : la défense « Ray Phase » du Brimstone Elemental (Calamity multiplie déjà la sienne pendant l'attaque), le contact du Prism-Back (il change
+  dès qu'on le touche), le Ravager (valeurs de blague), les dégâts des projectiles, le recul.
+- **Segments de ver** (tous les modes) : le ratio d'un segment tient compte de l'écart avec sa tête dans le code. Le corps du Desert Scourge avait 367 500 PV en
+  Calamity++ pour 350 000 à la tête.

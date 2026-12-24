@@ -27,7 +27,7 @@ Its stats receive a significant boost and starts dropping [[Bloodstone]] after [
 | type = Flying Enemy
 | ai = Scryllar (Normal) AI
 | damage = {{dv|50|100}} (pre-[[Providence]])<br/>{{dv|90|180}} (post-[[Providence]])
-| life = {{dv|90|180}} (pre-[[Providence]]) <br/>{{dv|2,500|5,000}} (post-[[Providence]])
+| life = {{mode|{{dv|90|180}}|{{dv|160|320}}}} (pre-[[Providence]]) <br/>{{dv|2,500|5,000}} (post-[[Providence]])
 | defense = 18 (pre-[[Providence]])<br/>30 (post-[[Providence]])
 | knockback = {{dv|30%|37%}}
 | debuff = Brimstone Flames
@@ -43,7 +43,7 @@ Its stats receive a significant boost and starts dropping [[Bloodstone]] after [
 | type = Flying Enemy
 | ai = Scryllar (Rage) AI
 | damage = {{dv|65|130}} (pre-[[Providence]])<br/>{{dv|110|220}} (post-[[Providence]])
-| life = {{dv|50|100}} (pre-[[Providence]]) <br/>{{dv|1,500|3,000}} (post-[[Providence]])
+| life = {{mode|{{dv|50|100}}|{{dv|100|200}}}} (pre-[[Providence]]) <br/>{{dv|1,500|3,000}} (post-[[Providence]])
 | defense = 10 (pre-[[Providence]])<br/>20 (post-[[Providence]])
 | knockback = {{dv|10%|19%}}
 | debuff = Brimstone Flames

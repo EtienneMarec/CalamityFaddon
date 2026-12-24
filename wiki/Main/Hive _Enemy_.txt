@@ -4,9 +4,9 @@
 | image = Hive (enemy).png
 | environment = Astral Infection
 | ai = Hive AI
-| damage = {{element|Poison}} {{dv|55|110}} (pre-[[Astrum Aureus]])<br/>{{element|Poison}} {{dv|90|180}} (post-[[Astrum Aureus]])
-| life = {{dv|470|940}} (pre-[[Astrum Aureus]])<br/>{{dv|700|1,400}} (post-[[Astrum Aureus]])
-| defense = 15 (pre-[[Astrum Aureus]])<br/>25 (post-[[Astrum Aureus]])
+| damage = {{element|Poison}} {{mode|{{dv|55|110}}|0}} (pre-[[Astrum Aureus]])<br/>{{element|Poison}} {{dv|90|180}} (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|470|940}}|{{dv|600|1,200}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|700|1,400}}|{{dv|900|1,800}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|15|30}} (pre-[[Astrum Aureus]])<br/>{{mode|25|40}} (post-[[Astrum Aureus]])
 | dr = 15%
 | banner = yes
 | money = {{value|0|0|15|0}}
@@ -48,7 +48,7 @@ The '''Hive''' is a [[Hardmode]] [[enemy]] which spawns in the [[Underground]] [
 | environment = Astral Infection
 | ai = Hiveling AI
 | damage = {{element|Poison}} {{dv|30|60}} (pre-[[Astrum Aureus]])<br/>{{element|Poison}} {{dv|50|100}} (post-[[Astrum Aureus]])
-| life = {{dv|150|300}} (pre-[[Astrum Aureus]])<br/>{{dv|220|440}} (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|150|300}}|{{dv|160|320}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|220|440}}|{{dv|240|480}}}} (post-[[Astrum Aureus]])
 | defense = 0 (pre-[[Astrum Aureus]])<br/>8 (post-[[Astrum Aureus]])
 | knockback = {{dv|50%|55%}} (pre-[[Astrum Aureus]])<br/>{{dv|60%|64%}} (post-[[Astrum Aureus]])
 | money = {{value|0|0|5|0}}

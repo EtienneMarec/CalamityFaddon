@@ -2,9 +2,9 @@
 | type = Enemy
 | environment = Astral Infection
 | ai = Atlas AI
-| damage = {{dv|70|boost=0.15}} (pre-[[Astrum Aureus]])<br/>{{dv|100|boost=0.15}} (post-[[Astrum Aureus]])<br/>{{dv|150|boost=0.15}} (post-[[Lunatic Cultist]])
-| life = {{dv|1,200|2,400}} (pre-[[Astrum Aureus]])<br/>{{dv|1,600|3,200}} (post-[[Astrum Aureus]])<br/>{{dv|2,400|4,800}} (post-[[Lunatic Cultist]])
-| defense = 40 (pre-[[Astrum Aureus]])<br/>50 (post-[[Astrum Aureus]])<br/>75 (post-[[Lunatic Cultist]])<br/>
+| damage = {{mode|{{dv|70|boost=0.15}}|{{dv|70|140}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|100|boost=0.15}}|{{dv|100|200}}}} (post-[[Astrum Aureus]])<br/>{{mode|{{dv|150|boost=0.15}}|{{dv|100|200}}}} (post-[[Lunatic Cultist]])
+| life = {{dv|1,200|2,400}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|1,600|3,200}}|{{dv|1,800|3,600}}}} (post-[[Astrum Aureus]])<br/>{{mode|{{dv|2,400|4,800}}|{{dv|1,800|3,600}}}} (post-[[Lunatic Cultist]])
+| defense = 40 (pre-[[Astrum Aureus]])<br/>50 (post-[[Astrum Aureus]])<br/>{{mode|75|50}} (post-[[Lunatic Cultist]])<br/>
 | dr = 15%
 | knockback = {{dv|92%|92.8%}} (pre-[[Astrum Aureus]])<br/>{{dv|96%|96.4%}} (post-[[Astrum Aureus]])<br/>100% (post-[[Lunatic Cultist]])
 | money = {{value|0|0|18|0}}

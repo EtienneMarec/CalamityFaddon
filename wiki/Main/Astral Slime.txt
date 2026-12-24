@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Slime AI
 | damage = {{dv|40|80}} (pre-[[Astrum Aureus]])<br/>{{dv|65|130}} (post-[[Astrum Aureus]])
-| life = {{dv|200|400}} (pre-[[Astrum Aureus]])<br/>{{dv|310|620}} (post-[[Astrum Aureus]])
-| defense = 8 (pre-[[Astrum Aureus]])<br/>18 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|200|400}}|{{dv|240|480}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|310|620}}|{{dv|360|720}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|8|18}} (pre-[[Astrum Aureus]])<br/>{{mode|18|28}} (post-[[Astrum Aureus]])
 | banner = yes
 | money = {{value|0|0|5}}
 | Stardust | 1-3 | {{dv|50%|100%}}

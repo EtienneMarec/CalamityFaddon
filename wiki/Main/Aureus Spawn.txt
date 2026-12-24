@@ -3,7 +3,7 @@
 | name = Aureus Spawn
 | type = Flying Enemy
 | ai = Aureus Spawn AI
-| life = 3000 (pre-[[Moon Lord]])<br/>8250 (Godseeker Mode)
+| life = {{mode|3000|5,000}} (pre-[[Moon Lord]])<br/>{{mode|8250|5,000}} (Godseeker Mode)
 | damage = 0 (passive)<br/>{{dv|0||150|180}} (explosion)
 | defense = 10
 | knockback = 100

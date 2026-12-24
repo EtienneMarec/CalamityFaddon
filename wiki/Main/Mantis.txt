@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Mantis AI
 | damage = {{element|Magic}} {{dv|55|110}} (Contact pre-[[Astrum Aureus]])<br/>{{element|Slash}} {{dv|90|180}} (Scythe pre-[[Astrum Aureus]])<br/>{{element|Poison}} {{dv|85|170}} (Contact post-[[Astrum Aureus]])<br/>{{element|Slash}} {{dv|110|220}} (Scythe post-[[Astrum Aureus]])
-| life = {{dv|340|680}} (pre-[[Astrum Aureus]])<br/>{{dv|510|1,020}} (post-[[Astrum Aureus]])
-| defense = 6 (pre-[[Astrum Aureus]])<br/>16 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|340|680}}|{{dv|400|800}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|510|1,020}}|{{dv|600|1,200}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|6|22}} (pre-[[Astrum Aureus]])<br/>{{mode|16|32}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|10%|19%}} (pre-[[Astrum Aureus]])<br/>{{dv|20%|28%}} (post-[[Astrum Aureus]])
 | banner = yes

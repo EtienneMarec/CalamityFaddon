@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Nova AI
 | damage = {{element|Fire}} {{dv|45|90}} (pre-[[Astrum Aureus]])<br/>{{element|Fire}} {{dv|75|150}} (post-[[Astrum Aureus]])
-| life = {{dv|230|460}} (pre-[[Astrum Aureus]])<br/>{{dv|350|700}} (post-[[Astrum Aureus]])
-| defense = 15 (pre-[[Astrum Aureus]])<br/>25 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|230|460}}|{{dv|300|600}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|350|700}}|{{dv|450|900}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|15|26}} (pre-[[Astrum Aureus]])<br/>{{mode|25|36}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|50%|55%}} (pre-[[Astrum Aureus]])<br/>{{dv|60%|64%}} (post-[[Astrum Aureus]])
 | banner = yes

@@ -3,7 +3,7 @@
 | environment = Acid Rain
 | ai = Skyfin AI
 | damage = {{dv|12|24}} (Tier 1)<br/>{{dv|38|76}} (Tier 2)<br/>{{dv|88|176}} (Tier 3)
-| life = {{dv|70|140}} (Tier 1)<br/>{{dv|220|440}} (Tier 2)<br/>{{dv|3,025|6,050}} (Tier 3)
+| life = {{mode|{{dv|70|140}}|{{dv|50|100}}}} (Tier 1)<br/>{{dv|220|440}} (Tier 2)<br/>{{dv|3,025|6,050}} (Tier 3)
 | defense = 6 (Tiers 1 & 2)<br/>18 (Tier 3)
 | dr = 5% (Tier 2 & 3)
 | knockback = 0% (Tiers 1 & 2)<br/>20% (Tier 3)

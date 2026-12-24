@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Sand Shark AI
 | damage = {{element|Magic}} {{dv|45|90}} (pre-[[Astrum Aureus]])<br/>{{element|Magic}} {{dv|65|130}} (post-[[Astrum Aureus]])
-| life = {{dv|400|800}} (pre-[[Astrum Aureus]])<br/>{{dv|600|1,200}} (post-[[Astrum Aureus]])
-| defense = 12 (pre-[[Astrum Aureus]])<br/>22 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|400|800}}|{{dv|500|1,000}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|600|1,200}}|{{dv|750|1,500}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|12|28}} (pre-[[Astrum Aureus]])<br/>{{mode|22|38}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|20%|28%}} (pre-[[Astrum Aureus]])<br/>{{dv|30%|37%}} (post-[[Astrum Aureus]])
 | banner = yes

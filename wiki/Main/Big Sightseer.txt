@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Big Sightseer AI
 | damage = {{dv|50|100}} (pre-[[Astrum Aureus]])<br/>{{dv|85|170}} (post-[[Astrum Aureus]])
-| life = {{dv|430|860}} (pre-[[Astrum Aureus]])<br/>{{dv|640|1,280}} (post-[[Astrum Aureus]])
-| defense = 20 (pre-[[Astrum Aureus]])<br/>30 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|430|860}}|{{dv|500|1,000}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|640|1,280}}|{{dv|750|1,500}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|20|35}} (pre-[[Astrum Aureus]])<br/>{{mode|30|45}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|20%|28%}} (pre-[[Astrum Aureus]])<br/>{{dv|30%|37%}} (post-[[Astrum Aureus]])
 | banner = yes

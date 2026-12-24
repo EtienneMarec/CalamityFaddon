@@ -4,7 +4,7 @@
 | imagealt = [[File:Angry Dog.png]]<br/>[[File:Angry Dog 2.png]]
 | ai = Angry Dog AI
 | damage = {{dv|10|20}} (pre-[[Cryogen]])<br/>{{dv|60|120}} (post-[[Cryogen]])
-| life = {{dv|50|100}} (pre-[[Cryogen]])<br/> {{dv|1,000|2,000}} (post-[[Cryogen]])
+| life = {{mode|{{dv|50|100}}|{{dv|80|160}}}} (pre-[[Cryogen]])<br/> {{mode|{{dv|1,000|2,000}}|{{dv|600|1,200}}}} (post-[[Cryogen]])
 | defense = 4 (pre-[[Cryogen]])<br/> 10 (post-[[Cryogen]])
 | knockback = {{dv|70%|73%}}
 | debuff = Frostburn

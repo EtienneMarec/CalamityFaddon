@@ -4,7 +4,7 @@
 | ai = Slime AI
 | damage = {{element|Unholy}} {{dv|40|80}} (pre-[[Providence]])<br/>{{dv|80|160}} (post-[[Providence]])
 | life = {{dv|250|500}} (pre-[[Providence]])<br/>{{dv|3,500|7,000}} (post-[[Providence]])
-| defense = 10 (pre-[[Providence]])<br/>20 (post-[[Providence]])
+| defense = {{mode|10|30}} (pre-[[Providence]])<br/>{{mode|20|40}} (post-[[Providence]])
 | knockback = 100
 | banner = yes
 | money = {{value|0|0|15|0}}

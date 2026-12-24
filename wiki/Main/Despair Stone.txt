@@ -3,7 +3,7 @@
 | environment = Brimstone Crag
 | ai = Despair Stone AI
 | damage = {{element|Stab}} {{dv|40|80}} (pre-[[Providence]])<br/>{{element|Stab}} {{dv|80|160}} (post-[[Providence]])
-| life = {{dv|120|240}} (pre-[[Providence]])<br/>{{dv|3,000|6,000}} (post-[[Providence]])
+| life = {{mode|{{dv|120|240}}|{{dv|180|360}}}} (pre-[[Providence]])<br/>{{dv|3,000|6,000}} (post-[[Providence]])
 | defense = 38 (pre-[[Providence]])<br/>50 (post-[[Providence]])
 | dr = 35%
 | knockback = 100

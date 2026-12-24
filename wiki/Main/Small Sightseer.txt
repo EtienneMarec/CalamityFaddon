@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Small Sightseer AI
 | damage = {{dv|38|76}} (pre-[[Astrum Aureus]])<br/>{{dv|58|116}} (post-[[Astrum Aureus]])
-| life = {{dv|310|620}} (pre-[[Astrum Aureus]])<br/>{{dv|460|920}} (post-[[Astrum Aureus]])
-| defense = 16 (pre-[[Astrum Aureus]])<br/>26 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|310|620}}|{{dv|320|640}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|460|920}}|{{dv|480|960}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|16|28}} (pre-[[Astrum Aureus]])<br/>{{mode|26|38}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|42%|47.8%}} (pre-[[Astrum Aureus]])<br/>{{dv|52%|56.8%}} (post-[[Astrum Aureus]])
 | money = {{value|0|0|6|0}}

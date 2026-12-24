@@ -29,12 +29,12 @@ namespace CalamityFandom.Common.NPCs
                     NPCID.Sets.NeedsExpertScaling[npc.Type] = true;
         }
 
-        public override void SetDefaults(NPC npc) => npc.damage = WikiStats.DamageByDifficulty[npc.ModNPC.Name][0];
+        public override void SetDefaults(NPC npc) => npc.damage = WikiStages.Damage(npc.ModNPC.Name)[0];
 
         public override void ApplyDifficultyAndPlayerScaling(NPC npc, int numPlayers, float balance, float bossAdjustment)
         {
             if (Main.expertMode)
-                npc.damage = Current(WikiStats.DamageByDifficulty[npc.ModNPC.Name]);
+                npc.damage = Current(WikiStages.Damage(npc.ModNPC.Name));
         }
 
         /// <summary>Value of the current difficulty. Master stays 1.5 times harder than Expert, as for the other enemies.</summary>

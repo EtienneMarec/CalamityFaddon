@@ -3,8 +3,8 @@
 | environment = Astral Infection
 | ai = Bat AI
 | damage = {{dv|55|110}} (pre-[[Astrum Aureus]])<br/>{{dv|90|180}} (post-[[Astrum Aureus]])
-| life = {{dv|210|420}} (pre-[[Astrum Aureus]])<br/>{{dv|320|640}} (post-[[Astrum Aureus]])
-| defense = 18 (pre-[[Astrum Aureus]])<br/>28 (post-[[Astrum Aureus]])
+| life = {{mode|{{dv|210|420}}|{{dv|280|560}}}} (pre-[[Astrum Aureus]])<br/>{{mode|{{dv|320|640}}|{{dv|420|840}}}} (post-[[Astrum Aureus]])
+| defense = {{mode|18|26}} (pre-[[Astrum Aureus]])<br/>{{mode|28|36}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|35%|41.5%}} (pre-[[Astrum Aureus]])<br/>{{dv|45%|50.5%}} (post-[[Astrum Aureus]])
 | money = {{value|0|0|7|0}}

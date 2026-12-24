@@ -3,7 +3,7 @@
 | environment = Acid Rain
 | ai = Trilobite AI
 | damage = '''Contact: '''{{dv|45|90}} (Tier 2)<br/>'''Contact: '''{{dv|80|160}} (Tier 3)<br/>'''Spike: '''{{dv|58|93}} (Tier 2)<br/>'''Spike: '''{{dv|70|112}} (Tier 3)
-| life = {{dv|300|600}} (Tier 2)<br/>{{dv|4,125|8,250}} (Tier 3)
+| life = {{dv|300|600}} (Tier 2)<br/>{{mode|{{dv|4,125|8,250}}|{{dv|4,200|8,400}}}} (Tier 3)
 | defense = 15 (Tier 2)<br/>30 (Tier 3)
 | dr = 25
 | knockback = 80

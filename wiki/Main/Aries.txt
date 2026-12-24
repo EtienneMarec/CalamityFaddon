@@ -4,7 +4,7 @@
 | ai = Herpling AI
 | damage = {{dv|50|100}} (pre-[[Astrum Aureus]])<br/>{{dv|85|170}} (post-[[Astrum Aureus]])
 | life = {{dv|300|600}} (pre-[[Astrum Aureus]])<br/>{{dv|450|900}} (post-[[Astrum Aureus]])
-| defense = 14 (pre-[[Astrum Aureus]])<br/>24 (post-[[Astrum Aureus]])
+| defense = {{mode|14|22}} (pre-[[Astrum Aureus]])<br/>{{mode|24|32}} (post-[[Astrum Aureus]])
 | dr = 15%
 | banner = yes
 | money = {{value|0|0|3|80}}

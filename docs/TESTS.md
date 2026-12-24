@@ -3331,6 +3331,12 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Les deux modes, `/wikispawn Polterghast` : son clone de la dernière phase a 35 000 PV en Full Fandom et 62 500 en Calamity++ (350 000 avant).
 - [ ] Calamity++, Boss Rush : le Desert Scourge n'a plus une vie démesurée.
 
+## 292. Paliers des ennemis et de trois boss (Full Fandom)
+
+- [ ] Full Fandom, monde où Providence est vaincue : `/wikispawn Brimstone Elemental` a 205 000 PV en Normal et fait très mal au contact (180) ; avant Providence, 41 000 et 60.
+- [ ] Full Fandom, `/wikispawn Atlas` après le Lunatic Cultist : 2400 PV en Normal (1600 avant, 1200 avant Astrum Aureus).
+- [ ] Calamity++, `/wikispawn Desert Scourge` : la barre de vie reste à 350 000 en Normal, sans saut au début du combat.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur
