@@ -2,88 +2,121 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 755 drops ajoutés sur 266 PNJ
-- 153 ajouts dans 32 sacs
-- 574 drops du wiki déjà présents dans le jeu (inchangés)
-- 149 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
-- 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 67 PNJ du wiki absents du jeu, 93 objets introuvables
+- 1245 drops ajoutés sur 411 PNJ
+- 179 ajouts dans 36 sacs
+- 812 drops du wiki déjà présents dans le jeu (inchangés)
+- 239 drops avec leur condition (boss vaincu, biome, premier kill), dont 69 qui remplacent la règle du jeu
+- 58 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
+- 37 PNJ du wiki absents du jeu, 82 objets introuvables
 
 ## Ajouts
 
 - **Accidated Slime** : Accidated Reactive Essence 10-26 à 100.0%
-- **Acidsighter** : Pungent Bomber 1-1 à 25.0% (mode normal) ; Acid Bow 1-1 à 25.0% (mode normal) ; Caustic Claw 1-1 à 25.0% (mode normal) ; Corrosive Eye Staff 1-1 à 25.0% (mode normal) ; Razor Teeth 1-1 à 25.0% (mode normal)
+- **Acid Eel** : Vitriolic Viper 1-1 à 5.0% [Tier 3 of the Acid Rain]
+- **Acidsighter** : Pungent Bomber 1-1 à 25.0% (mode normal) ; Acid Bow 1-1 à 25.0% (mode normal) ; Caustic Claw 1-1 à 25.0% (mode normal) ; Corrosive Eye Staff 1-1 à 25.0% (mode normal) ; Razor Teeth 1-1 à 25.0% (mode normal) ; Deteriorating Lens 1-1 à 25.0% (mode normal)
 - **Adult Eidolon Wyrm** : Subnautical Plate 22-34 à 100.0% [After defeating Moon Lord] (mode normal) ; Subnautical Plate 32-44 à 100.0% [After defeating Moon Lord] (Expert, direct) ; Lumenyl 50-108 à 100.0% [After defeating Calamitas] (mode normal) ; Lumenyl 65-135 à 100.0% [After defeating Calamitas] (Expert, direct) ; Ectoplasm 21-32 à 100.0% [After defeating Plantera] (mode normal) ; Ectoplasm 21-32 à 100.0% [After defeating Plantera] (Expert, direct) ; Soul Edge 1-1 à 100.0% (mode normal) ; Soul Edge 1-1 à 100.0% (Expert, direct) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (Expert, direct)
+- **Advanctory Tesseracta** : Electrolyte Matter 1-3 à 50.0%
+- **Advanctory UFO** : Electrolyte Matter 1-3 à 50.0%
 - **Aero Slime** : Skyline Wings 1-1 à 3.0%
-- **Aether Valkyrie** : Aerialite Ore 45-60 à 100.0% ; Storm Saber 1-1 à 20.0% ; Eye of the Storm 1-1 à 25.0% ; Essence of Sunlight 2-3 à 100.0%
-- **Angry Dog** : Leather 1-2 à 50.0% ; Essence of Eleum 1-1 à 33.3% [After defeating Cryogen]
-- **Angry Trapper** : Trapper Bulb 1-1 à 33.0%
+- **Aether Valkyrie** : Aerialite Ore 45-60 à 100.0%
+- **Aetherial Guardian, Olistene** : Compressed Mana 15-25 à 100.0% (mode normal) ; Compressed Mana 25-35 à 100.0% (Expert, direct) ; Olistene Trophy 1-1 à 10.0% (mode normal) ; Olistene Trophy 1-1 à 10.0% (Expert, direct) ; au moins un parmi (25.0% chacun) : Incandescent Nox (mode normal) ; au moins un parmi (25.0% chacun) : Incandescent Nox (Expert, direct)
+- **Anahita** : Leviathan Ambergris 1-1 à 100.0% (mode normal) [dernier en vie] ; Bottomless Water Bucket 1-1 à 10.0% (mode normal) [dernier en vie] ; Hotline Fishing Hook 1-1 à 10.0% (mode normal) [dernier en vie] ; Super Absorbant Sponge 1-1 à 10.0% (mode normal) [dernier en vie] ; Crate Potion 5-8 à 20.0% (mode normal) [dernier en vie] ; Fishing Potion 5-8 à 20.0% (mode normal) [dernier en vie] ; Sonar Potion 5-8 à 20.0% (mode normal) [dernier en vie] ; Greater Healing Potion 10-30 à 100.0% (mode normal) [dernier en vie] ; Leviathan Trophy 1-1 à 10.0% (mode normal) [dernier en vie] ; Crocodile Scale 20-30 à 100.0% (mode normal) [dernier en vie] ; IOU an item 1-1 à 100.0% [In Pre-Hardmode] (mode normal) [dernier en vie] ; Lightly Weathered Waxed Copper Brick 20-40 à 100.0% (mode normal) [dernier en vie]
+- **Angry Bones** : Essence of Rend 1-1 à 33.3% [in Hardmode]
+- **Angry Bones** : Essence of Rend 1-1 à 33.3% [in Hardmode]
+- **Angry Bones** : Essence of Rend 1-1 à 33.3% [in Hardmode]
+- **Angry Bones** : Essence of Rend 1-1 à 33.3% [in Hardmode]
+- **Angry Dog** : Essence of Eleum 1-1 à 33.3% [After defeating Cryogen]
+- **Angry Trapper** : Essence of Babil 1-1 à 33.3% ; Trapper Bulb 1-1 à 33.0%
 - **Anomura Fungus** : Fungal Carapace 1-1 à 15.0%
-- **Antlion** : Antlion Ore 1-2 à 100.0%
-- **Antlion Charger** : Antlion Ore 2-3 à 100.0%
-- **Antlion Swarmer** : Antlion Ore 2-3 à 100.0%
+- **Antlion** : Antlion Ore 1-2 à 100.0% ; Mandible Bow 1-1 à 2.0% ; Mandible Claws 1-1 à 2.0%
+- **Antlion Charger** : Antlion Ore 2-3 à 100.0% ; Mandible Bow 1-1 à 2.0% ; Mandible Claws 1-1 à 2.0%
+- **Antlion Swarmer** : Antlion Ore 2-3 à 100.0% ; Mandible Bow 1-1 à 2.0% ; Mandible Claws 1-1 à 2.0%
 - **Aquatic Scourge** : Bleached Angling Kit 1-1 à 100.0% (mode normal) ; Sulphurous Sand 5-15 à 100.0% (mode normal) ; Aquatic Emblem 1-1 à 100.0% (mode normal) ; Deep Diver 1-1 à 10.0% (mode normal) ; Greater Healing Potion 8-14 à 100.0% (mode normal) ; Aquatic Scourge 1-1 à 100.0% [Always on first kill] (mode normal) ; Aquatic Scourge 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Sulphur Sea 1-1 à 100.0% [Always on first kill] (mode normal) ; Sulphur Sea 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Arapaima** : Murky Paste 1-1 à 25.0%
 - **Aries** : Titan Finger 1-1 à 2.0% ; Stellar Knife 1-1 à 14.3% [After defeating Astrum Aureus]
-- **Armored Digger** : Draedon's Remote 1-1 à 33.3% ; Demonic Bone Ash 2-4 à 100.0% ; Mysterious Circuitry 4-8 à 100.0% ; Dubious Plating 4-8 à 100.0%
+- **Armored Digger** : Draedon's Remote 1-1 à 33.3% ; Demonic Bone Ash 2-4 à 100.0% ; Mysterious Circuitry 4-8 à 100.0% ; Dubious Plating 4-8 à 100.0% ; Oil Bottle 1-1 à 0.0%
+- **Armored Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
 - **Arsenous Slime** : Arsenic Ore 10-26 à 100.0%
+- **Astrageldon Slime** : Stardust 30-40 à 100.0% (mode normal) ; Stardust 30-40 à 100.0% (Expert, direct) ; Aureus Cell 9-12 à 100.0% (mode normal) ; Aureus Cell 12-16 à 100.0% (Expert, direct) ; Astral Lash 1-1 à 100.0% (mode normal) ; Astral Lash 1-1 à 100.0% (Expert, direct) ; Super Healing Potion 5-15 à 100.0% (mode normal) ; Super Healing Potion 5-15 à 100.0% (Expert, direct) ; Astrageldon Mask 1-1 à 14.3% (mode normal) ; Astrageldon Mask 1-1 à 14.3% (Expert, direct) ; Astrageldon Trophy 1-1 à 10.0% (mode normal) ; Astrageldon Trophy 1-1 à 10.0% (Expert, direct) ; Astrageldon 1-1 à 100.0% [Always on first kill] (mode normal) ; Astrageldon 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Astral Deus** : Quasar 1-1 à 10.0% (mode normal) ; Hide of Astrum Deus 1-1 à 100.0% (mode normal) ; Greater Healing Potion 8-14 à 100.0% (mode normal) ; Astral Infection 1-1 à 100.0% [Always on first kill] (mode normal) ; Astral Infection 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Astral Deus 1-1 à 100.0% [Always on first kill] (mode normal) ; Astral Deus 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Astral Bulwark 1-1 à 100.0% (mode normal)
 - **Astral Head** : Stardust 1-1 à 50.0%
 - **Astral Probe** : Titan Finger 1-1 à 2.0%
-- **Astral Slime** : Astral Ore 8-12 à 100.0% [After defeating Astrum Deus] ; Titan Finger 1-1 à 2.0% ; Abandoned Slime Staff 1-1 à 5.0% [After defeating Astrum Aureus]
+- **Astral Slime** : Astral Ore 8-12 à 100.0% [After defeating Astral Deus] ; Titan Finger 1-1 à 2.0% ; Abandoned Slime Staff 1-1 à 5.0% [After defeating Astrum Aureus]
 - **Astralachnea** : Titan Finger 1-1 à 2.0% ; Astralachnea Staff 1-1 à 14.3% [After defeating Astrum Aureus]
 - **Astrum Aureus** : Soul of Bright 20-40 à 100.0% (mode normal) ; Hallowed Key 1-1 à 20.0% (mode normal) ; Stardust 20-30 à 100.0% (mode normal) ; Fallen Star 18-24 à 100.0% (mode normal) ; Gravistar Sabaton 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Astrum Aureus 1-1 à 100.0% [Always on first kill] (mode normal) ; Astrum Aureus 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Starlight Fuel Cell 1-1 à 100.0% (mode normal)
 - **Asura** : Exodium Cluster 2-2 à 50.0%
 - **Atlas** : Titan Finger 1-1 à 15.0% ; Titan Arm 1-1 à 14.3% [After defeating Astrum Aureus]
 - **Auric Slime** : Auric Ore 10-26 à 100.0%
+- **Banana Clown** : Banana Clown Mask 1-1 à 33.0% ; Banana Clown Sleeves 1-1 à 33.0% ; Banana Clown Pants 1-1 à 33.0% ; Banana Clown Boots 1-1 à 33.0%
 - **Barocrab** : Baroclaw 1-1 à 50.0%
 - **Barocraw** : Baroclaw 1-1 à 12.5% ; Baronacre 1-3 à 75.0% [After defeating Calamitas]
+- **Basilisk** : Essence of Rend 1-1 à 33.3%
 - **Big Sightseer** : Titan Finger 1-1 à 2.0% ; Astral Pearl 1-1 à 15.0%
 - **Blighted Eye** : Blighted Lens 1-1 à 50.0%
 - **Blinded Angler** : Clam Chowder 1-1 à 2.0% ; Eutrophic Scimitar 1-1 à 25.0%
 - **Bloatfish** : Depth Cells 5-7 à 50.0% [After defeating Calamitas]
 - **Blockhound** : Adhesive Bandage 1-1 à 1.0%
-- **Blood Eel** : Grandiose Gland 2-4 à 75.0%
+- **Blood Eel** : Grandiose Gland 2-4 à 75.0% ; Regeterrence 1-1 à 20.0%
+- **Blood Squid** : Grandiose Gland 1-1 à 50.0%
 - **Blood Zombie** : Dread Bone 1-1 à 1.0% [Expert]
 - **Bloody Burrower** : Vertebra 1-1 à 33.3%
+- **Blue Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Blue Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Blue Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Blue Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
 - **Boar Cat** : Essence of Babil 1-1 à 10.0% ; Disgusting Meat 1-1 à 100.0%
 - **Bobbit Worm** : Depth Cells 5-7 à 50.0% [After defeating Calamitas] ; Bobbit Hook 1-1 à 33.3% [After defeating Polterghast]
 - **Bohldohr** : Lihzahrd Brick 10-30 à 100.0%
+- **Bone Lee** : Ectoblood 1-1 à 50.0%
+- **Bone Serpent** : Ash's Cloak 1-1 à 5.0% ; Demonic Bone Ash 1-1 à 33.3%
 - **Box Jellyfish** : Abyss Shocker 1-1 à 2.0% [After defeating Skeletron]
 - **Brimstone Elemental** : Bloodstone 20-30 à 100.0% [Once Providence, the Profaned Goddess] (mode normal) ; Gehenna 1-1 à 100.0% (mode normal) ; Brimrose 1-1 à 100.0% [After defeating Providence, the Profaned Goddess] (mode normal) ; Abaddon 1-1 à 50.0% (mode normal) ; Flame-Licked Shell 1-1 à 10.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Brimstone Crag 1-1 à 100.0% [Always on first kill] (mode normal) ; Brimstone Crag 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Brimstone Elemental 1-1 à 100.0% [Always on first kill] (mode normal) ; Brimstone Elemental 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Charred Relic 1-1 à 100.0% (mode normal)
 - **Bronze Serpent** : Demonic Bone Ash 5-7 à 100.0% ; Cog 20-40 à 100.0%
-- **Calamitas** : Ashes of Annihilation 9-14 à 100.0% (mode normal) ; Blighted Lens 5-12 à 100.0% (mode normal) ; Broken Hero Sword 1-1 à 100.0% (mode normal) ; Bloodstone 30-40 à 100.0% [Once Providence is defeated] (mode normal) ; Void of Calamity 1-1 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Calamitas Clone 1-1 à 100.0% [Always on first kill] (mode normal) ; Calamitas Clone 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Brimstone Flameblaster 1-1 à 8.3% (mode normal) ; Catastrophe Clay Ore 10-26 à 100.0% (mode normal) ; Crushsaw Crasher 1-1 à 8.3% (mode normal) ; Havoc's Breath 1-1 à 8.3% (mode normal) ; Magma Booster 1-1 à 100.0% (mode normal)
+- **Calamitas** : Ashes of Annihilation 9-14 à 100.0% (mode normal) ; Blighted Lens 5-12 à 100.0% (mode normal) ; Broken Hero Sword 1-1 à 100.0% (mode normal) ; Bloodstone 30-40 à 100.0% [Once Providence is defeated] (mode normal) ; Void of Calamity 1-1 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Calamitas Clone 1-1 à 100.0% [Always on first kill] (mode normal) ; Calamitas Clone 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Magma Booster 1-1 à 100.0% (mode normal)
 - **Calamity Eye** : Blighted Lens 1-1 à 50.0% [In Hardmode] ; Essence of Chaos 1-1 à 33.3% [In Hardmode] ; Bloodstone 1-1 à 50.0% [After defeating Providence]
 - **Cannonball Jellyfish** : Jellyfish Cannonball 15-15 à 100.0%
-- **Carcinogen** : Plague Cell Canister 4-8 à 100.0% (mode normal) ; Plague Cell Canister 5-9 à 100.0% (Expert, direct) ; Soul of Carcinogen 1-1 à 100.0% (mode normal) ; Soul of Carcinogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Carcinogen** : Plague Cell Canister 4-8 à 100.0% (mode normal) ; Plague Cell Canister 5-9 à 100.0% (Expert, direct) ; Soul of Carcinogen 1-1 à 100.0% (mode normal) ; Soul of Carcinogen 1-1 à 100.0% (Expert, direct) ; Carcinogen Mask 1-1 à 14.3% (mode normal) ; Carcinogen Mask 1-1 à 14.3% (Expert, direct) ; Carcinogen Trophy 1-1 à 10.0% (mode normal) ; Carcinogen Trophy 1-1 à 10.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Cataclysm** : Brimstone Flameblaster 1-1 à 8.3%
+- **Cataclysm** : Brimstone Flameblaster 1-1 à 8.3% ; Havoc's Breath 1-1 à 8.3%
+- **Catastrophe** : Catastrophe Clay Ore 10-26 à 100.0%
+- **Catastrophe** : Catastrophe Clay Ore 100-260 à 100.0%
+- **Catfish** : Diving Helmet 1-1 à 4.0%
 - **Ceaseless Void** : The Evolution 1-1 à 100.0% (mode normal) ; Tree-Crown Wings 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Signus are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Signus are defeated] (Expert, direct) ; Arcanum of the Void 1-1 à 100.0% (mode normal)
-- **Ceasing Void** : Steel Blade 1-1 à 25.0% (mode normal) ; Steel Blade 1-1 à 33.3% (Expert, direct) ; Healing Potion 5-15 à 100.0% (mode normal) ; Healing Potion 5-15 à 100.0% (Expert, direct) ; un parmi : God Slayer Helmet (mode normal) ; un parmi : God Slayer Helmet (Expert, direct)
+- **Ceasing Void** : Steel Blade 1-1 à 25.0% (mode normal) ; Steel Blade 1-1 à 33.3% (Expert, direct) ; Healing Potion 5-15 à 100.0% (mode normal) ; Healing Potion 5-15 à 100.0% (Expert, direct) ; Ceasing Void Mask 1-1 à 14.3% (mode normal) ; Ceasing Void Mask 1-1 à 14.3% (Expert, direct) ; God Slayer Helmet 1-1 à 5.0% (mode normal) ; God Slayer Helmet 1-1 à 5.0% (Expert, direct) ; Ceasing Void Trophy 1-1 à 10.0% (mode normal) ; Ceasing Void Trophy 1-1 à 10.0% (Expert, direct)
 - **Chaos Slime** : Abyss Ore 10-26 à 100.0%
 - **Chaotic Puffer** : Abyss Ore 10-26 à 100.0% [After defeating Golem]
 - **Charm Gar** : Blood Orb 30-75 à 100.0% ; Bloodstone 35-50 à 100.0% ; Bloodstone Bar 8-15 à 100.0%
 - **Charred Slime** : Bloodstone 1-1 à 50.0% [After defeating Providence]
 - **Chasm Beast** : Sallowrack 30-50 à 100.0%
+- **Cheese Puff** : Cheese 1-1 à 15.0%
 - **Clam** : Mollusk Husk 1-1 à 50.0% [Hardmode-only] ; Clam Chowder 1-1 à 10.0% [Hardmode-only] ; Ghast Relic 1-1 à 5.0%
 - **Clamitas** : Brimstone Slag 25-35 à 100.0% ; Brimstone Sword 1-1 à 100.0% ; Mollusk Husk 8-15 à 100.0% [In Hardmode] ; Brimlash 1-1 à 25.0% [In Hardmode only] ; Brimstone Fury 1-1 à 25.0% [In Hardmode only] ; Burning Sea 1-1 à 25.0% [In Hardmode only] ; Igneous Exaltation 1-1 à 25.0% [In Hardmode only] ; Brimblade 1-1 à 25.0% [In Hardmode only] ; Slagspitter Pauldron 1-1 à 50.0% [In Hardmode] ; Eye of Desolation 1-1 à 100.0% [in Hardmode only]
 - **Clinger** : Cursed Spear 1-1 à 4.0%
 - **Clockwork Bat** : Cog 2-5 à 100.0% ; Metal Feather 1-1 à 1.0%
 - **Cnidrion** : Profaned Shard 2-5 à 10.0%
 - **Colossal Squid** : The Food Chain 1-1 à 15.0% ; Depth Cells 26-38 à 50.0% [After defeating Calamitas] ; Calamari's Lament 1-1 à 33.3% [After defeating Polterghast]
+- **Corrupt Slime** : Murky Sludge 1-1 à 33.3%
 - **Cosmic Elemental** : Cosmic Stone 1-1 à 5.0% ; Arcanoid Orb 1-1 à 5.0%
+- **Cosmic Guardian** : Cosmilite Slag 5-10 à 100.0% [After defeating The Devourer of Gods]
 - **Cosmilite Slime** : Cosmilite Slag 10-26 à 100.0%
 - **Crabulon** : Glowing Mushroom 20-30 à 100.0% (mode normal) ; Mushroom Grass Seeds 3-6 à 100.0% (mode normal) ; Fungal Clump 1-1 à 100.0% (mode normal) ; Delicious Meat 4-7 à 100.0% (mode normal) ; Leaves of Crabulon 4-7 à 100.0% (mode normal) ; Crabulon 1-1 à 100.0% [Always on first kill] (mode normal) ; Crabulon 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Mushroom Plasma Root 1-1 à 100.0% (mode normal) ; Shroomerang 1-1 à 25.0% (mode normal)
-- **Cragmaw Mire** : Septic Skewer 1-1 à 25.0%
+- **Cragmaw Mire** : Septic Skewer 1-1 à 25.0% [Tier 3 of the Acid Rain]
+- **Crimslime** : Murky Sludge 1-1 à 33.3%
 - **Crimson Kaiju** : Darksun Fragment 35-45 à 100.0% ; Red Wings 1-1 à 5.0%
 - **Crimson Slime Spawn** : Blindfold 1-1 à 1.0%
 - **Crimson Slime Spawn** : Blindfold 1-1 à 1.0%
+- **Crocodile Herring** : Crocodile Scale 2-2 à 100.0%
 - **Cryogen** : Frozen Key 1-1 à 20.0% (mode normal) ; Soul of Cryogen 1-1 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Bittercold Staff 1-1 à 25.0% (mode normal) ; Frigid Bar 15-25 à 100.0% (mode normal) ; Glacial Crusher 1-1 à 25.0% (mode normal)
 - **Crystal Crawler** : Crystal Blade 1-1 à 20.0%
 - **Cuboid Curse** : Darksun Fragment 1-3 à 75.0% ; Guardians Wrath 1-1 à 25.0%
 - **Cultist Assassin** : Bloodstone 1-1 à 50.0% [After defeating Providence]
-- **Cumulomenace** : Aerialite Ore 85-100 à 100.0% (mode normal) ; Aerialite Ore 100-135 à 100.0% (Expert, direct)
-- **Cyber Draedon** : Dubious Plating 20-50 à 100.0% ; Mysterious Circuitry 20-50 à 100.0% ; Encrypted Schematic (Planetoid) 1-1 à 100.0% [When defeated in Space during Hardmode] ; Encrypted Schematic (Jungle) 1-1 à 100.0% [When defeated in the Jungle post-Golem] ; Encrypted Schematic (Ice) 1-1 à 100.0% [When defeated in Ice biome post-Devourer of Gods] ; Suspicious Scrap 1-1 à 20.0% ; Prototype Plasma Drive Core 1-1 à 10.0% [When defeated in Space during Hardmode] ; Graydron 1-1 à 1.0%
+- **Cumulomenace** : Aerialite Ore 85-100 à 100.0% (mode normal) ; Aerialite Ore 100-135 à 100.0% (Expert, direct) ; Cumulomenace 1-1 à 100.0% [Always on first kill] (mode normal) ; Cumulomenace 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Cumulomenace Mask 1-1 à 28.6% (mode normal) ; Cumulomenace Mask 1-1 à 28.6% (Expert, direct) ; Cumulomenace Trophy 1-1 à 10.0% (mode normal) ; Cumulomenace Trophy 1-1 à 10.0% (Expert, direct)
+- **Cuttlefish** : Cloaking Gland 1-1 à 50.0%
+- **Cyber Draedon** : Dubious Plating 20-50 à 100.0% ; Mysterious Circuitry 20-50 à 100.0% ; Schematic (Sunken Sea) 1-1 à 100.0% [When defeated in the Sunken Sea] ; Encrypted Schematic (Planetoid) 1-1 à 100.0% [When defeated in Space during Hardmode] ; Encrypted Schematic (Jungle) 1-1 à 100.0% [When defeated in the Jungle post-Golem] ; Encrypted Schematic (Underworld) 1-1 à 100.0% [When defeated in Underworld post-Providence] ; Encrypted Schematic (Ice) 1-1 à 100.0% [When defeated in Ice biome post-Devourer of Gods] ; Suspicious Scrap 1-1 à 20.0% ; Prototype Plasma Drive Core 1-1 à 10.0% [When defeated in Space during Hardmode] ; Graydron 1-1 à 1.0%
 - **Dark Caster** : Ancient Shiv 1-1 à 4.0%
 - **Death Slime** : Phantoplasm 1-2 à 100.0% ; Apocalyptic Ore 10-26 à 100.0% ; Ectoplasm 1-1 à 25.0%
 - **Deerclops** : Dust Bunny 1-1 à 100.0% (mode normal)
+- **Demon** : Demonic Bone Ash 1-1 à 33.3%
 - **Demon Eye** : The Insacred Texts 1-1 à 5.0%
 - **Demon Eye** : The Insacred Texts 1-1 à 5.0%
 - **Demon Eye** : The Insacred Texts 1-1 à 5.0%
@@ -93,49 +126,64 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Demon Eye** : The Insacred Texts 1-1 à 5.0%
 - **Demon Eye** : The Insacred Texts 1-1 à 5.0%
 - **Depressed Cephalopod** : Darksun Fragment 1-3 à 75.0%
-- **Derpling** : Beetle Juice 1-1 à 25.0%
+- **Derpling** : Beetle Juice 1-1 à 25.0% ; Essence of Babil 1-1 à 33.3% ; Living Dew Droplet 1-3 à 33.0%
 - **Desert Scourge** : Sandy Angling Kit 1-1 à 100.0% (mode normal) ; Parched Scale 7-14 à 100.0% (mode normal) ; Profaned Shard 1-1 à 100.0% (mode normal) ; Abyss Bar 3-8 à 100.0% [After defeating Golem] (mode normal) ; Sand Block 261-820 à 100.0% (mode normal) ; Ocean Crest 1-1 à 100.0% (mode normal) ; Delicious Meat 4-4 à 20.0% (mode normal) ; Lesser Healing Potion 8-14 à 100.0% (mode normal) ; The Desert Scourge 1-1 à 100.0% [Always on first kill] (mode normal) ; The Desert Scourge 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Aero Stone 1-1 à 20.0% (mode normal) ; Aquatic Discharge 1-1 à 25.0% (mode normal)
 - **Despair Stone** : Essence of Chaos 1-1 à 33.3% [In Hardmode] ; Slagspitter Pauldron 1-1 à 5.0% [In Hardmode] ; Bloodstone 1-1 à 50.0% [After defeating Providence]
-- **Destroyer of Sanity** : Soul of Might 30-45 à 100.0% (mode normal) ; Soul of Might 30-45 à 100.0% (Expert, direct) ; Soul of Fright 30-45 à 100.0% (mode normal) ; Soul of Fright 30-45 à 100.0% (Expert, direct) ; Soul of Sight 30-45 à 100.0% (mode normal) ; Soul of Sight 30-45 à 100.0% (Expert, direct) ; Brain of Cthulhu Mask 1-1 à 100.0% (mode normal) ; Brain of Cthulhu Mask 1-1 à 100.0% (Expert, direct) ; Brain of Cthulhu Trophy 1-1 à 10.0% (mode normal) ; Brain of Cthulhu Trophy 1-1 à 10.0% (Expert, direct) ; un parmi : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (mode normal) ; un parmi : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (Expert, direct)
+- **Destroyer of Sanity** : Soul of Might 30-45 à 100.0% (mode normal) ; Soul of Might 30-45 à 100.0% (Expert, direct) ; Soul of Fright 30-45 à 100.0% (mode normal) ; Soul of Fright 30-45 à 100.0% (Expert, direct) ; Soul of Sight 30-45 à 100.0% (mode normal) ; Soul of Sight 30-45 à 100.0% (Expert, direct) ; Brain of Cthulhu Mask 1-1 à 100.0% (mode normal) ; Brain of Cthulhu Mask 1-1 à 100.0% (Expert, direct) ; Brain of Cthulhu Trophy 1-1 à 10.0% (mode normal) ; Brain of Cthulhu Trophy 1-1 à 10.0% (Expert, direct) ; Destroyer of Sanity 1-1 à 100.0% [Always on first kill] (mode normal) ; Destroyer of Sanity 1-1 à 100.0% [Always on first kill] (Expert, direct) ; au moins un parmi (25.0% chacun) : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (mode normal) ; au moins un parmi (25.0% chacun) : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (Expert, direct)
 - **Devil Fish** : Depth Cells 1-2 à 50.0% [After defeating Calamitas] ; Lumenyl 1-1 à 50.0% [After defeating Calamitas] ; Abyss Ore 3-9 à 100.0% [After defeating Golem]
 - **Devil of Vehemence** : Vehemence 1-1 à 100.0% (mode normal) ; Vehemence 1-1 à 100.0% (Expert, direct)
-- **Distortion Essence Sphere** : Arean Conduit Plating 25-50 à 100.0% ; Martian Conduit Plating 40-100 à 100.0% ; Cosmilite Slag 3-5 à 100.0% ; Phantoplasm 10-13 à 100.0% ; Cosmilite Bar 3-5 à 100.0%
+- **Devourer** : Fetid Essence 1-1 à 33.0%
+- **Diabolist** : Ectoblood 1-1 à 50.0%
+- **Diabolist** : Ectoblood 1-1 à 50.0%
+- **Dihydrogen Monoxide** : Dihydrogen Monoxide Mask 1-1 à 14.3% (mode normal) ; Dihydrogen Monoxide Mask 1-1 à 14.3% (Expert, direct) ; Dihydrogen Trophy 1-1 à 10.0% (mode normal) ; Dihydrogen Trophy 1-1 à 10.0% (Expert, direct)
+- **Distortion Essence Sphere** : Arean Conduit Plating 25-50 à 100.0% (mode normal) ; Arean Conduit Plating 50-100 à 100.0% (Expert, direct) ; Martian Conduit Plating 40-100 à 100.0% (mode normal) ; Martian Conduit Plating 40-100 à 100.0% (Expert, direct) ; Cosmilite Slag 3-5 à 100.0% (mode normal) ; Cosmilite Slag 4-6 à 100.0% (Expert, direct) ; Phantoplasm 10-13 à 100.0% (mode normal) ; Phantoplasm 12-17 à 100.0% (Expert, direct) ; Cosmilite Bar 3-5 à 100.0% (mode normal) ; Cosmilite Bar 4-6 à 100.0% (Expert, direct)
 - **Diviner Valkyrie** : Spear of Liberty 1-1 à 100.0% ; Sky Fracture 1-1 à 20.0%
 - **Dolphin** : Porpoise Pistol 1-1 à 4.0% [Hardmode]
+- **Dragon** : Auric Soul 1-2 à 100.0%
 - **Dreadnautilus** : Blood Element 1-1 à 100.0% [After defeating Calamitas Revengeance] ; Grandiose Gland 5-5 à 100.0%
 - **Drippler** : Bouncing Eyeball 1-1 à 2.5%
 - **Duke Fishron** : Delicious Meat 45-92 à 50.0% (mode normal)
-- **Dune Splicer** : Terra-cotta 1-1 à 4.0% [After Plantera has been defeated]
-- **Earth Elemental** : Aftershock 1-1 à 25.0% ; Earthen Clicker 1-1 à 25.0% ; Metamorphic Stone 1-1 à 20.0%
+- **Dune Splicer** : Essence of Rend 1-1 à 33.3% ; Terra-cotta 1-1 à 4.0% [After Plantera has been defeated]
+- **Dungeon Slime** : Essence of Rend 1-1 à 33.3% [in Hardmode]
+- **Earth Elemental** : Aftershock 1-1 à 25.0% ; Earthen Clicker 1-1 à 25.0% ; Metamorphic Stone 1-1 à 20.0% ; Essence of Rend 3-5 à 100.0% ; Oil Bottle 1-1 à 0.0%
 - **Eater of Worlds** : Disgusting Meat 2-5 à 100.0%
 - **Eidolist** : Lunar Cultist Hood 1-1 à 10.0% ; Lunar Cultist Robe 1-1 à 10.0%
 - **Eidolon Wyrm** : Soul Edge 1-1 à 33.3% [After defeating Polterghast]
 - **Empress of Light** : Empress Flah 2-4 à 12.5% (mode normal)
+- **Empyreon** : Martian Conduit Plating 300-600 à 100.0% (mode normal) ; Martian Conduit Plating 600-900 à 100.0% (Expert, direct) ; Arean Conduit Plating 100-200 à 100.0% (mode normal) ; Arean Conduit Plating 200-300 à 100.0% (Expert, direct) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (Expert, direct) ; Strange Matter 15-22 à 100.0% (mode normal) ; Strange Matter 22-30 à 100.0% (Expert, direct) ; Empyreon Trophy 1-1 à 10.0% (mode normal) ; Empyreon Trophy 1-1 à 10.0% (Expert, direct)
+- **Enchanted Jellyfish** : Abyssal Jelly 1-1 à 100.0%
+- **Esserwyrm** : Esseric Scale 20-20 à 100.0% (mode normal) ; Esseric Scale 20-20 à 100.0% (Expert, direct) ; Voidstone 5-15 à 100.0% (mode normal) ; Voidstone 5-15 à 100.0% (Expert, direct) ; Cute Scales 1-1 à 5.0% (mode normal) ; Cute Scales 1-1 à 5.0% (Expert, direct) ; Jewel Core 1-1 à 100.0% (mode normal) ; Jewel Core 1-1 à 100.0% (Expert, direct) ; au moins un parmi (20.0% chacun) : Abysscent Derailer, Coldetecht, Coldant Firestarter, Cored Line, Gluehunter, Gluelic Blade, Evercoldance, Noctic Weaver, Waterfrosia (mode normal) ; au moins un parmi (20.0% chacun) : Abysscent Derailer, Coldetecht, Coldant Firestarter, Cored Line, Gluehunter, Gluelic Blade, Evercoldance, Noctic Weaver, Waterfrosia (Expert, direct)
 - **Eutrophic Ray** : Eutrophic Shank 1-1 à 33.3% [After defeating Desert Scourge] ; Clam Chowder 1-1 à 2.0% [Hardmode-only]
-- **Everquartz** : Unholy Essence 10-15 à 100.0% ; The Everquartz 1-1 à 1.0%
+- **Everquartz** : Unholy Essence 10-15 à 100.0% ; Chrononimbus 1-1 à 15.0% [After defeating The Starborn Moth] ; The Everquartz 1-1 à 1.0%
 - **Evil Animatronic** : Darksun Fragment 1-3 à 75.0% ; Pizza Wheel 1-1 à 12.0%
-- **Exo Armada** : Exo Prism 1-2 à 100.0%
-- **Exo Landmaster** : Exo Prism 1-2 à 100.0%
+- **Exo Armada** : Exo Prism 1-2 à 100.0% ; Exo Core 1-1 à 100.0% [When supercharged] ; Oil Bottle 1-1 à 0.5%
+- **Exo Cube** : Exo Core 1-1 à 100.0% [When supercharged] ; Exo Prism 1-3 à 100.0% ; Oil Bottle 1-1 à 0.5%
+- **Exo Landmaster** : Exo Prism 1-2 à 100.0% ; Exo Core 1-1 à 100.0% [When supercharged] ; Oil Bottle 1-1 à 0.5%
 - **Exo Mine** : Exo Core 5-5 à 100.0% ; Exo Prism 10-15 à 100.0%
-- **Exo Obelisk** : Exo Prism 2-3 à 100.0% ; Exo Core 1-1 à 100.0%
-- **Exo Sentry** : Exo Prism 1-2 à 100.0%
-- **Exo Sphere** : Exo Prism 1-2 à 100.0%
+- **Exo Obelisk** : Exo Prism 2-3 à 100.0% ; Exo Core 1-1 à 100.0% ; Oil Bottle 1-1 à 0.5%
+- **Exo Sentry** : Exo Prism 1-2 à 100.0% ; Exo Core 1-1 à 100.0% [When supercharged] ; Oil Bottle 1-1 à 0.5%
+- **Exo Sphere** : Exo Prism 1-2 à 100.0% ; Exo Core 1-1 à 100.0% [When supercharged] ; Oil Bottle 1-1 à 0.5%
 - **Exodygen** : Neutron Star 1-1 à 100.0% (mode normal) ; Neutron Star 1-1 à 100.0% (Expert, direct) ; Gem of Exodygen 1-1 à 100.0% (mode normal) ; Gem of Exodygen 1-1 à 100.0% (Expert, direct) ; Suspicious Looking Chicken Nugget 1-1 à 100.0% (mode normal) ; Suspicious Looking Chicken Nugget 1-1 à 100.0% (Expert, direct)
-- **Exoquartz** : Exo Prism 10-15 à 100.0% ; Draedon's Heart 1-1 à 1.0%
-- **Famine Slime** : Sulphuric Scale 1-2 à 100.0% ; Apocalyptic Ore 10-26 à 100.0% ; Urchin Stinger 15-25 à 100.0%
+- **Exoquartz** : Exo Prism 10-15 à 100.0% ; Chrononimbus 1-1 à 100.0% [After defeating The Starborn Moth] ; Draedon's Heart 1-1 à 1.0%
+- **Face Monster** : Bloodletting Essence 1-1 à 20.0%
+- **Famine Slime** : Sulphuric Scale 1-2 à 100.0% ; Apocalyptic Ore 10-26 à 100.0% ; Urchin Stinger 1-1 à 100.0%
 - **Fat Blighted Eye** : Lens 1-1 à 50.0% ; Pungent Bomber 1-1 à 25.0% ; Acid Bow 1-1 à 25.0% ; Caustic Claw 1-1 à 25.0% ; Corrosive Eye Staff 1-1 à 25.0% ; Razor Teeth 1-1 à 25.0%
-- **Flak Crab** : Cadaverous Carrion 1-1 à 5.0%
+- **Flak Crab** : Cadaverous Carrion 1-1 à 5.0% [Tier 3 of the Acid Rain]
 - **Floating Biomass** : Lens 1-1 à 50.0% ; Essence of Babil 1-1 à 50.0% ; Babil Destruction Core 1-1 à 5.0%
-- **Flounder** : Flounder Mortar 1-1 à 6.7%
+- **Flounder** : Flounder Mortar 1-1 à 6.7% ; Cloaking Gland 1-1 à 50.0%
 - **Frigidemon** : Frozen Hellstone 5-7 à 100.0% ; Hailberd 1-1 à 3.3%
+- **Frogfish** : Cloaking Gland 1-1 à 50.0%
 - **Frost Hog** : Essence of Eleum 1-1 à 10.0% ; Delicious Meat 1-1 à 100.0%
 - **Frost Imp** : Frozen Hellstone 6-8 à 100.0% ; Icicle Ring 1-1 à 1.0%
 - **Fusion Feeder** : Titan Finger 1-1 à 2.0%
 - **Gamma Slime** : Lead Core 1-1 à 3.3%
+- **Garon** : Garon Scale Fragment 15-22 à 100.0% (mode normal) ; Garon Scale Fragment 22-28 à 100.0% (Expert, direct) ; Drew's Fins 1-1 à 100.0% (mode normal) ; Drew's Fins 1-1 à 100.0% (Expert, direct) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (Expert, direct) ; Garon Mask 1-1 à 14.3% (mode normal) ; Garon Mask 1-1 à 14.3% (Expert, direct) ; Garon Trophy 1-1 à 10.0% (mode normal) ; Garon Trophy 1-1 à 10.0% (Expert, direct) ; Chicken Nugget 5000-5000 à 100.0% (mode normal) ; Chicken Nugget 5000-5000 à 100.0% (Expert, direct)
 - **Ghost Bell** : Voltaic Jelly 1-1 à 20.0% [After defeating Desert Scourge] ; Clam Chowder 1-1 à 2.0% [Hardmode-only]
 - **Giant Clam** : Clam Chowder 1-1 à 50.0% [Hardmode-only] ; Amidias' Pendant 1-1 à 33.3% [After defeating Desert Scourge] ; Giant Pearl 1-1 à 66.7% [After defeating Desert Scourge]
+- **Giant Cursed Skull** : Ectoblood 1-1 à 50.0%
+- **Giant Skeleton** : Bone 2-3 à 100.0% ; Leather 1-2 à 100.0%
 - **Giant Squid** : Depth Cells 2-4 à 50.0% [After defeating Calamitas] ; Lumenyl 1-1 à 50.0% [After defeating Calamitas]
-- **Giant Tortoise** : Giant Tortoise Shell 1-1 à 15.0%
+- **Giant Tortoise** : Giant Tortoise Shell 1-1 à 15.0% ; Living Dew Droplet 1-3 à 33.0%
 - **Glacial Slime** : Frozen Hellstone 3-6 à 100.0% ; Gel 23-30 à 100.0%
 - **Glitch** : Darksun Fragment 4-6 à 100.0% ; Creature Capsule 1-1 à 10.0% ; Everflute 1-1 à 5.0%
 - **Gnasher** : Turtle Shell 1-1 à 10.0% [In Hardmode]
@@ -145,124 +193,220 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Goblin Thief** : Warglaive 25-68 à 2.5%
 - **Goblin Warrior** : Warblade 1-1 à 4.0%
 - **Golem** : Lead Wizard 1-1 à 100.0% (mode normal)
-- **Grand Thunder Cnidrion** : Talon Burst 1-1 à 25.0% (mode normal) ; Talon Burst 1-1 à 25.0% (Expert, direct) ; Sea Stone Bar 15-20 à 100.0% (mode normal) ; Sea Stone Bar 15-20 à 100.0% (Expert, direct)
-- **Great Sand Shark** : Sand Shark Tooth Necklace 1-1 à 25.0% (mode normal) ; Sand Shark Tooth Necklace 1-1 à 33.3% (Expert, direct) ; un parmi : Duststorm in a Bottle, Sand Sharknado Staff, Sandslasher, Sandstorm, Shifting Sands, Tumbleweed (mode normal) ; un parmi : Duststorm in a Bottle, Sand Sharknado Staff, Sandslasher, Sandstorm, Shifting Sands, Tumbleweed (Expert, direct)
+- **Goozma** : Auric Sludge Remnant 24-32 à 100.0% (mode normal) ; Auric Sludge Remnant 30-40 à 100.0% (Expert, direct) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (Expert, direct) ; Goozma Trophy 1-1 à 100.0% (mode normal) ; Goozma Trophy 1-1 à 100.0% (Expert, direct) ; Gel Wand 1-1 à 25.0% (mode normal) ; Gel Wand 1-1 à 33.3% (Expert, direct) ; Pearl Gloves 1-1 à 25.0% (mode normal) ; Pearl Gloves 1-1 à 33.3% (Expert, direct) ; Slime Gun EX 1-1 à 25.0% (mode normal) ; Slime Gun EX 1-1 à 33.3% (Expert, direct) ; Tiny Planet 1-1 à 25.0% (mode normal) ; Tiny Planet 1-1 à 33.3% (Expert, direct) ; au moins un parmi (25.0% chacun) : Red Umbrella (mode normal) ; au moins un parmi (25.0% chacun) : Red Umbrella (Expert, direct)
+- **Grand Thunder Cnidrion** : Talon Burst 1-1 à 25.0% (mode normal) ; Talon Burst 1-1 à 25.0% (Expert, direct) ; Sea Stone Bar 15-20 à 100.0% (mode normal) ; Sea Stone Bar 15-20 à 100.0% (Expert, direct) ; Grand Thunder Cnidrion Mask 1-1 à 14.3% (mode normal) ; Grand Thunder Cnidrion Mask 1-1 à 14.3% (Expert, direct) ; Grand Thunder Cnidrion Trophy 1-1 à 10.0% (mode normal) ; Grand Thunder Cnidrion Trophy 1-1 à 10.0% (Expert, direct)
+- **Great Sand Shark** : Sand Shark Tooth Necklace 1-1 à 25.0% (mode normal) ; Sand Shark Tooth Necklace 1-1 à 33.3% (Expert, direct) ; au moins un parmi (25.0% chacun) : Duststorm in a Bottle, Sand Sharknado Staff, Sandslasher, Sandstorm, Shifting Sands, Tumbleweed (mode normal) ; au moins un parmi (25.0% chacun) : Duststorm in a Bottle, Sand Sharknado Staff, Sandslasher, Sandstorm, Shifting Sands, Tumbleweed (Expert, direct)
 - **Green Demon** : Zumbo Sauce 1-1 à 10.0%
+- **Green Phantom** : Ancient Bone Dust 100-255 à 100.0% ; Bone 25-75 à 100.0% ; Demonic Bone Ash 5-30 à 100.0% ; Skull 7-12 à 100.0% ; Carton of Milk 500-700 à 100.0%
+- **Guardian Commander** : Warbanner of the Sun 1-1 à 2.0% (mode normal) ; Super Healing Potion 5-15 à 100.0% (mode normal) ; Super Healing Potion 5-15 à 100.0% (Expert, direct) ; The Profaned Guardians 1-1 à 100.0% [Always on first kill] (mode normal) ; The Profaned Guardians 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Relic of Ruin 1-1 à 25.0% (mode normal) ; Relic of Ruin 1-1 à 25.0% (Expert, direct)
 - **Gulper Eel** : Depth Cells 6-8 à 50.0% [After defeating Calamitas] ; Lumenyl 2-3 à 50.0% [After defeating Calamitas]
 - **Hadarian** : Titan Finger 1-1 à 2.0% ; Hadarian Membrane 2-3 à 50.0% [After defeating Astrum Aureus]
 - **Harpy** : Wakasagihime 1-1 à 5.0%
 - **Heat Spirit** : Essence of Chaos 1-1 à 25.0% [In Hardmode]
-- **Hemogoblin Shark** : Grandiose Gland 1-2 à 50.0%
-- **Hive** : Hive Pod 1-1 à 14.3% [After Astrum Aureus has been defeated]
-- **Hive (Enemy)** : Stardust 2-3 à 100.0% ; Titan Finger 1-1 à 2.0% ; Hive Pod 1-1 à 14.3% [After defeating Astrum Aureus]
+- **Heavenly Ogsculite** : Heaven's Crown 1-1 à 10.0%
+- **Hell Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Hell Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Hell Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Hell Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Hemogoblin Shark** : Grandiose Gland 1-2 à 50.0% ; Regeterrence 1-1 à 20.0%
+- **Herpling** : Bloodletting Essence 1-1 à 20.0%
+- **Hive** : Titan Finger 1-1 à 2.0% ; Hive Pod 1-1 à 14.3% [After defeating Astrum Aureus]
 - **Hive Cyst** : Demonite Ore 10-26 à 100.0%
-- **Hydrogen** : Sea Prism 4-8 à 100.0% (mode normal) ; Sea Prism 5-9 à 100.0% (Expert, direct) ; Surf Clam 1-1 à 100.0% (mode normal) ; Surf Clam 1-1 à 100.0% (Expert, direct) ; Soul of Hydrogen 1-1 à 100.0% (mode normal) ; Soul of Hydrogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Hoplite** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Hornet** : Essence of Babil 1-1 à 25.0% [in Hardmode]
+- **Hornet** : Essence of Babil 1-1 à 25.0% [in Hardmode]
+- **Hornet** : Essence of Babil 1-1 à 25.0% [in Hardmode]
+- **Hornet** : Essence of Babil 1-1 à 25.0% [in Hardmode]
+- **Hornet** : Essence of Babil 1-1 à 25.0% [in Hardmode]
+- **Hornet** : Essence of Babil 1-1 à 25.0% [in Hardmode]
+- **Hydrastatic Tesseracta** : Electrolyte Matter 1-3 à 50.0% ; Hydrastatic Energy 1-2 à 100.0%
+- **Hydrastatic UFO** : Electrolyte Matter 1-3 à 50.0% ; Hydrastatic Energy 1-2 à 100.0%
+- **Hydrogen** : Sea Prism 4-8 à 100.0% (mode normal) ; Sea Prism 5-9 à 100.0% (Expert, direct) ; Surf Clam 1-1 à 100.0% (mode normal) ; Surf Clam 1-1 à 100.0% (Expert, direct) ; Soul of Hydrogen 1-1 à 100.0% (mode normal) ; Soul of Hydrogen 1-1 à 100.0% (Expert, direct) ; Hydrogen Mask 1-1 à 14.3% (mode normal) ; Hydrogen Mask 1-1 à 14.3% (Expert, direct) ; Hydrogen Trophy 1-1 à 10.0% (mode normal) ; Hydrogen Trophy 1-1 à 10.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Hyperfish** : Esseric Ore 1-5 à 100.0% ; Skylac Stone 2-5 à 100.0%
 - **Ichor Sticker** : Ichor Dagger 1-1 à 4.0%
-- **Ionogen** : Essence of Sunlight 4-8 à 100.0% (mode normal) ; Essence of Sunlight 5-9 à 100.0% (Expert, direct) ; Soul of Ionogen 1-1 à 100.0% (mode normal) ; Soul of Ionogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Illuminal Crystalfish** : Stratostone 2-5 à 100.0% ; Skylac Crystal 2-5 à 100.0%
+- **Impious Immolator** : Elder Berry 1-1 à 5.0% [Once the player has used all 3 Stamina Upgrades, in Revengeance Mode]
+- **Ionogen** : Essence of Sunlight 4-8 à 100.0% (mode normal) ; Essence of Sunlight 5-9 à 100.0% (Expert, direct) ; Soul of Ionogen 1-1 à 100.0% (mode normal) ; Soul of Ionogen 1-1 à 100.0% (Expert, direct) ; Ionogen Mask 1-1 à 14.3% (mode normal) ; Ionogen Mask 1-1 à 14.3% (Expert, direct) ; Ionogen Trophy 1-1 à 10.0% (mode normal) ; Ionogen Trophy 1-1 à 10.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Irate Bones** : Bone 1-3 à 50.0% ; Bone Wand 1-1 à 0.4% ; Golden Key 1-1 à 5.0%
 - **Irradiated Slime** : Lead Core 1-1 à 3.3%
-- **Jungle Dragon Yharon** : Dragon Flame Barrage 1-1 à 25.0% (mode normal) ; Yharim's Gift 1-1 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Chicken Nugget 5000-5000 à 100.0% (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Fox Drive 1-1 à 100.0% (mode normal)
+- **Jungle Dragon, Yharon** : Dragon Flame Barrage 1-1 à 25.0% (mode normal) ; Yharim's Gift 1-1 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Chicken Nugget 5000-5000 à 100.0% (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Fox Drive 1-1 à 100.0% (mode normal) ; Plumage Pow 1-1 à 10.0% (mode normal)
 - **King of Constellations, Tenryu** : Ruinous Soul 1-1 à 10.0% ; Exodium Cluster 5-17 à 100.0% ; Lumenyl 1-1 à 33.3%
-- **King Slime** : The King's Gambit 1-1 à 50.0% (mode normal)
+- **King Slime** : The King's Gambit 1-1 à 50.0% (mode normal) ; Unpurified Gel 15-20 à 100.0% (mode normal)
 - **La Ruga** : 22 Hornet Round 19-22 à 100.0% ; Abyss Ore 20-50 à 100.0% ; Terminus 1-1 à 100.0%
 - **Laserfish** : Lumenyl 1-1 à 50.0% [After defeating Calamitas]
+- **Lava Bat** : Twisted Tendril 1-2 à 50.0%
 - **Lava Squid** : Depth Cells 2-4 à 50.0% [After defeating Calamitas] ; Torch God's Favor 99-100 à 2.5%
 - **Life Slime** : Life Ore 10-26 à 100.0%
 - **Lizard** : Stone Block 3-4 à 100.0%
 - **Magnetostorm Shuttle** : Magnetic Meltdown 1-1 à 100.0%
-- **Man Eater** : Maneater Bulb 1-1 à 33.0%
+- **Man Eater** : Essence of Babil 1-1 à 25.0% [in Hardmode] ; Maneater Bulb 1-1 à 33.0%
 - **Mantis** : Titan Finger 1-1 à 2.0% ; Astral Scythe 1-1 à 14.3% [After defeating Astrum Aureus]
 - **Mantis Shrimp** : Mantis Claws 1-1 à 20.0% [After defeating Plantera]
+- **Martian Engineer** : Shock Grenade 1-1 à 1.0%
 - **Martian Saucer** : Nullification Pistol 1-1 à 14.3% (mode normal) ; Nullification Pistol 1-1 à 25.0% (Expert, direct)
 - **Martian Walker** : Wingman 1-1 à 14.3%
+- **Maskbot** : Electrolyte Matter 1-3 à 50.0%
 - **Mauler** : Fetid Emesis 1-1 à 25.0% ; Prehistoric Tablet 1-1 à 8.0%
+- **Meatmetal Sans** : Blood Pact 1-1 à 33.3% (mode normal) ; Essence of Rend 4-10 à 100.0% (mode normal) ; Infernal Blood 1-1 à 100.0% (mode normal) ; Necromantic Geode 1-1 à 100.0% [After defeating Providence] (mode normal)
+- **Mechawyrm** : Arean Conduit Plating 50-100 à 100.0% (mode normal) ; Arean Conduit Plating 100-150 à 100.0% (Expert, direct) ; Martian Conduit Plating 80-200 à 100.0% (mode normal) ; Martian Conduit Plating 80-200 à 100.0% (Expert, direct)
+- **Mega Flocko** : Snowball 2-5 à 5.0%
 - **Meteor Head** : Divine Intervention 1-1 à 5.0%
+- **Micron Tesseracta** : Electrolyte Matter 1-3 à 50.0%
+- **Micron UFO** : Electrolyte Matter 1-3 à 50.0%
+- **Minnows Prime** : Phantoplasm 7-15 à 100.0%
 - **Mirage Jelly** : Depth Cells 5-7 à 50.0% [After defeating Calamitas] ; Abyss Shocker 1-1 à 10.0% [After defeating Skeletron] ; Mirage Jelly 1-1 à 14.3%
+- **Mirage Mallah** : Accursed Artifact 4-6 à 100.0% (mode normal) ; Accursed Artifact 7-9 à 100.0% (Expert, direct) ; Forbidden Fragment 1-3 à 100.0% (mode normal) ; Forbidden Fragment 3-5 à 100.0% (Expert, direct)
 - **Moon Lord** : Celestial Onion 1-1 à 100.0% (mode normal) ; Celestial Onion 1-1 à 100.0% (Expert, direct) ; Cheese 4-6 à 5.0% (mode normal) ; Cheese 4-6 à 5.0% (Expert, direct) ; Devious Aestheticus 1-1 à 5.0% (mode normal) ; Devious Aestheticus 1-1 à 5.0% (Expert, direct) ; Grand Dad 1-1 à 100.0% (mode normal) ; Grand Dad 1-1 à 100.0% (Expert, direct) ; Utensil Poker 1-1 à 25.0% (mode normal) ; Utensil Poker 1-1 à 33.3% (Expert, direct)
 - **Moray Eel** : Depth Crusher 1-1 à 6.7%
+- **Moss Hornet** : Essence of Babil 1-1 à 33.3% ; Living Dew Droplet 1-3 à 33.0%
 - **Moth** : Gypsy Powder 1-1 à 50.0%
+- **Mother Slime** : Murky Sludge 1-1 à 33.3%
 - **Mouse** : Cheese 1-2 à 0.0% [in Godseeker Mode]
+- **Mummy** : Essence of Rend 1-1 à 33.3%
 - **Mushroom Elemental** : Glowing Mushroom 6-12 à 90.0%
 - **Mysterious Manager** : Mystery Meat 6-6 à 100.0%
-- **Necromancer** : Wrath of the Ancients 1-1 à 4.0%
-- **Necromancer** : Wrath of the Ancients 1-1 à 4.0%
+- **Necromancer** : Ectoblood 1-1 à 50.0% ; Wrath of the Ancients 1-1 à 4.0%
+- **Necromancer** : Ectoblood 1-1 à 50.0% ; Wrath of the Ancients 1-1 à 4.0%
 - **Nightmare Burrower** : Rotten Chunk 1-1 à 33.3%
 - **Nova** : Titan Finger 1-1 à 2.0%
 - **Nuclear Terror** : Microxodonta 1-1 à 33.3% ; Sulfuric Scale 1-1 à 10.0%
 - **Oarfish** : Depth Cells 3-5 à 50.0% [After defeating Calamitas]
 - **Ogsculian Burrower** : Desert Feather 2-3 à 100.0%
-- **Onyx Kinsman** : Mud Block 30-30 à 100.0% ; Stone Block 7-7 à 100.0% ; Cog 15-15 à 100.0% ; Metamorphic Stone 1-1 à 5.0% ; Onyx Excavator Key 1-1 à 100.0%
+- **Onyx Kinsman** : Mud Block 30-30 à 100.0% ; Stone Block 7-7 à 100.0% ; Cog 15-15 à 100.0% ; Metamorphic Stone 1-1 à 5.0% ; Onyx Excavator Key 1-1 à 100.0% ; Oil Bottle 1-1 à 0.0%
 - **Orthocera** : Insidious Impaler 1-1 à 5.0%
-- **Overloaded Soldier** : Phantoplasm 1-1 à 100.0% [Godseeker Mode]
-- **Oxygen** : Essence of Babil 4-8 à 100.0% (mode normal) ; Essence of Babil 5-9 à 100.0% (Expert, direct) ; Soul of Oxygen 1-1 à 100.0% (mode normal) ; Soul of Oxygen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
-- **Paladin** : Essence of Rend 2-3 à 100.0%
-- **Pandora, the Hypnotized Witch** : Shattered Start Block 5-6 à 100.0% (mode normal) ; Shattered Start Block 8-10 à 100.0% (Expert, direct) ; un parmi : Severed Eye.exe, Fina's Gun, Corrupt Hypno Flute, Pandora's Chest, Mambel-Jambo (mode normal) ; un parmi : Severed Eye.exe, Fina's Gun, Corrupt Hypno Flute, Pandora's Chest, Mambel-Jambo (Expert, direct)
+- **Overloaded Soldier** : Phantoplasm 1-1 à 100.0% [Godseeker Mode] ; Essence of Rend 1-1 à 33.3%
+- **Oxygen** : Essence of Babil 4-8 à 100.0% (mode normal) ; Essence of Babil 5-9 à 100.0% (Expert, direct) ; Soul of Oxygen 1-1 à 100.0% (mode normal) ; Soul of Oxygen 1-1 à 100.0% (Expert, direct) ; Oxygen Mask 1-1 à 14.3% (mode normal) ; Oxygen Mask 1-1 à 14.3% (Expert, direct) ; Oxygen Trophy 1-1 à 10.0% (mode normal) ; Oxygen Trophy 1-1 à 10.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Paladin** : Ectoblood 1-1 à 50.0% ; Essence of Rend 2-3 à 100.0%
+- **Pandora, the Hypnotized Witch** : Shattered Start Block 5-6 à 100.0% (mode normal) ; Shattered Start Block 8-10 à 100.0% (Expert, direct) ; Pandora Trophy 1-1 à 10.0% (mode normal) ; Pandora Trophy 1-1 à 10.0% (Expert, direct) ; Pandora Mask 1-1 à 14.3% (mode normal) ; Pandora Mask 1-1 à 14.3% (Expert, direct) ; Pandora, the Hypnotized Witch 1-1 à 100.0% [Always on first kill] (mode normal) ; Pandora, the Hypnotized Witch 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Shattered Message Block 7-10 à 100.0% (mode normal) ; Shattered Message Block 7-10 à 100.0% (Expert, direct) ; au moins un parmi (25.0% chacun) : Severed Eye.exe, Fina's Gun, Corrupt Hypno Flute, Pandora's Chest, Mambel-Jambo (mode normal) ; au moins un parmi (25.0% chacun) : Severed Eye.exe, Fina's Gun, Corrupt Hypno Flute, Pandora's Chest, Mambel-Jambo (Expert, direct)
 - **Party Girl** : Disgusting Meat 30-30 à 100.0%
-- **Pathogen** : Blood Sample 4-8 à 100.0% (mode normal) ; Blood Sample 5-9 à 100.0% (Expert, direct) ; Soul of Pathogen 1-1 à 100.0% (mode normal) ; Soul of Pathogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Pathogen** : Blood Sample 4-8 à 100.0% (mode normal) ; Blood Sample 5-9 à 100.0% (Expert, direct) ; Soul of Pathogen 1-1 à 100.0% (mode normal) ; Soul of Pathogen 1-1 à 100.0% (Expert, direct) ; Pathogen Mask 1-1 à 14.3% (mode normal) ; Pathogen Mask 1-1 à 14.3% (Expert, direct) ; Pathogen Trophy 1-1 à 10.0% (mode normal) ; Pathogen Trophy 1-1 à 10.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Perforator Cyst** : Crimtane Ore 10-26 à 100.0%
 - **Pestilent Slime** : Apocalyptic Ore 10-26 à 100.0%
 - **Phantom Debris** : Ancient Bone Dust 1-1 à 100.0% ; Phantoplasm 1-1 à 100.0% [Godseeker Mode]
-- **Phytogen** : Obsidian 4-8 à 100.0% (mode normal) ; Obsidian 5-9 à 100.0% (Expert, direct) ; Soul of Phytogen 1-1 à 100.0% (mode normal) ; Soul of Phytogen 1-1 à 100.0% (Expert, direct)
+- **Phytogen** : Obsidian 4-8 à 100.0% (mode normal) ; Obsidian 5-9 à 100.0% (Expert, direct) ; Soul of Phytogen 1-1 à 100.0% (mode normal) ; Soul of Phytogen 1-1 à 100.0% (Expert, direct) ; Phytogen Mask 1-1 à 14.3% (mode normal) ; Phytogen Mask 1-1 à 14.3% (Expert, direct) ; Phytogen Trophy 1-1 à 10.0% (mode normal) ; Phytogen Trophy 1-1 à 10.0% (Expert, direct) ; Phytogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Phytogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Pigron** : Mutated Truffle 1-1 à 10.0% [post-Polterghast]
+- **Pigron** : Mutated Truffle 1-1 à 10.0% [post-Polterghast]
+- **Pigron** : Mutated Truffle 1-1 à 10.0% [post-Polterghast]
 - **Pirate Crossbower** : Raider's Glory 1-1 à 4.0%
+- **Plague Charger** : Oil Bottle 1-1 à 0.0%
+- **Plague Charger** : Oil Bottle 1-1 à 0.0%
 - **Plague Emperor** : Plague Cell Canister 56-230 à 100.0% ; Luminite Bar 56-230 à 100.0% ; Infected Armor Plating 20-36 à 100.0% ; Plague Caller 1-1 à 20.0% ; Plague Caller MK III 1-1 à 1.0%
+- **Plaguebringer** : Oil Bottle 1-1 à 0.0%
 - **Plagueshell** : Apocalyptic Ore 11-13 à 33.0%
-- **Plantera** : Essence of Babil 4-8 à 100.0% (mode normal)
+- **Plantera** : Essence of Babil 4-8 à 100.0% (mode normal) ; Venus Flytrap 1-1 à 10.0% (mode normal)
+- **Polterghast** : Affliction 1-1 à 100.0% (mode normal) ; Ectoheart 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal)
 - **Polyphemalus** : Eye of Cthulhu Mask 1-1 à 100.0% (mode normal) ; Eye of Cthulhu Mask 1-1 à 100.0% (Expert, direct)
 - **Possessed Armor** : Psychotic Amulet 1-1 à 2.5%
 - **Present Mimic** : Holiday Halberd 1-1 à 14.3%
 - **Primal Aspid** : Essence of Chaos 2-3 à 100.0% ; Cryo Key 1-1 à 20.0% ; Aspid Blaster 1-1 à 10.0%
+- **Primordial Hell Spawn** : Core of Chaos 3-5 à 100.0% ; Orb of Surt 3-5 à 100.0%
+- **Primordial Ice Spawn** : Core of Eleum 3-5 à 100.0% ; Orb of Myst 3-5 à 100.0%
+- **Primordial Impact Spawn** : Core of Rend 3-5 à 100.0% ; Orb of Crystal 3-5 à 100.0%
+- **Primordial Light Spawn** : Core of Sunlight 3-5 à 100.0% ; Orb of Law 3-5 à 100.0%
 - **Primordial Rainbow Slime** : un parmi : Copper Ore, Tin Ore, Iron Ore, Lead Ore, Silver Ore, Tungsten Ore, Gold Ore, Platinum Ore, Demonite Ore, Crimtane Ore, Sea Prism, Meteorite, Obsidian, Hellstone, Aerialite Ore, Arsenic Ore, Silicon Ore, Cobalt Ore, Palladium Ore, Mythril Ore, Orichalcum Ore, Charred Ore, Adamantite Ore, Titanium Ore, Cryonic Ore, Hallowed Ore, Chlorophyte Ore, Perennial Ore, Abyss Ore, Apocalyptic Ore, Life Ore, Astral Ore, Luminite, Exodium Cluster, Cosmilite Slag, Tarragon Ore, Auric Ore
+- **Primordial Wither Spawn** : Core of Babil 3-5 à 100.0% ; Orb of Zot 3-5 à 100.0%
 - **Prism-Back** : Prism Shard 1-3 à 100.0% [After defeating Desert Scourge] ; Clam Chowder 1-1 à 2.0%
-- **Providence, the Profaned Goddess** : Rune of Kos 1-1 à 100.0% [Always on first kill] (mode normal) ; Rune of Kos 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Blazing Core 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Providence, the Profaned Goddess 1-1 à 100.0% [Always on first kill] (mode normal) ; Providence, the Profaned Goddess 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Holy Purge 1-1 à 25.0% (mode normal) ; Profaned Whiplash 1-1 à 25.0% (mode normal) ; Profaned Nucleus 1-1 à 25.0% (mode normal) ; Purgatory Blaster 1-1 à 25.0% (mode normal)
+- **Profaned Energy** : Elder Berry 1-1 à 4.0% [Once the player has used all 3 Stamina Upgrades, in Revengeance Mode]
+- **Profusion, the Viral God** : Mushroom 4999-9999 à 100.0% (mode normal) ; Mushroom 4999-9999 à 100.0% (Expert, direct) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (Expert, direct) ; Profusion Mask 1-1 à 14.3% (mode normal) ; Profusion Mask 1-1 à 14.3% (Expert, direct) ; Profusion Trophy 1-1 à 10.0% (mode normal) ; Profusion Trophy 1-1 à 10.0% (Expert, direct) ; Profusion 1-1 à 100.0% [Always on first kill] (mode normal) ; Profusion 1-1 à 100.0% [Always on first kill] (Expert, direct)
+- **Providence, the Profaned Goddess** : Rune of Kos 1-1 à 100.0% [Always on first kill] (mode normal) ; Rune of Kos 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Blazing Core 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Providence, the Profaned Goddess 1-1 à 100.0% [Always on first kill] (mode normal) ; Providence, the Profaned Goddess 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Profaned Core Fragment 1-1 à 100.0% [Always on first kill] (mode normal) ; Profaned Core Fragment 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Holy Purge 1-1 à 25.0% (mode normal) ; Profaned Whiplash 1-1 à 25.0% (mode normal) ; Profaned Nucleus 1-1 à 25.0% (mode normal) ; Purgatory Blaster 1-1 à 25.0% (mode normal)
 - **Province Pilferer** : Bone 9-13 à 100.0% ; Fleshy Geode 1-1 à 10.0%
 - **Purgatory Arbiter, Umbrus** : Umbren Sprayer 1-1 à 100.0% (mode normal) ; Umbren Sprayer 1-1 à 100.0% (Expert, direct) ; Eldritch Pie Recipe 1-1 à 100.0% (mode normal) ; Eldritch Pie Recipe 1-1 à 100.0% (Expert, direct) ; Omega Healing Potion 15-25 à 100.0% (mode normal) ; Omega Healing Potion 15-25 à 100.0% (Expert, direct) ; Entropic Frond 25-35 à 100.0% (mode normal) ; Entropic Frond 35-45 à 100.0% (Expert, direct) ; Entropic Bar 15-30 à 100.0% (mode normal) ; Entropic Bar 25-40 à 100.0% (Expert, direct) ; Entropic Skull 1-1 à 50.0% (mode normal) ; Entropic Skull 1-1 à 50.0% (Expert, direct) ; Entropic Tunic 1-1 à 50.0% (mode normal) ; Entropic Tunic 1-1 à 50.0% (Expert, direct) ; Entropic Boots 1-1 à 50.0% (mode normal) ; Entropic Boots 1-1 à 50.0% (Expert, direct) ; Chaotic Grapes 1-1 à 100.0% [Always on first kill Revengeance] (mode normal) ; Chaotic Grapes 1-1 à 100.0% [Always on first kill Revengeance] (Expert, direct)
-- **Pyrogen** : Essence of Chaos 4-8 à 100.0% (mode normal) ; Essence of Chaos 5-9 à 100.0% (Expert, direct) ; Core of Sunlight 4-8 à 100.0% (mode normal) ; Core of Sunlight 5-9 à 100.0% (Expert, direct) ; Core of Chaos 4-8 à 100.0% (mode normal) ; Core of Chaos 5-9 à 100.0% (Expert, direct) ; Core of Eleum 4-8 à 100.0% (mode normal) ; Core of Eleum 5-9 à 100.0% (Expert, direct) ; Soul of Pyrogen 1-1 à 100.0% (mode normal) ; Soul of Pyrogen 1-1 à 100.0% (Expert, direct) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (Expert, direct) ; un parmi : Obsidigun, Seared Shredder, Molten Piercer, The Generator, Hell's Bells (mode normal) ; un parmi : Obsidigun, Seared Shredder, Molten Piercer, The Generator, Hell's Bells (Expert, direct)
+- **Pyrogen** : Essence of Chaos 4-8 à 100.0% (mode normal) ; Essence of Chaos 5-9 à 100.0% (Expert, direct) ; Core of Sunlight 4-8 à 100.0% (mode normal) ; Core of Sunlight 5-9 à 100.0% (Expert, direct) ; Core of Chaos 4-8 à 100.0% (mode normal) ; Core of Chaos 5-9 à 100.0% (Expert, direct) ; Core of Eleum 4-8 à 100.0% (mode normal) ; Core of Eleum 5-9 à 100.0% (Expert, direct) ; Soul of Pyrogen 1-1 à 100.0% (mode normal) ; Soul of Pyrogen 1-1 à 100.0% (Expert, direct) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (Expert, direct) ; Pyrogen Mask 1-1 à 14.3% (mode normal) ; Pyrogen Mask 1-1 à 14.3% (Expert, direct) ; Pyrogen Trophy 1-1 à 10.0% (mode normal) ; Pyrogen Trophy 1-1 à 10.0% (Expert, direct) ; Pyrogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Pyrogen 1-1 à 100.0% [Always on first kill] (Expert, direct) ; au moins un parmi (25.0% chacun) : Obsidigun, Seared Shredder, Molten Piercer, The Generator, Hell's Bells (mode normal) ; au moins un parmi (25.0% chacun) : Obsidigun, Seared Shredder, Molten Piercer, The Generator, Hell's Bells (Expert, direct)
+- **Ragged Caster** : Ectoblood 1-1 à 50.0%
+- **Ragged Caster** : Ectoblood 1-1 à 50.0%
 - **Rat** : Cheese 1-2 à 0.1% [in Godseeker Mode]
 - **Reaper Shark** : Depth Cells 10-17 à 50.0% [After defeating Calamitas] ; The Reaper 1-1 à 10.0% [After defeating Polterghast] ; Cloaking Gland 2-3 à 100.0%
+- **Red Devil** : Demonic Bone Ash 1-1 à 33.3% ; Twisted Tendril 1-2 à 50.0%
+- **Retinazer** : Arbalest 1-1 à 10.0% (mode normal) [dernier en vie]
 - **Rodent.tmod** : Darksun Fragment 2-3 à 75.0%
+- **Rusty Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Rusty Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Rusty Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Rusty Armored Bones** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Sand Elemental** : Essence of Rend 3-5 à 100.0%
+- **Sand Poacher** : Essence of Rend 1-1 à 33.3%
 - **Sand Tortoise** : Turtle Shell 1-1 à 10.0%
+- **Scorn Eater** : Elder Berry 1-1 à 5.0% [Once the player has used all 3 Stamina Upgrades, in Revengeance Mode]
 - **Scryllar** : Essence of Chaos 1-1 à 33.3% [In Hardmode]
 - **Sea Floaty** : Clam Chowder 1-1 à 2.0% [Hardmode-only]
 - **Sea Serpent** : Clam Chowder 1-1 à 5.0%
 - **Sea Snail** : Sea Shell 1-1 à 50.0%
 - **Shadowspec Slime** : Shadowspec Ore 2-5 à 100.0%
-- **Shockstorm Shuttle** : The Transformer 1-1 à 10.0% ; Martian Conduit Plating 10-29 à 100.0% [After defeating Golem] ; Shock Grenade 5-20 à 0.9% [After defeating Golem] ; Wingman 1-1 à 0.3% [After defeating Golem] ; Xenopopper 1-1 à 0.2% [After defeating Golem] ; Xeno Staff 1-1 à 0.2% [After defeating Golem] ; Laser Machinegun 1-1 à 0.2% [After defeating Golem] ; Electrosphere Launcher 1-1 à 0.2% [After defeating Golem] ; Influx Waver 1-1 à 0.2% [After defeating Golem] ; Cosmic Car Key 1-1 à 0.2% [After defeating Golem] ; Nullification Pistol 1-1 à 0.2% [After defeating Golem]
+- **Shockstorm Shuttle** : The Transformer 1-1 à 10.0% ; Martian Conduit Plating 10-29 à 100.0% [After defeating Golem] ; Arean Conduit Plating 10-29 à 100.0% [After defeating The Starborn Moth] ; Shock Grenade 5-20 à 0.9% [After defeating Golem] ; Wingman 1-1 à 0.3% [After defeating Golem] ; Xenopopper 1-1 à 0.2% [After defeating Golem] ; Xeno Staff 1-1 à 0.2% [After defeating Golem] ; Laser Machinegun 1-1 à 0.2% [After defeating Golem] ; Electrosphere Launcher 1-1 à 0.2% [After defeating Golem] ; Influx Waver 1-1 à 0.2% [After defeating Golem] ; Cosmic Car Key 1-1 à 0.2% [After defeating Golem] ; Nullification Pistol 1-1 à 0.2% [After defeating Golem] ; Strange Matter 2-3 à 0.2% [After defeating The Starborn Moth] ; Oil Bottle 1-1 à 0.0%
 - **Side Mollusk** : Exodium Cluster 10-26 à 100.0%
-- **Sigmund** : Nether 2-3 à 100.0% (mode normal) ; Nether 3-4 à 100.0% (Expert, direct) ; Steel Kunai 1-1 à 25.0% (mode normal) ; Steel Kunai 1-1 à 33.3% (Expert, direct) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (Expert, direct) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (Expert, direct)
+- **Sigmund** : Nether 2-3 à 100.0% (mode normal) ; Nether 3-4 à 100.0% (Expert, direct) ; Steel Kunai 1-1 à 25.0% (mode normal) ; Steel Kunai 1-1 à 33.3% (Expert, direct) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (Expert, direct) ; Sigmund Mask 1-1 à 14.3% (mode normal) ; Sigmund Mask 1-1 à 14.3% (Expert, direct) ; Sigmund Trophy 1-1 à 10.0% (mode normal) ; Sigmund Trophy 1-1 à 10.0% (Expert, direct) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (Expert, direct)
 - **Signus, Envoy of the Devourer** : Spectral Veil 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (Expert, direct) ; Ever Ink 1-1 à 100.0% (mode normal)
 - **Silicic Slime** : Silicon Ore 10-26 à 100.0%
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton Archer** : Waraxe 1-1 à 5.0% [Pre-Hardmode only]
+- **Skeleton Commando** : Ectoblood 1-1 à 50.0%
+- **Skeleton Sniper** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
 - **Skeletron** : Kos Fragment 1-1 à 100.0% (mode normal)
 - **Skeletron Prime** : Burden Breaker 1-1 à 100.0% (mode normal)
+- **Sky Lacian** : Stratostone 2-5 à 100.0%
+- **Skyfin** : Skyfin Bombers 1-1 à 5.0% [Tiers 2 & 3 of the Acid Rain]
+- **Skylac Dustfish** : Skylac Sand 4-8 à 100.0% ; Stratostone 1-2 à 100.0%
+- **Skyline Shark** : Skylac Stone 2-5 à 100.0% ; Skyline Tooth 1-1 à 100.0%
 - **Small Sightseer** : Titan Finger 1-1 à 2.0% ; Astral Pearl 1-1 à 5.0%
 - **Snow Balla** : The Last Lightice 1-1 à 2.5%
 - **Soul Slurper** : Essence of Chaos 1-1 à 33.3% [In Hardmode] ; Slagspitter Pauldron 1-1 à 5.0% [In Hardmode] ; Bloodstone 1-1 à 50.0% [After defeating Providence]
-- **Spiked Crimson Slime Spawn** : Blindfold 1-1 à 1.0%
+- **Spazmatism** : Arbalest 1-1 à 10.0% (mode normal) [dernier en vie]
+- **Spiked Jungle Slime** : Essence of Babil 1-1 à 25.0% [in Hardmode] ; Murky Paste 1-1 à 25.0%
 - **Stellar Culex** : Titan Finger 1-1 à 2.0%
 - **Stiriatic Walkie** : Stiriatic Ore 2-5 à 100.0% ; Crystallised Stiriatic Chunk 1-1 à 5.0%
+- **Storm Weaver** : Storm Dragoon 1-1 à 25.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal)
+- **Stratosoul** : Skylac Stone 1-1 à 100.0%
 - **Sun Bat** : Essence of Sunlight 1-1 à 33.0%
 - **Sunskater** : Essence of Sunlight 1-1 à 33.0% [In Hardmode]
-- **Tall Man** : Darksun Fragment 7-7 à 100.0% ; Sign of the Operator 1-1 à 20.0%
+- **Supreme Calamitas** : Ashes of Calamity 18-27 à 100.0% (mode normal) ; Brimstone Jewel 1-1 à 100.0% (mode normal) ; Calamitea 10-10 à 100.0% (mode normal) ; Calamity 1-1 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Violet Heart of Calamity 1-1 à 100.0% (mode normal) ; Yharim Bar 6-8 à 100.0% (mode normal)
+- **Tactical Skeleton** : Ectoblood 1-1 à 50.0% ; Essence of Rend 1-1 à 50.0%
+- **Tall Man** : Darksun Fragment 7-7 à 100.0% ; Sign of the Operator 1-1 à 20.0% ; Blank Stare 1-1 à 5.0%
 - **Tempest Toddler** : Desert Feather 2-4 à 100.0%
-- **The Derellect** : Soul of Plight 20-40 à 100.0% (mode normal) ; Soul of Plight 35-50 à 100.0% (Expert, direct) ; Hallowed Bar 30-40 à 100.0% (mode normal) ; Hallowed Bar 30-40 à 100.0% (Expert, direct)
-- **The Forbidden Lantern** : Aquatic Shardstone 1-1 à 25.0% (mode normal) ; Aquatic Shardstone 1-1 à 33.3% (Expert, direct) ; Shattered Prism 20-25 à 100.0% (mode normal) ; Shattered Prism 30-35 à 100.0% (Expert, direct) ; Sea Prism 65-75 à 100.0% (mode normal) ; Sea Prism 85-100 à 100.0% (Expert, direct) ; Shattered Pistol 1-1 à 5.0% (mode normal) ; Shattered Pistol 1-1 à 5.0% (Expert, direct) ; Shattered Module 1-1 à 10.0% (mode normal) ; Shattered Module 1-1 à 10.0% (Expert, direct)
-- **The Magnificent Lightning Avian** : Dynamo Stem Cells 1-1 à 100.0% (mode normal) ; Swordsplosion 1-1 à 10.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Desert Feather 11-17 à 100.0% (mode normal) ; Disgusting Meat 236-650 à 55.0% (mode normal) ; Red Lightning Container 1-1 à 100.0% (mode normal)
+- **The Cauldron** : Molten Matter 25-30 à 100.0% (mode normal) ; Molten Matter 30-40 à 100.0% (Expert, direct) ; Hellstone 9-15 à 100.0% (mode normal) ; Hellstone 10-20 à 100.0% (Expert, direct) ; Ash Grass Seeds 2-4 à 100.0% (mode normal) ; Ash Grass Seeds 2-4 à 100.0% (Expert, direct) ; Molten Bar 8-12 à 100.0% (mode normal) ; Molten Bar 9-14 à 100.0% (Expert, direct) ; Flame 10-20 à 100.0% [In Hardmode] (mode normal) ; Flame 15-30 à 100.0% [In Hardmode] (Expert, direct) ; Cauldron's Contents 1-1 à 100.0% (mode normal) ; Cauldron's Contents 1-1 à 100.0% (Expert, direct) ; Kevlar Glove 1-1 à 25.0% (mode normal) ; Kevlar Glove 1-1 à 33.3% (Expert, direct) ; Healing Potion 5-15 à 100.0% (mode normal) ; Healing Potion 5-15 à 100.0% (Expert, direct) ; Burnt Eyeball 1-1 à 10.0% (mode normal) ; Burnt Eyeball 1-1 à 10.0% (Expert, direct) ; The Cauldron Mask 1-1 à 14.3% (mode normal) ; The Cauldron Mask 1-1 à 14.3% (Expert, direct) ; The Cauldron Trophy 1-1 à 10.0% (mode normal) ; The Cauldron Trophy 1-1 à 10.0% (Expert, direct) ; The Cauldron 1-1 à 100.0% [Always on first kill] (mode normal) ; The Cauldron 1-1 à 100.0% [Always on first kill] (Expert, direct) ; au moins un parmi (25.0% chacun) : Hellrain Staff, Scorching Dagger, Perfect Light, Steamthrower, Magmadrop Staff, Melt Staff, Hot Ball (mode normal) ; au moins un parmi (25.0% chacun) : Hellrain Staff, Scorching Dagger, Perfect Light, Steamthrower, Magmadrop Staff, Melt Staff, Hot Ball (Expert, direct)
+- **The Derellect** : Soul of Plight 20-40 à 100.0% (mode normal) ; Soul of Plight 35-50 à 100.0% (Expert, direct) ; Hallowed Bar 30-40 à 100.0% (mode normal) ; Hallowed Bar 30-40 à 100.0% (Expert, direct) ; The Derellect 1-1 à 100.0% [Always on first kill] (mode normal) ; The Derellect 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Derellect Mask 1-1 à 28.6% (mode normal) ; Derellect Mask 1-1 à 28.6% (Expert, direct) ; Derellect Trophy 1-1 à 10.0% (mode normal) ; Derellect Trophy 1-1 à 10.0% (Expert, direct)
+- **The Devourer of Gods** : Cosmic Plushie 1-1 à 100.0% [Death] (mode normal) ; Nebulous Core 1-1 à 100.0% (mode normal) ; Norfleet 1-1 à 10.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Skullmasher 1-1 à 100.0% (mode normal) ; Yharim Bar 1-3 à 100.0% (mode normal)
+- **The Forbidden Lantern** : Aquatic Shardstone 1-1 à 25.0% (mode normal) ; Aquatic Shardstone 1-1 à 33.3% (Expert, direct) ; Shattered Prism 20-25 à 100.0% (mode normal) ; Shattered Prism 30-35 à 100.0% (Expert, direct) ; Sea Prism 65-75 à 100.0% (mode normal) ; Sea Prism 85-100 à 100.0% (Expert, direct) ; Shattered Pistol 1-1 à 5.0% (mode normal) ; Shattered Pistol 1-1 à 5.0% (Expert, direct) ; The Forbidden Lantern Trophy 1-1 à 10.0% (mode normal) ; The Forbidden Lantern Trophy 1-1 à 10.0% (Expert, direct) ; Shattered Module 1-1 à 10.0% (mode normal) ; Shattered Module 1-1 à 10.0% (Expert, direct)
+- **The Hive Mind** : Leeching Dagger 1-1 à 25.0% (mode normal) ; Rotten Brain 1-1 à 100.0% (mode normal) ; Rotten Matter 25-30 à 100.0% (mode normal) ; Shadowdrop Staff 1-1 à 25.0% (mode normal)
+- **The Leviathan** : Leviathan Ambergris 1-1 à 100.0% (mode normal) [dernier en vie] ; Bottomless Water Bucket 1-1 à 10.0% (mode normal) [dernier en vie] ; Hotline Fishing Hook 1-1 à 10.0% (mode normal) [dernier en vie] ; Super Absorbant Sponge 1-1 à 10.0% (mode normal) [dernier en vie] ; Crate Potion 5-8 à 20.0% (mode normal) [dernier en vie] ; Fishing Potion 5-8 à 20.0% (mode normal) [dernier en vie] ; Sonar Potion 5-8 à 20.0% (mode normal) [dernier en vie] ; Greater Healing Potion 10-30 à 100.0% (mode normal) [dernier en vie] ; Anahita Trophy 1-1 à 10.0% (mode normal) [dernier en vie] ; Crocodile Scale 20-30 à 100.0% (mode normal) [dernier en vie] ; IOU an item 1-1 à 100.0% [In Pre-Hardmode] (mode normal) [dernier en vie] ; Lightly Weathered Waxed Copper Brick 20-40 à 100.0% (mode normal) [dernier en vie]
+- **The Magnificent Lightning Avian** : Dynamo Stem Cells 1-1 à 100.0% (mode normal) ; Swordsplosion 1-1 à 10.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; The Dragonfolly 1-1 à 100.0% [Always on first kill] (mode normal) ; The Dragonfolly 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Desert Feather 11-17 à 100.0% (mode normal) ; Disgusting Meat 236-650 à 55.0% (mode normal) ; Red Lightning Container 1-1 à 100.0% (mode normal)
 - **The Old Duke** : Sulfuric Scale 1-1 à 10.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Old Duke 1-1 à 100.0% [Always on first kill] (mode normal) ; Old Duke 1-1 à 100.0% [Always on first kill] (Expert, direct)
-- **The Plaguebringer Goliath** : Romulus 1-1 à 2.0% (mode normal) ; Toxic Heart 1-1 à 100.0% (mode normal) ; Flask of Plague 5-15 à 10.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Bad Apple 1-1 à 10.0% (mode normal) ; Surgical Glove 1-1 à 10.0% (mode normal) ; Plague Balloon 1-1 à 10.0% (mode normal) ; Honey Cooling Cell 1-1 à 1.0% (mode normal) ; Jungle Key 1-1 à 100.0% (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Oil Bottle 1-1 à 0.1% (mode normal) ; Plague Station 1-1 à 100.0% (mode normal) ; Disease 1-1 à 25.0% (mode normal) ; Diseased Pike 1-1 à 25.0% (mode normal) ; Metal Ball 1-1 à 25.0% (mode normal) ; Pandemic 1-1 à 25.0% (mode normal) ; Sewer Brewer 1-1 à 25.0% (mode normal) ; Reemergence 1-1 à 25.0% (mode normal) ; Pestilent Defiler 1-1 à 25.0% (mode normal) ; Blight Spewer 1-1 à 25.0% (mode normal) ; The Hive 1-1 à 25.0% (mode normal) ; Blow Pipe 1-1 à 25.0% (mode normal) ; Toxic Wisdom 1-1 à 25.0% (mode normal) ; The Needler 1-1 à 25.0% (mode normal) ; Plaguecom Tablet 1-1 à 25.0% (mode normal) ; Decomposition 1-1 à 25.0% (mode normal) ; Cirrhotipede 1-1 à 25.0% (mode normal) ; The Inflator's Controller 1-1 à 25.0% (mode normal) ; Poison I-Bee 1-1 à 25.0% (mode normal) ; Phlegm 1-1 à 25.0% (mode normal) ; Contaminated Dish 1-1 à 25.0% (mode normal) ; Infected Dagger Misses No Skeptics 1-1 à 25.0% (mode normal) ; Li'l Mine 1-1 à 25.0% (mode normal) ; Death-Needle Stinger 1-1 à 25.0% (mode normal) ; Trash of Magnus 1-1 à 25.0% (mode normal) ; Hi-Scan Camera 1-1 à 25.0% (mode normal) ; Varroa Hack 999-3996 à 25.0% (mode normal)
+- **The Perforator Hive** : Blood Sample 25-30 à 100.0% (mode normal) ; Bloody Worm Tooth 1-1 à 100.0% (mode normal) ; Healing Potion 5-15 à 100.0% (mode normal) ; The Perforators and their Hive 1-1 à 100.0% [Always on first kill] (mode normal) ; The Perforators and their Hive 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Bloody Rupture 1-1 à 25.0% (mode normal) ; Blood Clot Staff 1-1 à 25.0% (mode normal)
+- **The Plaguebringer Goliath** : Romulus 1-1 à 2.0% (mode normal) ; Toxic Heart 1-1 à 100.0% (mode normal) ; Flask of Plague 5-15 à 10.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Bad Apple 1-1 à 10.0% (mode normal) ; Surgical Glove 1-1 à 10.0% (mode normal) ; Plague Balloon 1-1 à 10.0% (mode normal) ; Honey Cooling Cell 1-1 à 1.0% (mode normal) ; Jungle Key 1-1 à 100.0% (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Oil Bottle 1-1 à 0.1% (mode normal) ; Plague Station 1-1 à 100.0% (mode normal) ; Plagued Minecart 1-1 à 10.0% (mode normal) ; Disease 1-1 à 25.0% (mode normal) ; Diseased Pike 1-1 à 25.0% (mode normal) ; Metal Ball 1-1 à 25.0% (mode normal) ; Pandemic 1-1 à 25.0% (mode normal) ; Sewer Brewer 1-1 à 25.0% (mode normal) ; Reemergence 1-1 à 25.0% (mode normal) ; Pestilent Defiler 1-1 à 25.0% (mode normal) ; Blight Spewer 1-1 à 25.0% (mode normal) ; The Hive 1-1 à 25.0% (mode normal) ; Blow Pipe 1-1 à 25.0% (mode normal) ; Toxic Wisdom 1-1 à 25.0% (mode normal) ; The Needler 1-1 à 25.0% (mode normal) ; Plaguecom Tablet 1-1 à 25.0% (mode normal) ; Decomposition 1-1 à 25.0% (mode normal) ; Cirrhotipede 1-1 à 25.0% (mode normal) ; The Inflator's Controller 1-1 à 25.0% (mode normal) ; Poison I-Bee 1-1 à 25.0% (mode normal) ; Phlegm 1-1 à 25.0% (mode normal) ; Contaminated Dish 1-1 à 25.0% (mode normal) ; Infected Dagger Misses No Skeptics 1-1 à 25.0% (mode normal) ; Li'l Mine 1-1 à 25.0% (mode normal) ; Death-Needle Stinger 1-1 à 25.0% (mode normal) ; Trash of Magnus 1-1 à 25.0% (mode normal) ; Hi-Scan Camera 1-1 à 25.0% (mode normal) ; Varroa Hack 999-3996 à 25.0% (mode normal)
 - **The Slime God** : Mana Polarizer 1-1 à 100.0% (mode normal) ; Purified Jam 6-8 à 100.0% [Once per player and world] (mode normal) ; Healing Potion 5-15 à 100.0% (mode normal) ; The Slime God 1-1 à 100.0% [Always on first kill] (mode normal) ; The Slime God 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Electrolyte Gel Pack 1-1 à 100.0% (mode normal) ; Crimslime Staff 1-1 à 25.0% (mode normal) ; Slime Puppet Staff 1-1 à 25.0% (mode normal)
-- **The Wall of Bronze** : Omega Healing Potion 8-14 à 100.0% (mode normal) ; Omega Healing Potion 8-14 à 100.0% (Expert, direct) ; Large Father 1-1 à 25.0% (mode normal) ; Large Father 1-1 à 33.3% (Expert, direct) ; A M S 1-1 à 25.0% (mode normal) ; A M S 1-1 à 33.3% (Expert, direct) ; The WOBbler 1-1 à 25.0% (mode normal) ; The WOBbler 1-1 à 33.3% (Expert, direct) ; Heavy Metal Trash Can 1-1 à 100.0% (mode normal) ; Heavy Metal Trash Can 1-1 à 100.0% (Expert, direct) ; Oil Bottle 1-1 à 0.1% (mode normal) ; Oil Bottle 1-1 à 0.1% (Expert, direct)
+- **The Unimaginable Deity, Yald'xoroath** : False Deity God 1-1 à 100.0% (mode normal) ; False Deity God 1-1 à 100.0% (Expert, direct)
+- **The Wall of Bronze** : Omega Healing Potion 8-14 à 100.0% (mode normal) ; Omega Healing Potion 8-14 à 100.0% (Expert, direct) ; Large Father 1-1 à 25.0% (mode normal) ; Large Father 1-1 à 33.3% (Expert, direct) ; A M S 1-1 à 25.0% (mode normal) ; A M S 1-1 à 33.3% (Expert, direct) ; The WOBbler 1-1 à 25.0% (mode normal) ; The WOBbler 1-1 à 33.3% (Expert, direct) ; Wall of Bronze Mask 1-1 à 14.3% (mode normal) ; Wall of Bronze Mask 1-1 à 14.3% (Expert, direct) ; Wall of Bronze Trophy 1-1 à 10.0% (mode normal) ; Wall of Bronze Trophy 1-1 à 10.0% (Expert, direct) ; The Wall of Bronze 1-1 à 100.0% [Always on first kill] (mode normal) ; The Wall of Bronze 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Heavy Metal Trash Can 1-1 à 100.0% (mode normal) ; Heavy Metal Trash Can 1-1 à 100.0% (Expert, direct) ; Oil Bottle 1-1 à 0.1% (mode normal) ; Oil Bottle 1-1 à 0.1% (Expert, direct)
 - **Toxic Minnow** : Depth Cells 2-3 à 50.0% [After defeating Calamitas]
 - **Trasher** : Gatligator 1-1 à 10.0% [In Hardmode]
-- **Trilobite** : Toxicant Twister 1-1 à 5.0%
+- **Trilobite** : Toxicant Twister 1-1 à 5.0% [Tier 3 of the Acid Rain]
+- **Unstable Calamity** : Calamitous Certificate EX 1-1 à 100.0% (mode normal) ; Calamitous Certificate EX 1-1 à 100.0% (Expert, direct) ; Calamitea 3-3 à 100.0% (mode normal) ; Calamitea 3-3 à 100.0% (Expert, direct)
 - **Viperfish** : Depth Cells 1-2 à 50.0% [After defeating Calamitas] ; Lumenyl 1-1 à 25.0% [After defeating Calamitas]
 - **Volcanic Reaper Shark** : Voidstone 40-50 à 100.0% ; Abyss Ore 22-33 à 22.2% [After defeating Golem] ; Abyss Bar 21-22 à 22.2% [After defeating Polterghast]
+- **Voodoo Demon** : Demonic Bone Ash 1-1 à 33.3%
+- **Walkbot** : Electrolyte Matter 1-3 à 50.0%
 - **Wall of Flesh** : Fancy Flesh Skull 1-1 à 10.0% (mode normal) ; Nightform 1-1 à 100.0% (mode normal) ; Twisted Tendril 3-5 à 100.0% (mode normal)
+- **Wandering Eye Fish** : Regeterrence 1-1 à 5.0%
 - **War Slime** : Brimstone Slag 1-2 à 100.0% ; Apocalyptic Ore 10-26 à 100.0% ; Charred Ore 1-1 à 25.0%
 - **Wolf** : Coyote Venom 1-1 à 25.0%
-- **Wulfrum Excavator** : Wulfrum Bar 16-20 à 100.0% (mode normal) ; Wulfrum Bar 20-26 à 100.0% (Expert, direct) ; Energy Core 1-2 à 100.0% (mode normal) ; Energy Core 1-2 à 100.0% (Expert, direct) ; Energy Orb 1-1 à 100.0% (mode normal) ; Energy Orb 1-1 à 100.0% (Expert, direct) ; Conquest Fragment 1-1 à 100.0% (mode normal) ; Conquest Fragment 1-1 à 100.0% (Expert, direct) ; Wulfrum Treasure Pinger 1-1 à 100.0% (mode normal) ; Wulfrum Treasure Pinger 1-1 à 100.0% (Expert, direct) ; Lesser Healing Potion 8-14 à 100.0% (mode normal) ; Lesser Healing Potion 8-14 à 100.0% (Expert, direct) ; Wulfrum Bow 1-1 à 25.0% (mode normal) ; Wulfrum Bow 1-1 à 33.0% (Expert, direct) ; Wulfrum Controller 1-1 à 25.0% (mode normal) ; Wulfrum Controller 1-1 à 33.0% (Expert, direct) ; Wulfrum Knife 100-150 à 25.0% (mode normal) ; Wulfrum Knife 100-150 à 33.0% (Expert, direct) ; Wulfrum Staff 1-1 à 25.0% (mode normal) ; Wulfrum Staff 1-1 à 33.0% (Expert, direct) ; un parmi : Wulfrum Screwdriver, Wulfrum Blunderbuss, Wulfrum Prosthesis, Wulfrum Fusion Array, Wulfrum Shock Cutter (mode normal) ; un parmi : Wulfrum Screwdriver, Wulfrum Blunderbuss, Wulfrum Prosthesis, Wulfrum Fusion Array, Wulfrum Shock Cutter (Expert, direct)
+- **World Feeder** : Fetid Essence 1-1 à 33.0%
+- **Wulfrum Drone** : Oil Bottle 1-1 à 0.0% [When Supercharged]
+- **Wulfrum Excavator** : Wulfrum Bar 16-20 à 100.0% (mode normal) ; Wulfrum Bar 20-26 à 100.0% (Expert, direct) ; Energy Core 1-2 à 100.0% (mode normal) ; Energy Core 1-2 à 100.0% (Expert, direct) ; Energy Orb 1-1 à 100.0% (mode normal) ; Energy Orb 1-1 à 100.0% (Expert, direct) ; Conquest Fragment 1-1 à 100.0% (mode normal) ; Conquest Fragment 1-1 à 100.0% (Expert, direct) ; Wulfrum Treasure Pinger 1-1 à 100.0% (mode normal) ; Wulfrum Treasure Pinger 1-1 à 100.0% (Expert, direct) ; Lesser Healing Potion 8-14 à 100.0% (mode normal) ; Lesser Healing Potion 8-14 à 100.0% (Expert, direct) ; The Wulfrum Excavator 1-1 à 100.0% [Always on first kill] (mode normal) ; The Wulfrum Excavator 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Wulfrum Excavator Trophy 1-1 à 10.0% (mode normal) ; Wulfrum Excavator Trophy 1-1 à 10.0% (Expert, direct) ; Wulfrum Bow 1-1 à 25.0% (mode normal) ; Wulfrum Bow 1-1 à 33.0% (Expert, direct) ; Wulfrum Controller 1-1 à 25.0% (mode normal) ; Wulfrum Controller 1-1 à 33.0% (Expert, direct) ; Wulfrum Knife 1-1 à 25.0% (mode normal) ; Wulfrum Knife 1-1 à 33.0% (Expert, direct) ; Wulfrum Staff 1-1 à 25.0% (mode normal) ; Wulfrum Staff 1-1 à 33.0% (Expert, direct) ; au moins un parmi (25.0% chacun) : Wulfrum Screwdriver, Wulfrum Blunderbuss, Wulfrum Prosthesis, Wulfrum Fusion Array, Wulfrum Shock Cutter (mode normal) ; au moins un parmi (25.0% chacun) : Wulfrum Screwdriver, Wulfrum Blunderbuss, Wulfrum Prosthesis, Wulfrum Fusion Array, Wulfrum Shock Cutter (Expert, direct)
+- **Wulfrum Gyrator** : Oil Bottle 1-1 à 0.0% [When Supercharged]
+- **Wulfrum Hovercraft** : Oil Bottle 1-1 à 0.0% [When Supercharged]
 - **Wulfrum Mine** : Energy Core 5-5 à 100.0% ; Wulfrum Bar 10-15 à 100.0% ; Wulfrum Battery 1-1 à 7.0%
-- **Wulfrum Pylon** : Wulfrum Bar 2-3 à 100.0% ; Energy Core 1-1 à 100.0% ; Wulfrum Battery 1-1 à 7.0%
-- **Wulfrum Slime** : Wulfrum Bar 1-2 à 100.0% ; Gel 1-3 à 100.0%
-- **XP-00 Hypnos** : Exo Prism 24-32 à 100.0% (mode normal) ; Exo Prism 30-40 à 100.0% (Expert, direct) ; Draedon's Heart 1-1 à 100.0% (mode normal) ; Draedon's Heart 1-1 à 100.0% (Expert, direct) ; Exo Box 1-1 à 100.0% (mode normal) ; Exo Box 1-1 à 100.0% (Expert, direct) ; Draedon Mask 1-1 à 28.6% (mode normal) ; Draedon Mask 1-1 à 28.6% (Expert, direct) ; The Exo Mechs 1-1 à 100.0% [Always on first kill] (mode normal) ; The Exo Mechs 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Neuraze 1-1 à 25.0% (mode normal) ; Neuraze 1-1 à 25.0% (Expert, direct) ; Aergian Technistaff 1-1 à 25.0% (mode normal) ; Aergian Technistaff 1-1 à 25.0% (Expert, direct) ; Planetarium 1-1 à 25.0% (mode normal) ; Planetarium 1-1 à 25.0% (Expert, direct)
-- **Yggdrasil Ent** : Profaned Shard 1-1 à 100.0% ; Unholy Essence 6-8 à 100.0% ; Pearlwood 56-230 à 100.0% ; Yggdrasil Core 1-1 à 20.0%
+- **Wulfrum Pylon** : Oil Bottle 1-1 à 0.0% [When Supercharged]
+- **Wulfrum Rover** : Oil Bottle 1-1 à 0.0% [When Supercharged]
+- **Wulfrum Slime** : Wulfrum Bar 1-2 à 100.0% ; Energy Core 1-1 à 100.0% [While supercharged] ; Gel 1-3 à 100.0%
+- **XF-09 Ares** : Delicious Meat 4800-6400 à 100.0% (mode normal) [dernier en vie] ; Draedon's Heart 1-1 à 100.0% (mode normal) [dernier en vie] ; Oil Bottle 1-1 à 1.0% (mode normal) [dernier en vie] ; Yharim Bar 6-8 à 100.0% (mode normal) [dernier en vie]
+- **XM-05 Thanatos** : Delicious Meat 4800-6400 à 100.0% (mode normal) [dernier en vie] ; Draedon's Heart 1-1 à 100.0% (mode normal) [dernier en vie] ; Oil Bottle 1-1 à 1.0% (mode normal) [dernier en vie] ; Yharim Bar 6-8 à 100.0% (mode normal) [dernier en vie]
+- **XP-00 Hypnos** : Exo Prism 24-32 à 100.0% (mode normal) ; Exo Prism 30-40 à 100.0% (Expert, direct) ; Draedon's Heart 1-1 à 100.0% (mode normal) ; Draedon's Heart 1-1 à 100.0% (Expert, direct) ; Exo Box 1-1 à 100.0% (mode normal) ; Exo Box 1-1 à 100.0% (Expert, direct) ; Draedon Mask 1-1 à 28.6% (mode normal) ; Draedon Mask 1-1 à 28.6% (Expert, direct) ; The Exo Mechs 1-1 à 100.0% [Always on first kill] (mode normal) ; The Exo Mechs 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Neuraze 1-1 à 25.0% (mode normal) ; Neuraze 1-1 à 25.0% (Expert, direct) ; Aergian Technistaff 1-1 à 25.0% (mode normal) ; Aergian Technistaff 1-1 à 25.0% (Expert, direct) ; Planetarium 1-1 à 25.0% (mode normal) ; Planetarium 1-1 à 25.0% (Expert, direct) ; Hypnos Mask 1-1 à 28.6% (mode normal) ; Hypnos Mask 1-1 à 28.6% (Expert, direct) ; Hypnos Trophy 1-1 à 100.0% (mode normal) ; Hypnos Trophy 1-1 à 100.0% (Expert, direct) ; Oil Bottle 1-1 à 1.0% (mode normal) ; Oil Bottle 1-1 à 1.0% (Expert, direct) ; Yharim Bar 6-8 à 100.0% (mode normal) ; Yharim Bar 7-9 à 100.0% (Expert, direct)
+- **XS-03 Apollo** : Delicious Meat 4800-6400 à 100.0% (mode normal) [dernier en vie] ; Draedon's Heart 1-1 à 100.0% (mode normal) [dernier en vie] ; Oil Bottle 1-1 à 1.0% (mode normal) [dernier en vie] ; Yharim Bar 6-8 à 100.0% (mode normal) [dernier en vie]
+- **Yggdrasil Ent** : Profaned Shard 1-1 à 100.0% ; Unholy Essence 6-8 à 100.0% ; Pearlwood 56-230 à 100.0% ; Elder Berry 1-1 à 15.0% [Once the player has used all 3 Stamina Upgrades, in Revengeance Mode] ; Yggdrasil Core 1-1 à 20.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
@@ -277,43 +421,75 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
+- **Zombie Merman** : Regeterrence 1-1 à 5.0%
 
 ## Ajouts dans les sacs
 
-- **Treasure Bag (Acidsighter)** : Pungent Bomber 1-1 à 33.0% ; Acid Bow 1-1 à 33.0% ; Caustic Claw 1-1 à 33.0% ; Corrosive Eye Staff 1-1 à 33.0% ; Razor Teeth 1-1 à 33.0%
+- **Treasure Bag (Acidsighter)** : Pungent Bomber 1-1 à 33.0% ; Acid Bow 1-1 à 33.0% ; Caustic Claw 1-1 à 33.0% ; Corrosive Eye Staff 1-1 à 33.0% ; Razor Teeth 1-1 à 33.0% ; Deteriorating Lens 1-1 à 33.3%
 - **Treasure Bag (Aquatic Scourge)** : Bleached Angling Kit 1-1 à 100.0% (page Treasure Bag) ; Sulphurous Sand 5-15 à 100.0% ; Deep Diver 1-1 à 10.0% ; Greater Healing Potion 8-14 à 100.0% ; Aquatic Scourge Trophy 1-1 à 10.0%
 - **Treasure Bag (Astral Deus)** : Solar Fragment 20-32 à 100.0% ; Vortex Fragment 20-32 à 100.0% ; Nebula Fragment 20-32 à 100.0% ; Stardust Fragment 20-32 à 100.0% ; Quasar 1-1 à 10.0% ; Greater Healing Potion 8-14 à 100.0% ; Astral Deus Trophy 1-1 à 10.0% ; Astral Bulwark 1-1 à 100.0%
 - **Treasure Bag (Astrum Aureus)** : Hallowed Key 1-1 à 20.0% (page Treasure Bag) ; Soul of Bright 35-50 à 100.0% ; Supreme Healing Potion 5-15 à 100.0% ; Astrum Aureus Trophy 1-1 à 10.0%
 - **Treasure Bag (Brimstone Elemental)** : Gehenna 1-1 à 100.0% (page Treasure Bag) ; Abaddon 1-1 à 100.0% (page Treasure Bag) ; Bloodstone 25-35 à 100.0% [Once Providence, the Profaned Goddess] ; Brimrose 1-1 à 100.0% [After defeating Providence, the Profaned Goddess] ; Greater Healing Potion 5-15 à 100.0% ; Brimstone Elemental Trophy 1-1 à 10.0%
-- **Treasure Bag (Calamitas)** : Blighted Lens 1-3 à 100.0% (page Treasure Bag) ; Ashes of Annihilation 14-18 à 100.0% ; Broken Hero Sword 1-1 à 100.0% ; Bloodstone 35-45 à 100.0% [Once Providence is defeated] ; Greater Healing Potion 5-15 à 100.0% ; Calamitas Trophy 1-1 à 10.0% ; Brimstone Flameblaster 1-1 à 10.0% ; Catastrophe Clay Ore 10-26 à 100.0% ; Crushsaw Crasher 1-1 à 10.0% ; Havoc's Breath 1-1 à 10.0% ; Magma Booster 1-1 à 100.0%
+- **Treasure Bag (Calamitas)** : Blighted Lens 1-3 à 100.0% (page Treasure Bag) ; Ashes of Annihilation 14-18 à 100.0% ; Broken Hero Sword 1-1 à 100.0% ; Bloodstone 35-45 à 100.0% [Once Providence is defeated] ; Greater Healing Potion 5-15 à 100.0% ; Calamitas Trophy 1-1 à 10.0% ; Magma Booster 1-1 à 100.0%
 - **Treasure Bag (Ceaseless Void)** : Arcanum of the Void 1-1 à 100.0% (page Treasure Bag) ; Tree-Crown Wings 1-1 à 100.0% ; Supreme Healing Potion 5-15 à 100.0% ; Ceaseless Void Trophy 1-1 à 10.0%
-- **Treasure Bag (Crabulon)** : Metabolic Converter 1-1 à 100.0% (page Treasure Bag) ; Shroomerang 1-1 à 33.3% (page Treasure Bag) ; Delicious Meat 4-7 à 100.0% ; Leaves of Crabulon 4-7 à 100.0% ; Crabulon Trophy 1-1 à 10.0%
+- **Treasure Bag (Crabulon)** : Shroomerang 1-1 à 33.3% (page Treasure Bag) ; Delicious Meat 4-7 à 100.0% ; Leaves of Crabulon 4-7 à 100.0% ; Crabulon Trophy 1-1 à 10.0%
 - **Treasure Bag (Cryogen)** : Glacial Crusher 1-1 à 33.3% (page Treasure Bag) ; Frozen Key 1-1 à 20.0% (page Treasure Bag) ; Greater Healing Potion 5-15 à 100.0% ; Cryogen Trophy 1-1 à 10.0% ; Bittercold Staff 1-1 à 33.3% ; Frigid Bar 20-40 à 100.0%
 - **Treasure Bag (Deerclops)** : Dust Bunny 1-1 à 100.0%
 - **Treasure Bag (Desert Scourge)** : Aquatic Discharge 1-1 à 33.3% (page Treasure Bag) ; Aero Stone 1-1 à 20.0% (page Treasure Bag) ; Sandy Angling Kit 1-1 à 100.0% (page Treasure Bag) ; Parched Scale 10-16 à 100.0% ; Profaned Shard 1-1 à 100.0% ; Abyss Bar 10-17 à 100.0% [After defeating Golem] ; Sand Block 261-820 à 100.0% ; Delicious Meat 4-4 à 20.0% ; Lesser Healing Potion 8-14 à 100.0% ; Desert Scourge Trophy 1-1 à 10.0%
 - **Treasure Bag (Duke Fishron)** : Delicious Meat 45-92 à 50.0%
 - **Treasure Bag (Empress of Light)** : Empress Flah 2-4 à 14.3%
 - **Treasure Bag (Golem)** : Lead Wizard 1-1 à 100.0%
-- **Treasure Bag (Jungle Dragon, Yharon)** : Dragon Flame Barrage 1-1 à 33.3% ; Omega Healing Potion 5-15 à 100.0% ; Yharon Trophy 1-1 à 10.0% ; Chicken Nugget 5000-5000 à 100.0%
-- **Treasure Bag (King Slime)** : The King's Gambit 1-1 à 66.7%
-- **Treasure Bag (Leviathan and Anahita)** : Hotline Fishing Hook 1-1 à 10.0% (page Treasure Bag) ; Super Absorbant Sponge 1-1 à 10.0% (page Treasure Bag) ; Bottomless Water Bucket 1-1 à 10.0% (page Treasure Bag) ; Crate Potion 5-8 à 20.0% (page Treasure Bag) ; Fishing Potion 5-8 à 20.0% (page Treasure Bag) ; Sonar Potion 5-8 à 20.0% (page Treasure Bag)
-- **Treasure Bag (Plantera)** : Essence of Babil 5-9 à 100.0%
+- **Treasure Bag (Jungle Dragon, Yharon)** : Dragon Flame Barrage 1-1 à 33.3% ; Omega Healing Potion 5-15 à 100.0% ; Yharon Trophy 1-1 à 10.0% ; Chicken Nugget 5000-5000 à 100.0% ; Plumage Pow 1-1 à 10.0%
+- **Treasure Bag (King Slime)** : The King's Gambit 1-1 à 66.7% ; Unpurified Gel 15-20 à 100.0%
+- **Treasure Bag (Leviathan and Anahita)** : Hotline Fishing Hook 1-1 à 10.0% (page Treasure Bag) ; Super Absorbant Sponge 1-1 à 10.0% (page Treasure Bag) ; Bottomless Water Bucket 1-1 à 10.0% (page Treasure Bag) ; Crate Potion 5-8 à 20.0% (page Treasure Bag) ; Fishing Potion 5-8 à 20.0% (page Treasure Bag) ; Sonar Potion 5-8 à 20.0% (page Treasure Bag) ; Greater Healing Potion 10-30 à 100.0% ; Anahita Trophy 1-1 à 10.0% ; Leviathan Trophy 1-1 à 10.0% ; Crocodile Scale 20-30 à 100.0% ; IOU an item 1-1 à 100.0% [In Pre-Hardmode] ; Lightly Weathered Waxed Copper Brick 20-40 à 100.0%
+- **Treasure Bag (Meatmetal Sans)** : Essence of Rend 5-14 à 100.0%
+- **Treasure Bag (Plantera)** : Essence of Babil 5-9 à 100.0% ; Venus Flytrap 1-1 à 10.0%
+- **Treasure Bag (Polterghast)** : Supreme Healing Potion 5-15 à 100.0%
 - **Treasure Bag (Providence, the Profaned Goddess)** : Supreme Healing Potion 5-15 à 100.0% ; Providence Trophy 1-1 à 10.0% ; Holy Purge 1-1 à 33.3% ; Profaned Whiplash 1-1 à 33.3% ; Profaned Nucleus 1-1 à 33.3% ; Purgatory Blaster 1-1 à 33.3%
 - **Treasure Bag (Signus)** : Supreme Healing Potion 5-15 à 100.0% ; Signus Trophy 1-1 à 10.0% ; Ever Ink 1-1 à 100.0%
 - **Treasure Bag (Skeletron Prime)** : Burden Breaker 1-1 à 100.0%
 - **Treasure Bag (Skeletron)** : Kos Fragment 1-1 à 100.0%
-- **Treasure Bag (Storm Weaver)** : Storm Dragoon 1-1 à 33.3% (page Treasure Bag)
-- **Treasure Bag (The Devourer of Gods)** : Norfleet 1-1 à 10.0% (page Treasure Bag) ; Cosmic Worm 30-39 à 100.0% (page Treasure Bag)
-- **Treasure Bag (The Dragonfolly)** : Swordsplosion 1-1 à 10.0% (page Treasure Bag) ; Supreme Healing Potion 5-15 à 100.0% ; Desert Feather 15-21 à 100.0% ; Disgusting Meat 236-650 à 55.0%
-- **Treasure Bag (The Hive Mind)** : Shadowdrop Staff 1-1 à 33.3% (page Treasure Bag) ; Rotten Matter 30-40 à 100.0% (page Treasure Bag)
-- **Treasure Bag (The Inventors)** : Wulfrum Screwdriver 1-1 à 33.3% (page Treasure Bag) ; Wulfrum Fusion Array 1-1 à 33.3% (page Treasure Bag)
+- **Treasure Bag (Storm Weaver)** : Storm Dragoon 1-1 à 33.3% (page Treasure Bag) ; Supreme Healing Potion 5-15 à 100.0% ; The Progression 1-1 à 10.0%
+- **Treasure Bag (The Devourer of Gods)** : Norfleet 1-1 à 10.0% (page Treasure Bag) ; Cosmic Worm 30-39 à 100.0% (page Treasure Bag) ; Omega Healing Potion 5-15 à 100.0% ; Skullmasher 1-1 à 100.0% ; Yharim Bar 1-3 à 100.0%
+- **Treasure Bag (The Dragonfolly)** : Swordsplosion 1-1 à 10.0% (page Treasure Bag) ; Supreme Healing Potion 5-15 à 100.0% ; Dragonfolly Trophy 1-1 à 10.0% ; Desert Feather 15-21 à 100.0% ; Disgusting Meat 236-650 à 55.0%
+- **Treasure Bag (The Hive Mind)** : Shadowdrop Staff 1-1 à 33.3% (page Treasure Bag) ; Rotten Matter 30-40 à 100.0% (page Treasure Bag) ; Leeching Dagger 1-1 à 33.3%
 - **Treasure Bag (The Old Duke)** : Sulfuric Scale 1-1 à 10.0% ; Supreme Healing Potion 5-15 à 100.0% ; Old Duke Trophy 1-1 à 10.0%
-- **Treasure Bag (The Perforators)** : Bloody Rupture 1-1 à 33.3% (page Treasure Bag) ; Blood Clot Staff 1-1 à 33.3% (page Treasure Bag) ; Blood Sample 30-40 à 100.0% (page Treasure Bag)
-- **Treasure Bag (The Plaguebringer Goliath)** : Plague Balloon 1-1 à 10.0% (page Treasure Bag) ; Bad Apple 1-1 à 10.0% (page Treasure Bag) ; Surgical Glove 1-1 à 10.0% (page Treasure Bag) ; Pestilent Defiler 1-1 à 33.3% (page Treasure Bag) ; Pandemic 1-1 à 33.3% (page Treasure Bag) ; The Hive 1-1 à 33.3% (page Treasure Bag) ; Diseased Pike 1-1 à 33.3% (page Treasure Bag) ; Disease 1-1 à 33.3% (page Treasure Bag) ; Metal Ball 1-1 à 33.3% (page Treasure Bag) ; Reemergence 1-1 à 33.3% (page Treasure Bag) ; Blight Spewer 1-1 à 33.3% (page Treasure Bag) ; Trash of Magnus 1-1 à 33.3% (page Treasure Bag) ; Decomposition 1-1 à 33.3% (page Treasure Bag) ; Toxic Wisdom 1-1 à 33.3% (page Treasure Bag) ; Phlegm 1-1 à 33.3% (page Treasure Bag) ; The Needler 1-1 à 33.3% (page Treasure Bag) ; Blow Pipe 1-1 à 33.3% (page Treasure Bag) ; Sewer Brewer 1-1 à 33.3% (page Treasure Bag) ; Poison I-Bee 1-1 à 33.3% (page Treasure Bag) ; Flask of Plague 5-15 à 10.0% (page Treasure Bag) ; Honey Cooling Cell 1-1 à 1.0% (page Treasure Bag) ; Romulus 1-1 à 2.0% (page Treasure Bag) ; Greater Healing Potion 5-15 à 100.0% ; Jungle Key 1-1 à 100.0% ; Plaguebringer Goliath Trophy 1-1 à 10.0% ; Oil Bottle 1-1 à 0.1% ; Plague Station 1-1 à 100.0% ; Plaguecom Tablet 1-1 à 33.3% ; Cirrhotipede 1-1 à 33.3% ; The Inflator's Controller 1-1 à 33.3% ; Contaminated Dish 1-1 à 33.3% ; Infected Dagger Misses No Skeptics 1-1 à 33.3% ; Li'l Mine 1-1 à 33.3% ; Death-Needle Stinger 1-1 à 33.3% ; Hi-Scan Camera 1-1 à 33.3% ; Varroa Hack 999-3996 à 33.3%
+- **Treasure Bag (The Perforators)** : Bloody Rupture 1-1 à 33.3% (page Treasure Bag) ; Blood Clot Staff 1-1 à 33.3% (page Treasure Bag) ; Blood Sample 30-40 à 100.0% (page Treasure Bag) ; Healing Potion 5-15 à 100.0% ; Perforator Trophy 1-1 à 10.0%
+- **Treasure Bag (The Plaguebringer Goliath)** : Plague Balloon 1-1 à 10.0% (page Treasure Bag) ; Bad Apple 1-1 à 10.0% (page Treasure Bag) ; Surgical Glove 1-1 à 10.0% (page Treasure Bag) ; Pestilent Defiler 1-1 à 33.3% (page Treasure Bag) ; Pandemic 1-1 à 33.3% (page Treasure Bag) ; The Hive 1-1 à 33.3% (page Treasure Bag) ; Diseased Pike 1-1 à 33.3% (page Treasure Bag) ; Disease 1-1 à 33.3% (page Treasure Bag) ; Metal Ball 1-1 à 33.3% (page Treasure Bag) ; Reemergence 1-1 à 33.3% (page Treasure Bag) ; Blight Spewer 1-1 à 33.3% (page Treasure Bag) ; Trash of Magnus 1-1 à 33.3% (page Treasure Bag) ; Decomposition 1-1 à 33.3% (page Treasure Bag) ; Toxic Wisdom 1-1 à 33.3% (page Treasure Bag) ; Phlegm 1-1 à 33.3% (page Treasure Bag) ; The Needler 1-1 à 33.3% (page Treasure Bag) ; Blow Pipe 1-1 à 33.3% (page Treasure Bag) ; Sewer Brewer 1-1 à 33.3% (page Treasure Bag) ; Poison I-Bee 1-1 à 33.3% (page Treasure Bag) ; Flask of Plague 5-15 à 10.0% (page Treasure Bag) ; Honey Cooling Cell 1-1 à 1.0% (page Treasure Bag) ; Romulus 1-1 à 2.0% (page Treasure Bag) ; Greater Healing Potion 5-15 à 100.0% ; Jungle Key 1-1 à 100.0% ; Plaguebringer Goliath Trophy 1-1 à 10.0% ; Oil Bottle 1-1 à 0.1% ; Plague Station 1-1 à 100.0% ; Plagued Minecart 1-1 à 10.0% ; Plaguecom Tablet 1-1 à 33.3% ; Cirrhotipede 1-1 à 33.3% ; The Inflator's Controller 1-1 à 33.3% ; Contaminated Dish 1-1 à 33.3% ; Infected Dagger Misses No Skeptics 1-1 à 33.3% ; Li'l Mine 1-1 à 33.3% ; Death-Needle Stinger 1-1 à 33.3% ; Hi-Scan Camera 1-1 à 33.3% ; Varroa Hack 999-3996 à 33.3%
 - **Treasure Bag (The Slime God)** : Crimslime Staff 1-1 à 33.3% (page Treasure Bag) ; Slime Puppet Staff 1-1 à 33.3% (page Treasure Bag) ; Gel 180-250 à 100.0% ; Purified Jam 6-8 à 100.0% [Once per player and world] ; Healing Potion 5-15 à 100.0% ; Slime God Trophy 1-1 à 10.0%
+- **Treasure Bag (The Twins)** : Arbalest 1-1 à 10.0%
 - **Treasure Bag (Wall of Flesh)** : Fancy Flesh Skull 1-1 à 10.0% ; Nightform 1-1 à 100.0% ; Twisted Tendril 5-8 à 100.0%
+- **Treasure Box (Exo Mechs)** : Delicious Meat 6000-8000 à 100.0% ; Oil Bottle 1-1 à 1.0% ; Yharim Bar 7-9 à 100.0%
+- **Treasure Coffer (Calamitas)** : Ashes of Calamity 25-35 à 100.0% ; Calamitea 10-10 à 100.0% ; Gael's Greatsword 1-1 à 100.0% ; Levi 1-1 à 100.0% ; Omega Healing Potion 5-15 à 100.0% ; Violet Heart of Calamity 1-1 à 100.0% ; Yharim Bar 7-9 à 100.0%
 
-## Sources génériques (15 règles globales, pages d'objets)
+## Ajouts dans les caisses de pêche (228)
+
+- **Wooden Crate** : Wulfrum Bar 3-5 à 25.0%
+- **Pearlwood Crate** : Wulfrum Bar 3-5 à 25.0%
+- **Iron Crate** : Wulfrum Bar 5-8 à 25.0% ; Ancient Bone Dust 5-8 à 25.0%
+- **Mythril Crate** : Wulfrum Bar 5-8 à 25.0% ; Ancient Bone Dust 5-8 à 25.0%
+- **Corrupt Crate** : Grimesand 10-30 à 15.0% ; Blighted Gel 5-8 à 15.0%
+- **Defiled Crate** : Grimesand 10-30 à 15.0% ; Blighted Gel 5-8 à 15.0%
+- **Crimson Crate** : Blighted Gel 5-8 à 15.0%
+- **Hematic Crate** : Blighted Gel 5-8 à 15.0%
+- **Hallowed Crate** : Unholy Essence 5-10 à 15.0% (Post-Providence) ; Holy Wrath Potion 1-2 à 10.0% (Only in Post-Providence Corrupt worlds) ; Profaned Rage Potion 1-2 à 10.0% (Only in Post-Providence Crimson worlds)
+- **Divine Crate** : Unholy Essence 5-10 à 15.0% (Post-Providence) ; Holy Wrath Potion 1-2 à 10.0% (Only in Post-Providence Corrupt worlds) ; Profaned Rage Potion 1-2 à 10.0% (Only in Post-Providence Crimson worlds)
+- **Jungle Crate** : Murky Paste 1-3 à 15.0% ; Trapper Bulb 1-3 à 20.0% (In Hardmode) ; Beetle Juice 1-3 à 20.0% (In Hardmode) ; Essence of Babil 2-4 à 20.0% (In Hardmode) ; Chlorophyte Bar 1-3 à 10.0% (Post-Calamitas / Plantera) ; Perennial Bar 1-3 à 10.0% (Post-Plantera) ; Verdantium Bar 1-3 à 10.0% (Post-Duke Fishron) ; Plague Cell Canister 3-6 à 20.0% (Post-Golem) ; Tarragon Bar 1-3 à 10.0% (Post-Providence)
+- **Bramble Crate** : Murky Paste 1-3 à 15.0% ; Trapper Bulb 1-3 à 20.0% (In Hardmode) ; Beetle Juice 1-3 à 20.0% (In Hardmode) ; Essence of Babil 2-4 à 20.0% (In Hardmode) ; Chlorophyte Bar 1-3 à 10.0% (Post-Calamitas / Plantera) ; Perennial Bar 1-3 à 10.0% (Post-Plantera) ; Verdantium Bar 1-3 à 10.0% (Post-Duke Fishron) ; Plague Cell Canister 3-6 à 20.0% (Post-Golem) ; Tarragon Bar 1-3 à 10.0% (Post-Providence)
+- **Sky Crate** : Aerialite Bar 1-3 à 10.0% (Post-The Perforators / The Hive Mind) ; Essence of Sunlight 2-4 à 20.0% (In Hardmode) ; Dragonfruit 1-1 à 100.0% (Post-Jungle Dragon, Yharon while a Wyvern is alive)
+- **Azure Crate** : Aerialite Bar 1-3 à 10.0% (Post-The Perforators / The Hive Mind) ; Dragonfruit 1-1 à 100.0% (Post-Jungle Dragon, Yharon while a Wyvern is alive)
+- **Dungeon Crate** : Ectoplasm 1-5 à 10.0% (Post-Plantera) ; Phantoplasm 1-5 à 10.0% (Post-Polterghast)
+- **Stockade Crate** : Ectoplasm 1-5 à 10.0% (Post-Plantera) ; Phantoplasm 1-5 à 10.0% (Post-Polterghast)
+- **Monolith Crate** : Fallen Star 5-10 à 100.0% ; Stardust 5-10 à 100.0% ; Aureus Cell 2-5 à 20.0% (Post-Astrum Aureus) ; Astral Ore 10-20 à 20.0% (Post-Astrum Deus) ; Meteorite 10-20 à 20.0% ; Astral Bar 1-3 à 10.0% (Post-Astrum Deus) ; Meteorite Bar 1-3 à 10.0% ; Meld Blob 5-10 à 25.0% (Post-Astrum Deus) ; Stellar Knife 1-1 à 10.0% (Post-Astrum Aureus) ; Astralachnea Staff 1-1 à 10.0% (Post-Astrum Aureus) ; Titan Arm 1-1 à 10.0% (Post-Astrum Aureus) ; Hive Pod 1-1 à 10.0% (Post-Astrum Aureus) ; Astral Scythe 1-1 à 10.0% (Post-Astrum Aureus) ; Stellar Cannon 1-1 à 10.0% (Post-Astrum Aureus) ; Starbuster Core 1-1 à 10.0% (Post-Astrum Aureus) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Gravity Normalizer Potion 1-3 à 25.0% (Post-Astrum Aureus) ; Astral Injection 1-3 à 25.0% (Post-Astrum Aureus) ; Firefly 1-3 à 33.3% ; Enchanted Nightcrawler 1-3 à 20.0% ; Twinkler 1-3 à 20.0% ; Arcturus Astroidean 1-3 à 20.0% ; Silver Coin 10-90 à 100.0%
+- **Astral Crate** : Fallen Star 5-10 à 100.0% ; Aureus Cell 2-5 à 20.0% (Post-Astrum Aureus) ; Astral Ore 10-20 à 20.0% (Post-Astrum Deus) ; Meteorite 10-20 à 20.0% ; Astral Bar 1-3 à 10.0% (Post-Astrum Deus) ; Meteorite Bar 1-3 à 10.0% ; Meld Blob 5-10 à 25.0% (Post-Astrum Deus) ; Stellar Knife 1-1 à 10.0% (Post-Astrum Aureus) ; Astralachnea Staff 1-1 à 10.0% (Post-Astrum Aureus) ; Titan Arm 1-1 à 10.0% (Post-Astrum Aureus) ; Hive Pod 1-1 à 10.0% (Post-Astrum Aureus) ; Astral Scythe 1-1 à 10.0% (Post-Astrum Aureus) ; Stellar Cannon 1-1 à 10.0% (Post-Astrum Aureus) ; Starbuster Core 1-1 à 10.0% (Post-Astrum Aureus) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Gravity Normalizer Potion 1-3 à 25.0% (Post-Astrum Aureus) ; Astral Injection 1-3 à 25.0% (Post-Astrum Aureus) ; Firefly 1-3 à 33.3% ; Enchanted Nightcrawler 1-3 à 20.0% ; Twinkler 1-3 à 20.0% ; Arcturus Astroidean 1-3 à 20.0% ; Silver Coin 10-90 à 100.0%
+- **Slag Crate** : Demonic Bone Ash 1-4 à 100.0% ; Hellstone Bar 1-3 à 10.0% ; Hellstone 2-5 à 25.0% ; Obsidian 2-5 à 100.0% ; Blighted Lens 2-6 à 15.0% (In Hardmode) ; Essence of Chaos 5-15 à 50.0% (In Hardmode) ; Unholy Core 5-15 à 50.0% (Post-Brimstone Elemental) ; Bloodstone 1-3 à 10.0% (Post-Providence, the Profaned Goddess + Polterghast) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Inferno Potion 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Lesser Healing Potion 2-5 à 50.0% ; Lesser Mana Potion 2-5 à 50.0% ; Apprentice Bait 2-3 à 33.3% ; Silver Coin 10-90 à 100.0%
+- **Brimstone Crate** : Demonic Bone Ash 1-4 à 100.0% ; Hellstone Bar 1-3 à 10.0% ; Hellstone 2-5 à 25.0% ; Obsidian 2-5 à 100.0% ; Blighted Lens 2-6 à 15.0% (In Hardmode) ; Unholy Core 5-15 à 50.0% (Post-Brimstone Elemental) ; Bloodstone 1-3 à 10.0% (Post-Providence, the Profaned Goddess + Polterghast) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Inferno Potion 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Lesser Healing Potion 2-5 à 50.0% ; Lesser Mana Potion 2-5 à 50.0% ; Apprentice Bait 2-3 à 33.3% ; Silver Coin 10-90 à 100.0%
+- **Eutrophic Crate** : Sea Prism 2-5 à 20.0% (Post-Desert Scourge) ; Mollusk Husk 2-5 à 12.0% (In Hardmode) ; Ashes of the Sunken Sea 1-1 à 5.0% (In Hardmode) ; Poseidon 1-1 à 7.0% (Post-HM Giant Clam) ; Clamor Rifle 1-1 à 7.0% (Post-HM Giant Clam) ; Shellfish Staff 1-1 à 7.0% (Post-HM Giant Clam) ; Clam Crusher 1-1 à 7.0% (Post-HM Giant Clam) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Lesser Healing Potion 2-5 à 50.0% ; Lesser Mana Potion 2-5 à 50.0% ; Apprentice Bait 2-3 à 33.3% ; Sea Minnow 1-3 à 20.0% ; Silver Coin 10-90 à 100.0%
+- **Sunken Crate** : Sea Prism 2-5 à 20.0% (Post-Desert Scourge) ; Mollusk Husk 2-5 à 12.0% (In Hardmode) ; Ashes of the Sunken Sea 1-1 à 5.0% (In Hardmode) ; Poseidon 1-1 à 7.0% (Post-HM Giant Clam) ; Clamor Rifle 1-1 à 7.0% (Post-HM Giant Clam) ; Shellfish Staff 1-1 à 7.0% (Post-HM Giant Clam) ; Clam Crusher 1-1 à 7.0% (Post-HM Giant Clam) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Lesser Healing Potion 2-5 à 50.0% ; Lesser Mana Potion 2-5 à 50.0% ; Apprentice Bait 2-3 à 33.3% ; Sea Minnow 1-3 à 20.0% ; Silver Coin 10-90 à 100.0%
+- **Abyssal Crate** : Acidwood 5-10 à 100.0% ; Sulphuric Scale 1-3 à 10.0% (Post-T1 Acid Rain) ; Corroded Fossil 1-3 à 10.0% (Post-T2 Acid Rain) ; Depth Cells 2-5 à 20.0% (Post-Calamitas) ; Lumenyl 2-5 à 20.0% (Post-Calamitas) ; Planty Mush 2-5 à 20.0% (Post-Calamitas) ; Tenebris 2-5 à 20.0% (Post-Calamitas) ; Abyss Bar 1-3 à 10.0% (Post-Golem) ; Reaper Tooth 1-3 à 10.0% (Post-Polterghast) ; Strange Orb 1-1 à 25.0% (Post-The Slime God / Wall of Flesh) ; Depths Charm 1-1 à 25.0% (Post-The Slime God / Wall of Flesh) ; Iron Boots 1-1 à 25.0% (Post-The Slime God / Wall of Flesh) ; Anechoic Plating 1-1 à 25.0% (Post-The Slime God / Wall of Flesh) ; Archerfish 1-1 à 10.0% (Post-The Slime God / Wall of Flesh) ; Ball O' Fugu 1-1 à 10.0% (Post-The Slime God / Wall of Flesh) ; Herring Staff 1-1 à 10.0% (Post-The Slime God / Wall of Flesh) ; Lionfish 1-1 à 10.0% (Post-The Slime God / Wall of Flesh) ; Black Anurian 1-1 à 10.0% (Post-The Slime God / Wall of Flesh) ; Skyfin Bombers 1-1 à 10.0% (Post-T2 Acid Rain) ; Nuclear Rod 1-1 à 10.0% (Post-T2 Acid Rain) ; Sulphurous Grabber 1-1 à 10.0% (Post-T2 Acid Rain) ; Flak Toxicannon 1-1 à 10.0% (Post-T2 Acid Rain) ; Spent Fuel Container 1-1 à 10.0% (Post-T2 Acid Rain) ; Slithering Eels 1-1 à 10.0% (Post-T2 Acid Rain) ; Belching Saxophone 1-1 à 10.0% (Post-T2 Acid Rain) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Anechoic Coating 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Lesser Healing Potion 2-5 à 50.0% ; Lesser Mana Potion 2-5 à 50.0% ; Apprentice Bait 2-3 à 33.3% ; Silver Coin 10-90 à 100.0%
+- **Hydrothermal Crate** : Acidwood 5-10 à 100.0% ; Sulphuric Scale 1-3 à 10.0% (Post-T1 Acid Rain) ; Corroded Fossil 1-3 à 10.0% (Post-T2 Acid Rain) ; Depth Cells 2-5 à 20.0% (Post-Calamitas) ; Lumenyl 2-5 à 20.0% (Post-Calamitas) ; Planty Mush 2-5 à 20.0% (Post-Calamitas) ; Tenebris 2-5 à 20.0% (Post-Calamitas) ; Abyss Bar 1-3 à 10.0% (Post-Golem) ; Reaper Tooth 1-3 à 10.0% (Post-Polterghast) ; Skyfin Bombers 1-1 à 10.0% (Post-T2 Acid Rain) ; Nuclear Rod 1-1 à 10.0% (Post-T2 Acid Rain) ; Sulphurous Grabber 1-1 à 10.0% (Post-T2 Acid Rain) ; Flak Toxicannon 1-1 à 10.0% (Post-T2 Acid Rain) ; Spent Fuel Container 1-1 à 10.0% (Post-T2 Acid Rain) ; Slithering Eels 1-1 à 10.0% (Post-T2 Acid Rain) ; Belching Saxophone 1-1 à 10.0% (Post-T2 Acid Rain) ; Swiftness Potion 1-3 à 10.0% ; Ironskin Potion 1-3 à 10.0% ; Night Owl Potion 1-3 à 10.0% ; Shine Potion 1-3 à 10.0% ; Anechoic Coating 1-3 à 10.0% ; Dangersense Potion 1-3 à 10.0% ; Lesser Healing Potion 2-5 à 50.0% ; Lesser Mana Potion 2-5 à 50.0% ; Apprentice Bait 2-3 à 33.3% ; Silver Coin 10-90 à 100.0%
+
+## Sources génériques (25 règles globales, pages d'objets)
 
 - Accidated Reactive Essence : any Jungle enemy (10.0%)
 - Accidated Reactive Essence : any Mushroom enemy (10.0%)
@@ -322,111 +498,114 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - Bloodred Reactive Essence : any Brimstone Crag enemy (10.0%)
 - Cent Striker : Any Surface enemy (0.5%)
 - Conquest Fragment : Any Boss (100.0%)
+- Flashing Light Essence : Any Hallowed enemy post-Wave 7 (20.0%)
+- Hateful Energy : any Dungeon enemy (After Plantera has been defeated) (5.0%)
+- Laceline : any Sky Abyss enemy (100.0%)
+- Lethal Disease Canister : any Astral Infection enemy after defeating Hydrabots Invasion (100.0%)
+- Meld Chip Ice Cream : Any Lunar Events enemy (3.0%)
 - Noctic Reactive Essence : Any Corruption enemy (10.0%)
 - Noctic Reactive Essence : Any Underworld enemy (10.0%)
 - Noctic Reactive Essence : Any Astral Infection enemy (10.0%)
 - Noctic Reactive Essence : Any Dungeon enemy (10.0%)
+- Pulsing Night Essence : Any Underworld enemy post-Wave 7 (20.0%)
+- Skylac Stone : all Sky Abyss enemies (100.0%)
+- Stratostone : all Sky Abyss enemies (100.0%)
+- Titan Finger : All Astral Infection enemies (2.0%)
 - Waterfreeze Reactive Essence : Any Snow biome enemy (10.0%)
 - Waterfreeze Reactive Essence : Any Ocean enemy (10.0%)
 - Waterfreeze Reactive Essence : Any Space enemy (10.0%)
 - Waterfreeze Reactive Essence : Any Abyss enemy (10.0%)
+- Weaver Lac : Any Sky Abyss enemy (100.0%)
 
-## Butin donné à toutes les variantes du même nom (5 pages)
+## Butin donné à toutes les variantes du même nom (15 pages)
 
-Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necromancer (2)
+Plague Charger (2), Skeleton (7), Cataclysm (2), Zombie (14), Diabolist (2), Ragged Caster (2), Necromancer (2), Hell Armored Bones (4), Rusty Armored Bones (4), Blue Armored Bones (4), Hornet (6), Angry Bones (4), Pigron (3), Demon Eye (8), Phantom Spirit (4)
+
+## PNJ du wiki introuvables (contenu à créer ou nom différent)
+
+Abyssal Jewel, Amazon, Amazon Prime, Angel Slime, Birdest Up, Kulu-Yharon-Ku, Blood Moon enemies, Crawlers, Cyrogen, Dihidrogen Monoxide, Disgusting Creature: Dron, DWN-∞, Zero, Esseric Slime, Future bosses, Godseeker, Yharim, Horseslimes of the Goopocalypse, Jungle Slime, Lacelic Soul, Mechanical Horde, Monstro, Nihil, the Fathomless Seeker, Poobis Prime, Reactive Guardian, Sodis, Rust Slime, Seeker, The Fabricational Quartet, The Inventors, The Scrapyard Ensemble, The Wall of Gifts, Ungodly Serpent, Verdant Slime, Vision of the Tyrant, Voidwave Squid, Wulfrum Megamechwyrm, XB-10 HuY, XB-10 Losbaf, XC-39 Oizys, Xernocaloxusatros
 
 ## Objets introuvables (contenu à créer)
 
+- Calamitous set — 11
+- Demon Trophy — 10
+- Tapehook — 8
+- Calamity Spawner — 7
+- Ancient God Slayer armor — 5
+- Relic items<br/><small>(See Bosses)</small> — 4
+- Treasure Bag (The Magnificent Lightning Avian) — 4
 - A Lamp — 1
+- Abyssal Reaper — 1
+- Abyssal Sky — 1
 - Anomaly 109 — 1
-- Ash's Cloak — 1
+- Ascension — 1
+- Astrosphere Staff — 1
 - Better Sea Prism — 1
-- Blank Stare — 1
 - Bloodflare Rod — 1
 - Blue Demon Head — 1
 - Brume Striders — 1
-- Calamity Spawner — 1
-- Carcinogen Mask — 1
-- Carcinogen Trophy — 1
-- Ceasing Void Mask — 1
-- Ceasing Void Trophy — 1
+- Caelus (Lore) — 1
 - Concentration Staff — 1
-- Cumulomenace (Lore) — 1
-- Cumulomenace Mask — 1
-- Cumulomenace Trophy — 1
-- Derellect Mask — 1
-- Derellect Trophy — 1
-- Destroyer of Sanity (Lore) — 1
-- Deteriorating Lens — 1
+- Contagion Gauntlet — 1
+- Crystalized Gar — 1
 - Didgeridoo — 1
 - Dihidrogen Monoxide (Lore) — 1
-- Dihydrogen Monoxide Mask — 1
-- Dihydrogen Trophy — 1
-- Encrypted Schematic (Hell) — 1
 - Energized Scrap Spikes — 1
 - Exo Dogtooth — 1
 - ExodygenRelic — 1
 - Eye of Excavator — 1
+- Falsehood — 1
+- Forgotten Gar Egg — 1
+- Gar Breath — 1
+- Gar Cannon — 1
+- Gar Fin Barrage — 1
+- Gar Rage — 1
+- Gar Splash Barrage — 1
+- Garon (Lore) — 1
+- Garon's Fishnado Staff — 1
+- Garon's Gift — 1
+- Genesis Auric Soul — 1
 - Glaive o' Gusts — 1
 - God Slayer Helm — 1
-- Grand Thunder Cnidrion Mask — 1
-- Grand Thunder Cnidrion Trophy — 1
 - Green Demon Head — 1
 - Heated Profanity — 1
-- Heaven's Crown — 1
 - Hell Flare — 1
-- Hydrogen Mask — 1
-- Hydrogen Trophy — 1
-- Hypnos Mask — 1
-- Hypnos Trophy — 1
-- Ionogen Mask — 1
-- Ionogen Trophy — 1
-- Jane Wulfrum Mask — 1
-- John Wulfrum Mask — 1
+- Indignation — 1
+- Lacerang — 1
 - Lobotomy — 1
-- Magnificent Lightning Avian Mask — 1
-- Magnificent Lightning Avian Trophy — 1
 - Neuralink — 1
 - Nimbus Staff — 1
 - Onyx Shiv — 1
-- Oxygen Mask — 1
-- Oxygen Trophy — 1
-- Pandora Mask — 1
-- Pandora Trophy — 1
-- Pandora, the Hypnotized Witch (Lore) — 1
-- Pathogen Mask — 1
-- Pathogen Trophy — 1
-- Phytogen (Lore) — 1
-- Phytogen Mask — 1
-- Phytogen Trophy — 1
-- Plagued Minecart — 1
-- Profaned Core Fragment — 1
+- Primordial Soul — 1
 - Pulsating Flesh — 1
 - Pyro Stone — 1
-- Pyrogen (Lore) — 1
-- Pyrogen Mask — 1
-- Pyrogen Trophy — 1
+- Reformed Slime Staff — 1
 - Reloadable Rapid-Fire Shooter — 1
-- Schematic — 1
-- Sigmund Mask — 1
-- Sigmund Trophy — 1
+- Sewage Slime Cannon — 1
+- Slithering Scepter — 1
 - Soul of Dihydrogen Monoxide — 1
+- Splatterspit Kunai — 1
 - Squidbeak Shotgun — 1
+- Staff of the Esserwyrm — 1
+- Staff Of Trapped Souls — 1
+- Stardust Cannon — 1
+- Starspite — 1
 - Storm-Cnidriling Staff — 1
+- Super Slime Soaker — 1
+- Supreme Glowing Mushroom — 1
 - Surf Clam but Better — 1
-- Tapehook — 1
-- The Derellect (Lore) — 1
-- The Forbidden Lantern Trophy — 1
-- The Magnificent Lightning Avian (Lore) — 1
+- SYNTAX ERROR — 1
+- The Burning Gar — 1
+- The Final Dusk — 1
+- The Lightmare — 1
 - The Tempest's Box — 1
 - The Unchanging — 1
-- The Wall of Bronze (Lore) — 1
-- The Wulfrum Excavator (Lore) — 1
 - Thunder Talon — 1
 - Treasure Bag (The Fabricational Quartet) — 1
+- Vassal's Royal Litter — 1
 - Veil — 1
-- Wall of Bronze Mask — 1
-- Wall of Bronze Trophy — 1
 - Wing Ding Gaster — 1
-- Wulfrum Excavator Trophy — 1
+- Wrathfin — 1
 - Wulfrum Grappling Gun — 1
+- Xeroc's Grand Rock — 1
+- Xeroc's Guan Dao — 1

@@ -2,10 +2,10 @@
 
 _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne correspond à aucun DisplayName de Calamity. Attention : des objets vanilla ou des pages renommées peuvent s'y glisser.
 
-## Weapon (468)
+## Weapon (477)
 
 - [x] A M S
-- [ ] AAMG "Disperse" — pas de sprite; addon: Calamity: Tales of the Aquatic
+- [x] AAMG "Disperse" — addon: Calamity: Tales of the Aquatic
 - [x] Abysscent Derailer — addon: Calamity: Tales of the Aquatic
 - [x] Abysscent Pistol — addon: Calamity: Tales of the Aquatic
 - [x] Ace's Low — addon: Calamity: Community Remix
@@ -32,6 +32,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Asteroid Staff
 - [x] Astral Blade
 - [x] Astral Bow
+- [x] Astral Lash
 - [x] Astralence — addon: Calamity: Tales of the Aquatic
 - [x] Auric Sword
 - [x] Axisdriver
@@ -120,6 +121,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Dethermination — addon: Calamity: Tales of the Aquatic
 - [x] Devastation
 - [x] Devious Aestheticus — addon: Fargo's Soul Mod
+- [x] Dialup
 - [x] Digital Cheese Spear — addon: Calamity: Community Remix
 - [x] Diminishing Victory
 - [x] Dirt Clump
@@ -181,6 +183,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Gearwork Shield — addon: Calamity: Community Remix
 - [x] Gel Sword
 - [x] Gel Wand
+- [x] Gem Sword
 - [x] Ghoststreaker — addon: Calamity: Tales of the Aquatic
 - [x] Glacial Crusher
 - [x] Gloomy Trident — addon: Calamity: Community Remix
@@ -196,7 +199,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Gravitonomy Pike
 - [x] Guardians Wrath
 - [x] H.S Trident
-- [ ] HPST "Malign" — pas de sprite; addon: Calamity: Tales of the Aquatic
+- [x] HPST "Malign" — addon: Calamity: Tales of the Aquatic
 - [x] Hadopelagic Echo
 - [x] Hailberd
 - [x] Hailstorm
@@ -209,6 +212,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hell Burst
 - [x] Hell's Bells
 - [x] Hell's Sun
+- [x] Hellrain Staff — pas de sprite
 - [x] Hemorr-Rang — addon: Calamity: Community Remix
 - [x] Heterochromia — addon: Polyphemalus
 - [x] Hi-Scan Camera
@@ -216,6 +220,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Holy Mackerel Staff — addon: Calamity: Community Remix
 - [x] Holy Napalm Launcher — addon: Calamity: Tales of the Aquatic
 - [x] Holy Purge — addon: Tranquility Mod
+- [x] Hot Ball — pas de sprite
 - [x] Hyperhavoc — addon: Calamity: Tales of the Aquatic
 - [x] Ichor Dagger — addon: Calamity: Community Remix
 - [x] Ifflamator — addon: Calamity: Tales of the Aquatic
@@ -238,6 +243,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Lightning Hawk
 - [x] Luminous Striker
 - [x] Lunatic Beats — addon: Calamity: Community Remix
+- [x] Magmadrop Staff — pas de sprite
 - [x] Magna Striker
 - [x] Magnic Circularity — addon: Calamity: Tales of the Aquatic
 - [x] Magnum
@@ -250,6 +256,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Marnite Bayonet
 - [x] Marnite Spear
 - [x] Megaskeet — addon: Apotheosis and Friends
+- [x] Melt Staff — pas de sprite
 - [x] Meridian — addon: Calamity: Community Remix
 - [x] Metal Ball
 - [x] Microcell Cut — addon: Calamity: Tales of the Aquatic
@@ -271,7 +278,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Noxcalibur
 - [x] Nychthemeron
 - [x] Nystagmus — addon: Polyphemalus
-- [ ] OPFT "Sublimate" — pas de sprite
+- [x] OPFT "Sublimate"
 - [x] Obsidigun
 - [x] Ogscule — addon: Calamity's Vanities
 - [x] Omega Ray — addon: Calamity: Community Remix
@@ -286,6 +293,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Pandora's Chest — addon: Calamity: Community Remix
 - [x] Pastranion
 - [x] Pearl Gloves
+- [x] Perfect Light — pas de sprite
 - [x] Phantom Lance
 - [x] Phlegm
 - [x] Phoenix Blade
@@ -333,6 +341,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Salt Water Bolt — addon: Cataclysm
 - [x] Sandslasher
 - [x] Sandstorm (weapon)
+- [x] Scorching Dagger — pas de sprite
 - [x] Sea Stone Shuriken
 - [x] Sea Stone Sickle
 - [x] Seabow
@@ -352,6 +361,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Skullmasher
 - [x] Sky Clearer — addon: Calamity: Tales of the Aquatic
 - [x] Sky Stabber
+- [x] Skyalcon Spallation
 - [x] Slime Gun EX
 - [x] Smoldering Seahorses
 - [x] Snowgrave — addon: Apotheosis and Friends
@@ -367,6 +377,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Squirrel Viscount Staff
 - [x] Star Cannon EX
 - [x] Star Flare — addon: Deimos, the Starborn Princess, Sloome
+- [x] Steamthrower — pas de sprite
 - [x] Steel Blade
 - [x] Steel Kunai
 - [x] Stellar Kunai
@@ -431,17 +442,15 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Unsealed Singularity — addon: Calamity: Community Remix
 - [x] Urchin Flail
 - [x] Urchin Spear
-- [ ] UserGrahkon/Sandbox — pas de sprite
 - [x] Varroa Hack
 - [x] Vehement Gemstone
 - [ ] Vehicle-Borne Improvised Explosive Device — pas de sprite; stub; addon: Calamity: Community Remix
 - [x] Venus Flytrap
 - [x] Verdant
-- [x] Vermillion Angel
-- [x] Virid Vangar
 - [x] Vitreomance
 - [x] Wakasagihime — addon: Wakasagihime
 - [x] War Staff
+- [x] War, Horseman of the Apocalypse — pas de sprite
 - [x] Warbell
 - [x] Warblade
 - [x] Warbow
@@ -473,7 +482,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yanmei's Knife
 - [x] Zweihandromeda
 
-## Crafting material (150)
+## Crafting material (157)
 
 - [x] Absolute Gel
 - [x] Absolute Spirit Essence
@@ -500,6 +509,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Bloodstone Bar
 - [x] Blooming Bulb
 - [x] Brimstone Fish
+- [x] Broken Modem
+- [x] Bygone Chassis
 - [x] Chaos Serpent Shard
 - [x] Charged Wulfrum Battery
 - [x] Cloaking Gland
@@ -510,6 +521,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Core of Eleum — addon: Deimos, the Starborn Princess
 - [x] Core of Rend — addon: Deimos, the Starborn Princess, Deimos, the Starborn Princess
 - [x] Core of Sunlight — addon: Deimos, the Starborn Princess
+- [x] Cosmic Flah
 - [x] Coyote Venom — addon: Calamity: Community Remix
 - [x] Crocodile Scale — addon: Calamity: Community Remix
 - [x] Crystal of the Cyborg — addon: Calamity: Community Remix
@@ -548,6 +560,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Fetid Essence
 - [x] Flah
 - [x] Flahium Component
+- [x] Flame — pas de sprite
 - [x] Flashing Light Essence — addon: Calamity: Tales of the Aquatic
 - [x] Floral Biomass
 - [x] Fungal Chunk
@@ -555,6 +568,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Garon Scale Fragment
 - [x] Glittering Astral Eye — addon: Calamity: Community Remix
 - [x] Godterminal Arcanoid Base — addon: Calamity: Tales of the Aquatic
+- [x] Gouda Job
 - [x] Grandiose Gland
 - [x] Gypsy Powder
 - [x] Hadarian Membrane
@@ -576,6 +590,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Meld Bar
 - [x] Metal Feather
 - [x] Miracle Plating
+- [x] Molten Bar — pas de sprite
+- [x] Molten Matter — pas de sprite
 - [x] Mulch
 - [x] Murky Paste
 - [x] Murky Sludge
@@ -626,7 +642,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Waterfreeze Reactive Essence — addon: Calamity: Tales of the Aquatic
 - [x] Weaver Lac — addon: Calamity: Tales of the Aquatic
 
-## Covering (124)
+## Covering (128)
 
 - [x] Aegis Core — addon: Calamity: Tales of the Aquatic
 - [x] Ancient Essence of Merge — addon: Calamity: Tales of the Aquatic
@@ -650,9 +666,10 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Calamitous Orbit — addon: Calamity: Tales of the Aquatic
 - [x] Calamitous Soul Artifact — addon: Calamity: Community Remix
 - [x] Catarachedrae — addon: Calamity: Tales of the Aquatic
+- [x] Cauldron's Contents — pas de sprite
 - [x] Cobalt Night Circuit — addon: Calamity: Tales of the Aquatic
 - [x] Cosmic Stone
-- [ ] Deteriorating Lens — pas de sprite
+- [x] Deteriorating Lens — pas de sprite
 - [x] Determination Breaker
 - [x] Disorderful Soul Artifact
 - [x] Drained Catarachedrae — addon: Calamity: Tales of the Aquatic
@@ -675,10 +692,12 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Gehenna
 - [x] Ghast Relic — addon: Calamity: Tales of the Aquatic
 - [x] Gift of the Red — addon: Calamity: Tales of the Aquatic
+- [x] Heaven's Crown
 - [x] Holy Mantle — addon: Calamity: Community Remix
 - [x] Icicle Ring
 - [x] Inverted Gar
 - [x] Jewel Core — addon: Calamity: Tales of the Aquatic
+- [x] Kevlar Glove — pas de sprite
 - [x] Landscapist Mobilite Fragment — addon: Calamity: Tales of the Aquatic
 - [x] Lead Core
 - [x] Level Meters — pas de sprite
@@ -714,6 +733,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Regeterrence — addon: Calamity: Tales of the Aquatic
 - [x] Rusty Medallion
 - [x] Sanguined Catarachedrae — addon: Calamity: Tales of the Aquatic
+- [x] Scorched Worm Tooth — pas de sprite
 - [x] Sea Shell
 - [x] Seascapist Mobilite Fragment — addon: Calamity: Tales of the Aquatic
 - [x] Shadowspectre Tracers — addon: Calamity: Tales of the Aquatic
@@ -753,7 +773,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yharim's Curse — addon: Calamity: Community Remix
 - [x] Zenith Arcanum — addon: Calamity: Community Remix
 
-## Block (112)
+## Block (113)
 
 - [x] Abandoned Bronze Plating — addon: Calamity: Tales of the Aquatic
 - [x] Aegisalt Ore
@@ -785,7 +805,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Crystalplate
 - [x] Curseplate — addon: Calamity: Community Remix
 - [x] Cyberlight Brick — addon: Calamity: Tales of the Aquatic
-- [ ] Darksand — addon: Calamity: Tales of the Aquatic
+- [x] Darksand — addon: Calamity: Tales of the Aquatic
 - [x] Debris Ore — addon: Calamity: Tales of the Aquatic
 - [x] Dustplate — addon: Calamity: Community Remix
 - [x] Elemental Bar
@@ -811,7 +831,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Haunted Brick — addon: Calamity: Tales of the Aquatic
 - [x] Haunted Ore — addon: Calamity: Tales of the Aquatic
 - [x] Ichorplate — addon: Calamity: Community Remix
-- [ ] Invincible Titanic Snow — pas de sprite
+- [x] Invincible Titanic Snow — pas de sprite
 - [x] Lawplate
 - [x] Life Ore — addon: Calamity: Community Remix
 - [x] Lightly Weathered Waxed Copper Brick
@@ -825,19 +845,20 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Overgrown Gravel — addon: Calamity: Tales of the Aquatic
 - [x] Overgrown Plagued Stone
 - [ ] Pew — pas de sprite
+- [x] Pitchblende
 - [x] Plagued Clay
 - [x] Plagued Grass
 - [x] Plagued Mud
 - [x] Plagued Sand
 - [x] Plagued Silt
 - [x] Plagued Stone
-- [ ] Primordial Ore — addon: Deimos, the Starborn Princess, Calamity Loot Swap
+- [x] Primordial Ore — addon: Deimos, the Starborn Princess, Calamity Loot Swap
 - [x] Proviplate — addon: Calamity: Community Remix
 - [x] Refined Aegisalt
 - [x] Refined Ferozium
 - [x] Refined Violium
-- [ ] Reinforced Acidplate — addon: Calamity: Tales of the Aquatic
-- [ ] Reinforced Noctiplate — addon: Calamity: Tales of the Aquatic
+- [x] Reinforced Acidplate — addon: Calamity: Tales of the Aquatic
+- [x] Reinforced Noctiplate — addon: Calamity: Tales of the Aquatic
 - [x] Sallowrack
 - [x] Scalar Esseric Brick — addon: Calamity: Tales of the Aquatic
 - [x] Scorching Mindustrial Plating — addon: Calamity: Tales of the Aquatic
@@ -845,7 +866,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Shatterite Brick
 - [x] Shatterite Ore — addon: Calamity: Tales of the Aquatic
 - [x] Silicon Ore
-- [ ] Skylac Crystal — addon: Calamity: Tales of the Aquatic
+- [x] Skylac Crystal — addon: Calamity: Tales of the Aquatic
 - [x] Skylac Sand — addon: Calamity: Tales of the Aquatic
 - [x] Skylac Stone — addon: Calamity: Tales of the Aquatic
 - [x] Smooth Skylac Stone — addon: Calamity: Tales of the Aquatic
@@ -874,7 +895,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Abyssal Flames
 - [x] Accelerated Photosynthesis
 - [x] Ancient Astral Blight
-- [ ] Astral Infection (debuff)
+- [x] Astral Infection (debuff)
 - [ ] Bleeding — pas de sprite
 - [x] Blood Frenzy Cooldown
 - [x] Bloodflare Soul Cooldown
@@ -897,7 +918,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Evercold — addon: Calamity: Tales of the Aquatic
 - [x] Exo Freeze
 - [x] Flahmes
-- [ ] Flesh Totem Cooldown
+- [x] Flesh Totem Cooldown
 - [x] Flight Curse — addon: Tranquility Mod
 - [ ] Freezing Weather
 - [ ] Frostburn — pas de sprite
@@ -936,13 +957,14 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Waterlogged — pas de sprite
 - [ ] Webbed — pas de sprite
 
-## Boss (61)
+## Boss (64)
 
 - [x] Acidsighter
-- [ ] Aetherial Guardian, Olistene — addon: Deimos, the Starborn Princess
+- [x] Aetherial Guardian, Olistene — addon: Deimos, the Starborn Princess
 - [ ] Amazon
+- [ ] Amazon Prime
 - [ ] Artificial Sentience System, AX-P03 — pas de sprite
-- [ ] Astrageldon Slime
+- [x] Astrageldon Slime
 - [ ] Birdest Up, Kulu-Yharon-Ku — pas de sprite
 - [x] Carcinogen
 - [x] Ceasing Void
@@ -963,7 +985,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Horseslimes of the Goopocalypse — pas de sprite; addon: Deimos, the Starborn Princess, Calamity Loot Swap
 - [x] Hydrogen
 - [x] Ionogen
-- [ ] Mechanical Horde — pas de sprite; addon: Calamity: Community Remix
+- [x] Mechanical Horde — pas de sprite; addon: Calamity: Community Remix
 - [x] Mirage Mallah
 - [ ] Monstro
 - [ ] Necron — pas de sprite
@@ -976,10 +998,12 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Profusion, the Viral God — stub
 - [ ] Provig — stub; addon: Wrath of the Gods
 - [x] Pyrogen
+- [x] Scramodogen
 - [ ] Seeker — pas de sprite
 - [ ] Serial Designation N — addon: Sloome
 - [x] Sigmund — addon: Catalyst
-- [ ] The Cauldron
+- [x] Supreme Cryogen — pas de sprite
+- [x] The Cauldron
 - [x] The Derellect — addon: Calamity: Community Remix
 - [x] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
 - [x] The Inventors — addon: Community Content Remix
@@ -995,12 +1019,79 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wulfrum Excavator
 - [ ] Wulfrum Megamechwyrm — addon: Calamity: Community Remix
 - [ ] XB-10 HuY — pas de sprite
-- [ ] XC-39 "Oizys" — stub; addon: Calamity: Community Remix
+- [ ] XC-39 Oizys — stub; addon: Calamity: Community Remix
 - [x] XP-00 Hypnos
 - [ ] Xernocaloxusatros — addon: Wrath of the Mammoth
 - [x] Yharim Worm
 
-## Potion (60)
+## Enemy (64)
+
+- [x] Advanctory Tesseracta
+- [x] Advanctory UFO
+- [x] Asura
+- [x] Banana Clown
+- [x] Barocraw — addon: Deimos, the Starborn Princess
+- [x] Blockhound
+- [x] Bloody Burrower
+- [x] Blue Demon
+- [x] Boar Cat
+- [x] Chasm Beast
+- [x] Clamitas
+- [x] Crackling — addon: Calamity: Community Remix
+- [ ] Crazed Mechanic — pas de sprite; addon: Tranquility Mod
+- [x] Crimson Kaiju
+- [x] Cuboid Curse
+- [x] Cyber Draedon — addon: Calamity: Community Remix
+- [x] Darkscule
+- [x] Depressed Cephalopod
+- [x] Diviner Valkyrie
+- [x] Dollarbob
+- [x] Everquartz — addon: Calamity: Community Remix
+- [x] Evil Animatronic
+- [x] Exo Armada
+- [x] Exo Cube
+- [x] Exo Landmaster
+- [x] Exo Mine
+- [x] Exo Obelisk
+- [x] Exo Sentry
+- [x] Exo Sphere
+- [x] Exoquartz
+- [x] Frigidemon
+- [x] Frost Hog
+- [x] Frost Imp
+- [x] Glitch
+- [x] Glowflies
+- [x] Green Demon
+- [x] Heavenly Ogsculite
+- [x] Hydrastatic Tesseracta
+- [x] Hydrastatic UFO
+- [x] King of Constellations, Tenryu — addon: Calamity: Community Remix
+- [x] La Ruga — addon: Calamity: Community Remix
+- [x] Lizard — addon: Calamity: Community Remix
+- [x] Maskbot
+- [x] Micron Tesseracta
+- [x] Micron UFO
+- [x] Mosquito
+- [x] Mysterious Manager — addon: Calamity: Community Remix
+- [x] Nightmare Burrower
+- [x] Ogsculian Burrower
+- [x] Onyx Kinsman
+- [ ] Perforator Mini
+- [x] Phantom Debris
+- [x] Plague Emperor
+- [x] Province Pilferer
+- [x] Puff enemies — pas de sprite
+- [x] R.OST
+- [x] Rodent.tmod
+- [x] Sand Tortoise
+- [x] Sea Urchin
+- [x] Stiriatic Walkie — addon: Calamity: Tales of the Aquatic
+- [x] Tall Man
+- [x] Walkbot
+- [x] Wulfrum Mine
+- [x] Yggdrasil Ent
+
+## Potion (61)
 
 - [x] Active Healing Potion — addon: Calamity: Tales of the Aquatic
 - [x] Adrenaline of the Gods — addon: Catalyst
@@ -1050,6 +1141,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Sacred Meat — pas de sprite
 - [x] Shattering Potion
 - [x] Slagspitter Pauldron — addon: Deimos, the Starborn Princess, Calamity: Community Remix
+- [x] Stamina Draught — pas de sprite
 - [x] Stamina of the Vengeful — addon: Catalyst
 - [x] Stratus Beverage
 - [x] Sugars of Calamity — addon: Calamity: Community Remix
@@ -1063,7 +1155,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yharim's Stimulants
 - [x] Zumbo Sauce
 
-## Tool (56)
+## Tool (59)
 
 - [x] Abysscent Pickaxe — addon: Calamity: Tales of the Aquatic
 - [x] Anti-Moth Ointment
@@ -1083,21 +1175,24 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Defiled Feather
 - [x] Destinary — addon: Calamity: Community Remix
 - [x] Dusty Axe
-- [ ] Fishing Poles — pas de sprite
+- [x] Escape Rope — pas de sprite
+- [ ] Fishing poles — pas de sprite
 - [x] Gem of Exodygen — addon: Sloome
 - [x] Grarble Obliterator — addon: Calamity: Community Remix
 - [x] Gusthammer
 - [x] Heaven Piercer — addon: Calamity: Community Remix
+- [x] Holographic Chessboard — pas de sprite
 - [x] Honey Cooling Cell
 - [x] Impact Adjuster
 - [x] Iron Heart
 - [x] Large Father
 - [x] Lithos Pickaxe
 - [x] Moonlight
-- [ ] Onyx Overlord's Gunsaw — addon: Calamity: Community Remix
+- [x] Motherbrain — pas de sprite
+- [x] Onyx Overlord's Gunsaw — addon: Calamity: Community Remix
 - [ ] Protective Shield — pas de sprite; addon: Tranquility Mod
 - [x] Psy Rod — addon: Calamity: Community Remix
-- [ ] Q.C.S.T.T. — stub; addon: Deimos, the Starborn Princess, Calamity: Distorted Memories
+- [x] Q.C.S.T.T. — stub; addon: Deimos, the Starborn Princess, Calamity: Distorted Memories
 - [x] Reactive Pickaxe — addon: Calamity: Tales of the Aquatic
 - [x] Revengeance
 - [x] Ripper Shark
@@ -1120,68 +1215,9 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] World Breaker — addon: Deimos, the Starborn Princess
 - [x] Wulfrum Axe
 - [x] Wulfrum Hammer
-- [ ] XO-Tell — addon: Calamity: Distorted Memories
+- [x] XO-Tell — addon: Calamity: Distorted Memories
 
-## Enemy (56)
-
-- [x] Asura
-- [x] Banana Clown
-- [x] Barocraw — addon: Deimos, the Starborn Princess
-- [x] Blockhound
-- [x] Bloody Burrower
-- [x] Blue Demon
-- [x] Boar Cat
-- [x] Chasm Beast
-- [x] Clamitas
-- [x] Crackling — addon: Calamity: Community Remix
-- [ ] Crazed Mechanic — pas de sprite; addon: Tranquility Mod
-- [x] Crimson Kaiju
-- [x] Cuboid Curse
-- [x] Cyber Draedon — addon: Calamity: Community Remix
-- [x] Darkscule
-- [x] Depressed Cephalopod
-- [x] Diviner Valkyrie
-- [x] Dollarbob
-- [x] Everquartz — addon: Calamity: Community Remix
-- [x] Evil Animatronic
-- [x] Exo Armada
-- [x] Exo Cube
-- [x] Exo Landmaster
-- [x] Exo Mine
-- [x] Exo Obelisk
-- [x] Exo Sentry
-- [x] Exo Sphere
-- [x] Exoquartz
-- [x] Frigidemon
-- [x] Frost Hog
-- [x] Frost Imp
-- [x] Glitch
-- [x] Glowflies
-- [x] Green Demon
-- [x] Heavenly Ogsculite
-- [x] King of Constellations, Tenryu — addon: Calamity: Community Remix
-- [x] La Ruga — addon: Calamity: Community Remix
-- [x] Lizard — addon: Calamity: Community Remix
-- [x] Mosquito
-- [x] Mysterious Manager — addon: Calamity: Community Remix
-- [x] Nightmare Burrower
-- [x] Ogsculian Burrower
-- [x] Onyx Kinsman
-- [ ] Perforator Mini
-- [x] Phantom Debris
-- [x] Plague Emperor
-- [x] Province Pilferer
-- [ ] Puff enemies — pas de sprite
-- [x] R.OST
-- [x] Rodent.tmod
-- [x] Sand Tortoise
-- [x] Sea Urchin
-- [x] Stiriatic Walkie — addon: Calamity: Tales of the Aquatic
-- [x] Tall Man
-- [x] Wulfrum Mine
-- [x] Yggdrasil Ent
-
-## Flying Enemy (32)
+## Flying Enemy (33)
 
 - [ ] Angery Flame
 - [x] Aquatic Seeker
@@ -1189,11 +1225,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Astrum Deus Probe
 - [x] Baby Skeletron Head.exe — addon: Calamity: Community Remix
 - [x] Blighted Eye
+- [x] Burner
 - [x] Charm Gar — addon: Deimos, the Starborn Princess
 - [x] Cinderlamitas — addon: Deimos, the Starborn Princess
 - [x] Clockwork Bat
 - [x] Cosmic Elemental
-- [x] Crown Jewel (enemy)
 - [x] Cryocore
 - [x] Dark Statis — addon: Catalyst
 - [ ] Detonating Flame
@@ -1205,6 +1241,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Life Seeker
 - [x] Magnetostorm Shuttle
 - [x] Mastaba — addon: Calamity: Community Remix
+- [x] Meltwyrm — pas de sprite
 - [x] Metal Maw
 - [x] Mushroom Elemental
 - [x] Parasea
@@ -1220,9 +1257,9 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Agent
 - [x] Arc
-- [ ] Archivist — addon: Calamity: Distorted Memories
+- [x] Archivist — addon: Calamity: Distorted Memories
 - [ ] Brimstone Elemental (Town NPC) — stub; addon: Tranquility Mod
-- [ ] Collector
+- [x] Collector
 - [ ] Disassembly Drone — addon: Sloome
 - [x] Drunk Princess
 - [ ] Falconer
@@ -1255,52 +1292,52 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Aquatic Hypercomputer — stub; addon: Calamity: Tales of the Aquatic
 - [x] Astral Effigy
 - [x] Bronze Smelter
-- [ ] Cave Entrance
+- [x] Cave Entrance
 - [x] Condenser
 - [x] Death Candle — pas de sprite
 - [x] Deimos Plushie — addon: Deimos, the Starborn Princess
 - [ ] Effigies — pas de sprite
-- [ ] Emergency Door
+- [x] Emergency Door
 - [x] Entropic Refiner — addon: Deimos, the Starborn Princess
 - [x] Forgotten Chest
 - [x] Hallow Effigy
-- [ ] Luminous Altar — addon: Deimos, the Starborn Princess
+- [x] Luminous Altar — addon: Deimos, the Starborn Princess
 - [x] Particle Accelerator
 - [x] Plague Torch
 - [ ] Portative Forging Station — pas de sprite; addon: Tranquility Mod
 - [ ] Pots — pas de sprite
 - [x] Scroll Press — addon: Deimos, the Starborn Princess
 - [x] Strange Meteorite
-- [ ] Tables (CTotA) — pas de sprite; addon: Calamity: Tales of the Aquatic
-- [ ] Work Benches (CTotA) — pas de sprite; addon: Calamity: Tales of the Aquatic
+- [x] Tables (CTotA) — pas de sprite; addon: Calamity: Tales of the Aquatic
+- [x] Work Benches (CTotA) — pas de sprite; addon: Calamity: Tales of the Aquatic
 - [x] Wulfrum Signal Transmitter
 
-## ? (24)
+## Summoning (24)
 
-- [ ] Amazon Prime
-- [x] Baby Skyline Shark
-- [ ] Challenge Progress Bar
-- [ ] Charge — pas de sprite
-- [x] Chip
-- [x] Complimentary Mint
-- [ ] Compressed Void Chunk — addon: Tranquility Mod
-- [x] Divine Hunters Staff
-- [x] Dogscule
-- [ ] Dracula's Charm
-- [x] Dragon
-- [ ] Dung Defender
-- [x] Exo Avalon
-- [x] Giant Skeleton
-- [x] Green Phantom
-- [x] Mega Flocko
-- [ ] Mud Cannon — pas de sprite
-- [ ] Sanity — pas de sprite
-- [ ] Spectral Feather
-- [ ] Spy — pas de sprite
-- [x] Stamina Meter — pas de sprite; addon: Catalyst, Calamity: Community Remix
-- [ ] Stress — pas de sprite
-- [ ] Vanilla changes — pas de sprite
-- [ ] Wyvern Feather
+- [ ] Artificial Reactive Matter — addon: Calamity: Tales of the Aquatic
+- [x] Astral Communicator — addon: Deimos, the Starborn Princess
+- [x] Astralination — addon: Deimos, the Starborn Princess
+- [x] Blood Relic
+- [x] Burning Brand — pas de sprite
+- [x] Calamitous Certificate EX — addon: Calamity: Community Remix
+- [x] Canopic Jar — pas de sprite
+- [x] Celestial Geode — addon: Deimos, the Starborn Princess
+- [ ] Disassembly Signal — addon: Sloome
+- [ ] Draedon Power Pie
+- [x] Draedon's Remote — addon: Calamity: Community Remix
+- [x] Eschaton — addon: Sloome
+- [x] Fleshly Horn — addon: Calamity: Community Remix
+- [x] Fused Eye — addon: Polyphemalus
+- [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
+- [x] Kos Fragment
+- [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
+- [x] Nameless Fish of Light
+- [x] Oddest Mushroom
+- [x] Old Power Cell
+- [x] Poisoned Sclera
+- [x] Puffy Abomination
+- [x] Tar Gar
+- [x] Vehement Prayer
 
 ## Ammunition (23)
 
@@ -1328,31 +1365,31 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] War Arrow
 - [x] Waterfrost Dart — addon: Calamity: Tales of the Aquatic
 
-## Summoning (23)
+## ? (23)
 
-- [ ] Artificial Reactive Matter — addon: Calamity: Tales of the Aquatic
-- [x] Astral Communicator — addon: Deimos, the Starborn Princess
-- [x] Astralination — addon: Deimos, the Starborn Princess
-- [x] Blood Relic
-- [x] Calamitous Certificate EX — addon: Calamity: Community Remix
-- [x] Canopic Jar — pas de sprite
-- [x] Celestial Geode — addon: Deimos, the Starborn Princess
-- [ ] Disassembly Signal — addon: Sloome
-- [ ] Draedon Power Pie
-- [x] Draedon's Remote — addon: Calamity: Community Remix
-- [x] Eschaton — addon: Sloome
-- [x] Fleshly Horn — addon: Calamity: Community Remix
-- [x] Fused Eye — addon: Polyphemalus
-- [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
-- [x] Kos Fragment
-- [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
-- [x] Nameless Fish of Light
-- [x] Oddest Mushroom
-- [x] Old Power Cell
-- [x] Poisoned Sclera
-- [x] Puffy Abomination
-- [x] Tar Gar
-- [x] Vehement Prayer
+- [x] Baby Skyline Shark
+- [ ] Challenge Progress Bar
+- [x] Charge — pas de sprite
+- [x] Chip
+- [x] Complimentary Mint
+- [ ] Compressed Void Chunk — addon: Tranquility Mod
+- [x] Divine Hunters Staff
+- [x] Dogscule
+- [ ] Dracula's Charm
+- [x] Dragon
+- [ ] Dung Defender
+- [x] Exo Avalon
+- [x] Giant Skeleton
+- [x] Green Phantom
+- [x] Mega Flocko
+- [ ] Mud Cannon — pas de sprite
+- [ ] Sanity — pas de sprite
+- [ ] Spectral Feather
+- [ ] Spy — pas de sprite
+- [x] Stamina Meter — pas de sprite; addon: Catalyst, Calamity: Community Remix
+- [ ] Stress — pas de sprite
+- [ ] Vanilla changes — pas de sprite
+- [ ] Wyvern Feather
 
 ## Armor (22)
 
@@ -1363,7 +1400,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Elderstone Armor — addon: Calamity: Tales of the Aquatic
 - [x] Entropic Armor — addon: Calamity: Tales of the Aquatic
 - [x] Frozen Armor
-- [x] Gel Armor
+- [x] Gel armor
 - [x] Hadopelagic armor
 - [x] Hornet Round Armor — addon: Calamity: Tales of the Aquatic
 - [ ] Horseslime armor — pas de sprite; addon: Deimos, the Starborn Princess
@@ -1429,9 +1466,10 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Unimaginable Deity, Yald'xoroath — addon: Wrath of the God's
 - [ ] Vision of the Tyrant — addon: Calamity: Community Remix
 
-## Pet Summon (11)
+## Pet Summon (12)
 
 - [x] Batfly Bait
+- [x] Burnt Eyeball — pas de sprite
 - [x] Celestial Clump — addon: Deimos, the Starborn Princess
 - [x] Cool Item — addon: Calamity: Tales of the Aquatic
 - [x] Crystallised Stiriatic Chunk — addon: Calamity: Tales of the Aquatic
@@ -1442,6 +1480,20 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Heavy Metal Trash Can
 - [x] Suspicious Looking Chicken Nugget
 - [x] Violet Heart of Calamity — addon: Calamity: Community Remix
+
+## Burrowing Enemy (11)
+
+- [x] Armored Digger
+- [x] Bronze Serpent
+- [x] Cosmic Guardian — addon: Deimos, the Starborn Princess
+- [ ] Devourer Spawn
+- [ ] Dried Seeker
+- [x] Estranged Son — pas de sprite
+- [x] Lav'e Rugamarius — addon: Polyphemalus
+- [x] Mechanical Leech
+- [x] Mechawyrm — addon: Deimos, the Starborn Princess
+- [x] Secretary
+- [ ] Ungodly Serpent
 
 ## Item (11)
 
@@ -1469,19 +1521,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Skylac Dustfish — addon: Calamity: Tales of the Aquatic
 - [x] Skyline Shark — addon: Calamity: Tales of the Aquatic
 - [x] Stratosoul — addon: Calamity: Tales of the Aquatic
-
-## Burrowing Enemy (10)
-
-- [x] Armored Digger
-- [x] Bronze Serpent
-- [x] Cosmic Guardian — addon: Deimos, the Starborn Princess
-- [ ] Devourer Spawn
-- [ ] Dried Seeker
-- [x] Lav'e Rugamarius — addon: Polyphemalus
-- [x] Mechanical Leech
-- [x] Mechawyrm — addon: Deimos, the Starborn Princess
-- [ ] Secretary
-- [ ] Ungodly Serpent
 
 ## Wall (8)
 
@@ -1541,6 +1580,14 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Catarachedrae Vanity Outfit — addon: Calamity: Tales of the Aquatic
 - [x] Sloome Totem
 
+## Miscellaneous (5)
+
+- [ ] Brimstone Elemental Soul Container — addon: Tranquility Mod
+- [x] Calamitous Certificate — addon: Calamity: Community Remix
+- [x] Divine Core — addon: Calamity: Community Remix
+- [x] Otherworldly Log
+- [x] Soul Container — addon: Tranquility Mod
+
 ## Mount Summon (5)
 
 - [x] Discordian Sigil
@@ -1549,21 +1596,22 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Plague Station — addon: Catalyst
 - [x] Plagued Minecart — addon: Calamity: Community Remix
 
+## Accessory (3)
+
+- [x] Bloated Gel — pas de sprite
+- [x] Fate — pas de sprite
+- [x] Supreme Barrier
+
 ## Key (3)
 
 - [ ] Brimstone Key
 - [ ] Rusty Lockpick
 - [x] Sea-Imbued Key
 
-## Miscellanous (2)
+## Quest item (2)
 
-- [ ] Brimstone Elemental Soul Container — addon: Tranquility Mod
-- [x] Soul Container — addon: Tranquility Mod
-
-## Misc (2)
-
-- [x] Calamitous Certificate — addon: Calamity: Community Remix
-- [ ] Otherworldly Log
+- [x] Blueprint — pas de sprite
+- [x] Raggedy Plush
 
 ## Equipment (2)
 
@@ -1575,13 +1623,14 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Future bosses — pas de sprite
 - [x] The Calamity
 
+## Scroll (2)
+
+- [x] Scrolls — stub; addon: Deimos, the Starborn Princess
+- [ ] The Voidlands — addon: Deimos, the Starborn Princess
+
 ## Coverings (1)
 
 - [x] Banana Clown armor
-
-## Crafting materials (1)
-
-- [x] Broken Modem
 
 ## Consumable (1)
 
@@ -1591,25 +1640,21 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Char Matter — addon: Calamity: Distorted Memories
 
-## Crafting material. (1)
-
-- [x] Cosmic Flah
-
 ## Junk (1)
 
 - [x] Decayed Flahium
 
 ## Fixable Item (1)
 
-- [ ] Derelict Brick — addon: Calamity: Distorted Memories
-
-## Miscellaneous (1)
-
-- [x] Divine Core — addon: Calamity: Community Remix
+- [x] Derelict Brick — addon: Calamity: Distorted Memories
 
 ## Seeds (1)
 
 - [x] Flah Seeds
+
+## Miniboss (1)
+
+- [x] Gem Devourer
 
 ## Background Object (1)
 
@@ -1625,33 +1670,25 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Undead Enemy (1)
 
-- [ ] Irate Bones — pas de sprite
+- [x] Irate Bones — pas de sprite
+
+## Ore (1)
+
+- [x] Molten Ore — pas de sprite
 
 ## Other (1)
 
 - [x] Profaned Core Fragment
 
-## Quest Item (1)
-
-- [x] Raggedy Plush
-
 ## weapon (1)
 
 - [x] Rusty Flamethrower
-
-## Scroll (1)
-
-- [x] Scrolls — stub; addon: Deimos, the Starborn Princess
 
 ## Bar (1)
 
 - [x] Sea Stone Bar
 
-## Accessory (1)
-
-- [x] Supreme Barrier
-
 ## basic Enemy (1)
 
-- [ ] The Melter — pas de sprite
+- [x] The Melter — pas de sprite
 

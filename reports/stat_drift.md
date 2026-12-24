@@ -126,8 +126,6 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Axe of Purity | AxeofPurity | damage | 75 | 55 |
 | Axe of Purity | AxeofPurity | use | 14 | 15 |
 | Azathoth | Ozzathoth | damage | 50 | 145 |
-| BOHLDOHR | Bohldohr | life | 300 | 600 |
-| BOHLDOHR | Bohldohr | defense | 28 | 32 |
 | Baleful Harvester | BalefulHarvester | damage | 90 | 150 |
 | Ball O' Fugu | BallOFugu | damage | 40 | 25 |
 | Ballistic Poison Bomb | BallisticPoisonBomb | damage | 50 | 57 |
@@ -181,6 +179,8 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Bloom Slime | BloomSlime | defense | 25 | 40 |
 | Blossom Flux | BlossomFlux | damage | 20 | 18 |
 | Blossom Pickaxe | BlossomPickaxe | use | 11 | 12 |
+| Bohldohr | Bohldohr | life | 300 | 600 |
+| Bohldohr | Bohldohr | defense | 28 | 32 |
 | Bonebreaker | Bonebreaker | velocity | 12 | 16 |
 | Borealis Bomber | BorealisBomber | damage | 35 | 34 |
 | Bouncing Eyeball | BouncingEyeball | damage | 45 | 16 |
@@ -221,9 +221,8 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Carnage | Carnage | damage | 70 | 130 |
 | Carnage | Carnage | use | 20 | 21 |
 | Caustic Croaker Staff | CausticCroakerStaff | knockback | 0 | 0.25 |
-| Caustic Edge | TrueCausticEdge | damage | 70 | 100 |
-| Caustic Edge | TrueCausticEdge | use | 26 | 28 |
-| Caustic Edge | TrueCausticEdge | knockback | 5 | 6 |
+| Caustic Edge | TaintedBlade | damage | 70 | 48 |
+| Caustic Edge | TaintedBlade | use | 26 | 27 |
 | Caustic Staff | CausticStaff | damage | 15 | 18 |
 | Ceaseless Void | CeaselessVoid | life | 64400 | 50000 |
 | Ceaseless Void | CeaselessVoid | damage | 150 | 180 |
@@ -294,6 +293,8 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Crescent Moon | CrescentMoon | damage | 300 | 1000 |
 | Crimson Slime Spawn | CrimsonSlimeSpawn | damage | 35 | 20 |
 | Crimson Slime Spawn | CrimsonSlimeSpawn | defense | 10 | 4 |
+| Crown Jewel (enemy) | KingSlimeJewelRuby | life | 280 | 120 |
+| Crown Jewel (enemy) | KingSlimeJewelRuby | damage | 0 | 24 |
 | Cruel Jewel | DarkSpark | knockback | 0 | 0.25 |
 | Cruel Jewel | DarkSpark | mana | 10 | 12 |
 | Crushsaw Crasher | CrushsawCrasher | damage | 65 | 57 |
@@ -672,7 +673,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Hydra | Hydra | damage | 120 | 44 |
 | Hydra | Hydra | velocity | 12 | 10 |
 | Hydraulic Volt Crasher | HydraulicVoltCrasher | damage | 65 | 75 |
-| Hydrothermic Armor | HydrothermicArmor | defense | 67 | 20 |
+| Hydrothermic armor | HydrothermicArmor | defense | 67 | 20 |
 | Hyperius Bullet | HyperiusBullet | damage | 18 | 12 |
 | Hyperius Bullet | HyperiusBullet | velocity | 16 | 5 |
 | Hyphae Rod | HyphaeRod | damage | 20 | 22 |
@@ -1117,6 +1118,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Shredder | Shredder | velocity | 12 | 5 |
 | Shroomer | Shroomer | use | 27 | 35 |
 | Shroomer | Shroomer | critical | 39 | 35 |
+| Signus, Envoy of the Devourer | Signus | life | 297000 | 250000 |
 | Silva armor | SilvaArmor | defense | 104 | 38 |
 | Sirius | Sirius | damage | 300 | 90 |
 | Sirius | Sirius | knockback | 3 | 10 |
@@ -1179,6 +1181,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Staff of the Mechworm | VoidEaterMarionette | velocity | 10 | 8 |
 | Star Sputter | StarSputter | damage | 112 | 138 |
 | Star Struck Water | StarStruckWater | use | 14 | 15 |
+| Star Swallower Containment Unit | AqueousHunterDrone | damage | 24 | 18 |
 | Star of Destruction | StarofDestruction | damage | 150 | 400 |
 | Star of Destruction | StarofDestruction | velocity | 5 | 12 |
 | Starfall | StarShower | damage | 50 | 60 |
@@ -1417,6 +1420,9 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Venusian Trident | VenusianTrident | velocity | 19 | 13 |
 | Venusian Trident | VenusianTrident | mana | 20 | 90 |
 | Verium Bullet | VeriumBolt | damage | 9 | 15 |
+| Vermillion Angel | ScarletDevil | damage | 800 | 8800 |
+| Vermillion Angel | ScarletDevil | knockback | 9 | 8 |
+| Vermillion Angel | ScarletDevil | critical | 24 | 20 |
 | Verstaltite Fishing Rod | VerstaltiteFishingRod | use | 7 | 8 |
 | Vesuvius | Vesuvius | damage | 60 | 55 |
 | Vesuvius | Vesuvius | mana | 6 | 8 |

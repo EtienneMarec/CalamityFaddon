@@ -44,7 +44,6 @@ _Généré par `tools/wiki_index.py`._
 - Calamitous Certificate EX
 - Calamitous Soul Artifact
 - Calamity Mod Wiki
-- Calamity Mod Wiki/editcopy
 - Chain Spear
 - Challenge Rush
 - Challenges
@@ -107,6 +106,7 @@ _Généré par `tools/wiki_index.py`._
 - Energy Orb
 - Essence of Babil
 - Eternal Pillow
+- Events
 - Everquartz
 - Exodimus
 - Eye of Desolation
@@ -291,7 +291,7 @@ _Généré par `tools/wiki_index.py`._
 - Wulfrum Staff
 - Wulfrum Treasure Pinger
 - XB-∞ Hekate
-- XC-39 "Oizys"
+- XC-39 Oizys
 - Xenon Cutlass
 - YashBrowns
 - Yharim (disambiguation)
@@ -545,7 +545,7 @@ _Généré par `tools/wiki_index.py`._
 - Work Benches (CTotA)
 - Yggdrasil Core
 
-## Deimos, the Starborn Princess (110)
+## Deimos, the Starborn Princess (112)
 
 - Abyss
 - Aetherial Guardian, Olistene
@@ -580,7 +580,7 @@ _Généré par `tools/wiki_index.py`._
 - Cosmilite Slag
 - Coverings
 - Crius Prime
-- Death Prevention
+- Death prevention
 - Deimos Plushie
 - Distortion Essence Sphere
 - Dust Bunny
@@ -595,6 +595,7 @@ _Généré par `tools/wiki_index.py`._
 - Entropic Refiner
 - Essence of Rend
 - Essence of Surt
+- Events
 - Ever Ink
 - Fae Dust
 - Fleshy Geode
@@ -645,22 +646,21 @@ _Généré par `tools/wiki_index.py`._
 - Summoning items
 - Supreme Strange Brew
 - The Starborn Moth
+- The Voidlands
 - Tools
 - Trophies
 - Umbraphile armor
 - World Breaker
 
-## Catalyst (70)
+## Catalyst (68)
 
 - Adrenaline Meter
 - Adrenaline of the Gods
 - Arsenal Labs
-- Astral Chunk
 - Astral Ore
 - Buffs
 - Calamitas
 - Calamity Mod Wiki
-- Calamity Mod Wiki/editcopy
 - Challenge Rush
 - Challenges
 - Cruel Jewel
@@ -723,7 +723,7 @@ _Généré par `tools/wiki_index.py`._
 - Umbren Sprayer
 - Yharim's Crystal
 
-## Tranquility Mod (50)
+## Tranquility Mod (51)
 
 - Achievements
 - Allies
@@ -734,6 +734,7 @@ _Généré par `tools/wiki_index.py`._
 - Brimstone Elemental (Town NPC)
 - Brimstone Elemental Soul Container
 - Brimstone Elemental's Soul
+- Calamity Mod Wiki
 - Cloud Elemental's Soul
 - Cloud Outpost
 - Compressed Void Chunk
@@ -776,7 +777,7 @@ _Généré par `tools/wiki_index.py`._
 - Void Man
 - Xemilumeniscent Staff
 
-## Apotheosis and Friends (26)
+## Apotheosis and Friends (27)
 
 - 22 Bullet Theory
 - Adult Eidolon Wyrm
@@ -785,12 +786,13 @@ _Généré par `tools/wiki_index.py`._
 - Blocks
 - Bloodplate
 - Calamity Mod Wiki
-- Calamity Mod Wiki/editcopy
 - Challenges
 - Christmas Carol
 - Coverings
+- Debuffs
 - Deck of Souls
 - Delicious Meat
+- Events
 - Fluorescent Vodka
 - Halberd of the Holidays
 - Invasions
@@ -805,14 +807,13 @@ _Généré par `tools/wiki_index.py`._
 - Winter Breeze
 - Winter Soldier armor
 
-## Polyphemalus (25)
+## Polyphemalus (24)
 
 - 22 Hornet Round
 - Abyss
 - Abyss Ore
 - Caelus
 - Calamity Mod Wiki
-- Calamity Mod Wiki/editcopy
 - Chain-Saw
 - Challenge Rush
 - Challenges
@@ -853,10 +854,9 @@ _Généré par `tools/wiki_index.py`._
 - Starborn Princess
 - The Underworld
 
-## Sloome (15)
+## Sloome (14)
 
 - Calamity Mod Wiki
-- Calamity Mod Wiki/editcopy
 - Challenge Rush
 - Challenges
 - Disassembly Drone
@@ -871,9 +871,10 @@ _Généré par `tools/wiki_index.py`._
 - Superbosses
 - Town NPCs
 
-## Fargo’s Souls DLC (Fargo Souls Mod x Calamity) (8)
+## Fargo’s Souls DLC (Fargo Souls Mod x Calamity) (9)
 
 - Brimstone Elemental
+- Calamity Mod Wiki
 - Crabulon
 - Cryogen
 - Desert Scourge
@@ -882,11 +883,10 @@ _Généré par `tools/wiki_index.py`._
 - The Devourer of Gods
 - The Rot
 
-## Calamity: Distorted Memories (6)
+## Calamity: Distorted Memories (5)
 
 - Archivist
 - Char Matter
-- Communication
 - Derelict Brick
 - Q.C.S.T.T.
 - XO-Tell
@@ -917,10 +917,26 @@ _Généré par `tools/wiki_index.py`._
 - Atlas Munitions Beacon
 - Power Cell Factory
 
-## Sloome addon (2)
+## Wrath of the Gods (3)
 
 - Calamity Mod Wiki
-- Calamity Mod Wiki/editcopy
+- Provig
+- Secret player names
+
+## Buh Deez (2)
+
+- Calamity Mod Wiki
+- Poobis Prime
+
+## Wrath of the God's (2)
+
+- Calamity Mod Wiki
+- The Unimaginable Deity, Yald'xoroath
+
+## Wrath of the Mammoth (2)
+
+- Calamity Mod Wiki
+- Xernocaloxusatros
 
 ## Calamity's Vanities (2)
 
@@ -937,18 +953,13 @@ _Généré par `tools/wiki_index.py`._
 - Profaned Birb
 - Provi's Blessing
 
-## Wrath of the Gods (2)
-
-- Provig
-- Secret player names
-
 ## Infernum (1)
 
 - Black Anurian
 
-## Wrath Of The God's (1)
+## Sloome addon (1)
 
-- Calamity Mod Wiki/editcopy
+- Calamity Mod Wiki
 
 ## Calamity: Sloome Mod (1)
 
@@ -986,10 +997,6 @@ _Généré par `tools/wiki_index.py`._
 
 - Mount
 
-## Buh Deez (1)
-
-- Poobis Prime
-
 ## Calamity: Catalyst (1)
 
 - Pot of Pain
@@ -1014,15 +1021,7 @@ _Généré par `tools/wiki_index.py`._
 
 - The Swamp
 
-## Wrath of the God's (1)
-
-- The Unimaginable Deity, Yald'xoroath
-
 ## Wakasagihime (1)
 
 - Wakasagihime
-
-## Wrath of the Mammoth (1)
-
-- Xernocaloxusatros
 

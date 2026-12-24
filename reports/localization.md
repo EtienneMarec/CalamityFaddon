@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-365 textes modifiés, dont 248 noms.
+443 textes modifiés, dont 253 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -182,11 +182,13 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Buffs.RimehoundBuff.DisplayName` | Rimehound | Angry Dog |
 | `NPCs.Rimehound.DisplayName` | Rimehound | Angry Dog |
 | `Items.Accessories.RogueEmblem.DisplayName` | Rogue Emblem | Spy Emblem |
+| `NPCs.KingSlimeJewelRuby.DisplayName` | Ruby Jewel | Crown Jewel |
 | `Items.Misc.SacredStrawberry.DisplayName` | Sacred Strawberry | Dragonfruit |
 | `Items.Weapons.Rogue.SamsaraSlicer.DisplayName` | Samsara Slicer | Terra Disk |
 | `Items.Weapons.Summon.SanctifiedSpark.DisplayName` | Sanctified Spark | Energy Staff |
 | `Items.Weapons.Magic.SandstreamScepter.DisplayName` | Sandstream Scepter | Storm Spray |
 | `Items.Misc.SanguineTangerine.DisplayName` | Sanguine Tangerine | Hemagrape |
+| `Items.Weapons.Rogue.ScarletDevil.DisplayName` | Scarlet Devil | Vermillion Angel |
 | `Items.Accessories.ScionsCurio.DisplayName` | Scions Curio | Rusty Medallion |
 | `Items.Materials.ScoriaBar.DisplayName` | Scoria Bar | Abyss Bar |
 | `Items.Placeables.ScoriaBrick.DisplayName` | Scoria Brick | Chaotic Brick |
@@ -211,6 +213,8 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Misc.TaintedCloudberry.DisplayName` | Tainted Cloudberry | Sambucus Fruit |
 | `Items.Lore.LoreAbyss.DisplayName` | The Abyss | The Ocean |
 | `Items.Lore.LoreArchmage.DisplayName` | The Archmage | Cryogen |
+| `Items.Lore.LoreDestroyer.DisplayName` | The Destroyer | The Destroyer of Ireland |
+| `Items.Lore.LoreEaterofWorlds.DisplayName` | The Eater of Worlds | The Eater of Ireland |
 | `Items.Pets.TheEtomer.DisplayName` | The Etomer | Triboluminescent Etomer |
 | `Items.Lore.LoreExoMechs.DisplayName` | The Exo Mechanical Trio | The Exo Mechs |
 | `Items.Lore.LoreOldDuke.DisplayName` | The Old Duke | Old Duke |
@@ -233,6 +237,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Weapons.Summon.VengefulSunStaff.DisplayName` | Vengeful Sun Staff | Sun God Staff |
 | `Items.Ammo.VeriumBolt.DisplayName` | Verium Bolt | Verium Bullet |
 | `Items.Accessories.ViciousTonic.DisplayName` | Vicious Tonic | Crimson Flask |
+| `Items.Weapons.Summon.ViridVanguard.DisplayName` | Virid Vanguard | Virid Vangar |
 | `Items.Weapons.Summon.VoidEaterMarionette.DisplayName` | Void Eater Marionette | Staff of the Mechworm |
 | `Items.Accessories.Wings.VoidStriders.DisplayName` | Void Striders | Elysian Tracers |
 | `Items.Placeables.VoidTorch.DisplayName` | Void Torch | Abyss Torch |

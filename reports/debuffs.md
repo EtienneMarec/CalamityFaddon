@@ -1,0 +1,1700 @@
+# Debuffs : pages contre jeu
+
+Généré par `tools/check_debuffs.py`.
+
+## FullFandom : absent (139)
+
+- Acidic Rain Barrel [AcidicRainBarrel] : Irradiated 3 seconds (Shrapnel)<br/>3-5 seconds (Droplet)
+- Acidic Rain Barrel [AcidicRainBarrel] : Poisoned 1-3 seconds (Droplet)
+- Acidic Rain Barrel [AcidicRainBarrel] : Sulphuric Poisoning 1-2 seconds (Droplet)
+- Acidsighter [Acidsighter] (contact) : Acid Venom
+- Arc [Arc] (contact) : Moon Burnt
+- Archmage [Archmage] (contact) : Frostburn
+- Archmage [Archmage] (contact) : Glacial State
+- Avalanche [Avalanche] : Glacial State 0.5 seconds (Ice Bomb)
+- Baby Skeletron Head_exe [BabySkeletronHead] (contact) : Dragon Fire
+- Blast Barrel [BlastBarrel] : On Fire! 4 seconds (Shrapnel)<br/>3-6 seconds (Fire shards)
+- Blissful Bombardier [BlissfulBombardier] : Holy Flames 2 seconds  (Midair bursts)
+- Bouncing Betty [BouncingBetty] : On Fire! 3-6 seconds (flame spark)
+- Carcinogen [Carcinogen] (contact) : Blackout
+- Catastrophe Claycore [CatastropheClaycore] : Frostburn 1.5 seconds (Blue Bolt)
+- Catastrophe Claycore [CatastropheClaycore] : Ichor (debuff) 1 seconds (Yellow Bolt)
+- Catastrophe Claymore [CatastropheClaymore] : Ichor (debuff) 1 seconds (Contact, Yellow Bolt)
+- Catastrophe Claysiphonophore [CatastropheClaysiphonophore] : Frostburn 1.5 seconds (Blue Siphonophore)
+- Celestial Nuke [CelestialNuke] : Electrified 3 seconds (Celestial Bolt)
+- Clamitas [Clamitas] (contact) : Clamity
+- Clockwork Bat [ClockworkBat] (contact) : On Fire!
+- Colossal Squid [ColossalSquid] (contact) : Darkness
+- Colossal Squid [ColossalSquid] (contact) : Obstructed
+- Continental Greatbow [ContinentalGreatbow] : Cursed Inferno 7 seconds (Cursed Arrow)
+- Cosmic Kunai [CosmicKunai] : God Slayer Inferno 1 second (Cosmic Scythe)
+- Cryogen [Cryogen] (contact) : Frozen
+- Cryogen [Cryogen] (contact) : Glacial State 1 second (Ice Bomb)
+- Crystallic Coin Gun [CrystallicCoinGun] : Frostburn 5 seconds (Silver) <br/> 10 seconds (Gold/Platinum)
+- Cumulomenace [Cumulomenace] (contact) : Electrified
+- Death-Needle Stinger [DeathNeedleStinger] : Whispering Death 3 seconds (Stinger)
+- Deathhail Staff [HyperdeathRiftScepter] : Frostburn 1.5 seconds
+- Deathhail Staff [HyperdeathRiftScepter] : On Fire! 3 seconds
+- Dihydrogen Monoxide [DihydrogenMonoxide] (contact) : Wetter
+- Distortion Essence Sphere [DistortionEssenceSphere] (contact) : God Slayer Inferno
+- Distortion Essence Sphere [DistortionEssenceSphere] (contact) : Whispering Death
+- Doctrine Spear [DoctrineSpear] : Daybroken 2 seconds (Sunlight Orb)
+- Dormant Brimseeker [DormantBrimseeker] : Brimstone Flames 3 seconds (Fireballs)
+- Dragoon Drizzlefish [DragoonDrizzlefish] : Brimstone Flames 2 seconds (Main Red Fireball)<br/>1.5 seconds (Split Red Fireball)
+- Dragoon Drizzlefish [DragoonDrizzlefish] : On Fire! 3 seconds (Main Orange Fireball)<br/>2 seconds (Split Orange Fireball)
+- Eidolist [Eidolist] (contact) : Chilled
+- Eidolist [Eidolist] (contact) : Electrified
+- Eidolist [Eidolist] (contact) : Frozen
+- Empyreon [Empyreon] (contact) : Embers of Duality
+- Enchanted Jellyfish [EnchantedJellyfish] (contact) : Jellified 10 seconds
+- Fetid Emesis [FetidEmesis] : Sulphuric Poisoning 1 second (Chunk)
+- Flak Crab [FlakCrab] (contact) : Irradiated
+- Frostbite Blaster [FrostbiteBlaster] : Frostburn 2 seconds (Icicle)
+- Giant Clam [GiantClam] (contact) : Clamity
+- Glacial Slime [GlacialSlime] (contact) : Frozen
+- Gloomy Trident [GloomyTrident] : Electrified 2 seconds (Lightning Bolts)
+- Gloomy Trident [GloomyTrident] : Terror of the Abyss 5 seconds (Mirage's Maelstrom)
+- Goobow [Goobow] : Slime (debuff) 30 seconds (Slime streams)
+- Grand Purification [GrandPurification] : Moon Burnt 4 seconds
+- Hellborn [Hellborn] : On Fire! 6 seconds (Contact with gun)
+- Helstorm [Helstorm] : On Fire! 6 seconds (Contact with gun)
+- Hyperfish [Hyperfish] (contact) : Wyrm Alert
+- Ice Barrage [IceBarrage] : Frostburn 2 seconds (Snowflake)
+- La Ruga [LaRuga] (contact) : Scorinfestation
+- Latcher Mine [LatcherMine] : On Fire! 10 seconds (Fire)
+- Lav_e Rugamarius [LaveRugamariusBody] (contact) : Scorinfestation
+- Lav_e Rugamarius [LaveRugamariusHead] (contact) : Scorinfestation
+- Lav_e Rugamarius [LaveRugamariusTail] (contact) : Scorinfestation
+- Leviatitan [Leviatitan] : Poisoned 5 seconds (Toxic Aqua Blast)
+- Leviatitan [Leviatitan] : Venom 5 seconds (Toxic Aqua Blast)
+- Light Wraith [LightWraith] (contact) : Purified
+- Lion Heart [LionHeart] : Energy Shell Cooldown 45 seconds (After usage)
+- Luminous Corvina [LuminousCorvina] (contact) : Fish Alert
+- Megaskeet [Megaskeet] : Holy Flames 3-6 seconds (Cinder shards)
+- Meowthrower [Meowthrower] : On Fire! 3 seconds
+- Metal Maw [MetalMaw] (contact) : Embers of Civilization
+- Midnight Sun Beacon [MidnightSunBeacon] : Electrified 3 seconds (Sweeping laser beam)
+- Mirage Mallah [MirageMallah] (contact) : Holy Flames
+- Nuclear Terror [NuclearTerror] (contact) : Sulphuric Poisoning
+- Nuclear Terror [NuclearTerror] (contact) : Venom
+- OPFT _Sublimate_ [OPFTSublimate] : Cyanocharge Cooldown 1 minute
+- Onyx Kinsman [OnyxKinsman] (contact) : Creative Shock
+- Onyx Kinsman [OnyxKinsman] (contact) : Slow
+- Pandora_ the Hypnotized Witch [Pandora] (contact) : Daybroken
+- Pandora_ the Hypnotized Witch [Pandora] (contact) : Marked
+- Pandora_ the Hypnotized Witch [Pandora] (contact) : Shadowflame
+- Pearl God [PearlGod] : Frostburn 8 seconds (Frostspark bullet)
+- Pearl God [PearlGod] : Glacial State 4 seconds (Frostspark bullet)
+- Pearl God [PearlGod] : On Fire! 8 seconds (Frostspark bullet)
+- Plague Emperor [PlagueEmperor] (contact) : Plague
+- Plantation Staff [PlantationStaff] : Venom 5 seconds (Contact)<br/>3 seconds (Green seed shotgun)
+- Polyphemalus [Polyphemalus] (contact) : On Fire!
+- Prominence [Prominence] : Whispering Death
+- Providence_ the Profaned Goddess [Providence] (contact) : Holy Flames
+- Providence_ the Profaned Goddess [Providence] (contact) : Holy Inferno
+- Providence_ the Profaned Goddess [Providence] (contact) : Icarus' Folly
+- Providence_ the Profaned Goddess [Providence] (contact) : Moon Burnt
+- R_OST [ROST] (contact) : Dazed
+- Radiator [Radiator] (contact) : Irradiated
+- Radiator [Radiator] (contact) : Poisoned
+- Ravager [RavagerBody] (contact) : aichmomania
+- Revolvin_ Mc_Coy [RevolvinMcCoy] : Armor Crunch 5 seconds (Stone Bullet)
+- Sea King [SeaKing] (contact) : Clammed
+- Seadragon [Seadragon] : On Fire! 3-6 seconds (Fire shards)
+- Septic Skewer [SepticSkewer] : Venom 2 seconds (Bacteria)
+- Sepulcher [SepulcherHead] (contact) : Abyssal Flames
+- Shockstorm Shuttle [ShockstormShuttle] (contact) : Electrified
+- Sky Lacian [SkyLacian] (contact) : Evercold
+- Sky Lacian [SkyLacian] (contact) : Shark Mistake
+- Soma Prime [SomaPrime] : Shred 6 seconds
+- Spectralstorm Cannon [SpectralstormCannon] : On Fire! 5 seconds (Flares) (66.67% chance)<br/>10 seconds (Flares) (33.33% chance)
+- Spent Fuel Container [SpentFuelContainer] : Irradiated 5 seconds (Explosion)<br/>10 seconds (Stealth Strike Explosion)
+- Starborn Princess [StarbornPrincess] (contact) : God Slayer Inferno
+- Starborn Princess [StarbornPrincess] (contact) : Holy Flames
+- Starfall [StarShower] : Ancient Astral Blight 3 seconds
+- Starfall [Starfall] : Ancient Astral Blight 3 seconds
+- Stratosoul [Stratosoul] (contact) : Shark Mistake 20 seconds
+- Stratosoul [Stratosoul] (contact) : Soul Circle until all the souls around are dead
+- Subduction Slicer [SubductionSlicer] : Daybroken 2 seconds (Pillar)
+- Supreme Calamitas [SupremeCalamitas] (contact) : Abyssal Flames
+- Terra Flameburster [WildfireBloom] : Cursed Inferno 1.5 seconds
+- The Cauldron [TheCauldron] (contact) : Infernal
+- The Devourer of Gods [DevourerofGodsHead] (contact) : Extreme Gravity
+- The Devourer of Gods [DevourerofGodsHead] (contact) : Warped
+- The Fallen Ascended Master_ Xeroc [XerocBoss] (contact) : Putrid Annihilation
+- The General [TheGeneral] (contact) : Cursed Inferno 2 seconds (Green gift bag)
+- The General [TheGeneral] (contact) : On Fire! 5 seconds (Red gift bag)
+- The Hive [TheHive] : Plague 3 seconds (Bee RPG, Hive Bomb, Goliath Rocket, Bee Bomb, Goliath Bomb, Hive RPG, Stinger Rocket, Hive Nuke, Disease Ordnance, Goliath Warhead, Hive Rocket, Stinger Mortar, Plague Warhead, Plague Grenade, Disease RPG)
+- The Starborn Moth [StarbornMoth] (contact) : God Slayer Inferno
+- The Starborn Moth [StarbornMoth] (contact) : Moon Burnt
+- The Swarmer [TheSwarmer] : Poisoned 2 seconds (Wasp)
+- The Swarmer [TheSwarmer] : Venom 1 seconds (Wasp)
+- The Unimaginable Deity_ Yald_xoroath [Yaldxoroath] (contact) : Abyssal Light
+- The Unimaginable Deity_ Yald_xoroath [Yaldxoroath] (contact) : Total Annihilation
+- The Wall of Bronze [TheWallofBronze] (contact) : Embers of Civilization
+- The Wall of Bronze [TheWallofBronze] (contact) : Horrified
+- Tome of Fates [Apathanull] : Brimstone Flames 3 seconds (Brimstone tentacle)
+- True Tyrant_s Ultisword [DefiledGreatsword] : Holy Flames 3 seconds (Yellow blades)
+- Universal Genesis [UniversalGenesis] : God Slayer Inferno 3 seconds (Star)
+- Universe Splitter [UniverseSplitter] : Moon Burnt 4 seconds (Huge Beam)
+- Universe Splitter [UniverseSplitter] : Universe Splitter Cooldown 45 seconds (After usage)
+- Utensil Poker [UtensilPoker] : Bleeding 5 seconds (Fork)
+- Valediction [Valediction] : Wet 10 seconds (Typhoon)
+- Vigilance [Vigilance] : Brimstone Flames 3 seconds (Dart)
+- Wrath of the Gods [WrathoftheGods] : Vulnerability Hex 4 seconds (Traitorous Deathray)
+- Zeratros [Zeratros] (contact) : Crush Depth
+
+## FullFandom : durée (23)
+
+- Aestheticus [Aestheticus] : Vaporfied page 2.5 seconds (main)<br/>1 second (split)<br/>1 second (melee), jeu 2 s
+- Caustic Edge [TaintedBlade] : Venom page 2 seconds, jeu 4 s
+- Caustic Staff [CausticStaff] : Cursed Inferno page 1-3 seconds, jeu 1.35/2.38333 s
+- Caustic Staff [CausticStaff] : Ichor (debuff) page 1-3 seconds, jeu 1.68333/2.83333 s
+- Caustic Staff [CausticStaff] : Marked page 1-3 seconds, jeu 2.06667/2.08333 s
+- Caustic Staff [CausticStaff] : On Fire! page 1-3 seconds, jeu 1.03333/1.58333 s
+- Caustic Staff [CausticStaff] : Venom page 1-3 seconds, jeu 1.7/1.81667 s
+- Clothier_s Wrath [ClothiersWrath] : Shadowflame page 10 seconds, jeu 7 s
+- Contaminated Bile [ContaminatedBile] : Irradiated page 4 seconds, jeu 3 s
+- Doctrine Spear [DoctrineSpear] : Frostburn page 2 seconds (Eleum Orb), jeu 3 s
+- Doctrine Spear [DoctrineSpear] : Plague page 2 seconds (Babil Orb), jeu 3 s
+- Elemental Eruption [ChromaticEruption] : Elemental Mix page 2 seconds, jeu 20 s
+- Exoblade [Exoblade] : Exo Freeze page 30 seconds, jeu 0.5 s
+- Galaxy Smasher [GalaxySmasher] : Frostburn page 10 seconds (Nebula lasers), jeu 1.5 s
+- Galaxy Smasher [GalaxySmasher] : On Fire! page 10 seconds (Nebula lasers), jeu 3 s
+- Grand Purification [GrandPurification] : Betsy's Curse page 10 seconds (Holy Nova Explosion), jeu 2 s
+- Icebreaker [Icebreaker] : Glacial State page 3 seconds (Explosion), jeu 1 s
+- Nettlevine Greatbow [NettlevineGreatbow] : Venom page 1-8 seconds (Venom Arrow), jeu 10 s
+- Recitation of the Beast [RecitationoftheBeast] : Shadowflame page 1..5 seconds, jeu 1.5 s
+- Scorched Earth [ScorchedEarth] : On Fire! page 2 seconds (Flames), jeu 4.91667/5.58333 s
+- Stellar Contempt [StellarContempt] : Moon Burnt page 4 seconds (Hammer during night), jeu 3 s
+- Totality Breakers [TotalityBreakers] : On Fire! page 4 seconds (tar projectiles)<br/>2 seconds (lingering flames), jeu 5 s
+- True Caustic Edge [TrueCausticEdge] : Poisoned page 5 seconds (Contact)<br/>3 seconds (Projectile), jeu 2.5 s
+
+## FullFandom : en plus (216)
+
+- Abandoned Slime Staff [AbandonedSlimeStaff] : Astral Jelly 60 s
+- Abyssal Warhammer [AbyssalWarhammer] : Frostbite 5 s
+- Acid Gun [AcidGun] : Irradiated 2 s
+- Adamantite Throwing Axe [AdamantiteThrowingAxe] : Electrified 3 s
+- Aergian Technistaff [AergianTechnistaff] : Aergia Neuron 0.0333333 s
+- Ancient Ice Chunk [AncientIceChunk] : Ice Clasper 0.0333333 s
+- Aquatic Scourge [AquaticScourgeHead] (contact) : Irradiated 8 s
+- Aquatic Seeker [AquaticSeekerHead] (contact) : Acid Venom 2 s, Bleeding 2 s
+- Ark of the Ancients [TrueArkoftheAncients] : error ArithmeticException 0 s
+- Ark of the Cosmos [ArkoftheCosmos] : error KeyNotFoundException 0 s
+- Ark of the Elements [ArkoftheElements] : Elemental Mix 1 s, error ArithmeticException 0 s
+- Axisdriver [Axisdriver] : Brimstone Flames 2 s
+- Bad Apple [BadApple] : Utsuho Reiuji 0.0333333 s
+- Barinade [Barinade] : Electrified 1 s
+- Barinautical [Barinautical] : Electrified 1 s
+- Belladonna Spirit Staff [BelladonnaSpiritStaff] : Belladonna Spirit 0.0333333 s
+- Black Hawk Remote [BlackHawkRemote] : Black Hawk 60 s
+- Blight Slime [CrimulanBlightSlime] (contact) : Darkness 4 s
+- Blood Clot Staff [BloodClotStaff] : Blood Clot 0.0333333 s
+- Breakthrough [Breakthrough] : Glacial State 2 s
+- Calamari_s Lament [CalamarisLament] : Calamari 0.0333333 s
+- Caustic Claw [CausticClaw] : Shadowflame 7.95 s, Irradiated 3 s
+- Caustic Staff [CausticStaff] : Caustic Dragon 0.0333333 s
+- Celestus [Celestus] : Miracle Blight 5 s
+- Cinder Blossom Staff [CinderBlossomStaff] : Cinder Blossom 0.0333333 s
+- Cirnogenic Staff [CirnogenicStaff] : Ice Star 0.0333333 s
+- Clamor Noxus [ClamorNoxus] : Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s, Brimstone Flames 2 s
+- Cold Divinity [GlacialEmbrace] : Glacial Embrace 0.0333333 s
+- Consequences of Power [ConsequencesofPower] : PW-MK1 0.0333333 s
+- Continental Greatbow [ContinentalGreatbow] : On Fire! 3 s
+- Corrosive Eye Staff [CorrosiveEyeStaff] : Irradiated 2 s, Corrosive Eye 0.0333333 s
+- Corroslime Staff [BlightedSlimeStaff] : Blighted Slime 60 s
+- Corroslime Staff [CorroslimeStaff] : Corroslime 0.0333333 s
+- Corvid Harbinger Staff [CorvidHarbringerStaff] : Raven 60 s
+- Cosmic Discharge [CosmicDischarge] : Cosmic Freeze 5 s
+- Cosmic Guardian [CosmicGuardianBody] (contact) : God Slayer Inferno 2 s, Darkness 2 s
+- Cosmic Guardian [CosmicGuardianHead] (contact) : God Slayer Inferno 3 s, Darkness 3 s
+- Cosmic Guardian [CosmicGuardianTail] (contact) : God Slayer Inferno 1.5 s, Darkness 1.5 s
+- Cosmic Immaterializer [CosmicImmaterializer] : Cosmic Energy 0.0333333 s
+- Cosmic Rainbow [CosmicRainbow] : Moon Burnt 2.5 s, Daybroken 2.5 s
+- Cosmic Viper Engine [CosmicViperEngine] : Cosmic Viper 60 s
+- Cosmilamp [Cosmilamp] : Cosmilamp 60 s
+- Creature Capsule [CreatureCapsule] : error IndexOutOfRangeException 0 s
+- Crimslime Staff [CrimslimeStaff] : Crimslime 0.0333333 s
+- Cryocore [CryocoreLarge] (contact) : Frostburn 1.5 s, Chilled 1 s
+- Cryocore [CryocoreSmall] (contact) : Frostburn 1.5 s, Chilled 1 s
+- Cultist Assassin [RenegadeWarlock] (contact) : Brimstone Flames 2 s
+- Daedalus Golem Staff [DaedalusGolemStaff] : Daedalus Golem 60 s
+- Dank Staff [DankStaff] : Dank Creeper 60 s
+- Dazzling Stabber Staff [DazzlingStabberStaff] : Dazzling Stabber 0.0333333 s
+- Dead Star_s Laser Rifle [DeadStarsLaserRifle] : Glacial State 2 s
+- Deathstare Rod [DeathstareRod] : Miniature Eye of Cthulhu 60 s
+- Deepsea Staff [DeepseaStaff] : Aquatic Star 60 s
+- Despair Stone [DespairStone] (contact) : Brimstone Flames 2 s
+- Devil of Vehemence [DevilofVehemence] (contact) : Brimstone Flames 3 s
+- Dihydrogen Monoxide [DihydrogenMonoxide] (contact) : Wet 20 s
+- Divine Hunters Staff [DivineHuntersStaff] : Divine Hunters 0.0333333 s
+- Divine Intervention [DivineIntervention] : Holy Flame 5 s
+- Doctrine Spear [DoctrineSpear] : Ichor 3 s
+- Dormant Brimseeker [DormantBrimseeker] : Brimseeker 60 s
+- Dragonblood Disgorger [DragonbloodDisgorger] : Skeletal Dragons 60 s
+- Dragoon Drizzlefish [DragoonDrizzlefish] : Hellfire 0.666667 s
+- Drataliornus [Drataliornus] : Dragonfire 2 s
+- EXO-LOTL Staff [EXOLOTLStaff] : EXO-LOTL 0.0333333 s
+- Ecological Collapse [EcologicalCollapse] : Electrified 1 s
+- Eidolon Wyrm [EidolonWyrmHead] (contact) : Crush Depth 5 s
+- Elemental Axe [LegionofCelestia] : Celestial Axe 60 s
+- Elemental Eruption [ElementalEruption] : Plague 2 s, Brimstone Flames 2 s, On Fire! 4 s, Frostburn 2 s
+- Elemental Ray [Nucleosynthesis] : On Fire! 3 s
+- Elusive Feather [ElusiveFeather] : On Fire! 5 s, Hellfire 5 s, Frostburn 5 s, Frostbite 5 s, Cursed Inferno 5 s, Poisoned 5 s, Acid Venom 5 s, Shadowflame 5 s, Daybroken 5 s, Bleeding 5 s, Astral Infection 5 s, Banishing Fire 5 s, Brain Rot 5 s, Brimstone Flames 5 s, Burning Blood 5 s, Crush Depth 5 s, Dragonfire 5 s, Elemental Mix 5 s, God Slayer Inferno 5 s, Holy Flames 5 s, Holy Inferno 5 s, Irradiated 5 s, Miracle Blight 5 s, Moon Burnt 5 s, Plague 5 s, Riptide 5 s, Sage Poison 5 s, Sulphuric Poisoning 5 s, Vaporfied 5 s, Vulnerability Hex 5 s, Voidfrost 5 s, Laceration 5 s, Heavy Bleeding 5 s, Shred 5 s, Withered 5 s, Demonic Flames 5 s, Searing Lava 5 s, Static Discharge 5 s, Vermillion Flux 5 s
+- Endo Hydra Staff [EndoHydraStaff] : Endo Hydra 60 s
+- Endogenesis [Endogenesis] : Endo Cooper 60 s
+- Energy Staff [EnergyStaff] : Holy Flames 3 s
+- Energy Staff [SanctifiedSpark] : error ArithmeticException 0 s
+- Entropy_s Vigil [EntropysVigil] : Entropy's Vigil 60 s
+- Equanimity [Equanimity] : Confused 0.5 s
+- Eradicator [DimensionTearingDisk] : God Slayer Inferno 1.5 s
+- Esserwyrm [EsserwyrmHead] (contact) : Evercold 5 s
+- Ethereal Subjugator [EtherealSubjugator] : Phantom 0.0333333 s
+- Exactory Dartshooter [ExactoryDartshooter] : On Fire! 3 s, Hellfire 3 s, Cursed Inferno 3 s, Brimstone Flames 3 s, Holy Flames 3 s, God Slayer Inferno 3 s, Dragonfire 3 s
+- Excelsus [MawOfInfinity] : God Slayer Inferno 1.5 s
+- Exoblade [Exoblade] : Plague 3 s, Ichor 3 s, Cursed Inferno 3 s, Brimstone Flames 3 s
+- Eye of Light [EyeofLight] : Eye of Light 0.0333333 s
+- Eye of Night [EyeOfNight] : Eye of Night 60 s
+- Fakenado Staff [FakenadoStaff] : Fakenado 0.0333333 s
+- Flesh of Infidelity [FleshOfInfidelity] : Flesh Ball 0.0333333 s
+- Flowers of Mortality [FlowersOfMortality] : Flowers of Mortality 60 s
+- Forgotten Apex Wand [ForgottenApexWand] : Ancient Mineral Shark 60 s
+- Fracture Staff [FractureStaff] : Fractal Crawler 0.0333333 s
+- Fractured Ark [FracturedArk] : error ArithmeticException 0 s
+- Frost Blossom Staff [FrostBlossomStaff] : Frost Blossom 60 s
+- Frostbite Blaster [FrostbiteBlaster] : Frostbite 2 s
+- Fuel Cell Bundle [FuelCellBundle] : Mini Plaguebringer 60 s
+- Gamma Heart [GammaHeart] : Gamma Hydra 60 s
+- Gastric Belcher Staff [GastricBelcherStaff] : Gastric Aberration 60 s
+- Giant Squid [GiantSquid] (contact) : Crush Depth 3 s, Darkness 3 s
+- Godspawn Helix Staff [StarspawnHelixStaff] : Astral Infection 2 s, Astral Probe 60 s
+- Grave Grimreaver [GraveGrimreaver] : Confused 3 s, Cursed Inferno 3 s
+- Gravitonomy Pike [GravitonomyPike] : Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s
+- Grax [Grax] : Grax Boost 15 s
+- Gulper Eel [GulperEelHead] (contact) : Crush Depth 5 s
+- Hailberd [Hailberd] : Frostburn 3 s
+- Hailstorm [Hailstorm] : Frostburn 2 s
+- Hardened Honeycomb [HardenedHoneycomb] : Honey 5 s
+- Haunted Scroll [HauntedScroll] : Haunted Dishes 60 s
+- Hell_s Bells [HellsBells] : Obsidian bell 0.0333333 s
+- Hellrain Staff [HellrainStaff] : Infernal 2 s
+- Herring Staff [HerringStaff] : Herring 0.0333333 s
+- Heterochromia [Heterochromia] : Cursed Inferno 7 s, Shadowflame 2.45 s
+- Holy Mackerel Staff [HolyMackerelStaff] : Holy Mackerel 0.0333333 s
+- Hot Ball [HotBall] : Infernal 2 s
+- Ice Barrage [IceBarrage] : Frostbite 2 s
+- Igneous Exaltation [IgneousExaltation] : Igneous Blade 0.0333333 s
+- Infected Remote [InfectedRemote] : Virili 60 s
+- Inferna Cutter [InfernaCutter] : Hellfire 5 s
+- Infernum Kris [InfernumKris] : Fallen Human 0.0333333 s
+- Infested Clawmerang [InfestedClawmerang] : Mushy 12 s
+- Jet Engine [JetEngine] : Onyx Fist 0.0333333 s
+- Justice and Splendor [JusticeandSplendor] : Holy Flame 5 s
+- Magical Conch [EnchantedConch] : Hermit Crab 60 s
+- Magmadrop Staff [MagmadropStaff] : Infernal 2 s
+- Mambel-Jambo [MambelJambo] : Bleeding 5 s, Armor Crunch 3 s, Midas 5 s, Ichor 5 s
+- Mechawyrm [MechawyrmHead] (contact) : Embers of Duality 5 s
+- Megalodon [Megalodon] : Wet 4 s
+- Melt Staff [MeltStaff] : Infernal 2 s, Molten Creeper 0.0333333 s
+- Metastasis [Metastasis] : Sepulcher 60 s
+- Midnight Sun Beacon [MidnightSunBeacon] : Midnight Sun UFO 60 s
+- Monkey Darts [MonkeyDarts] : Acid Venom 3 s
+- Moray Eel [MorayEel] (contact) : Acid Venom 1.5 s
+- Mounted Scanner [MountedScanner] : Mounted Scanner 60 s
+- Mourningstar [Mourningstar] : On Fire! 3 s
+- Mycelial Claws [MycelialClaws] : Mushy 6 s
+- Mythril Knife [MythrilKnife] : Poisoned 5 s
+- OPFT _Sublimate_ [OPFTSublimate] : Cyanocharged 10 s
+- Oarfish [OarfishHead] (contact) : Crush Depth 1.5 s
+- Oracle Headphones [OracleHeadphones] : Futaba 0.0333333 s
+- Orthocera [Orthocera] (contact) : Irradiated 3 s
+- Outplanetary Dartshooter [OutplanetaryDartshooter] : Holy Flames 3 s, Frostburn 3 s, Plague 3 s, Brimstone Flames 3 s
+- Overloaded Soldier [OverloadedSoldier] (contact) : Armor Crunch 2 s
+- Palladium Javelin [PalladiumJavelin] : Rapid Healing 5 s
+- Pandora_s Chest [PandorasChest] : Whispering Death 2 s, Cursed Inferno 5 s, Shadowflame 5 s, Temporal Sadness 5 s, Exo Freeze 1 s, Frostburn 1 s, Plague 3 s, Acid Venom 3 s, Opened Pandora's Chest 0.0333333 s
+- Perdition [Perdition] : Perdition 0.0333333 s
+- Perfect Light [PerfectLight] : Infernal 2 s
+- Phlegm [Phlegm] : Slow 2 s
+- Plague Caller MK III [PlagueCallerMKIII] : Plague Emperor 0.0333333 s
+- Plantation Staff [PlantationStaff] : Plantation 0.0333333 s
+- Planterror Staff [PlanterrorStaff] : Guntera 0.0333333 s
+- Pole Warper [PoleWarper] : Pole Warper 60 s
+- Prism Destroyer [PrismDestroyer] : Prism Sword 0.0333333 s
+- Profaned Nucleus [ProfanedNucleus] : Holy Flames 3 s
+- Puff Shroom [PuffShroom] : Puff Warrior 60 s
+- Pulse Dragon [PulseDragon] : Electrified 3 s
+- Quadlens Staff [QuadlensStaff] : Frostburn 2 s, Poisoned 2 s, Electrified 2 s, On Fire! 2 s, Elemental Eye Mass 0.0333333 s
+- Ravager [RavagerBody] (contact) : Armor Crunch 8 s, Poisoned 5 s
+- Relic of Ruin [RelicofRuin] : Ichor 5 s, Marked 5 s
+- Resurrection Butterfly [ResurrectionButterfly] : Resurrection Butterfly 60 s
+- Rods from God [RodsfromGod] : On Fire! 3 s
+- SDOMG [SDOMG] : Slow 0.0333333 s, On Fire! 0.0333333 s, Oiled 0.0333333 s
+- Sand Sharknado Staff [SandSharknadoStaff] : Sandnado 60 s
+- Saros Possession [SarosPossession] : Saros Possession 0.0333333 s
+- Scab Ripper [ScabRipper] : Baby Blood Crawler 60 s
+- Scramodogen [Scramodogen] (contact) : Frostburn 3 s
+- Sea Urchin [SeaUrchin] (contact) : Acid Venom 2 s
+- Seabound Staff [BrittleStarStaff] : Brittle Star 0.0333333 s
+- Seabound Staff [SeaboundStaff] : Brittle Star 0.0333333 s
+- Seismic Hampick [SeismicHampick] : Hellfire 5 s
+- Shadow_s Descent [ShadowsDescent] : Demonic Flames 5 s, God Slayer Inferno 10 s, Moon Burnt 20 s
+- Shardlight Pickaxe [ShardlightPickaxe] : Frostbite 5 s
+- Shellfish Staff [ShellfishStaff] : Shellfish 60 s
+- Shock Grenade [DoomsdayDevice] : error ArithmeticException 0 s
+- Shock Grenade [ShockGrenade] : Galvanic Corrosion 1 s
+- Shroomerang [Shroomerang] : Mushy 12 s
+- Sirius [Sirius] : Sirius 0.0333333 s
+- Skyalcon Spallation [SkyalconSpallation] : Skyalcon Drone 0.0333333 s
+- Snake Eyes [SnakeEyes] : Electrified 3 s, Snake Eyes 0.0333333 s
+- Snowgrave [Snowgrave] : error IndexOutOfRangeException 0 s
+- Spyker [Spyker] : Acid Venom 3 s
+- Squirrel Count Staff [SquirrelCountStaff] : On Fire! 3 s
+- Squirrel King Staff [SquirrelKingStaff] : Holy Flames 3 s
+- Squirrel Prince Staff [SquirrelPrinceStaff] : Holy Flames 3 s, On Fire! 3 s
+- Staff of Necrosteocytes [StaffOfNecrosteocytes] : Small Skeleton 60 s
+- Staff of the Mechworm [VoidEaterMarionette] : Void Eater Marionette 60 s
+- Star Swallower Containment Unit [AqueousHunterDrone] : Star Swallower 0.0333333 s
+- Starfall [StarShower] : Astral Infection 3 s
+- Starfall [Starfall] : Astral Infection 3 s
+- Storm Weaver [StormWeaverHead] (contact) : Electrified 4 s
+- Stormjaw Staff [StormjawStaff] : Baby Stormlion 60 s
+- Sun God Staff [VengefulSunStaff] : Solar God Spirit 0.0333333 s
+- Sun Spirit Staff [SunSpiritStaff] : Solar Spirit 0.0333333 s
+- Supreme Cryogen [SupremeCryogen] (contact) : Frostbite 5 s
+- Tactical Plague Engine [TacticalPlagueEngine] : Tactical Plague Engine 60 s
+- Tectonic Truncator [TectonicTruncator] : Hellfire 5 s
+- Temporal Umbrella [TemporalUmbrella] : Magic Hat 0.0333333 s
+- Terreye Staff [TerreyeStaff] : Terreyes 0.0333333 s
+- The Devourer of Gods [DevourerofGodsHead] (contact) : God Slayer Inferno 5 s, Whispering Death 10 s
+- The Dreaming Ghost [TheDreamingGhost] : Resurrection Butterfly 0.0333333 s
+- The Inflator_s Controller [TheInflatorsController] : Bloonarius' presence 0.0333333 s
+- The Melter [TheMelter] (contact) : Poisoned 5 s
+- The Slime God [SlimeGodCore] (contact) : Slow 3 s
+- True Tyrant_s Ultisword [DefiledGreatsword] : Tyrant's Fury 5 s
+- Tundra Flame Blossoms Staff [TundraFlameBlossomsStaff] : Tundra Flame Blossom 0.0333333 s
+- Twisted Netherite Sword [TwistedNetheriteSword] : error IndexOutOfRangeException 0 s
+- Tyrant Yharim_s Ultisword [BlightedCleaver] : Tyrant's Fury 3 s
+- Utensil Poker [UtensilPoker] : Heavy Bleeding 5 s
+- Vesuvius [Vesuvius] : Molten 6 s
+- Vigilance [Vigilance] : Soul Seeker 60 s
+- Vile Feeder [VileFeeder] : Vile Feeder 60 s
+- Viral Sprout [ViralSprout] : Sage Spirit 60 s
+- Virid Vangar [ViridVangar] : Virid Vangar 0.0333333 s
+- Vitreomance [Vitreomance] : Miracle Blighted Eyes 0.0333333 s
+- Vivid Clarity [VividClarity] : Miracle Blight 5 s
+- Void Concentration Staff [VoidConcentrationStaff] : Concentrated Void 2 s
+- Wither Blossoms Staff [WitherBlossomsStaff] : Wither Blossoms 0.0333333 s
+- Wulfrum Controller [WulfrumController] : Wulfrum Droid 60 s
+- XB-_ Hekate [XBHekate] : Exo Freeze 0.5 s
+- Yharon_s Kindle Staff [YharonsKindleStaff] : Fiery Draconid 60 s
+
+## FullFandom : arme sans effet au test (260)
+
+- Abyss Shocker [AbyssShocker] : Electrified 2 seconds
+- Abyssal Warhammer [AbyssalWarhammer] : Frostburn 5 seconds
+- Abysscent Pistol [AbysscentPistol] : Crush Depth 2 seconds
+- Ace_s Low [AcesLow] : On Fire! 2 seconds
+- Acid Round [BubonicRound] : Plague 3 seconds
+- Aflaming Crystalliser [AflamingCrystalliser] : On Fire! 8 seconds
+- Alula Australis [AlulaAustralis] : Astral Infection (debuff) 3 seconds
+- Apotheosis [Apotheosis] : Armor Crunch 10 seconds
+- Apotheosis [Apotheosis] : Demon Flames 10 seconds
+- Apotheosis [Apotheosis] : Exo Freeze 2 seconds
+- Apotheosis [Apotheosis] : God Slayer Inferno 10 seconds
+- Aquarel Pistol [AquarelPistol] : Frostbite 2 seconds
+- Aquarel Pistol [AquarelPistol] : Suffocation 2 seconds
+- Aquarel Pistol [AquarelPistol] : Wet 2 seconds
+- Arctic Arrow [ArcticArrow] : Glacial State 0.5 seconds
+- Arctic Bear Paw [ArcticBearPaw] : Confused 1-3.98 seconds
+- Arctic Bear Paw [ArcticBearPaw] : Frostburn 3 seconds
+- Arctic Bear Paw [ArcticBearPaw] : Glacial State 0.5 seconds
+- Arkflammator [Arkflammator] : Noctactricity 5 seconds
+- Astral Axe [AstralAxe] : Astral Infection (debuff) 5 seconds
+- Astral Hammer [AstralHammer] : Astral Infection (debuff) 5 seconds
+- Astral Lash [AstralLash] : Astral Infection (debuff) 3 seconds
+- Bleeding Influx [BleedingInflux] : Hemorrhaging 2.5 seconds (Tooth)
+- Blight Spewer [BlightSpewer] : Plague 4 seconds
+- Blood Boiler [BloodBoiler] : Brimstone Flames 4 seconds
+- Blood Boiler [BloodBoiler] : Burning Blood 4 seconds
+- Bloodfire Arrow [BloodfireArrow] : Brimstone Flames 3 seconds
+- Bonebreaker [Bonebreaker] : Armor Crunch 4 seconds (Javelin)<br/>1 second (Shrapnel)
+- Bonebreaker [Bonebreaker] : Penetrated 4 seconds (Javelin)
+- Bonebreaker [Bonebreaker] : Venom 4 seconds (Javelin)<br/>1 second (Shrapnel)
+- Brimlance [Brimlance] : Brimstone Flames 4 seconds (Explosions)<br/>2 seconds (Flames)
+- Brimrose Staff [BrimroseStaff] : Brimstone Flames 2 seconds
+- Brimstone Flameblaster [BrimstoneFlameblaster] : Brimstone Flames 3 seconds
+- Calamitous Vortex [CalamitousVortex] : Exo Freeze 0.5 seconds
+- Calamitous Vortex [CalamitousVortex] : Frostburn 2.5 seconds
+- Calamitous Vortex [CalamitousVortex] : Holy Flames 2 seconds
+- Calamitous Vortex [CalamitousVortex] : On Fire! 3 seconds
+- Catastrophe Clayscore [CatastropheClayscore] : Frostburn 2 seconds (Contact)<br/>1.5 seconds (Blue Bolt)
+- Catastrophe Clayscore [CatastropheClayscore] : Ichor (debuff) 1 seconds (Contact, Yellow Bolt)
+- Catastrophe Clayscore [CatastropheClayscore] : On Fire! 3 seconds (Contact)<br/>2 seconds (Red Bolt)
+- Catastrophe Clayspore [CatastropheClayspore] : Frostburn 1.5 seconds (Blue Spore)
+- Catastrophe Clayspore [CatastropheClayspore] : Ichor (debuff) 1 seconds (Yellow Spore)
+- Catastrophe Clayspore [CatastropheClayspore] : On Fire! 2 seconds (Red Spore)
+- Celesticus [Celesticus] : Vaporfied 2.5 seconds
+- Chain Spear [ChainSpear] : Abyssal Flames 3 seconds
+- Chain Spear [ChainSpear] : Burning Blood 2 seconds
+- Chemicircle [Chemicircle] : Cancer 5 seconds (Gas)
+- Cirrhotipede [Cirrhotipede] : Oiled 5 seconds
+- Cirrhotipede [Cirrhotipede] : Plague 10 seconds
+- Clam Crusher [ClamCrusher] : Eutrophication 1-2 seconds
+- Cold Divinity [GlacialEmbrace] : Frostburn 5 seconds
+- Cored Line [CoredLine] : Evercold 5 seconds
+- Corrupt Hypno Flute [CorruptHypnoFlute] : Corrupt Hypnotization 7 seconds (Red Music Notes)
+- Cosmic Shiv [CosmicShiv] : Brimstone Flames 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Shiv [CosmicShiv] : Frostburn 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Shiv [CosmicShiv] : God Slayer Inferno 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Shiv [CosmicShiv] : Holy Flames 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Viper Engine [CosmicViperEngine] : God Slayer Inferno 3 seconds (Concussion Missile)<br/>2 seconds (Homing, Splitting Rocket)<br/>1 second (Shrapnel)
+- Crius Prime [CriusPrime] : Holy Flames 1.5 seconds
+- Crustalline [Crustalline] : Vaporfied 1.5 seconds
+- Cryophobia [Cryophobia] : Frostburn 3 seconds (Cryo Blast)<br/>2 seconds (Icicle)
+- Cryophobia [Cryophobia] : Glacial State 0.5 seconds (Cryo Blast)
+- Crystal Flare Staff [CrystalFlareStaff] : Frostburn 3 seconds
+- Cursed Capper [CursedCapper] : Cursed Inferno 4 seconds
+- Deathwind [ThreadOfEradication] : Frostburn 1.5 seconds (Nebula Arrows)
+- Deathwind [ThreadOfEradication] : On Fire! 3 seconds (Nebula Arrows)
+- Decomposition [Decomposition] : Plague 1 second (Bee)
+- Deep Sea Dumbbell [DeepSeaDumbbell] : Crush Depth 2 seconds
+- Dethermination [Dethermination] : Reactive Flames 2 seconds
+- Devil_s Sunrise [DevilsSunrise] : Brimstone Flames 3 seconds
+- Diseased Pike [DiseasedPike] : Plague 5 seconds (Spear)<br/>3 seconds (Seeker)
+- Dragon Pow [DragonPow] : Abyssal Flames 3 seconds (Flail, Red spark)
+- Dragon Pow [DragonPow] : Daybroken 3 seconds (Flail, Orange spark)
+- Dragon Pow [DragonPow] : Holy Flames 3 seconds (Flail, Yellow spark)
+- Driftorcher [Driftorcher] : On Fire! 6 seconds (Explosion)
+- Duet Hit [DuetHit] : Frostbite 5 seconds
+- Duet Hit [DuetHit] : Hellfire 5 seconds
+- Earthen Pike [EarthenPike] : Armor Crunch 4 seconds (Spear)<br/>1 second (Fossil shard)
+- Electrical Discharge [ElectricalDischarge] : Frostburn 3 seconds
+- Electrical Discharge [ElectricalDischarge] : Glacial State 1 second (Flail)<br/>Infinite while near player and player has Cosmic Freeze buff
+- Electrical Discharge [ElectricalDischarge] : Withered 3 seconds
+- Elemental Lance [VanishingPoint] : Elemental Mix 2 seconds
+- Elemental Saw Launcher [ElementalSawLauncher] : Elemental Mix 1.5 seconds
+- Elemental Shiv [Lightspeed] : Elemental Mix 2 seconds
+- Elysian Arrow [ElysianArrow] : Holy Flames 3 seconds (Arrow)
+- Enhanced Nano Round [EnhancedNanoRound] : Confused 5 seconds
+- Everglade Spray [EvergladeSpray] : Cursed Inferno 5 seconds
+- Everglade Spray [EvergladeSpray] : Ichor (debuff) 10 seconds
+- Exo Gladius [ExoGladius] : Miracle Blight 0.5 seconds
+- Exotic Beacon [ExoticBeacon] : Elemental Mix
+- Exterminative Dart [ExterminativeDart] : God Slayer Inferno 2 seconds (The dart)
+- Exterminative Dart [ExterminativeDart] : Stardust Anomaly 2 seconds (The stardust dart)
+- Exterminator [Exterminator] : Noctactricity 5 seconds
+- Fallen Paladin_s Hammer [FallenPaladinsHammer] : Brimstone Flames 4 seconds (Hammer)
+- Fallen Paladin_s Hammer [FallenPaladinsHammer] : On Fire! 3 seconds (Explosion)
+- Fault Line [FaultLine] : On Fire! 4 seconds (Yoyo)<br/>3 seconds (Explosion)
+- Firestorm Cannon [FirestormCannon] : On Fire! 5 seconds (66.67% chance)<br/>10 seconds (33.33% chance)
+- First Crescent [FirstCrescent] : Moon Burnt 5 seconds
+- Flah Round [FlahRound] : Flahmes 3 seconds (Explosion)
+- Flak Toxicannon [FlakToxicannon] : Irradiated 4 seconds (Blast)<br/>3 seconds (Droplet)
+- Flak Toxicannon [FlakToxicannon] : Sulphuric Poisoning 4 seconds (Blast)
+- Flamsteed Ring [FlamsteedRing] : Andromeda Cripple 6 seconds (Dismount while a boss is alive)
+- Flash Round [FlashRound] : Confused 5 seconds
+- Fleshly Megaphone [FleshlyMegaphone] : Irritated 3 seconds (Scream)
+- Flint [Flint] : On Fire!
+- Flounder Mortar [FlounderMortar] : Sulphuric Poisoning 12 seconds
+- Forbidden Sun [ForbiddenSun] : On Fire! 5 seconds
+- Frostspark Bullet [FrostsparkBullet] : Frostburn 8 seconds
+- Frostspark Bullet [FrostsparkBullet] : Glacial State 4 seconds
+- Frostspark Bullet [FrostsparkBullet] : On Fire! 8 seconds
+- Fuel Cell Bundle [FuelCellBundle] : Plague 3 seconds
+- Galileo Gladius [GalileoGladius] : Moon Burnt 5 seconds (Blade and Planets)<br/> 3 seconds (Moons)
+- Gamma Ray Burst [GammaRayBurst] : Embers of Duality 3 seconds
+- Gatling Laser [GatlingLaser] : On Fire! 1.5 seconds
+- Glacial Crusher [GlacialCrusher] : Glacial State 0.5 seconds (Projectile)
+- Golden Gun [GoldenGun] : Ichor (debuff) 8 seconds
+- Heavenly Gale [HeavenlyGale] : Exo Freeze 0.5 seconds
+- Heavenly Gale [HeavenlyGale] : Frostburn 2.5 seconds
+- Heavenly Gale [HeavenlyGale] : Holy Flames 2 seconds
+- Heavenly Gale [HeavenlyGale] : On Fire! 3 seconds
+- Hell Burst [HellBurst] : On Fire! 4 seconds
+- Hellion Flower Spear [HellionFlowerSpear] : Venom 5 seconds (Spear)<br/>3 seconds (Spike)
+- Hive Pod [HivePod] : Astral Infection (debuff) 1 second (Hiveling)
+- Holy Fire Bullet [HolyFireBullet] : Holy Flames 5 seconds (Bullet)
+- Holy Fire Bullet [HolyFireBullet] : On Fire! 3 seconds (Explosion)
+- Holy Mackerel Staff [HolyMackerelStaff] : Holy Flames
+- Holy Napalm Launcher [HolyNapalmLauncher] : Evercold 5 seconds
+- Holy Napalm Launcher [HolyNapalmLauncher] : Holy Flames 5 seconds
+- Holy Napalm Launcher [HolyNapalmLauncher] : Nightclear 5 seconds
+- Holy Purge [HolyPurge] : Holy Flames 3 seconds
+- Hydraulic Volt Crasher [HydraulicVoltCrasher] : Electrified 3 seconds (Explosion)
+- Hyperhavoc [Hyperhavoc] : Abyssal Flames 4 seconds
+- Hyperhavoc [Hyperhavoc] : Holy Flames 4 seconds
+- Icicle Arrow [IcicleArrow] : Frostburn 3 seconds (Arrow)
+- Icy Bullet [HailstormBullet] : Frostburn 3 seconds (Bullet)
+- Icy Bullet [HailstormBullet] : Glacial State 0.5 seconds (Bullet)
+- Infected Remote [InfectedRemote] : Plague 3 seconds (Contact)<br/>2 seconds (Missile, Mini-Plaguebringer)<br/>1 second (Plague Bee)
+- Inferna Cutter [InfernaCutter] : Brimstone Flames 2.5 seconds
+- Inferna Cutter [InfernaCutter] : On Fire! 5 seconds (Blade)<br/>3 seconds (Explosion)<br/>0.5-3 seconds (Sparks)
+- Lacelinous Nocturne [LacelinousNocturne] : Evercold 5 seconds
+- Lacelinous Nocturne [LacelinousNocturne] : Lacelic Web 5 seconds
+- Lacescent Pistol [LacescentPistol] : Evercold 2 seconds
+- Lazhar [Lazhar] : On Fire! 3 seconds (Explosion)
+- Li_l Mine [LilMine] : Plague 3 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Crush Depth 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Cursed Inferno 1 second
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Frostburn 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Holy Flames 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Nightwither 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : On Fire! 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Poisoned 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Shadowflame 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Venom 2 seconds
+- Magnic Circularity [MagnicCircularity] : Ancient Astral Blight 4 seconds
+- Marked Magnum [MarkedMagnum] : Marked 8 seconds
+- Metal Ball [MetalBall] : Plague 3 seconds
+- Microcell Cut [MicrocellCut] : Ancient Astral Blight 4 seconds
+- Microhavoc [Microhavoc] : Brimstone Flames 4 seconds
+- Midas Prime [MidasPrime] : Midas 1 second (Midas Blast)
+- Napalm Arrow [CinderArrow] : On Fire! 3-6 seconds (Fire shards)
+- Neural Whipper-Snapper [NeuralWhipperSnapper] : Manic Seeker 13 seconds
+- Nighterrial Dart [NighterrialDart] : Moon Burnt 3 seconds (The dart, the polterhook's bite)
+- Noctic Weaver [NocticWeaver] : Evercold 5 seconds
+- Oblivion [Oblivion] : Brimstone Flames 4 seconds (Yoyo)<br/>1 second (Lasers)
+- Old Lord Oathsword [OldLordClaymore] : On Fire! 10 seconds (Critical hits)
+- Pandemic [Pandemic] : Plague 4 seconds (Yoyo)<br/>3 seconds (Seeker)
+- Phoenix Blade [PhoenixBlade] : On Fire! 3 seconds (Explosion)
+- Plaguecom Tablet [PlaguecomTablet] : Glacial State 2 seconds (Defense mode)
+- Plaguecom Tablet [PlaguecomTablet] : Plague 5 seconds (Offense mode)
+- Prehistoric Tablet [PrehistoricTablet] : Sulphuric Poisoning 12 seconds (Projectiles)
+- Prideful Hunter_s Planar Ripper [PridefulHuntersPlanarRipper] : Electrified 2 seconds
+- Profaned Crystal Dart [ProfanedCrystalDart] : Holy Flames 2 seconds
+- Profaned Fire Dart [ProfanedFireDart] : Holy Flames 2 seconds (The dart, profaned fireballs)<br/>1 second (Profaned sparks)
+- Profaned Whiplash [ProfanedWhiplash] : Holy Flames 5 seconds (on hit)
+- Quagmire [Quagmire] : Venom 3 seconds (Yoyo)
+- Quintessence Cannon [QuintessenceCannon] : Exo Freeze 0.5 seconds (Explosion)
+- Quintessence Cannon [QuintessenceCannon] : Frostburn 2.5 seconds (Explosion)
+- Quintessence Cannon [QuintessenceCannon] : Holy Flames 2 seconds (Explosion)
+- Quintessence Cannon [QuintessenceCannon] : On Fire! 3 seconds (Explosion)
+- Ram_s Revenge [RamsRevenge] : Burning Blood 1 second
+- Ram_s Revenge [RamsRevenge] : Wither 4 seconds
+- Rancor [Rancor] : Rancor Burn 2.5 seconds (Laser)
+- Reactive Pickaxe [ReactivePickaxe] : Reactive Flames
+- Redtide Spear [RedtideSpear] : Poisoned 3 seconds
+- Reemergence [Reemergence] : Plague 10 seconds
+- Rose Bow [RoseBow] : Venom 1-8 seconds
+- Salt Water Bolt [SaltWaterBolt] : Electrified 1 seconds
+- Seismic Hampick [SeismicHampick] : On Fire! 5 seconds
+- Sewer Brewer [SewerBrewer] : Plague 3 seconds
+- Shading Manual [ShadingManual] : Evercold 5 seconds
+- Shading Manual [ShadingManual] : Holy Flames 5 seconds
+- Shading Manual [ShadingManual] : Nightclear 5 seconds
+- Shardlight Pickaxe [ShardlightPickaxe] : Frostburn 5 seconds
+- Shattered Pistol [ShatteredPistol] : Suffocation 2 seconds
+- Shattered Pistol [ShatteredPistol] : Wet 2 seconds
+- Shellfish Staff [ShellfishStaff] : Shellfish Claps
+- Shimmerspark [Shimmerspark] : Frostburn 2 seconds (Yoyo)
+- Shock Grenade [DoomsdayDevice] : Electrified 3 seconds (Aura, Explosion)<br/>2 seconds (Lightning bolts)
+- Sign of the Operator [SignoftheOperator] : Operator Sickness 3 seconds
+- Sky Clearer [SkyClearer] : Evercold 5 seconds
+- Sky Clearer [SkyClearer] : Holy Flames 5 seconds
+- Sky Clearer [SkyClearer] : Nightclear 5 seconds
+- Snowstorm Staff [SnowstormStaff] : Frostburn 3 seconds
+- Solar Flare [BurningRevelation] : Holy Flames 4 seconds (Yoyo)
+- Solar Flare [SolarFlare] : Holy Flames 4 seconds (Yoyo)
+- Solstice Claymore [SolsticeClaymore] : Moon Burnt 3 seconds (during night)
+- Staff of Blushie [StaffofBlushie] : Frostburn 5 seconds
+- Staff of Blushie [StaffofBlushie] : Holy Flames 5 seconds
+- Staff of Blushie [StaffofBlushie] : On Fire! 5 seconds
+- Star Flare [StarFlare] : Embers of Duality 6 seconds (Decap Attack)
+- Star Flare [StarFlare] : God Slayer Inferno 2 seconds (Decap Attack)
+- Star Flare [StarFlare] : Holy Flames 2 seconds (Decap Attack)
+- Star Sputter [StarSputter] : Ancient Astral Blight 4 seconds (Large Comet)<br/>2 seconds (Small Comet)
+- Starnight Lance [StarnightLance] : Frostburn 2 seconds
+- Stellar Cannon [StellarCannon] : Astral Infection (debuff) 5 seconds
+- Stream Gouge [StreamGouge] : God Slayer Inferno 5 seconds
+- Sulphurous Grabber [SulphurousGrabber] : Irradiated 2 seconds (Yoyo)
+- Tactical Plague Engine [TacticalPlagueEngine] : Plague 3 seconds (Missile)
+- Tectonic Truncator [TectonicTruncator] : On Fire! 5 seconds
+- Tendon Tides [TendonTides] : Shred 6 seconds
+- Tenebreus Tides [TenebreusTides] : Crush Depth 5 seconds (Main Spear)<br/>3 seconds (Water Spear)<br/>2 seconds (Additional Spear/Sword)
+- Tenebris Tides [TenebrisTides] : Crush Depth 5 seconds
+- Terra Flameburster [TerraFlameburster] : Cursed Inferno 1.5 seconds
+- The Final Dawn [TheFinalDawn] : Holy Flames 5 seconds (Slash, Horizontal Slash)<br/>4 seconds (Thrown, Fireball)<br/>3 seconds (Flame)
+- The Generator [TheGenerator] : Shadowflame 2 seconds
+- The God_s Gambit [TheGodsGambit] : Slime (debuff) 5 seconds (Yoyo)<br/>30 seconds (Slime blobs)
+- The Inflator_s Controller [TheInflatorsController] : Plague 3 seconds (Plagued cloud)
+- The Inflator_s Controller [TheInflatorsController] : Sulphuric Poisoning 3 seconds (Plagued cloud)
+- The King_s Gambit [TheKingsGambit] : Slime (debuff) 2 seconds (Yoyo)<br/>10 seconds (Slime blobs)
+- The Microwave [TheMicrowave] : Ancient Astral Blight 4 seconds (Yoyo)<br/>3 seconds (Aura)
+- The Obliterator [TheObliterator] : Frostburn 1.5 seconds
+- The Obliterator [TheObliterator] : On Fire! 3 seconds
+- The Princess [ThePrincess] : Moon Burnt 3 seconds (Fireball)<br/>1 second (Fire)
+- The Sevens Striker [TheSevensStriker] : Midas 7 minutes (Platinum Coin)
+- The WOBbler [TheWOBbler] : Frozen 5 seconds (Glacier)
+- The Wand [TheWand] : Daybroken 2 seconds (Spark)
+- The Wand [TheWand] : On Fire! 4 seconds (Spark)
+- Titan Tides [TitanTides] : Shred 6 seconds
+- Tomatus [Tomatus] : On Fire! 3 seconds (Explosion)
+- Trash of Magnus [TrashofMagnus] : Plague 8 seconds
+- Typhon_s Greed [TyphonsGreed] : Crush Depth 5 seconds (Blade)<br/>3 seconds (Projectiles)
+- Urchin Flail [UrchinFlail] : Venom 3 seconds (Flail)<br/>2 seconds (Spike)
+- Urchin Spear [UrchinSpear] : Poisoned 10 seconds (Spear)
+- Urchin Spear [UrchinSpear] : Venom 3 seconds (Stinger)
+- Vanquisher Arrow [VanquisherArrow] : God Slayer Inferno 3 seconds (Main Arrow)<br/>2 seconds (Split Arrow)
+- Varroa Hack [VarroaHack] : Bleeding 2 seconds
+- Varroa Hack [VarroaHack] : Plague 2 seconds
+- Venusian Trident [VenusianTrident] : On Fire! 5 seconds (Trident, Explosion)<br/>2.5 seconds (Shard)
+- Viral Sprout [ViralSprout] : Sage Poison 5 seconds
+- Vulcanite Lance [VulcaniteLance] : On Fire! 4 seconds (Spear)<br/>3 seconds (Explosion)<br/>1.5 seconds (Flare)
+- War Arrow [WarArrow] : War Cleave 4 seconds
+- War Staff [WarStaff] : War Cleave 10 seconds
+- Waraxe [Waraxe] : War Cleave 15 seconds (Critical hits)
+- Warblade [Warblade] : War Cleave 7.5 seconds (Critical hits)
+- Warbow [Warbow] : War Cleave 10 seconds
+- Waterfrosia [Waterfrosia] : Evercold 5 seconds
+- Waterfrost Dart [WaterfrostDart] : Glacial State 2 seconds (Ice explosion)
+- Waterfrost Dart [WaterfrostDart] : Reactive Flames 4 seconds (The dart)<br/>2 seconds (Icicle)
+- Worst Prism [WorstPrism] : Vaporfied 1.5 seconds
+- Yanmei_s Knife [YanmeisKnife] : Kami Flu 10 seconds
+
+## CalamityPlus : absent (328)
+
+- Absolute Zero [AbsoluteZero] : Frostburn 5 seconds (Contact)<br/>3 seconds (Projectiles)
+- Absolute Zero [AbsoluteZero] : Glacial State 1 second (Contact)<br/>0.5 second (Projectiles)
+- Acidic Rain Barrel [AcidicRainBarrel] : Irradiated 3 seconds (Shrapnel)<br/>3-5 seconds (Droplet)
+- Acidic Rain Barrel [AcidicRainBarrel] : Poisoned 1-3 seconds (Droplet)
+- Acidic Rain Barrel [AcidicRainBarrel] : Sulphuric Poisoning 1-2 seconds (Droplet)
+- Acidsighter [Acidsighter] (contact) : Acid Venom
+- Aether Valkyrie [CloudElemental] (contact) : Electrified
+- Angelic Shotgun [AngelicShotgun] : Holy Flames 2 seconds (Bullet)<br/>3 seconds (Laser)
+- Aquatic Aberration [AquaticAberration] (contact) : Bleeding
+- Arc [Arc] (contact) : Moon Burnt
+- Archmage [Archmage] (contact) : Frostburn
+- Archmage [Archmage] (contact) : Glacial State
+- Arterial Assault [ArterialAssault] : Brimstone Flames 6 seconds
+- Astral Probe [AstralProbe] (contact) : Astral Infection (debuff)
+- Auralis [Auralis] : Cursed Inferno 7 seconds
+- Auralis [Auralis] : Ichor (debuff) 7 seconds
+- Avalanche [Avalanche] : Glacial State 0.5 seconds (Ice Bomb)
+- Baby Skeletron Head_exe [BabySkeletronHead] (contact) : Dragon Fire
+- Belching Saxophone [BelchingSaxophone] : Venom 3 seconds (Mist)
+- Bladecrest Oathsword [BladecrestOathsword] : On Fire! 4 seconds (Blade)<br/>3 seconds (Scythe)
+- Blast Barrel [BlastBarrel] : On Fire! 4 seconds (Shrapnel)<br/>3-6 seconds (Fire shards)
+- Blood Boiler [BloodBoiler] : Brimstone Flames 4 seconds
+- Bloodsoaked Crasher [BloodsoakedCrasher] : Brimstone Flames 3 seconds (Crashaxes)
+- Bobbit Worm [BobbitWormHead] (contact) : Crush Depth
+- Bouncing Betty [BouncingBetty] : On Fire! 3-6 seconds (flame spark)
+- Brackish Flask [Whitewater] : Poisoned 5 seconds (Flask, Water)<br/>10 seconds (Spear)
+- Brackish Flask [Whitewater] : Venom 5 seconds (Flask, Water)<br/>10 seconds (Spear)
+- Brimling [Brimling] (contact) : Brimstone Flames
+- Calamari_s Lament [CalamarisLament] : Crush Depth 3 seconds
+- Calamity Eye [CalamityEye] (contact) : Weak
+- Carcinogen [Carcinogen] (contact) : Blackout
+- Catastrophe Claycore [CatastropheClaycore] : Ichor (debuff) 1 seconds (Yellow Bolt)
+- Catastrophe Claysiphonophore [CatastropheClaysiphonophore] : Ichor (debuff) 1 seconds (Yellow Siphonophore)
+- Catastrophe Claysiphonophore [CatastropheClaysiphonophore] : On Fire! 2 seconds (Red Siphonophore)
+- Caustic Staff [CausticStaff] : Cursed Inferno 1-3 seconds
+- Caustic Staff [CausticStaff] : Ichor (debuff) 1-3 seconds
+- Caustic Staff [CausticStaff] : Marked 1-3 seconds
+- Caustic Staff [CausticStaff] : On Fire! 1-3 seconds
+- Celestial Nuke [CelestialNuke] : Electrified 3 seconds (Celestial Bolt)
+- Celestus [Celestus] : Exo Freeze 0.5 seconds
+- Celestus [Celestus] : Frostburn 2.5 seconds
+- Celestus [Celestus] : Holy Flames 2 seconds
+- Celestus [Celestus] : On Fire! 3 seconds
+- Clamitas [Clamitas] (contact) : Clamity
+- Claret Cannon [ClaretCannon] : Brimstone Flames 3 seconds
+- Clockwork Bat [ClockworkBat] (contact) : On Fire!
+- Cnidrion [Cnidrion] (contact) : Wet
+- Colossal Squid [ColossalSquid] (contact) : Crush Depth
+- Colossal Squid [ColossalSquid] (contact) : Darkness
+- Colossal Squid [ColossalSquid] (contact) : Obstructed
+- Contagion [Contagion] : Plague 4 seconds (Arrow)<br/>2 seconds (Orb)
+- Continental Greatbow [ContinentalGreatbow] : Cursed Inferno 7 seconds (Cursed Arrow)
+- Coral Cannon [CoralCannon] : Eutrophication 0.25 seconds (Big Coral)
+- Corroded Caustibow [CorrodedCaustibow] : Sulphuric Poisoning 0.5 seconds (Shell)
+- Corrupt Slime Spawn [CorruptSlimeSpawn] (contact) : Weak
+- Cosmic Discharge [CosmicDischarge] : Frostburn 3 seconds
+- Cosmic Discharge [CosmicDischarge] : Glacial State 1 second (Flail)<br/>Infinite while near player and player has Cosmic Freeze buff
+- Cosmic Immaterializer [CosmicImmaterializer] : Exo Freeze 0.5 seconds
+- Cosmic Immaterializer [CosmicImmaterializer] : Frostburn 2.5 seconds
+- Cosmic Immaterializer [CosmicImmaterializer] : Holy Flames 2 seconds
+- Cosmic Immaterializer [CosmicImmaterializer] : On Fire! 3 seconds
+- Cosmic Kunai [CosmicKunai] : God Slayer Inferno 1 second (Cosmic Scythe)
+- Crescent Moon [CrescentMoon] : Nightwither 4 seconds (Flail)<br/> 3 seconds (Moons)
+- Crimson Slime Spawn [CrimsonSlimeSpawn] (contact) : Darkness
+- Crushsaw Crasher [CrushsawCrasher] : Brimstone Flames 3 seconds
+- Cryogen [Cryogen] (contact) : Frostburn
+- Cryogen [Cryogen] (contact) : Frozen
+- Cryogen [Cryogen] (contact) : Glacial State 1 second (Ice Bomb)
+- Cryogenic Staff [CryogenicStaff] : Frostburn 1 second (ice ball)
+- Cryon [Cryon] (contact) : Glacial State
+- Crystal Piercer [CrystalPiercer] : Frostburn 3 seconds
+- Crystallic Coin Gun [CrystallicCoinGun] : Frostburn 5 seconds (Silver) <br/> 10 seconds (Gold/Platinum)
+- Cumulomenace [Cumulomenace] (contact) : Electrified
+- Darklight Greatsword [DarklightGreatsword] : Frostburn 3 seconds (Contact, Blade)<br/>1.5 seconds (Blue Orb)
+- Darklight Greatsword [DarklightGreatsword] : On Fire! 1.5 seconds (Pink Orb)
+- Death-Needle Stinger [DeathNeedleStinger] : Whispering Death 3 seconds (Stinger)
+- Deep Sea Dumbbell [DeepSeaDumbbell] : Crush Depth 2 seconds
+- Deep Wounder [DeepWounder] : Armor Crunch 2 seconds
+- Deep Wounder [DeepWounder] : Marked 2 seconds
+- Devil_s Devastation [DevilsDevastation] : On Fire! 5 seconds (Contact)<br/>15 seconds (Critical hit)<br/>3 seconds (Pitchfork, Scythe)
+- Devil_s Devastation [DevilsDevastation] : Shadowflame 2.5 seconds (Contact)<br/>7.5 seconds (Critical hit)<br/>1.5 seconds (Pitchfork, Scythe)
+- Dihydrogen Monoxide [DihydrogenMonoxide] (contact) : Wetter
+- Distortion Essence Sphere [DistortionEssenceSphere] (contact) : God Slayer Inferno
+- Distortion Essence Sphere [DistortionEssenceSphere] (contact) : Whispering Death
+- Doctrine Spear [DoctrineSpear] : Daybroken 2 seconds (Sunlight Orb)
+- Dormant Brimseeker [DormantBrimseeker] : Brimstone Flames 3 seconds (Fireballs)
+- Dragon_s Breath [DragonsBreath] : On Fire! 5 seconds (Bullets)<br/>3 seconds (Explosions)
+- Dragoon Drizzlefish [DragoonDrizzlefish] : Brimstone Flames 2 seconds (Main Red Fireball)<br/>1.5 seconds (Split Red Fireball)
+- Dragoon Drizzlefish [DragoonDrizzlefish] : On Fire! 3 seconds (Main Orange Fireball)<br/>2 seconds (Split Orange Fireball)
+- Drataliornus [Drataliornus] : Daybroken 4 seconds (Fireballs)<br/>3 seconds (Exo Beam)
+- Drataliornus [Drataliornus] : Exo Freeze 0.5 seconds (Exo Beam)
+- Drataliornus [Drataliornus] : Frostburn 2.5 seconds (Exo Beam)
+- Drataliornus [Drataliornus] : Holy Flames 4 seconds (Fireballs)<br/>3 seconds (Exo Beam)
+- Drataliornus [Drataliornus] : On Fire! 3 seconds (Exo Beam)
+- Effluvium Bow [HoarfrostBow] : Frostburn 3 seconds (Mist Arrow)
+- Effluvium Bow [HoarfrostBow] : Glacial State 0.5 seconds (Mist Arrow)
+- Eidolist [Eidolist] (contact) : Chilled
+- Eidolist [Eidolist] (contact) : Electrified
+- Eidolist [Eidolist] (contact) : Frozen
+- Eidolon Staff [EidolonStaff] : Glacial State 0.5 seconds (Ice Cluster)
+- Empyreon [Empyreon] (contact) : Embers of Duality
+- Enchanted Jellyfish [EnchantedJellyfish] (contact) : Jellified 10 seconds
+- Endogenesis [Endogenesis] : Exo Freeze 1.5 seconds
+- Endogenesis [Endogenesis] : Frostburn 3 seconds
+- Endogenesis [Endogenesis] : Glacial State 2 seconds
+- Eradicator [DimensionTearingDisk] : Frostburn 1.5 seconds
+- Eradicator [DimensionTearingDisk] : On Fire! 3 seconds
+- Eternal Blizzard [EternalBlizzard] : Frostburn 5 seconds (Icicle arrow)
+- Event Horizon [EventHorizon] : Daybroken 2 seconds (Star)<br/>3 seconds (Blackhole)
+- Eye of Night [EyeOfNight] : Cursed Inferno 2 seconds
+- Fetid Emesis [FetidEmesis] : Sulphuric Poisoning 1 second (Chunk)
+- Flak Crab [FlakCrab] (contact) : Irradiated
+- Flak Toxicannon [FlakToxicannon] : Sulphuric Poisoning 4 seconds (Blast)
+- Forbidden Oathblade [ForbiddenOathblade] : On Fire! 4 seconds (Contact)<br/>12 seconds (Crit)<br/>3 seconds (Projectiles)
+- Forbidden Oathblade [ForbiddenOathblade] : Shadowflame 2 seconds (Contact)<br/>6 seconds (Crit)<br/>1.5 seconds (Projectiles)
+- Frigidflash Bolt [FrigidflashBolt] : Frostburn 1.5 seconds
+- Frigidflash Bolt [FrigidflashBolt] : On Fire! 3 seconds
+- Frostbite Blaster [FrostbiteBlaster] : Frostburn 2 seconds (Icicle)
+- Frosty Flare [FrostyFlare] : Frostburn 3 seconds (Flare)
+- Frosty Flare [FrostyFlare] : Glacial State 0.5 seconds (Flare)
+- Galaxy Smasher [GalaxySmasher] : Frostburn 10 seconds (Nebula lasers)
+- Galaxy Smasher [GalaxySmasher] : On Fire! 10 seconds (Nebula lasers)
+- Gel Dart [GelDart] : Slow 2 seconds (stealth strike)
+- Giant Clam [GiantClam] (contact) : Clamity
+- Glacial Slime [GlacialSlime] (contact) : Frozen
+- Gloomy Trident [GloomyTrident] : Electrified 2 seconds (Lightning Bolts)
+- Gloomy Trident [GloomyTrident] : Terror of the Abyss 5 seconds (Mirage's Maelstrom)
+- Grand Purification [GrandPurification] : Moon Burnt 4 seconds
+- Great Sand Shark [GreatSandShark] (contact) : Hemorrhaging
+- Greentide [Greentide] : Poisoned 5 seconds (Teeth)
+- Greentide [Greentide] : Venom 5 seconds (Teeth)
+- Guidelight of Oblivion [GuidelightofOblivion] : Brimstone Flames 3 seconds
+- Halberd of the Holidays [HalberdoftheHolidays] : Cursed Inferno 2 seconds (Green gift bag)
+- Helium Flash [HeliumFlash] : Irradiated 3 seconds (Starcore)
+- Hellborn [Hellborn] : On Fire! 6 seconds (Contact with gun)
+- Hellfire Flamberge [HellfireFlamberge] : On Fire! 5 seconds (Sword)<br/>3 seconds (Large Fireball)<br/>2 seconds (Small Fireball)
+- Helstorm [Helstorm] : On Fire! 6 seconds (Contact with gun)
+- Hyperfish [Hyperfish] (contact) : Wyrm Alert
+- Hypothermia [Hypothermia] : Frostburn 2 seconds (black ice shards)<br/>5 seconds (black ice chunk)
+- Ice Barrage [IceBarrage] : Exo Freeze 0.5 seconds (Spell)
+- Ice Barrage [IceBarrage] : Frostburn 2 seconds (Snowflake)
+- Ice Barrage [IceBarrage] : Glacial State 1 second (Spell)
+- Ice Star [IceStar] : Frostburn 1 second (Ice stars)
+- Icebreaker [Icebreaker] : Frostburn 3 seconds
+- Icebreaker [Icebreaker] : Glacial State 3 seconds (Explosion)
+- Icebreaker [Icebreaker] : Moon Burnt 3 seconds (Explosion)
+- Icicle Trident [IcicleTrident] : Frostburn 3 seconds
+- Icicle Trident [IcicleTrident] : Glacial State 0.5 seconds
+- Illustrious Knives [IllustriousKnives] : God Slayer Inferno 10 seconds
+- Insidious Impaler [InsidiousImpaler] : Venom 6 seconds
+- Jaws of Oblivion [JawsOfOblivion] : Crush Depth 4 seconds (Shockwave)<br/>2 seconds (Stealth Strike Teeth)
+- Jaws of Oblivion [JawsOfOblivion] : Marked 2 seconds (Teeth)
+- Jungle Dragon_ Yharon [Yharon] (contact) : Dragon Fire
+- Karasawa [Karasawa] : Confused 5 seconds
+- Karasawa [Karasawa] : Irradiated 3 seconds
+- Karasawa [Karasawa] : On Fire! 3 seconds
+- Kelvin Catalyst [KelvinCatalyst] : Frostburn 4 seconds<br/>1 second (Ice stars)
+- La Ruga [LaRuga] (contact) : Scorinfestation
+- Latcher Mine [LatcherMine] : On Fire! 10 seconds (Fire)
+- Lav_e Rugamarius [LaveRugamariusBody] (contact) : Scorinfestation
+- Lav_e Rugamarius [LaveRugamariusTail] (contact) : Scorinfestation
+- Leonid Progenitor [LeonidProgenitor] : Confused 5 seconds (Explosion)
+- Leviathan Teeth [LeviathanTeeth] : Venom 3 seconds
+- Leviatitan [Leviatitan] : Poisoned 5 seconds (Toxic Aqua Blast)
+- Leviatitan [Leviatitan] : Venom 5 seconds (Toxic Aqua Blast)
+- Light Wraith [LightWraith] (contact) : Purified
+- Lion Heart [LionHeart] : Energy Shell Cooldown 45 seconds (After usage)
+- Luminous Corvina [LuminousCorvina] (contact) : Crush Depth
+- Luminous Corvina [LuminousCorvina] (contact) : Fish Alert
+- Mangrove Chakram [MangroveChakram] : Cursed Inferno 2 seconds
+- Megaskeet [Megaskeet] : Holy Flames 3-6 seconds (Cinder shards)
+- Meowthrower [Meowthrower] : Frostburn 3 seconds
+- Meowthrower [Meowthrower] : On Fire! 3 seconds
+- Metal Maw [MetalMaw] (contact) : Embers of Civilization
+- Midnight Sun Beacon [MidnightSunBeacon] : Electrified 3 seconds (Sweeping laser beam)
+- Mirage Mallah [MirageMallah] (contact) : Holy Flames
+- Mythril Knife [MythrilKnife] : Armor Crunch 5 seconds
+- Mythril Knife [MythrilKnife] : Cursed Inferno 5 seconds
+- Mythril Knife [MythrilKnife] : God Slayer Inferno 5 seconds
+- Night_s Gaze [Vega] : Moon Burnt 5 seconds (Spear)<br/>2 seconds (Sparks and Stars)
+- Nuclear Fury [NuclearFury] : Wet 10 seconds
+- Nuclear Terror [NuclearTerror] (contact) : Sulphuric Poisoning
+- Nuclear Terror [NuclearTerror] (contact) : Venom
+- OPFT _Sublimate_ [OPFTSublimate] : Cyanocharge Cooldown 1 minute
+- Oarfish [OarfishHead] (contact) : Bleeding
+- Onyx Kinsman [OnyxKinsman] (contact) : Creative Shock
+- Onyx Kinsman [OnyxKinsman] (contact) : Slow
+- Overloaded Soldier [OverloadedSoldier] (contact) : War Cleave
+- Pandora_ the Hypnotized Witch [Pandora] (contact) : Daybroken
+- Pandora_ the Hypnotized Witch [Pandora] (contact) : Marked
+- Pandora_ the Hypnotized Witch [Pandora] (contact) : Shadowflame
+- Pearl God [PearlGod] : Frostburn 8 seconds (Frostspark bullet)
+- Pearl God [PearlGod] : Glacial State 4 seconds (Frostspark bullet)
+- Pearl God [PearlGod] : On Fire! 8 seconds (Frostspark bullet)
+- Pestilent Defiler [PestilentDefiler] : Poisoned 6 seconds (Main shot)<br/>3 seconds (Split shots)
+- Pestilent Defiler [PestilentDefiler] : Venom 6 seconds (Main shot)<br/>3 seconds (Split shots)
+- Phoenix Flame Barrage [PhoenixFlameBarrage] : Holy Flames 5 seconds
+- Photoviscerator [Photoviscerator] : Exo Freeze 0.5 seconds
+- Photoviscerator [Photoviscerator] : Frostburn 2.5 seconds
+- Photoviscerator [Photoviscerator] : Holy Flames 2 seconds
+- Photoviscerator [Photoviscerator] : On Fire! 3 seconds
+- Plague Emperor [PlagueEmperor] (contact) : Plague
+- Plantation Staff [PlantationStaff] : Poisoned 5 seconds (Contact)<br/>3 seconds (Green seed, Thorn ball, Spore)<br/>1 second (Pink seed)
+- Plantation Staff [PlantationStaff] : Venom 5 seconds (Contact)<br/>3 seconds (Green seed shotgun)
+- Plasma Caster [PlasmaCaster] : Cursed Inferno 1.5 seconds
+- Plasma Caster [PlasmaCaster] : On Fire! 3 seconds
+- Polyphemalus [Polyphemalus] (contact) : On Fire!
+- Prominence [Prominence] : Whispering Death
+- Providence_ the Profaned Goddess [Providence] (contact) : Holy Flames
+- Providence_ the Profaned Goddess [Providence] (contact) : Holy Inferno
+- Providence_ the Profaned Goddess [Providence] (contact) : Icarus' Folly
+- Providence_ the Profaned Goddess [Providence] (contact) : Moon Burnt
+- Purge Guzzler [PurgeGuzzler] : On Fire! 3 seconds (Explosion)
+- R_OST [ROST] (contact) : Dazed
+- Radiator [Radiator] (contact) : Irradiated
+- Radiator [Radiator] (contact) : Poisoned
+- Ravager [RavagerBody] (contact) : aichmomania
+- Reaper Shark [ReaperShark] (contact) : Crush Depth
+- Reaper Shark [ReaperShark] (contact) : Feral Bite
+- Recitation of the Beast [RecitationoftheBeast] : Brimstone Flames 2 seconds
+- Recitation of the Beast [RecitationoftheBeast] : Frostburn 2.5 seconds
+- Recitation of the Beast [RecitationoftheBeast] : On Fire! 3 seconds
+- Recitation of the Beast [RecitationoftheBeast] : Shadowflame 1..5 seconds
+- Red Sun [RedSun] : Holy Flames 5 seconds (Contact)<br/>4 seconds (Flare)<br/>2 seconds (Fragment)
+- Regulus Riot [RegulusRiot] : Ancient Astral Blight 3 seconds
+- Revolvin_ Mc_Coy [RevolvinMcCoy] : Armor Crunch 5 seconds (Stone Bullet)
+- Rot Ball [RotBall] : Cursed Inferno 1.5 seconds (rain)
+- Scorched Earth [ScorchedEarth] : On Fire! 2 seconds (Flames)
+- Scourge of the Seas [ScourgeoftheSeas] : Sulphuric Poisoning 3 seconds (Stealth strike javelin)<br/>2 seconds (Stealth strike toxic clouds)
+- Sea King [SeaKing] (contact) : Clammed
+- Sea_s Searing [SeasSearing] : Frostburn 3 seconds (Blast)
+- Sea_s Searing [SeasSearing] : Sulphuric Poisoning 4 seconds (Spout)<br/>3 seconds (Bubble, Blast)
+- Seadragon [Seadragon] : On Fire! 3-6 seconds (Fire shards)
+- Septic Skewer [SepticSkewer] : Venom 2 seconds (Bacteria)
+- Sepulcher [SepulcherHead] (contact) : Abyssal Flames
+- Shadecrystal Barrage [ShadecrystalBarrage] : Frostburn 2 seconds
+- Shaderain Staff [ShaderainStaff] : Shadowflame 1 second (Rain)
+- Shockstorm Shuttle [ShockstormShuttle] (contact) : Electrified
+- Sky Lacian [SkyLacian] (contact) : Evercold
+- Sky Lacian [SkyLacian] (contact) : Shark Mistake
+- Sludge Splotch [SludgeSplotch] : Slow 4 seconds (Sludge ball)<br/> 2 seconds (Sludge split)
+- Soma Prime [SomaPrime] : Shred 6 seconds
+- Soul Slurper [SoulSlurper] (contact) : Brimstone Flames
+- Spear of Destiny [SpearofDestiny] : Ichor (debuff) 2 seconds
+- Spent Fuel Container [SpentFuelContainer] : Irradiated 5 seconds (Explosion)<br/>10 seconds (Stealth Strike Explosion)
+- Star Swallower Containment Unit [AqueousHunterDrone] : Irradiated 3 seconds (Droplets)
+- Starborn Princess [StarbornPrincess] (contact) : God Slayer Inferno
+- Starborn Princess [StarbornPrincess] (contact) : Holy Flames
+- Starfall [StarShower] : Ancient Astral Blight 3 seconds
+- Starfall [Starfall] : Ancient Astral Blight 3 seconds
+- Stormlion [Stormlion] (contact) : Electrified
+- Stratosoul [Stratosoul] (contact) : Shark Mistake 20 seconds
+- Stratosoul [Stratosoul] (contact) : Soul Circle until all the souls around are dead
+- Subduction Slicer [SubductionSlicer] : Daybroken 2 seconds (Pillar)
+- Subduction Slicer [SubductionSlicer] : On Fire! 4 seconds (Scythe, Pillar)<br/>3 seconds (Explosion)
+- Subsuming Vortex [SubsumingVortex] : Exo Freeze 0.5 seconds
+- Subsuming Vortex [SubsumingVortex] : Frostburn 2.5 seconds
+- Subsuming Vortex [SubsumingVortex] : Holy Flames 2 seconds
+- Subsuming Vortex [SubsumingVortex] : On Fire! 3 seconds
+- Sunskater [Sunskater] (contact) : Holy Flames
+- Supreme Calamitas [SupremeCalamitas] (contact) : Abyssal Flames
+- Supreme Calamitas [SupremeCalamitas] (contact) : Vulnerability Hex
+- Swordsplosion [Swordsplosion] : Brimstone Flames 2 seconds (Contact)<br/>1.5 seconds (Projectiles)
+- Swordsplosion [Swordsplosion] : Frostburn 2 seconds (Contact)<br/>1.5 seconds (Projectiles)
+- Swordsplosion [Swordsplosion] : Holy Flames 2 seconds (Contact)<br/>1.5 seconds (Projectiles)
+- Taser [ShortCircuit] : Electrified 2 seconds
+- Tears of Heaven [TearsofHeaven] : Holy Flames 5 seconds
+- Temporal Umbrella [TemporalUmbrella] : Armor Crunch 3 seconds (Bullet)
+- Temporal Umbrella [TemporalUmbrella] : Brimstone Flames 1.5 seconds (Axe)
+- Temporal Umbrella [TemporalUmbrella] : Frostburn 1.5 seconds (Axe)
+- Temporal Umbrella [TemporalUmbrella] : Holy Flames 1.5 seconds (Axe)
+- Temporal Umbrella [TemporalUmbrella] : War Cleave 3 seconds (Bullet)
+- Temporal Umbrella [TemporalUmbrella] : Whispering Death 3 seconds (Bullet)
+- Terra Flameburster [WildfireBloom] : Cursed Inferno 1.5 seconds
+- The Burning Sky [TheBurningSky] : Daybroken 3 seconds
+- The Cauldron [TheCauldron] (contact) : Infernal
+- The Devourer of Gods [DevourerofGodsHead] (contact) : Extreme Gravity
+- The Devourer of Gods [DevourerofGodsHead] (contact) : Warped
+- The Fallen Ascended Master_ Xeroc [XerocBoss] (contact) : Putrid Annihilation
+- The General [TheGeneral] (contact) : Cursed Inferno 2 seconds (Green gift bag)
+- The General [TheGeneral] (contact) : On Fire! 5 seconds (Red gift bag)
+- The Last Mourning [TheLastMourning] : On Fire! 5 seconds
+- The Magnificent Lightning Avian [Dragonfolly] (contact) : Electrified
+- The Starborn Moth [StarbornMoth] (contact) : God Slayer Inferno
+- The Starborn Moth [StarbornMoth] (contact) : Moon Burnt
+- The Swarmer [TheSwarmer] : Poisoned 2 seconds (Wasp)
+- The Swarmer [TheSwarmer] : Venom 1 seconds (Wasp)
+- The Unimaginable Deity_ Yald_xoroath [Yaldxoroath] (contact) : Abyssal Light
+- The Unimaginable Deity_ Yald_xoroath [Yaldxoroath] (contact) : Total Annihilation
+- The Wall of Bronze [TheWallofBronze] (contact) : Embers of Civilization
+- The Wall of Bronze [TheWallofBronze] (contact) : Horrified
+- Tome of Fates [Apathanull] : Brimstone Flames 3 seconds (Brimstone tentacle)
+- Totality Breakers [TotalityBreakers] : On Fire! 4 seconds (tar projectiles)<br/>2 seconds (lingering flames)
+- True Forbidden Oathblade [ExaltedOathblade] : On Fire! 5 seconds (Contact)<br/>15 seconds (Crit)<br/>3 seconds (Projectiles)
+- True Forbidden Oathblade [ExaltedOathblade] : Shadowflame 2.5 seconds (Contact)<br/>7.5 seconds (Crit)<br/>1.5 seconds (Projectiles)
+- True Tyrant_s Ultisword [DefiledGreatsword] : Cursed Inferno 2 seconds (Green blades)
+- True Tyrant_s Ultisword [DefiledGreatsword] : Holy Flames 3 seconds (Yellow blades)
+- True Tyrant_s Ultisword [DefiledGreatsword] : On Fire! 3 seconds (Red blades)
+- True Tyrant_s Ultisword [DefiledGreatsword] : Poisoned 5 seconds (Contact)
+- Tundra Flame Blossoms Staff [TundraFlameBlossomsStaff] : Frostburn 3 seconds
+- Tyrant Yharim_s Ultisword [BlightedCleaver] : On Fire! 2 seconds (Projectile)
+- Tyrant Yharim_s Ultisword [BlightedCleaver] : Poisoned 5 seconds (Contact)
+- Ultimus Cleaver [UltimusCleaver] : On Fire! 6 seconds (Explosion)
+- Ultra Liquidator [UltraLiquidator] : Brimstone Flames 3 seconds (Main Blade)<br/>2 seconds (Secondary Blade)
+- Ultra Liquidator [UltraLiquidator] : Cursed Inferno 1.5 seconds (Main Blade)<br/>1 second (Secondary Blade)
+- Ultra Liquidator [UltraLiquidator] : Ichor (debuff) 1.5 seconds (Main Blade)<br/>1 second (Secondary Blade)
+- Universal Genesis [UniversalGenesis] : Frostburn 5 seconds (Starcaller Shot)
+- Universal Genesis [UniversalGenesis] : God Slayer Inferno 3 seconds (Star)
+- Universe Splitter [UniverseSplitter] : Moon Burnt 4 seconds (Huge Beam)
+- Universe Splitter [UniverseSplitter] : Universe Splitter Cooldown 45 seconds (After usage)
+- Urchin Stinger [UrchinStinger] : Venom 3 seconds
+- Utensil Poker [UtensilPoker] : Bleeding 5 seconds (Fork)
+- Utensil Poker [UtensilPoker] : Burning Blood 3 seconds (Fork)
+- Valediction [Valediction] : Crush Depth 3 seconds (Scythe)
+- Valediction [Valediction] : Wet 10 seconds (Typhoon)
+- Vehemence [Vehemence] : Demon Flames 30 seconds (Hellish Bolt)
+- Vigilance [Vigilance] : Brimstone Flames 3 seconds (Dart)
+- Viperfish [Viperfish] (contact) : Crush Depth
+- Vivid Clarity [VividClarity] : Exo Freeze 0.5 seconds
+- Vivid Clarity [VividClarity] : Frostburn 2.5 seconds
+- Vivid Clarity [VividClarity] : Holy Flames 2 seconds
+- Vivid Clarity [VividClarity] : On Fire! 3 seconds
+- Winter_s Fury [WintersFury] : Frostburn 3 seconds (Icicle, Snowball)
+- Winter_s Fury [WintersFury] : Glacial State 0.5 seconds (Snowball)
+- Wrath of the Gods [WrathoftheGods] : Vulnerability Hex 4 seconds (Traitorous Deathray)
+- Wrathwing [Wrathwing] : Daybroken 5 seconds (Spear)
+- Yateveo Bloom [YateveoBloom] : Venom 2 seconds
+- Zeratros [Zeratros] (contact) : Crush Depth
+
+## CalamityPlus : durée (49)
+
+- Aestheticus [Aestheticus] : Vaporfied page 2.5 seconds (main)<br/>1 second (split)<br/>1 second (melee), jeu 10 s
+- Archerfish [Archerfish] : Wet page 4 seconds, jeu 2 s
+- Astralachnea Staff [AstralachneaStaff] : Astral Infection (debuff) page 3 seconds, jeu 30 s
+- Blissful Bombardier [BlissfulBombardier] : Holy Flames page 2 seconds  (Midair bursts), jeu 5 s
+- Blood Boiler [BloodBoiler] : Burning Blood page 4 seconds, jeu 20 s
+- Caustic Staff [CausticStaff] : Venom page 1-3 seconds, jeu 5 s
+- Cleansing Blaze [CleansingBlaze] : God Slayer Inferno page 4 seconds, jeu 20 s
+- Clothier_s Wrath [ClothiersWrath] : Shadowflame page 10 seconds, jeu 9 s
+- Contaminated Bile [ContaminatedBile] : Irradiated page 4 seconds, jeu 1 s
+- Corroded Caustibow [CorrodedCaustibow] : Irradiated page 2 seconds (Aura)<br/>1 second (Shell), jeu 8 s
+- Cosmic Discharge [CosmicDischarge] : Moon Burnt page 3 seconds, jeu 7 s
+- Cursed Dagger [CursedDagger] : Cursed Inferno page 2 seconds, jeu 1.5/15 s
+- Doctrine Spear [DoctrineSpear] : Frostburn page 2 seconds (Eleum Orb), jeu 3 s
+- Doctrine Spear [DoctrineSpear] : Plague page 2 seconds (Babil Orb), jeu 3 s
+- Elemental Axe [LegionofCelestia] : Elemental Mix page 2 seconds, jeu 1 s
+- Elemental Disk [ReboundingRainbow] : Elemental Mix page 2 seconds, jeu 1 s
+- Elemental Eruption [ChromaticEruption] : Elemental Mix page 2 seconds, jeu 20 s
+- Elemental Ray [Nucleosynthesis] : Elemental Mix page 2 seconds (Main beam), jeu 0.5 s
+- Entropy_s Vigil [EntropysVigil] : Brimstone Flames page 2 seconds (Laser, Flamethrower), jeu 5 s
+- Flowers of Mortality [FlowersOfMortality] : Elemental Mix page 2 seconds, jeu 0.5 s
+- Galaxy Smasher [GalaxySmasher] : God Slayer Inferno page 8 seconds, jeu 2 s
+- Gel Dart [GelDart] : Slime (debuff) page 2 seconds, jeu 10 s
+- God_s Paranoia [GodsParanoia] : God Slayer Inferno page 5 seconds, jeu 2 s
+- Goobow [Goobow] : Slime (debuff) page 30 seconds (Slime streams), jeu 10 s
+- Grand Purification [GrandPurification] : Betsy's Curse page 10 seconds (Holy Nova Explosion), jeu 2 s
+- Havoc_s Breath [HavocsBreath] : Brimstone Flames page 4 seconds, jeu 20 s
+- Ichor Spear [IchorSpear] : Ichor (debuff) page 2 Seconds, jeu 15 s
+- Insidious Impaler [InsidiousImpaler] : Sulphuric Poisoning page 6 seconds, jeu 3 s
+- Lashes of Chaos [LashesofChaos] : Brimstone Flames page 4 seconds, jeu 3 s
+- Malevolence [Malevolence] : Plague page 10 seconds, jeu 2 s
+- Meteor Fist [MeteorFist] : On Fire! page 2 seconds, jeu 4 s
+- Mythril Knife [MythrilKnife] : Irradiated page 5 seconds, jeu 8 s
+- Mythril Knife [MythrilKnife] : Venom page 5 seconds, jeu 8 s
+- Nettlevine Greatbow [NettlevineGreatbow] : Venom page 1-8 seconds (Venom Arrow), jeu 10 s
+- Overloaded Blaster [OverloadedBlaster] : Slime (debuff) page 3 seconds, jeu 20 s
+- Parasitic Scepter [ParasiticSceptor] : Irradiated page 4 seconds (Leeches), jeu 3 s
+- Plague Staff [PlagueStaff] : Plague page 5 seconds, jeu 30 s
+- Prismalline [Prismalline] : Eutrophication page 0.25 seconds (Prism shards), jeu 0.5 s
+- Purge Guzzler [PurgeGuzzler] : Holy Flames page 3 seconds (Beam), jeu 1.5 s
+- Scorched Earth [ScorchedEarth] : Daybroken page 5 seconds (Explosion), jeu 6 s
+- Solstice Claymore [SolsticeClaymore] : Daybroken page 3 seconds (during day), jeu 5 s
+- Tactician_s Trump Card [TacticiansTrumpCard] : Electrified page 3 seconds (Explosion), jeu 5 s
+- Telluric Glare [TelluricGlare] : Holy Flames page 2 seconds, jeu 3 s
+- The Hive [TheHive] : Plague page 3 seconds (Bee RPG, Hive Bomb, Goliath Rocket, Bee Bomb, Goliath Bomb, Hive RPG, Stinger Rocket, Hive Nuke, Disease Ordnance, Goliath Warhead, Hive Rocket, Stinger Mortar, Plague Warhead, Plague Grenade, Disease RPG), jeu 1.5 s
+- True Caustic Edge [TrueCausticEdge] : Venom page 2.5 seconds (Contact)<br/>2 seconds (Projectile), jeu 3 s
+- True Tyrant_s Ultisword [DefiledGreatsword] : Venom page 2.5 seconds (Contact), jeu 6 s
+- Tyrant Yharim_s Ultisword [BlightedCleaver] : Venom page 2.5 seconds (Contact), jeu 4 s
+- Universe Splitter [UniverseSplitter] : Electrified page 4 seconds (Beams), jeu 3 s
+- Virulence [Virulence] : Plague page 4 seconds, jeu 5 s
+
+## CalamityPlus : en plus (335)
+
+- Abandoned Slime Staff [AbandonedSlimeStaff] : Astral Jelly 60 s
+- Absolute Zero [AbsoluteZero] : Frostbite 5 s, Frozen 1 s
+- Abyssal Warhammer [AbyssalWarhammer] : Frostbite 5 s
+- Acid Gun [AcidGun] : Irradiated 2 s
+- Aergian Technistaff [AergianTechnistaff] : Aergia Neuron 0.0333333 s
+- Aero Slime [AeroSlime] (contact) : Wind Chilled 2 s
+- Aether Valkyrie [CloudElemental] (contact) : Wind Chilled 3 s
+- Ancient Ice Chunk [AncientIceChunk] : Ice Clasper 0.0333333 s
+- Animosity [Animosity] : Brimstone Flames 5 s, Marked 3 s
+- Aquatic Scourge [AquaticScourgeHead] (contact) : Irradiated 8 s
+- Aquatic Seeker [AquaticSeekerHead] (contact) : Acid Venom 2 s, Bleeding 2 s
+- Archerfish [Archerfish] : Riptide 2 s
+- Ark of the Ancients [TrueArkoftheAncients] : error ArithmeticException 0 s
+- Ark of the Cosmos [ArkoftheCosmos] : error KeyNotFoundException 0 s
+- Ark of the Elements [ArkoftheElements] : Elemental Mix 1 s, error ArithmeticException 0 s
+- Axisdriver [Axisdriver] : Brimstone Flames 2 s
+- Bad Apple [BadApple] : Utsuho Reiuji 0.0333333 s
+- Barinautical [Barinautical] : Electrified 1 s
+- Barracuda Gun [BarracudaGun] : Laceration 3 s
+- Belladonna Spirit Staff [BelladonnaSpiritStaff] : Belladonna Spirit 0.0333333 s
+- Black Hawk Remote [BlackHawkRemote] : Black Hawk 60 s
+- Blight Slime [CrimulanBlightSlime] (contact) : Darkness 4 s
+- Blood Bath [BloodBath] : Burning Blood 2 s
+- Blood Boiler [BloodBoiler] : Laceration 20 s
+- Blood Clot Staff [BloodClotStaff] : Blood Clot 0.0333333 s
+- Bloodsoaked Crasher [BloodsoakedCrasher] : Laceration 2 s
+- Bobbit Worm [BobbitWormHead] (contact) : Hadopelagic Pressure 5 s
+- Brackish Flask [Whitewater] : Wet 5 s, Riptide 5 s
+- Breakthrough [Breakthrough] : Glacial State 2 s
+- Briny Baron [BrinyBaron] : Crush Depth 3 s
+- Calamari_s Lament [CalamarisLament] : Hadopelagic Pressure 4 s, Calamari 0.0333333 s
+- Carnage [Carnage] : Heavy Bleeding 2 s
+- Caustic Claw [CausticClaw] : Shadowflame 7.33333 s, Irradiated 3 s
+- Caustic Staff [CausticStaff] : Hellfire 5 s, Caustic Dragon 60 s
+- Celestus [Celestus] : Miracle Blight 5 s
+- Chicken Cannon [ChickenCannon] : Dragonfire 5 s
+- Cinder Blossom Staff [CinderBlossomStaff] : On Fire! 3 s, Cinder Blossom 0.0333333 s
+- Cirnogenic Staff [CirnogenicStaff] : Ice Star 0.0333333 s
+- Clamor Noxus [ClamorNoxus] : Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s, Brimstone Flames 2 s
+- Clamor Rifle [ClamorRifle] : Eutrophication 3 s
+- Claret Cannon [ClaretCannon] : Laceration 5 s, Betsy's Curse 10 s
+- Cold Divinity [GlacialEmbrace] : Glacial Embrace 0.0333333 s
+- Colossal Squid [ColossalSquid] (contact) : Hadopelagic Pressure 5 s
+- Consequences of Power [ConsequencesofPower] : PW-MK1 0.0333333 s
+- Continental Greatbow [ContinentalGreatbow] : On Fire! 3 s
+- Corpus Avertor [CorpusAvertor] : Heavy Bleeding 3 s
+- Corrosive Eye Staff [CorrosiveEyeStaff] : Irradiated 2 s, Corrosive Eye 0.0333333 s
+- Corroslime Staff [BlightedSlimeStaff] : Blighted Slime 60 s
+- Corroslime Staff [CorroslimeStaff] : Corroslime 0.0333333 s
+- Corvid Harbinger Staff [CorvidHarbringerStaff] : Raven 60 s
+- Cosmic Discharge [CosmicDischarge] : Frozen 1 s, Cosmic Freeze 5 s
+- Cosmic Guardian [CosmicGuardianBody] (contact) : God Slayer Inferno 2 s, Darkness 2 s
+- Cosmic Guardian [CosmicGuardianHead] (contact) : God Slayer Inferno 3 s, Darkness 3 s
+- Cosmic Guardian [CosmicGuardianTail] (contact) : God Slayer Inferno 1.5 s, Darkness 1.5 s
+- Cosmic Immaterializer [CosmicImmaterializer] : Miracle Blight 5 s, Cosmic Energy 60 s
+- Cosmic Kunai [CosmicKunai] : Whispering Death 1 s, Laceration 4 s
+- Cosmic Viper Engine [CosmicViperEngine] : Cosmic Viper 60 s
+- Cosmilamp [Cosmilamp] : Cosmilamp 60 s
+- Cranium Smasher [CraniumSmasher] : Heavy Bleeding 5 s
+- Creature Capsule [CreatureCapsule] : error IndexOutOfRangeException 0 s
+- Crimslime Staff [CrimslimeStaff] : Crimslime 0.0333333 s
+- Crushsaw Crasher [CrushsawCrasher] : Heavy Bleeding 5 s
+- Cryocore [CryocoreLarge] (contact) : Frostburn 1.5 s, Chilled 1 s
+- Cryocore [CryocoreSmall] (contact) : Frostburn 1.5 s, Chilled 1 s
+- Cryogenic Staff [CryogenicStaff] : Frostbite 1 s
+- Cryon [Cryon] (contact) : Chilled 1.5 s
+- Crystal Piercer [CrystalPiercer] : Frostbite 2 s
+- Cultist Assassin [RenegadeWarlock] (contact) : Brimstone Flames 2 s
+- Daedalus Golem Staff [DaedalusGolemStaff] : Daedalus Golem 60 s
+- Dank Staff [DankStaff] : Brain Rot 1.5 s, Dank Creeper 60 s
+- Darklight Greatsword [DarklightGreatsword] : Shadowflame 4 s, Frostbite 4 s
+- Dazzling Stabber Staff [DazzlingStabberStaff] : Dazzling Stabber 60 s
+- Dead Star_s Laser Rifle [DeadStarsLaserRifle] : Glacial State 2 s
+- Deathstare Rod [DeathstareRod] : Miniature Eye of Cthulhu 60 s
+- Deep Sea Dumbbell [DeepSeaDumbbell] : Hadopelagic Pressure 4 s
+- Deep Wounder [DeepWounder] : Heavy Bleeding 2 s
+- Deepsea Staff [DeepseaStaff] : Aquatic Star 60 s
+- Despair Stone [DespairStone] (contact) : Brimstone Flames 3 s
+- Devil of Vehemence [DevilofVehemence] (contact) : Brimstone Flames 3 s
+- Devil_s Devastation [DevilsDevastation] : Demonic Flames 2 s
+- Dihydrogen Monoxide [DihydrogenMonoxide] (contact) : Wet 20 s
+- Divine Hunters Staff [DivineHuntersStaff] : Divine Hunters 0.0333333 s
+- Divine Intervention [DivineIntervention] : Holy Flame 5 s
+- Doctrine Spear [DoctrineSpear] : Ichor 3 s
+- Dormant Brimseeker [DormantBrimseeker] : Brimseeker 60 s
+- Dragon_s Breath [DragonsBreath] : Dragonfire 20 s
+- Dragonblood Disgorger [DragonbloodDisgorger] : Burning Blood 2 s, Laceration 2 s, Skeletal Dragons 60 s
+- Dragoon Drizzlefish [DragoonDrizzlefish] : Hellfire 0.666667 s
+- Drataliornus [Drataliornus] : Dragonfire 5 s
+- Duke_s Decapitator [DukesDecapitator] : Heavy Bleeding 2 s
+- EXO-LOTL Staff [EXOLOTLStaff] : EXO-LOTL 0.0333333 s
+- Ecological Collapse [EcologicalCollapse] : Electrified 1 s
+- Effluvium Bow [HoarfrostBow] : Wind Chilled 3 s
+- Eidolon Staff [EidolonStaff] : Frozen 0.5 s
+- Eidolon Wyrm [EidolonWyrmHead] (contact) : Hadopelagic Pressure 5 s
+- Elemental Axe [LegionofCelestia] : Celestial Axe 60 s
+- Elemental Eruption [ElementalEruption] : Plague 2 s, Brimstone Flames 2 s, On Fire! 4 s, Frostburn 2 s
+- Elephant Killer [ElephantKiller] : error ArithmeticException 0 s
+- Elusive Feather [ElusiveFeather] : On Fire! 5 s, Hellfire 5 s, Frostburn 5 s, Frostbite 5 s, Cursed Inferno 5 s, Poisoned 5 s, Acid Venom 5 s, Shadowflame 5 s, Daybroken 5 s, Bleeding 5 s, Astral Infection 5 s, Banishing Fire 5 s, Brain Rot 5 s, Brimstone Flames 5 s, Burning Blood 5 s, Crush Depth 5 s, Dragonfire 5 s, Elemental Mix 5 s, God Slayer Inferno 5 s, Holy Flames 5 s, Holy Inferno 5 s, Irradiated 5 s, Miracle Blight 5 s, Moon Burnt 5 s, Plague 5 s, Riptide 5 s, Sage Poison 5 s, Sulphuric Poisoning 5 s, Vaporfied 5 s, Vulnerability Hex 5 s, Voidfrost 5 s, Laceration 5 s, Heavy Bleeding 5 s, Shred 5 s, Withered 5 s, Demonic Flames 5 s, Searing Lava 5 s, Static Discharge 5 s, Vermillion Flux 5 s
+- Endo Hydra Staff [EndoHydraStaff] : Endo Hydra 60 s
+- Endogenesis [Endogenesis] : Endo Cooper 60 s, Frozen 1 s, Voidfrost 3 s
+- Energy Staff [EnergyStaff] : Holy Flames 3 s
+- Energy Staff [SanctifiedSpark] : error ArithmeticException 0 s
+- Entropy_s Vigil [EntropysVigil] : Entropy's Vigil 60 s
+- Equanimity [Equanimity] : Confused 0.5 s
+- Eradicator [DimensionTearingDisk] : God Slayer Inferno 3 s
+- Esserwyrm [EsserwyrmHead] (contact) : Evercold 5 s
+- Eternal Blizzard [EternalBlizzard] : Frostbite 3 s
+- Ethereal Subjugator [EtherealSubjugator] : Phantom 60 s
+- Eviscerator [Eviscerator] : Burning Blood 4 s
+- Exactory Dartshooter [ExactoryDartshooter] : On Fire! 3 s, Hellfire 3 s, Cursed Inferno 3 s, Brimstone Flames 3 s, Holy Flames 3 s, God Slayer Inferno 3 s, Dragonfire 3 s
+- Exoblade [Exoblade] : error ArithmeticException 0 s
+- Exorcism [Exorcism] : error ArithmeticException 0 s
+- Eye of Light [EyeofLight] : Eye of Light 0.0333333 s
+- Eye of Night [EyeOfNight] : Eye of Night 60 s
+- Fakenado Staff [FakenadoStaff] : Fakenado 0.0333333 s
+- Flak Kraken [FlakKraken] : Crush Depth 3 s
+- Flarefrost Blade [FlarefrostBlade] : Hellfire 3 s, Frostbite 3 s
+- Flarewing Bow [FlarewingBow] : Hellfire 8 s
+- Flesh of Infidelity [FleshOfInfidelity] : Flesh Ball 0.0333333 s
+- Flowers of Mortality [FlowersOfMortality] : Flowers of Mortality 60 s
+- Forbidden Oathblade [ForbiddenOathblade] : Demonic Flames 2 s
+- Forgotten Apex Wand [ForgottenApexWand] : Armor Crunch 1.5 s, Heavy Bleeding 1.5 s, Ancient Mineral Shark 60 s
+- Fracture Staff [FractureStaff] : Fractal Crawler 0.0333333 s
+- Fractured Ark [FracturedArk] : error ArithmeticException 0 s
+- Frequency Manipulator [PulseGrenade] : error ArithmeticException 0 s
+- Frigidflash Bolt [FrigidflashBolt] : Frostbite 3.83333 s, Hellfire 3.83333 s
+- Frost Blossom Staff [FrostBlossomStaff] : Frost Blossom 60 s
+- Frostbite Blaster [FrostbiteBlaster] : Frostbite 2 s
+- Frostcrush Valari [FrostcrushValari] : Frostbite 2 s, Frozen 0.75 s, error KeyNotFoundException 0 s
+- Frosty Flare [FrostyFlare] : Frostbite 3 s, Frozen 0.5 s
+- Fuel Cell Bundle [FuelCellBundle] : Mini Plaguebringer 60 s
+- Gacruxian Mollusk [GacruxianMollusk] : Static Discharge 2 s, Electrified 2 s
+- Gamma Heart [GammaHeart] : Gamma Hydra 60 s
+- Gastric Belcher Staff [GastricBelcherStaff] : Acid Venom 2 s, Gastric Aberration 60 s
+- Giant Squid [GiantSquid] (contact) : Crush Depth 3 s, Darkness 5 s
+- Godspawn Helix Staff [StarspawnHelixStaff] : Astral Infection 2 s, Astral Probe 60 s
+- Grave Grimreaver [GraveGrimreaver] : Confused 3 s, Cursed Inferno 3 s
+- Gravitonomy Pike [GravitonomyPike] : Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s
+- Grax [Grax] : Grax Boost 15 s
+- Great Sand Shark [GreatSandShark] (contact) : Heavy Bleeding 3 s
+- Greentide [Greentide] : Wet 5 s, Riptide 5 s, Heavy Bleeding 3 s
+- Gulper Eel [GulperEelHead] (contact) : Crush Depth 5 s
+- Hailberd [Hailberd] : Frostburn 3 s
+- Hailstorm [Hailstorm] : Frostburn 2 s
+- Hardened Honeycomb [HardenedHoneycomb] : Honey 10 s
+- Haunted Scroll [HauntedScroll] : Haunted Dishes 60 s
+- Hell_s Bells [HellsBells] : Obsidian bell 0.0333333 s
+- Hellfire Flamberge [HellfireFlamberge] : Hellfire 5 s
+- Hellrain Staff [HellrainStaff] : Infernal 2 s
+- Hematemesis [Hematemesis] : Heavy Bleeding 3 s
+- Herring Staff [HerringStaff] : Herring 0.0333333 s
+- Heterochromia [Heterochromia] : Frostburn 3 s, Cursed Inferno 7 s, Shadowflame 2.51667 s, On Fire! 3 s
+- Holy Mackerel Staff [HolyMackerelStaff] : Holy Mackerel 0.0333333 s
+- Hot Ball [HotBall] : Infernal 2 s
+- Hydra [Hydra] : Acid Venom 5 s
+- Hypothermia [Hypothermia] : Voidfrost 5 s, Frozen 2.5 s
+- Ice Barrage [IceBarrage] : Frozen 1 s, Frostbite 2 s
+- Ice Star [IceStar] : Frostbite 1 s
+- Icebreaker [Icebreaker] : Frostbite 3 s, Frozen 1 s
+- Icicle Trident [IcicleTrident] : Frostbite 3 s
+- Igneous Exaltation [IgneousExaltation] : error KeyNotFoundException 0 s
+- Infected Remote [InfectedRemote] : Virili 60 s
+- Inferna Cutter [InfernaCutter] : Hellfire 5 s
+- Infernum Kris [InfernumKris] : Fallen Human 0.0333333 s
+- Infested Clawmerang [InfestedClawmerang] : Mushy 12 s
+- Jaws of Oblivion [JawsOfOblivion] : Hadopelagic Pressure 4 s
+- Jet Engine [JetEngine] : Onyx Fist 0.0333333 s
+- Justice and Splendor [JusticeandSplendor] : Holy Flame 5 s
+- Kelvin Catalyst [KelvinCatalyst] : Frostbite 4 s
+- Kylie [Kylie] : error KeyNotFoundException 0 s
+- Leviathan Teeth [LeviathanTeeth] : Heavy Bleeding 3 s
+- Leviatitan [Leviatitan] : Riptide 1 s
+- Lionfish [Lionfish] : Poisoned 2 s
+- Luminous Corvina [LuminousCorvina] (contact) : Riptide 3 s
+- Magical Conch [EnchantedConch] : Hermit Crab 60 s
+- Magmadrop Staff [MagmadropStaff] : Infernal 2 s
+- Magna Striker [MagnaStriker] : On Fire! 1 s
+- Mambel-Jambo [MambelJambo] : Bleeding 5 s, Armor Crunch 3 s, Midas 5 s, Ichor 5 s
+- Mangrove Chakram [MangroveChakram] : Acid Venom 2 s
+- Mantis Shrimp [MantisShrimp] (contact) : Broken Armor 10 s
+- Mechawyrm [MechawyrmHead] (contact) : Embers of Duality 5 s
+- Megalodon [Megalodon] : Riptide 1 s
+- Melt Staff [MeltStaff] : Infernal 2 s, Molten Creeper 0.0333333 s
+- Metastasis [Metastasis] : Sepulcher 60 s
+- Midnight Sun Beacon [MidnightSunBeacon] : Midnight Sun UFO 60 s
+- Minigun [Kingsbane] : Auric Rebuke 4 s
+- Molten Amputator [MoltenAmputator] : Holy Flames 2 s
+- Monkey Darts [MonkeyDarts] : Acid Venom 3 s
+- Moray Eel [MorayEel] (contact) : Acid Venom 2 s
+- Mounted Scanner [MountedScanner] : Mounted Scanner 60 s
+- Mutated Truffle [MutatedTruffle] : Sulphuric Poisoning 3 s, Baby Boomer 0.0333333 s
+- Mycelial Claws [MycelialClaws] : Mushy 6 s
+- Mythril Knife [MythrilKnife] : Poisoned 8 s
+- Needler [Needler] : Acid Venom 1.5 s
+- Norfleet [Norfleet] : Daybroken 5 s, Electrified 5 s, Plague 5 s
+- OPFT _Sublimate_ [OPFTSublimate] : Cyanocharged 10 s
+- Oarfish [OarfishHead] (contact) : Crush Depth 2 s
+- Opal Striker [OpalStriker] : Hellfire 2 s
+- Orthocera Shell [OrthoceraShell] : Irradiated 3 s
+- Orthocera [Orthocera] (contact) : Irradiated 3 s
+- Outplanetary Dartshooter [OutplanetaryDartshooter] : Holy Flames 3 s, Frostburn 3 s, Plague 3 s, Brimstone Flames 3 s
+- Overloaded Soldier [OverloadedSoldier] (contact) : Armor Crunch 3 s
+- Palladium Javelin [PalladiumJavelin] : Rapid Healing 5 s
+- Pandora_s Chest [PandorasChest] : Exo Freeze 1 s, Frostburn 1 s, Cursed Inferno 5 s, Shadowflame 5 s, Temporal Sadness 5 s, Plague 3 s, Acid Venom 3 s, Whispering Death 2 s, Opened Pandora's Chest 0.0333333 s
+- Penumbra [Penumbra] : Daybroken 3 s, Moon Burnt 3 s
+- Perdition [Perdition] : Perdition 0.0333333 s
+- Perfect Dark [PerfectDark] : Brain Rot 5 s
+- Perfect Light [PerfectLight] : Infernal 2 s
+- Phlegm [Phlegm] : Slow 2 s
+- Phoenix Flame Barrage [PhoenixFlameBarrage] : Dragonfire 3 s
+- Photon Ripper [PhotonRipper] : Miracle Blight 8.33333 s
+- Photoviscerator [Photoviscerator] : Miracle Blight 20 s
+- Plague Caller MK III [PlagueCallerMKIII] : Plague Emperor 0.0333333 s
+- Plantation Staff [PlantationStaff] : Plantation 0.0333333 s
+- Planterror Staff [PlanterrorStaff] : Guntera 0.0333333 s
+- Plasma Grenade [PlasmaGrenade] : Cursed Inferno 3 s
+- Pole Warper [PoleWarper] : Pole Warper 60 s
+- Primordial Ancient [PrimordialAncient] : Armor Crunch 5 s
+- Primordial Earth [PrimordialEarth] : error ArithmeticException 0 s
+- Prism Destroyer [PrismDestroyer] : Prism Sword 0.0333333 s
+- Profaned Nucleus [ProfanedNucleus] : Holy Flames 3 s
+- Puff Shroom [PuffShroom] : Puff Warrior 60 s
+- Pulse Dragon [PulseDragon] : Electrified 3 s
+- Quadlens Staff [QuadlensStaff] : Frostburn 2 s, Poisoned 2 s, Electrified 2 s, On Fire! 2 s, Elemental Eye Mass 0.0333333 s
+- Ravager [RavagerBody] (contact) : Armor Crunch 8 s, Poisoned 5 s
+- Reaper Shark [ReaperShark] (contact) : Hadopelagic Pressure 5 s
+- Red Sun [RedSun] : Daybroken 5 s
+- Regulus Riot [RegulusRiot] : Astral Infection 3 s
+- Resurrection Butterfly [ResurrectionButterfly] : Resurrection Butterfly 60 s
+- Rods from God [RodsfromGod] : On Fire! 3 s
+- Rot Ball [RotBall] : Brain Rot 1.5 s
+- Rouge Slash [RougeSlash] : Vermillion Flux 2 s
+- SDOMG [SDOMG] : Slow 0.0333333 s, On Fire! 0.0333333 s, Oiled 0.0333333 s
+- Sand Sharknado Staff [SandSharknadoStaff] : Sandnado 60 s
+- Saros Possession [SarosPossession] : Saros Possession 0.0333333 s
+- Scab Ripper [ScabRipper] : Baby Blood Crawler 60 s
+- Scorched Earth [ScorchedEarth] : Oiled 6 s
+- Scourge of the Seas [ScourgeoftheSeas] : Irradiated 3 s
+- Scramodogen [Scramodogen] (contact) : Frostburn 3 s
+- Sea Urchin [SeaUrchin] (contact) : Acid Venom 2 s
+- Sea_s Searing [SeasSearing] : Acid Venom 3 s
+- Seabound Staff [BrittleStarStaff] : Brittle Star 0.0333333 s
+- Seabound Staff [SeaboundStaff] : Brittle Star 0.0333333 s
+- Seadragon [Seadragon] : Riptide 1 s
+- Seething Discharge [SeethingDischarge] : Brimstone Flames 3 s
+- Seismic Hampick [SeismicHampick] : Hellfire 5 s
+- Shadecrystal Barrage [ShadecrystalBarrage] : Frostbite 2 s
+- Shaderain Staff [ShaderainStaff] : Brain Rot 3 s
+- Shadow_s Descent [ShadowsDescent] : Demonic Flames 5 s, God Slayer Inferno 10 s, Moon Burnt 20 s
+- Shardlight Pickaxe [ShardlightPickaxe] : Frostbite 5 s
+- Shellfish Staff [ShellfishStaff] : Shellfish 60 s
+- Shock Grenade [DoomsdayDevice] : error ArithmeticException 0 s
+- Shock Grenade [ShockGrenade] : Galvanic Corrosion 1 s
+- Shroomerang [Shroomerang] : Mushy 12 s
+- Skyalcon Spallation [SkyalconSpallation] : Skyalcon Drone 0.0333333 s
+- Sludge Splotch [SludgeSplotch] : Slime 2 s
+- Snake Eyes [SnakeEyes] : Snake Eyes 0.0333333 s
+- Snowgrave [Snowgrave] : error IndexOutOfRangeException 0 s
+- Spore Knife [SporeKnife] : Poisoned 2 s
+- Spyker [Spyker] : Acid Venom 3 s
+- Squirrel Count Staff [SquirrelCountStaff] : On Fire! 3 s
+- Squirrel King Staff [SquirrelKingStaff] : Holy Flames 3 s
+- Squirrel Prince Staff [SquirrelPrinceStaff] : Holy Flames 3 s, On Fire! 3 s
+- Staff of Necrosteocytes [StaffOfNecrosteocytes] : Small Skeleton 60 s
+- Staff of the Mechworm [VoidEaterMarionette] : Void Eater Marionette 60 s
+- Star Swallower Containment Unit [AqueousHunterDrone] : Aqueous Hunter Drone Buff 60 s
+- Starfall [StarShower] : Astral Infection 3 s
+- Starfall [Starfall] : Astral Infection 3 s
+- Storm Saber [StormSaber] : Wind Chilled 3 s
+- Storm Weaver [StormWeaverHead] (contact) : Electrified 4 s
+- Stormfront Razor [StormfrontRazor] : Static Discharge 2.5 s
+- Stormjaw Staff [StormjawStaff] : Static Discharge 2 s, Baby Stormlion 60 s
+- Stormlion [Stormlion] (contact) : Static Discharge 2 s
+- Subduction Slicer [SubductionSlicer] : Hellfire 4 s
+- Subsuming Vortex [SubsumingVortex] : Miracle Blight 5 s
+- Sulphuric Acid Cannon [SulphuricAcidCannon] : Sulphuric Poisoning 2 s
+- Sun God Staff [VengefulSunStaff] : Vengeful Solar Spirit 0.0333333 s
+- Sun Spirit Staff [SunSpiritStaff] : Solar Spirit 0.0333333 s
+- Sunskater [Sunskater] (contact) : On Fire! 3 s
+- Supreme Cryogen [SupremeCryogen] (contact) : Frostbite 5 s
+- Surge Driver [SurgeDriver] : Miracle Blight 5 s
+- Tactical Plague Engine [TacticalPlagueEngine] : Tactical Plague Engine 60 s
+- Taser [ShortCircuit] : Static Discharge 5 s
+- Tears of Heaven [TearsofHeaven] : Hellfire 3 s, Frostbite 3 s
+- Tectonic Truncator [TectonicTruncator] : Hellfire 5 s
+- Temporal Umbrella [TemporalUmbrella] : Magic Hat 60 s
+- Terreye Staff [TerreyeStaff] : Terreyes 0.0333333 s
+- Terriblade [Terriblade] : Bleeding 3 s
+- The Burning Sky [TheBurningSky] : Dragonfire 3 s
+- The Dreaming Ghost [TheDreamingGhost] : Resurrection Butterfly 0.0333333 s
+- The Hive Mind [HiveMind] (contact) : Brain Rot 4 s
+- The Inflator_s Controller [TheInflatorsController] : Bloonarius' presence 0.0333333 s
+- The Last Mourning [TheLastMourning] : Daybroken 5 s, Hellfire 1.5 s
+- The Maelstrom [TheMaelstrom] : Hadopelagic Pressure 3 s
+- The Magnificent Lightning Avian [Dragonfolly] (contact) : Vermillion Flux 3 s
+- The Melter [TheMelter] (contact) : Poisoned 5 s
+- The Old Duke [OldDuke] (contact) : Heavy Bleeding 3 s
+- The Slime God [SlimeGodCore] (contact) : Slow 3 s
+- The Storm [TheStorm] : Electrified 1.5 s
+- The Syringe [TheSyringe] : Plague 4 s
+- Thunderstorm [Volterion] : Electrified 2 s
+- Totality Breakers [TotalityBreakers] : Hellfire 5 s
+- True Forbidden Oathblade [ExaltedOathblade] : Demonic Flames 2 s
+- True Tyrant_s Ultisword [DefiledGreatsword] : Hellfire 6 s
+- Tundra Flame Blossoms Staff [TundraFlameBlossomsStaff] : Hellfire 4 s, Frostbite 4 s, Tundra Flame Blossom 0.0333333 s
+- Twisted Netherite Sword [TwistedNetheriteSword] : error IndexOutOfRangeException 0 s
+- Tyrant Yharim_s Ultisword [BlightedCleaver] : Hellfire 4 s, Tyrant's Fury 3 s
+- Ultimus Cleaver [UltimusCleaver] : Hellfire 6 s
+- Urchin Stinger [UrchinStinger] : Poisoned 10 s
+- Utensil Poker [UtensilPoker] : Heavy Bleeding 3 s, Laceration 6 s
+- Valediction [Valediction] : Hadopelagic Pressure 3 s
+- Vein Burster [VeinBurster] : Burning Blood 5 s
+- Vesuvius [Vesuvius] : Hellfire 3 s
+- Vigilance [Vigilance] : Soul Seeker 60 s
+- Vile Feeder [VileFeeder] : Vile Feeder 60 s
+- Violence [Violence] : Vulnerability Hex 4 s
+- Viperfish [Viperfish] (contact) : Riptide 2 s
+- Viral Sprout [ViralSprout] : Sage Spirit 60 s
+- Virid Vangar [ViridVangar] : Virid Vangar 0.0333333 s
+- Viscera [Viscera] : Laceration 1 s
+- Vitreomance [Vitreomance] : Miracle Blighted Eyes 0.0333333 s
+- Vivid Clarity [VividClarity] : Miracle Blight 5 s
+- Void Concentration Staff [VoidConcentrationStaff] : Concentrated Void 60 s, Void Concentration Summon Tag Buff 0.0833333 s
+- Void Vortex [VoidVortex] : Electrified 1.5 s, Auric Rebuke 3 s
+- Voidragon [Voidragon] : Whispering Death 3 s
+- Voltaic Climax [VoltaicClimax] : Electrified 1.5 s
+- Warloks_ Moon Fist [WarloksMoonFist] : Moon Fist 60 s
+- Wind Blade [WindBlade] : Wind Chilled 3 s
+- Winter_s Fury [WintersFury] : Frostbite 3 s, Frozen 0.5 s
+- Wither Blossoms Staff [WitherBlossomsStaff] : Wither Blossoms 0.0333333 s
+- Wrathwing [Wrathwing] : Dragonfire 5 s
+- Wulfrum Controller [WulfrumController] : Wulfrum Droid 60 s
+- XB-_ Hekate [XBHekate] : Exo Freeze 0.5 s
+- Yharon_s Kindle Staff [YharonsKindleStaff] : Dragonfire 3 s, Fiery Draconid 60 s
+
+## CalamityPlus : arme sans effet au test (323)
+
+- Abyss Blade [AbyssBlade] : Crush Depth 5 seconds (Contact)<br/>2 seconds (Trident)
+- Abyss Shocker [AbyssShocker] : Electrified 2 seconds
+- Abyssal Warhammer [AbyssalWarhammer] : Frostburn 5 seconds
+- Abysscent Pistol [AbysscentPistol] : Crush Depth 2 seconds
+- Ace_s High [AcesHigh] : Brimstone Flames 2 seconds
+- Ace_s Low [AcesLow] : On Fire! 2 seconds
+- Acid Round [BubonicRound] : Plague 3 seconds
+- Aether_s Whisper [AethersWhisper] : Shadowflame 10 seconds
+- Aflaming Crystalliser [AflamingCrystalliser] : On Fire! 8 seconds
+- Alula Australis [AlulaAustralis] : Astral Infection (debuff) 3 seconds
+- Anahita_s Arpeggio [AnahitasArpeggio] : Confused 5 seconds (Clefs)
+- Anti-materiel Rifle [AntiMaterielRifle] : Marked 10 seconds
+- Apoctosis Array [ApoctosisArray] : Brimstone Flames 2 seconds
+- Apotheosis [Apotheosis] : Armor Crunch 10 seconds
+- Apotheosis [Apotheosis] : Demon Flames 10 seconds
+- Apotheosis [Apotheosis] : Exo Freeze 2 seconds
+- Apotheosis [Apotheosis] : God Slayer Inferno 10 seconds
+- Aquarel Pistol [AquarelPistol] : Frostbite 2 seconds
+- Aquarel Pistol [AquarelPistol] : Suffocation 2 seconds
+- Aquarel Pistol [AquarelPistol] : Wet 2 seconds
+- Arctic Arrow [ArcticArrow] : Glacial State 0.5 seconds
+- Arctic Bear Paw [ArcticBearPaw] : Confused 1-3.98 seconds
+- Arctic Bear Paw [ArcticBearPaw] : Frostburn 3 seconds
+- Arctic Bear Paw [ArcticBearPaw] : Glacial State 0.5 seconds
+- Arkflammator [Arkflammator] : Noctactricity 5 seconds
+- Astral Axe [AstralAxe] : Astral Infection (debuff) 5 seconds
+- Astral Hammer [AstralHammer] : Astral Infection (debuff) 5 seconds
+- Astral Lash [AstralLash] : Astral Infection (debuff) 3 seconds
+- Astral Pike [AstralPike] : Astral Infection (debuff) 5 seconds (Spear)<br/>2 seconds (Star)
+- Aurora Blazer [AuroraBlazer] : Astral Infection (debuff) 5 seconds
+- Baleful Harvester [BalefulHarvester] : On Fire! 4 seconds (Orange skull)
+- Ball O_ Fugu [BallOFugu] : Venom 3 seconds (Flail)<br/>2 seconds (Spike)
+- Basher [Basher] : Irradiated 5 seconds
+- Bleeding Influx [BleedingInflux] : Hemorrhaging 2.5 seconds (Tooth)
+- Blight Spewer [BlightSpewer] : Plague 4 seconds
+- Bloodfire Arrow [BloodfireArrow] : Brimstone Flames 3 seconds
+- Bonebreaker [Bonebreaker] : Armor Crunch 4 seconds (Javelin)<br/>1 second (Shrapnel)
+- Bonebreaker [Bonebreaker] : Penetrated 4 seconds (Javelin)
+- Bonebreaker [Bonebreaker] : Venom 4 seconds (Javelin)<br/>1 second (Shrapnel)
+- Brimlance [Brimlance] : Brimstone Flames 4 seconds (Explosions)<br/>2 seconds (Flames)
+- Brimrose Staff [BrimroseStaff] : Brimstone Flames 2 seconds
+- Brimstone Flameblaster [BrimstoneFlameblaster] : Brimstone Flames 3 seconds
+- Burning Sea [BurningSea] : Brimstone Flames 2 seconds
+- Calamitous Vortex [CalamitousVortex] : Exo Freeze 0.5 seconds
+- Calamitous Vortex [CalamitousVortex] : Frostburn 2.5 seconds
+- Calamitous Vortex [CalamitousVortex] : Holy Flames 2 seconds
+- Calamitous Vortex [CalamitousVortex] : On Fire! 3 seconds
+- Catastrophe Clayscore [CatastropheClayscore] : Frostburn 2 seconds (Contact)<br/>1.5 seconds (Blue Bolt)
+- Catastrophe Clayscore [CatastropheClayscore] : Ichor (debuff) 1 seconds (Contact, Yellow Bolt)
+- Catastrophe Clayscore [CatastropheClayscore] : On Fire! 3 seconds (Contact)<br/>2 seconds (Red Bolt)
+- Catastrophe Clayspore [CatastropheClayspore] : Frostburn 1.5 seconds (Blue Spore)
+- Catastrophe Clayspore [CatastropheClayspore] : Ichor (debuff) 1 seconds (Yellow Spore)
+- Catastrophe Clayspore [CatastropheClayspore] : On Fire! 2 seconds (Red Spore)
+- Caustic Edge [TaintedBlade] : Venom 2 seconds
+- Celesticus [Celesticus] : Vaporfied 2.5 seconds
+- Chain Spear [ChainSpear] : Abyssal Flames 3 seconds
+- Chain Spear [ChainSpear] : Burning Blood 2 seconds
+- Chemicircle [Chemicircle] : Cancer 5 seconds (Gas)
+- Cirrhotipede [Cirrhotipede] : Oiled 5 seconds
+- Cirrhotipede [Cirrhotipede] : Plague 10 seconds
+- Clam Crusher [ClamCrusher] : Eutrophication 1-2 seconds
+- Cold Divinity [GlacialEmbrace] : Frostburn 5 seconds
+- Cored Line [CoredLine] : Evercold 5 seconds
+- Corrupt Hypno Flute [CorruptHypnoFlute] : Corrupt Hypnotization 7 seconds (Red Music Notes)
+- Cosmic Shiv [CosmicShiv] : Brimstone Flames 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Shiv [CosmicShiv] : Frostburn 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Shiv [CosmicShiv] : God Slayer Inferno 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Shiv [CosmicShiv] : Holy Flames 2 seconds (Contact)<br/>1 second (Orb, Blade)
+- Cosmic Viper Engine [CosmicViperEngine] : God Slayer Inferno 3 seconds (Concussion Missile)<br/>2 seconds (Homing, Splitting Rocket)<br/>1 second (Shrapnel)
+- Crius Prime [CriusPrime] : Holy Flames 1.5 seconds
+- Crustalline [Crustalline] : Vaporfied 1.5 seconds
+- Cryophobia [Cryophobia] : Frostburn 3 seconds (Cryo Blast)<br/>2 seconds (Icicle)
+- Cryophobia [Cryophobia] : Glacial State 0.5 seconds (Cryo Blast)
+- Crystal Flare Staff [CrystalFlareStaff] : Frostburn 3 seconds
+- Cursed Capper [CursedCapper] : Cursed Inferno 4 seconds
+- Deathhail Staff [HyperdeathRiftScepter] : Frostburn 1.5 seconds
+- Deathhail Staff [HyperdeathRiftScepter] : On Fire! 3 seconds
+- Deathwind [ThreadOfEradication] : Frostburn 1.5 seconds (Nebula Arrows)
+- Deathwind [ThreadOfEradication] : On Fire! 3 seconds (Nebula Arrows)
+- Decomposition [Decomposition] : Plague 1 second (Bee)
+- Depth Crusher [DepthCrusher] : Crush Depth 3 seconds
+- Dethermination [Dethermination] : Reactive Flames 2 seconds
+- Devil_s Sunrise [DevilsSunrise] : Brimstone Flames 3 seconds
+- Diseased Pike [DiseasedPike] : Plague 5 seconds (Spear)<br/>3 seconds (Seeker)
+- Dragon Pow [DragonPow] : Abyssal Flames 3 seconds (Flail, Red spark)
+- Dragon Pow [DragonPow] : Daybroken 3 seconds (Flail, Orange spark)
+- Dragon Pow [DragonPow] : Holy Flames 3 seconds (Flail, Yellow spark)
+- Dragon Rage [DragonRage] : Daybroken 3 seconds (Baton)<br/>2 seconds (Fireball)
+- Dragon Rage [DragonRage] : On Fire! 3 seconds (Explosion)
+- Driftorcher [Driftorcher] : On Fire! 6 seconds (Explosion)
+- Duet Hit [DuetHit] : Frostbite 5 seconds
+- Duet Hit [DuetHit] : Hellfire 5 seconds
+- Earthen Pike [EarthenPike] : Armor Crunch 4 seconds (Spear)<br/>1 second (Fossil shard)
+- Eidolic Wail [EidolicWail] : Crush Depth 4 seconds
+- Electrical Discharge [ElectricalDischarge] : Frostburn 3 seconds
+- Electrical Discharge [ElectricalDischarge] : Glacial State 1 second (Flail)<br/>Infinite while near player and player has Cosmic Freeze buff
+- Electrical Discharge [ElectricalDischarge] : Withered 3 seconds
+- Elemental Lance [VanishingPoint] : Elemental Mix 2 seconds
+- Elemental Saw Launcher [ElementalSawLauncher] : Elemental Mix 1.5 seconds
+- Elemental Shiv [Lightspeed] : Elemental Mix 2 seconds
+- Elysian Arrow [ElysianArrow] : Holy Flames 3 seconds (Arrow)
+- Enhanced Nano Round [EnhancedNanoRound] : Confused 5 seconds
+- Everglade Spray [EvergladeSpray] : Cursed Inferno 5 seconds
+- Everglade Spray [EvergladeSpray] : Ichor (debuff) 10 seconds
+- Excelsus [MawOfInfinity] : Frostburn 3 seconds (Blue Blade)<br/>1.5 seconds (Main Blade)
+- Excelsus [MawOfInfinity] : On Fire! 4 seconds (Pink Blade)<br/>3 seconds (Main Blade)
+- Exo Gladius [ExoGladius] : Miracle Blight 0.5 seconds
+- Exoblade [Exoblade] : Exo Freeze 30 seconds
+- Exoblade [Exoblade] : Frostburn 2.5 seconds
+- Exoblade [Exoblade] : Holy Flames 2 seconds
+- Exoblade [Exoblade] : On Fire! 3 seconds
+- Exotic Beacon [ExoticBeacon] : Elemental Mix
+- Exterminative Dart [ExterminativeDart] : God Slayer Inferno 2 seconds (The dart)
+- Exterminative Dart [ExterminativeDart] : Stardust Anomaly 2 seconds (The stardust dart)
+- Exterminator [Exterminator] : Noctactricity 5 seconds
+- Eye of Magnus [EyeofMagnus] : Marked 8 seconds
+- Fallen Paladin_s Hammer [FallenPaladinsHammer] : Brimstone Flames 4 seconds (Hammer)
+- Fallen Paladin_s Hammer [FallenPaladinsHammer] : On Fire! 3 seconds (Explosion)
+- Fault Line [FaultLine] : On Fire! 4 seconds (Yoyo)<br/>3 seconds (Explosion)
+- Firestorm Cannon [FirestormCannon] : On Fire! 5 seconds (66.67% chance)<br/>10 seconds (33.33% chance)
+- First Crescent [FirstCrescent] : Moon Burnt 5 seconds
+- Flah Round [FlahRound] : Flahmes 3 seconds (Explosion)
+- Flamsteed Ring [FlamsteedRing] : Andromeda Cripple 6 seconds (Dismount while a boss is alive)
+- Flare Bolt [FlareBolt] : On Fire! 3 seconds
+- Flarefrost Blade [FlarefrostBlade] : Frostburn 3 seconds (Contact)<br/>2 seconds (Orb)
+- Flarefrost Blade [FlarefrostBlade] : On Fire! 3 seconds (Contact)<br/>2 seconds (Orb)
+- Flash Round [FlashRound] : Confused 5 seconds
+- Fleshly Megaphone [FleshlyMegaphone] : Irritated 3 seconds (Scream)
+- Flint [Flint] : On Fire!
+- Flounder Mortar [FlounderMortar] : Sulphuric Poisoning 12 seconds
+- Flurrystorm Cannon [FlurrystormCannon] : Frostburn 3 seconds (Chunk)<br/>2 seconds (Shard)<br/>1 second (Snowball)
+- Flurrystorm Cannon [FlurrystormCannon] : Glacial State 0.5 seconds (Chunk, Shard)
+- Forbidden Sun [ForbiddenSun] : On Fire! 5 seconds
+- Frost Bolt [FrostBolt] : Frostburn 1 second
+- Frostcrush Valari [FrostcrushValari] : Crush Depth 2 seconds (Boomerang)
+- Frostcrush Valari [FrostcrushValari] : Frostburn 2 seconds
+- Frostcrush Valari [FrostcrushValari] : Glacial State 0.5 seconds (Boomerang)
+- Frostspark Bullet [FrostsparkBullet] : Frostburn 8 seconds
+- Frostspark Bullet [FrostsparkBullet] : Glacial State 4 seconds
+- Frostspark Bullet [FrostsparkBullet] : On Fire! 8 seconds
+- Fuel Cell Bundle [FuelCellBundle] : Plague 3 seconds
+- Galactus Blade [GalactusBlade] : Holy Flames 5 seconds (Contact)<br/>3 seconds (Comet)
+- Galileo Gladius [GalileoGladius] : Moon Burnt 5 seconds (Blade and Planets)<br/> 3 seconds (Moons)
+- Gamma Ray Burst [GammaRayBurst] : Embers of Duality 3 seconds
+- Gatling Laser [GatlingLaser] : On Fire! 1.5 seconds
+- Glacial Crusher [GlacialCrusher] : Glacial State 0.5 seconds (Projectile)
+- Golden Gun [GoldenGun] : Ichor (debuff) 8 seconds
+- Halley_s Inferno [HalleysInferno] : Moon Burnt 4 seconds
+- Heavenly Gale [HeavenlyGale] : Exo Freeze 0.5 seconds
+- Heavenly Gale [HeavenlyGale] : Frostburn 2.5 seconds
+- Heavenly Gale [HeavenlyGale] : Holy Flames 2 seconds
+- Heavenly Gale [HeavenlyGale] : On Fire! 3 seconds
+- Heavy Laser Rifle [PhalanxSurge] : On Fire! 3 seconds
+- Hell Burst [HellBurst] : On Fire! 4 seconds
+- Hellion Flower Spear [HellionFlowerSpear] : Venom 5 seconds (Spear)<br/>3 seconds (Spike)
+- Hellkite [Hellkite] : On Fire! 5 seconds
+- Hive Pod [HivePod] : Astral Infection (debuff) 1 second (Hiveling)
+- Holy Fire Bullet [HolyFireBullet] : Holy Flames 5 seconds (Bullet)
+- Holy Fire Bullet [HolyFireBullet] : On Fire! 3 seconds (Explosion)
+- Holy Mackerel Staff [HolyMackerelStaff] : Holy Flames
+- Holy Napalm Launcher [HolyNapalmLauncher] : Evercold 5 seconds
+- Holy Napalm Launcher [HolyNapalmLauncher] : Holy Flames 5 seconds
+- Holy Napalm Launcher [HolyNapalmLauncher] : Nightclear 5 seconds
+- Holy Purge [HolyPurge] : Holy Flames 3 seconds
+- Hydraulic Volt Crasher [HydraulicVoltCrasher] : Electrified 3 seconds (Explosion)
+- Hyperhavoc [Hyperhavoc] : Abyssal Flames 4 seconds
+- Hyperhavoc [Hyperhavoc] : Holy Flames 4 seconds
+- Icicle Arrow [IcicleArrow] : Frostburn 3 seconds (Arrow)
+- Icy Bullet [HailstormBullet] : Frostburn 3 seconds (Bullet)
+- Icy Bullet [HailstormBullet] : Glacial State 0.5 seconds (Bullet)
+- Infected Remote [InfectedRemote] : Plague 3 seconds (Contact)<br/>2 seconds (Missile, Mini-Plaguebringer)<br/>1 second (Plague Bee)
+- Inferna Cutter [InfernaCutter] : Brimstone Flames 2.5 seconds
+- Inferna Cutter [InfernaCutter] : On Fire! 5 seconds (Blade)<br/>3 seconds (Explosion)<br/>0.5-3 seconds (Sparks)
+- Infernal Rift [InfernalRift] : Brimstone Flames 3 seconds (Main Blade)<br/>2 seconds (Secondary Blade)
+- Ion Blaster [IonBlaster] : Brimstone Flames 2 seconds
+- Lacelinous Nocturne [LacelinousNocturne] : Evercold 5 seconds
+- Lacelinous Nocturne [LacelinousNocturne] : Lacelic Web 5 seconds
+- Lacescent Pistol [LacescentPistol] : Evercold 2 seconds
+- Lazhar [Lazhar] : On Fire! 3 seconds (Explosion)
+- Li_l Mine [LilMine] : Plague 3 seconds
+- Lunic Eye [LunicEye] : Marked 8 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Crush Depth 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Cursed Inferno 1 second
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Frostburn 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Holy Flames 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Nightwither 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : On Fire! 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Poisoned 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Shadowflame 2 seconds
+- Mad Alchemist_s Cocktail Glove [MadAlchemistsCocktailGlove] : Venom 2 seconds
+- Magnic Circularity [MagnicCircularity] : Ancient Astral Blight 4 seconds
+- Magnomaly Cannon [MagnomalyCannon] : Exo Freeze 0.5 seconds
+- Magnomaly Cannon [MagnomalyCannon] : Frostburn 2.5 seconds
+- Magnomaly Cannon [MagnomalyCannon] : Holy Flames 2 seconds
+- Magnomaly Cannon [MagnomalyCannon] : On Fire! 3 seconds
+- Marked Magnum [MarkedMagnum] : Marked 8 seconds
+- Metal Ball [MetalBall] : Plague 3 seconds
+- Microcell Cut [MicrocellCut] : Ancient Astral Blight 4 seconds
+- Microhavoc [Microhavoc] : Brimstone Flames 4 seconds
+- Midas Prime [MidasPrime] : Midas 1 second (Midas Blast)
+- Napalm Arrow [CinderArrow] : On Fire! 3-6 seconds (Fire shards)
+- Neptune_s Bounty [NeptunesBounty] : Crush Depth 5 seconds (Contact) <br/>3 seconds (Trident)
+- Neural Whipper-Snapper [NeuralWhipperSnapper] : Manic Seeker 13 seconds
+- Nighterrial Dart [NighterrialDart] : Moon Burnt 3 seconds (The dart, the polterhook's bite)
+- Noctic Weaver [NocticWeaver] : Evercold 5 seconds
+- Oblivion [Oblivion] : Brimstone Flames 4 seconds (Yoyo)<br/>1 second (Lasers)
+- Old Lord Oathsword [OldLordClaymore] : On Fire! 3 seconds
+- Pandemic [Pandemic] : Plague 4 seconds (Yoyo)<br/>3 seconds (Seeker)
+- Phoenix Blade [PhoenixBlade] : On Fire! 3 seconds (Explosion)
+- Plaguecom Tablet [PlaguecomTablet] : Glacial State 2 seconds (Defense mode)
+- Plaguecom Tablet [PlaguecomTablet] : Plague 5 seconds (Offense mode)
+- Plasma Rod [PlasmaRod] : Shadowflame 10 seconds
+- Prehistoric Tablet [PrehistoricTablet] : Sulphuric Poisoning 12 seconds (Projectiles)
+- Prideful Hunter_s Planar Ripper [PridefulHuntersPlanarRipper] : Electrified 2 seconds
+- Prismatic Breaker [PrismaticBreaker] : Daybroken 5 seconds (Contact)<br/> 2.5 seconds (Beam, Wave)
+- Prismatic Breaker [PrismaticBreaker] : Moon Burnt 5 seconds (Contact)<br/> 2.5 seconds (Beam, Wave)
+- Profaned Crystal Dart [ProfanedCrystalDart] : Holy Flames 2 seconds
+- Profaned Fire Dart [ProfanedFireDart] : Holy Flames 2 seconds (The dart, profaned fireballs)<br/>1 second (Profaned sparks)
+- Profaned Whiplash [ProfanedWhiplash] : Holy Flames 5 seconds (on hit)
+- Quagmire [Quagmire] : Venom 3 seconds (Yoyo)
+- Quintessence Cannon [QuintessenceCannon] : Exo Freeze 0.5 seconds (Explosion)
+- Quintessence Cannon [QuintessenceCannon] : Frostburn 2.5 seconds (Explosion)
+- Quintessence Cannon [QuintessenceCannon] : Holy Flames 2 seconds (Explosion)
+- Quintessence Cannon [QuintessenceCannon] : On Fire! 3 seconds (Explosion)
+- Ram_s Revenge [RamsRevenge] : Burning Blood 1 second
+- Ram_s Revenge [RamsRevenge] : Wither 4 seconds
+- Rancor [Rancor] : Rancor Burn 2.5 seconds (Laser)
+- Reactive Pickaxe [ReactivePickaxe] : Reactive Flames
+- Redtide Spear [RedtideSpear] : Poisoned 3 seconds
+- Reemergence [Reemergence] : Plague 10 seconds
+- Rem_s Revenge [RemsRevenge] : Burning Blood 1 second (Explosion)
+- Rem_s Revenge [RemsRevenge] : Wither 4 seconds (Flail)
+- Rose Bow [RoseBow] : Venom 1-8 seconds
+- Salt Water Bolt [SaltWaterBolt] : Electrified 1 seconds
+- Sanguine Flare [SanguineFlare] : Brimstone Flames 2 seconds
+- Seeking Scorcher [SeekingScorcher] : Holy Flames 6 seconds (Hatchet)
+- Seismic Hampick [SeismicHampick] : On Fire! 5 seconds
+- Sewer Brewer [SewerBrewer] : Plague 3 seconds
+- Shading Manual [ShadingManual] : Evercold 5 seconds
+- Shading Manual [ShadingManual] : Holy Flames 5 seconds
+- Shading Manual [ShadingManual] : Nightclear 5 seconds
+- Shardlight Pickaxe [ShardlightPickaxe] : Frostburn 5 seconds
+- Shattered Pistol [ShatteredPistol] : Suffocation 2 seconds
+- Shattered Pistol [ShatteredPistol] : Wet 2 seconds
+- Shellfish Staff [ShellfishStaff] : Shellfish Claps
+- Shimmerspark [Shimmerspark] : Frostburn 2 seconds (Yoyo)
+- Shock Grenade [DoomsdayDevice] : Electrified 3 seconds (Aura, Explosion)<br/>2 seconds (Lightning bolts)
+- Sign of the Operator [SignoftheOperator] : Operator Sickness 3 seconds
+- Sirius [Sirius] : Moon Burnt 3 seconds
+- Sky Clearer [SkyClearer] : Evercold 5 seconds
+- Sky Clearer [SkyClearer] : Holy Flames 5 seconds
+- Sky Clearer [SkyClearer] : Nightclear 5 seconds
+- Snowstorm Staff [SnowstormStaff] : Frostburn 3 seconds
+- Solar Flare [BurningRevelation] : Holy Flames 4 seconds (Yoyo)
+- Solar Flare [SolarFlare] : Holy Flames 4 seconds (Yoyo)
+- Solstice Claymore [SolsticeClaymore] : Moon Burnt 3 seconds (during night)
+- Spark Spreader [SparkSpreader] : On Fire! 1-3 seconds
+- Spectralstorm Cannon [SpectralstormCannon] : On Fire! 5 seconds (Flares) (66.67% chance)<br/>10 seconds (Flares) (33.33% chance)
+- Staff of Blushie [StaffofBlushie] : Frostburn 5 seconds
+- Staff of Blushie [StaffofBlushie] : Holy Flames 5 seconds
+- Staff of Blushie [StaffofBlushie] : On Fire! 5 seconds
+- Star Flare [StarFlare] : Embers of Duality 6 seconds (Decap Attack)
+- Star Flare [StarFlare] : God Slayer Inferno 2 seconds (Decap Attack)
+- Star Flare [StarFlare] : Holy Flames 2 seconds (Decap Attack)
+- Star Sputter [StarSputter] : Ancient Astral Blight 4 seconds (Large Comet)<br/>2 seconds (Small Comet)
+- Starmada [Starmada] : Astral Infection (debuff) 2 seconds (Astral stars)
+- Starmada [Starmada] : Frostburn 5 seconds (Large comet)
+- Starmada [Starmada] : On Fire! 5 seconds (Large comet)
+- Starnight Lance [StarnightLance] : Frostburn 2 seconds
+- Stellar Cannon [StellarCannon] : Astral Infection (debuff) 5 seconds
+- Stellar Contempt [StellarContempt] : Moon Burnt 4 seconds (Hammer during night)
+- Stream Gouge [StreamGouge] : God Slayer Inferno 5 seconds
+- Sulphurous Grabber [SulphurousGrabber] : Irradiated 2 seconds (Yoyo)
+- Supernova [Supernova] : Exo Freeze 0.5 seconds
+- Supernova [Supernova] : Frostburn 2.5 seconds
+- Supernova [Supernova] : Holy Flames 2 seconds
+- Supernova [Supernova] : On Fire! 3 seconds
+- Tactical Plague Engine [TacticalPlagueEngine] : Plague 3 seconds (Missile)
+- Tectonic Truncator [TectonicTruncator] : On Fire! 5 seconds
+- Tendon Tides [TendonTides] : Shred 6 seconds
+- Tenebreus Tides [TenebreusTides] : Crush Depth 5 seconds (Main Spear)<br/>3 seconds (Water Spear)<br/>2 seconds (Additional Spear/Sword)
+- Tenebris Tides [TenebrisTides] : Crush Depth 5 seconds
+- Terra Flameburster [TerraFlameburster] : Cursed Inferno 1.5 seconds
+- Terratomere [Terratomere] : Glacial State 0.5 seconds (Melee)<br/>1 second (Projectiles)
+- The Final Dawn [TheFinalDawn] : Holy Flames 5 seconds (Slash, Horizontal Slash)<br/>4 seconds (Thrown, Fireball)<br/>3 seconds (Flame)
+- The Generator [TheGenerator] : Shadowflame 2 seconds
+- The God_s Gambit [TheGodsGambit] : Slime (debuff) 5 seconds (Yoyo)<br/>30 seconds (Slime blobs)
+- The Inflator_s Controller [TheInflatorsController] : Plague 3 seconds (Plagued cloud)
+- The Inflator_s Controller [TheInflatorsController] : Sulphuric Poisoning 3 seconds (Plagued cloud)
+- The King_s Gambit [TheKingsGambit] : Slime (debuff) 2 seconds (Yoyo)<br/>10 seconds (Slime blobs)
+- The Microwave [TheMicrowave] : Ancient Astral Blight 4 seconds (Yoyo)<br/>3 seconds (Aura)
+- The Obliterator [TheObliterator] : Frostburn 1.5 seconds
+- The Obliterator [TheObliterator] : On Fire! 3 seconds
+- The Princess [ThePrincess] : Moon Burnt 3 seconds (Fireball)<br/>1 second (Fire)
+- The Sevens Striker [TheSevensStriker] : Midas 7 minutes (Platinum Coin)
+- The WOBbler [TheWOBbler] : Frozen 5 seconds (Glacier)
+- The Wand [TheWand] : Daybroken 2 seconds (Spark)
+- The Wand [TheWand] : On Fire! 4 seconds (Spark)
+- Titan Tides [TitanTides] : Shred 6 seconds
+- Tomatus [Tomatus] : On Fire! 3 seconds (Explosion)
+- Trash of Magnus [TrashofMagnus] : Plague 8 seconds
+- True Caustic Edge [TrueCausticEdge] : Poisoned 5 seconds (Contact)<br/>3 seconds (Projectile)
+- Typhon_s Greed [TyphonsGreed] : Crush Depth 5 seconds (Blade)<br/>3 seconds (Projectiles)
+- Tyranny_s End [TyrannysEnd] : Marked 10 seconds (Main Bullet)
+- Urchin Flail [UrchinFlail] : Venom 3 seconds (Flail)<br/>2 seconds (Spike)
+- Urchin Spear [UrchinSpear] : Poisoned 10 seconds (Spear)
+- Urchin Spear [UrchinSpear] : Venom 3 seconds (Stinger)
+- Vanquisher Arrow [VanquisherArrow] : God Slayer Inferno 3 seconds (Main Arrow)<br/>2 seconds (Split Arrow)
+- Varroa Hack [VarroaHack] : Bleeding 2 seconds
+- Varroa Hack [VarroaHack] : Plague 2 seconds
+- Venusian Trident [VenusianTrident] : On Fire! 5 seconds (Trident, Explosion)<br/>2.5 seconds (Shard)
+- Viral Sprout [ViralSprout] : Sage Poison 5 seconds
+- Vulcanite Lance [VulcaniteLance] : On Fire! 4 seconds (Spear)<br/>3 seconds (Explosion)<br/>1.5 seconds (Flare)
+- War Arrow [WarArrow] : War Cleave 4 seconds
+- War Staff [WarStaff] : War Cleave 10 seconds
+- Waraxe [Waraxe] : War Cleave 15 seconds (Critical hits)
+- Warblade [Warblade] : War Cleave 7.5 seconds (Critical hits)
+- Warbow [Warbow] : War Cleave 10 seconds
+- Waterfrost Dart [WaterfrostDart] : Glacial State 2 seconds (Ice explosion)
+- Waterfrost Dart [WaterfrostDart] : Reactive Flames 4 seconds (The dart)<br/>2 seconds (Icicle)
+- Worst Prism [WorstPrism] : Vaporfied 1.5 seconds
+- Wulfrum Screwdriver [WulfrumScrewdriver] : Wulfrum Screwdriver (debuff) 8 minutes
+- Yanmei_s Knife [YanmeisKnife] : Kami Flu 10 seconds

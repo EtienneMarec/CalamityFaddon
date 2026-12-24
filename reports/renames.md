@@ -87,8 +87,8 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Greatsword of Blah | Orderbringer | Orderbringer |
 | Heavy Laser Rifle | W-LSR: Phalanx Surge | PhalanxSurge |
 | Hemagrape | Sanguine Tangerine | SanguineTangerine |
-| Hive (Enemy) | Hiveling | Hiveling |
 | Hive (disambiguation) | Hive | Hive |
+| Hive (enemy) | Hiveling | Hiveling |
 | Hive Cyst | Hive Tumor | HiveTumor |
 | Icy Bullet | Hailstorm Bullet | HailstormBullet |
 | Jungle Dragon Egg | Blessed Phoenix Egg | YharonEgg |
@@ -127,7 +127,6 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Solar Flare | Burning Revelation | BurningRevelation |
 | Spy Emblem | Rogue Emblem | RogueEmblem |
 | Staff of the Mechworm | Void Eater Marionette | VoidEaterMarionette |
-| Star Swallower Containment Unit | Star Swallower | StarSwallowerPetBuff |
 | Stardust | Starblight Soot | StarblightSoot |
 | Starfall | Star Shower | StarShower |
 | Storm Spray | Sandstream Scepter | SandstreamScepter |
@@ -156,11 +155,11 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | True Tyrant's Ultisword | Defiled Greatsword | DefiledGreatsword |
 | Tyrant Yharim's Ultisword | Blighted Cleaver | BlightedCleaver |
 | Verium Bullet | Verium Bolt | VeriumBolt |
+| Vermillion Angel | Scarlet Devil | ScarletDevil |
 | Victide Bar | Sea Remains | SeaRemains |
-| Vigorous Candle | Vigor | PinkCandleBuff |
+| Virid Vangar | Virid Vanguard | ViridVanguardBuff |
 | Void of Extinction | Apollyon | Apollyon |
 | Water Leech | Heavy Bleeding | HeavyBleeding |
-| Weightless Candle | Limber | BlueCandleBuff |
 | Wulfrum Bar | Wulfrum Metal Scrap | WulfrumMetalScrap |
 | Wulfrum Pylon | Wulfrum Amplifier | WulfrumAmplifier |
 | Xerocodile | Gorecodile | Gorecodile |

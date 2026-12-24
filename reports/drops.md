@@ -1,0 +1,479 @@
+# Butin des pages d'objets / butin du jeu
+
+Généré par `tools/check_drops.py`, ne pas éditer.
+
+## FullFandom : chances et quantités de la page à la place de celles du jeu (143)
+
+- Aether Valkyrie : Essence of Sunlight 2-3 à 100.0% / 2-3 à 100.0% (jeu : 8-10 à 100.0% / 10-12 à 100.0%)
+- Aether Valkyrie : Eye of the Storm 1-1 à 25.0% / 1-1 à 33.3% (jeu : 1-1 à 33.3% / 1-1 à 33.3%)
+- Angry Dog : Leather 1-2 à 50.0% / 1-2 à 50.0% (jeu : 1-2 à 100.0% / 1-2 à 100.0%)
+- Angry Nimbus : Essence of Sunlight 1-1 à 33.3% / 1-1 à 50.0% (jeu : 1-1 à 50.0% / 1-1 à 50.0%)
+- Aquatic Scourge : Corrosive Spine 1-1 à 11.1% (jeu : 1-1 à 25.0%)
+- Aquatic Urchin : Urchin Stinger 15-25 à 100.0% / 15-25 à 100.0% (jeu : 1-1 à 6.7% / 1-1 à 6.7%)
+- Astral Deus : Stardust 55-95 à 100.0% (jeu : 50-80 à 100.0%)
+- Astral Slime : Stardust 1-3 à 50.0% / 1-3 à 100.0% (jeu : 1-2 à 50.0% / 1-3 à 50.0%)
+- Astralachnea : Stardust 2-3 à 100.0% / 3-4 à 100.0% (jeu : 2-3 à 50.0% (condition) + 1-4 à 100.0% (condition) / 2-3 à 50.0% (condition) + 1-4 à 100.0% (condition))
+- Aurora Spirit : Essence of Eleum 1-1 à 25.0% / 1-1 à 25.0% (jeu : 1-1 à 100.0% / 1-1 à 100.0%)
+- Bohldohr : Solar Tablet Fragment 1-3 à 14.3% / 1-3 à 14.3% (jeu : 10-26 à 14.3% / 10-26 à 14.3%)
+- Bone Serpent : Old Lord Oathsword 1-1 à 8.3% / 1-1 à 14.3% (jeu : 1-1 à 4.0% (condition) + 1-1 à 12.5% (condition) / 1-1 à 4.0% (condition) + 1-1 à 12.5% (condition))
+- Box Jellyfish : Jellyfish Necklace 1-1 à 1.0% / 1-1 à 1.0% (jeu : 1-1 à 3.3% / 1-1 à 3.3%)
+- Brimstone Elemental : Essence of Chaos 4-8 à 100.0% (jeu : 8-10 à 100.0%)
+- Calamitas : Chaos Stone 1-1 à 20.0% (jeu : 1-1 à 25.0%)
+- Calamitas : Essence of Chaos 4-8 à 100.0% (jeu : 8-10 à 100.0%)
+- Catastrophe : Crushsaw Crasher 1-1 à 8.3% / 1-1 à 10.0% (jeu : 1-1 à 100.0% (condition) / 1-1 à 100.0% (condition))
+- Ceaseless Void : Dark Plasma 2-3 à 100.0% (jeu : 10-12 à 100.0%)
+- Charred Slime : Essence of Chaos 1-1 à 25.0% / 1-1 à 25.0% (jeu : 1-1 à 50.0% / 1-1 à 50.0%)
+- Cnidrion : Desert Medallion 1-1 à 50.0% / 1-1 à 50.0% (jeu : 1-1 à 10.0% (condition) / 1-1 à 10.0% (condition))
+- Colossal Squid : Black Ink 3-5 à 100.0% / 3-5 à 100.0% (jeu : 12-16 à 100.0% / 12-16 à 100.0%)
+- Colossal Squid : Ink Bomb 1-1 à 10.0% / 1-1 à 10.0% (jeu : 1-1 à 33.3% / 1-1 à 33.3%)
+- Crawdad : Craw Carapace 1-1 à 15.0% / 1-1 à 25.0% (jeu : 1-1 à 100.0% (condition) + 1-1 à 14.3% (condition) / 1-1 à 100.0% (condition) + 1-1 à 25.0% (condition))
+- Crimulan Blight Slime : Blighted Gel 15-16 à 100.0% / 15-16 à 100.0% (jeu : 15-21 à 100.0% / 15-21 à 100.0%)
+- Cryogen : Cryo Stone 1-1 à 20.0% (jeu : 1-1 à 25.0%)
+- Cryogen : Essence of Eleum 4-8 à 100.0% (jeu : 8-10 à 100.0%)
+- Cryogen : Frost Flare 1-1 à 20.0% (jeu : 1-1 à 25.0%)
+- Cryon : Essence of Eleum 1-1 à 50.0% / 1-1 à 50.0% (jeu : 1-1 à 100.0% / 1-1 à 100.0%)
+- Cultist Assassin : Essence of Chaos 1-1 à 33.3% / 1-1 à 33.3% (jeu : 1-1 à 50.0% / 1-1 à 50.0%)
+- Cuttlefish : Ink Bomb 1-1 à 1.0% / 1-1 à 2.0% (jeu : 1-1 à 10.0% / 1-1 à 20.0%)
+- Dark Caster : Shinobi Blade 1-1 à 4.0% / 1-1 à 6.7% (jeu : 1-1 à 6.7% / 1-1 à 10.0%)
+- Dark Caster : Staff of Necrosteocytes 1-1 à 4.0% / 1-1 à 6.7% (jeu : 1-1 à 6.7% / 1-1 à 10.0%)
+- Deadly Sphere : Defective Sphere 1-1 à 20.0% / 1-1 à 33.0% (jeu : 1-1 à 4.0% / 1-1 à 6.7%)
+- Demon : Bladecrest Oathsword 1-1 à 4.0% / 1-1 à 6.7% (jeu : 1-1 à 2.0% (condition) + 1-1 à 6.7% (condition) / 1-1 à 2.0% (condition) + 1-1 à 6.7% (condition))
+- Desert Scourge : Conquest Fragment 1-1 à 100.0% (jeu : 25-30 à 100.0%)
+- Desert Scourge : Coral 5-9 à 100.0% (jeu : 25-30 à 100.0%)
+- Desert Scourge : Sand Cloak 1-1 à 10.0% (jeu : 1-1 à 25.0%)
+- Desert Scourge : Seashell 5-9 à 100.0% (jeu : 25-30 à 100.0%)
+- Desert Scourge : Starfish 5-9 à 100.0% (jeu : 25-30 à 100.0%)
+- Ebonian Blight Slime : Blighted Gel 15-16 à 100.0% / 15-16 à 100.0% (jeu : 15-21 à 100.0% / 15-21 à 100.0%)
+- Eidolon Wyrm : Eidolon Staff 1-1 à 10.0% / 1-1 à 10.0% (jeu : 1-1 à 33.3%, condition gardée)
+- Eye of Cthulhu : Teardrop Cleaver 1-1 à 10.0% (jeu : 1-1 à 25.0%)
+- Fire Imp : Ashen Stalactite 1-1 à 10.0% / 1-1 à 16.0% (jeu : 1-1 à 4.0% (condition) + 1-1 à 8.3% (condition) / 1-1 à 4.0% (condition) + 1-1 à 8.3% (condition))
+- Flak Crab : Flak Toxicannon 1-1 à 5.0% / 1-1 à 5.0% (jeu : 1-1 à 10.0% / 1-1 à 10.0%)
+- Giant Clam : Mollusk Husk 6-11 à 100.0% / 6-11 à 100.0% (jeu : 25-30 à 100.0%, condition gardée)
+- Giant Clam : Navystone 25-35 à 100.0% / 25-35 à 100.0% (jeu : 30-40 à 100.0% / 30-40 à 100.0%)
+- Giant Cursed Skull : Keelhaul 1-1 à 4.0% / 1-1 à 6.7% (jeu : 1-1 à 6.7%, condition gardée)
+- Giant Shelly : Giant Shell 1-1 à 15.0% / 1-1 à 25.0% (jeu : 1-1 à 100.0% (condition) + 1-1 à 14.3% (condition) / 1-1 à 100.0% (condition) + 1-1 à 25.0% (condition))
+- Giant Squid : Ink Bomb 1-1 à 2.5% / 1-1 à 4.0% (jeu : 1-1 à 10.0% / 1-1 à 20.0%)
+- Golem : Essence of Sunlight 5-10 à 100.0% (jeu : 8-10 à 100.0%)
+- Great Sand Shark : Forbidden Fragment 1-3 à 100.0% (jeu : 1-1 à 100.0%)
+- Green Jellyfish : Vital Jelly 1-1 à 14.3% / 1-1 à 20.0% (jeu : 1-1 à 12.5% / 1-1 à 20.0%)
+- Guardian Commander : Profaned Core 1-1 à 90.0% (jeu : 1-1 à 100.0%)
+- Hadarian : Stardust 2-3 à 100.0% / 3-4 à 100.0% (jeu : 1-3 à 100.0% / 1-4 à 100.0%)
+- Harpy : Essence of Sunlight 1-1 à 33.3% / 1-1 à 50.0% (jeu : 1-1 à 50.0% (condition) / 1-1 à 50.0% (condition))
+- Harpy : Sky Glaze 1-1 à 2.0% / 1-1 à 3.3% (jeu : 1-1 à 3.3%, condition gardée)
+- Hive : Stardust 2-3 à 100.0% / 3-4 à 100.0% (jeu : 1-3 à 100.0% / 1-4 à 100.0%)
+- Ice Clasper : Ancient Ice Chunk 1-1 à 33.3% / 1-1 à 33.3% (jeu : 1-1 à 20.0% / 1-1 à 20.0%)
+- Ice Clasper : Frost Barrier 1-1 à 10.0% / 1-1 à 10.0% (jeu : 1-1 à 20.0% / 1-1 à 20.0%)
+- Ice Elemental : Essence of Eleum 1-1 à 33.3% / 1-1 à 50.0% (jeu : 1-1 à 100.0% / 1-1 à 100.0%)
+- Ice Golem : Essence of Eleum 1-2 à 100.0% / 1-2 à 100.0% (jeu : 8-10 à 100.0% / 10-12 à 100.0%)
+- Ice Tortoise : Essence of Eleum 1-1 à 33.3% / 1-1 à 50.0% (jeu : 1-1 à 100.0% / 1-1 à 100.0%)
+- Icy Merman : Essence of Eleum 1-1 à 33.3% / 1-1 à 50.0% (jeu : 1-1 à 100.0% / 1-1 à 100.0%)
+- Jungle Dragon, Yharon : Yharon Soul Fragment 15-22 à 100.0% (jeu : 35-40 à 100.0%)
+- King Slime : Crown Jewel 1-1 à 10.0% (jeu : 1-1 à 25.0%)
+- Mantis : Stardust 2-3 à 100.0% / 3-4 à 100.0% (jeu : 1-2 à 100.0% / 1-3 à 100.0%)
+- Mauler : Shark Fin 1-5 à 100.0% / 1-5 à 100.0% (jeu : 2-4 à 100.0% / 2-4 à 100.0%)
+- Mirage Jelly : Jellyfish Necklace 1-1 à 1.0% / 1-1 à 1.0% (jeu : 1-1 à 10.0% / 1-1 à 10.0%)
+- Moray Eel : Flipper 1-1 à 4.0% / 1-1 à 4.0% (jeu : 1-1 à 6.7% / 1-1 à 6.7%)
+- Nova : Glorious End 1-1 à 14.3% / 1-1 à 14.3% (jeu : 1-1 à 10.0%, condition gardée)
+- Nova : Stellar Cannon 1-1 à 14.3% / 1-1 à 14.3% (jeu : 1-1 à 10.0%, condition gardée)
+- Pink Jellyfish : Life Jelly 1-1 à 7.5% / 1-1 à 12.5% (jeu : 1-1 à 10.0% / 1-1 à 14.3%)
+- Plaguebringer : Plagued Fuel Pack 1-1 à 10.0% / 1-1 à 10.0% (jeu : 1-1 à 25.0% / 1-1 à 25.0%)
+- Plantera : Bloom Stone 1-1 à 20.0% (jeu : 1-1 à 10.0%)
+- Plantera : Living Shard 6-9 à 100.0% (jeu : 30-40 à 100.0%)
+- Providence, the Profaned Goddess : Unholy Essence 20-30 à 100.0% (jeu : 30-40 à 100.0%)
+- Psycho : Solar Veil 1-4 à 50.0% / 1-4 à 75.0% (jeu : 2-4 à 50.0%, condition gardée)
+- Queen Bee : The Bee 1-1 à 10.0% (jeu : 1-1 à 25.0%)
+- Reaper : Solar Veil 1-4 à 50.0% / 1-4 à 75.0% (jeu : 2-4 à 50.0%, condition gardée)
+- Red Devil : Essence of Chaos 1-1 à 50.0% / 1-1 à 100.0% (jeu : 1-1 à 50.0% / 1-1 à 50.0%)
+- Scryllar : Bloodstone 1-1 à 50.0% / 1-1 à 50.0% (jeu : 1-1 à 25.0%, condition gardée)
+- Shark : Joyful Heart 1-1 à 4.0% / 1-1 à 6.7% (jeu : 1-1 à 5.0% / 1-1 à 5.0%)
+- Shockstorm Shuttle : Essence of Sunlight 1-1 à 33.3% / 1-1 à 33.3% (jeu : 1-1 à 50.0% / 1-1 à 50.0%)
+- Shockstorm Shuttle : Oracle Headphones 1-1 à 8.0% / 1-1 à 8.0% (jeu : 1-1 à 5.0% / 1-1 à 5.0%)
+- Signus, Envoy of the Devourer : Twisting Nether 2-3 à 100.0% (jeu : 10-12 à 100.0%)
+- Small Sightseer : Stardust 1-2 à 100.0% / 2-3 à 100.0% (jeu : 1-2 à 100.0% / 1-3 à 100.0%)
+- Stellar Culex : Starbuster Core 1-1 à 14.3% / 1-1 à 14.3% (jeu : 1-1 à 10.0%, condition gardée)
+- Storm Weaver : Armored Shell 5-8 à 100.0% (jeu : 10-12 à 100.0%)
+- Supreme Calamitas : Ashes of Annihilation 20-30 à 100.0% (jeu : 25-30 à 100.0%)
+- Tempest Toddler : Effulgent Feather 2-4 à 100.0% / 2-4 à 100.0% (jeu : 5-7 à 100.0% / 5-7 à 100.0%)
+- The Devourer of Gods : Cosmilite Brick 155-265 à 100.0% (jeu : 150-250 à 100.0%)
+- The Magnificent Lightning Avian : Effulgent Feather 11-17 à 100.0% (jeu : 25-30 à 100.0%)
+- The Perforator Hive : Crimson Seeds 2-4 à 100.0% (jeu : 10-15 à 100.0%)
+- The Perforator Hive : Crimtane Bar 2-5 à 100.0% (jeu : 10-15 à 100.0%)
+- The Perforator Hive : Vertebra 3-9 à 100.0% (jeu : 10-15 à 100.0%)
+- The Plaguebringer Goliath : Infected Armor Plating 13-17 à 100.0% (jeu : 30-40 à 100.0%)
+- The Plaguebringer Goliath : Plague Cell Canister 10-14 à 100.0% (jeu : 15-20 à 100.0%)
+- The Slime God : Gel 180-250 à 100.0% (jeu : 32-48 à 100.0%)
+- Treasure Bag (Aquatic Scourge) : Corrosive Spine 1-1 à 12.5% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Astral Deus) : Stardust 65-105 à 100.0% (jeu : 60-90 à 100.0%)
+- Treasure Bag (Brimstone Elemental) : Essence of Chaos 5-9 à 100.0% (jeu : 10-12 à 100.0%)
+- Treasure Bag (Brimstone Elemental) : Flame-Licked Shell 1-1 à 10.0% (jeu : 1-1 à 100.0%)
+- Treasure Bag (Calamitas) : Ashes of Calamity 14-18 à 100.0% (jeu : 30-35 à 100.0%)
+- Treasure Bag (Calamitas) : Chaos Stone 1-1 à 20.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Calamitas) : Essence of Chaos 5-9 à 100.0% (jeu : 10-12 à 100.0%)
+- Treasure Bag (Ceaseless Void) : Dark Plasma 4-6 à 100.0% (jeu : 12-16 à 100.0%)
+- Treasure Bag (Cryogen) : Cryo Stone 1-1 à 20.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Cryogen) : Essence of Eleum 5-9 à 100.0% (jeu : 10-12 à 100.0%)
+- Treasure Bag (Cryogen) : Frost Flare 1-1 à 20.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Desert Scourge) : Conquest Fragment 1-1 à 100.0% (jeu : 10-16 à 100.0%)
+- Treasure Bag (Desert Scourge) : Conquest Fragment 10-16 à 100.0% (jeu : 30-40 à 100.0%)
+- Treasure Bag (Desert Scourge) : Coral 7-11 à 100.0% (jeu : 30-40 à 100.0%)
+- Treasure Bag (Desert Scourge) : Sand Cloak 1-1 à 11.1% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Desert Scourge) : Seashell 7-11 à 100.0% (jeu : 30-40 à 100.0%)
+- Treasure Bag (Desert Scourge) : Starfish 7-11 à 100.0% (jeu : 30-40 à 100.0%)
+- Treasure Bag (Eye of Cthulhu) : Teardrop Cleaver 1-1 à 10.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Golem) : Essence of Sunlight 8-13 à 100.0% (jeu : 10-12 à 100.0%)
+- Treasure Bag (Jungle Dragon, Yharon) : Yharon Soul Fragment 22-28 à 100.0% (jeu : 40-50 à 100.0%)
+- Treasure Bag (King Slime) : Crown Jewel 1-1 à 10.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Meatmetal Sans) : Blood Pact 1-1 à 50.0% (jeu : 1-1 à 100.0%)
+- Treasure Bag (Plantera) : Bloom Stone 1-1 à 20.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Plantera) : Living Shard 8-11 à 100.0% (jeu : 40-50 à 100.0%)
+- Treasure Bag (Polterghast) : Ruinous Soul 10-20 à 100.0% (jeu : 25-30 à 100.0%)
+- Treasure Bag (Providence, the Profaned Goddess) : Divine Bar 20-30 à 100.0% (jeu : 60-70 à 100.0%)
+- Treasure Bag (Providence, the Profaned Goddess) : Unholy Essence 25-35 à 100.0% (jeu : 40-50 à 100.0%)
+- Treasure Bag (Queen Bee) : The Bee 1-1 à 10.0% (jeu : 1-1 à 33.3%)
+- Treasure Bag (Signus) : Twisting Nether 3-4 à 100.0% (jeu : 12-16 à 100.0%)
+- Treasure Bag (Storm Weaver) : Armored Shell 7-10 à 100.0% (jeu : 12-16 à 100.0%)
+- Treasure Bag (The Devourer of Gods) : Cosmilite Brick 205-335 à 100.0% (jeu : 200-320 à 100.0%)
+- Treasure Bag (The Dragonfolly) : Effulgent Feather 15-21 à 100.0% (jeu : 30-35 à 100.0%)
+- Treasure Bag (The Hive Mind) : Demonite Bar 9-14 à 100.0% (jeu : 15-20 à 100.0%)
+- Treasure Bag (The Hive Mind) : Rotten Chunk 10-20 à 100.0% (jeu : 15-20 à 100.0%)
+- Treasure Bag (The Inventors) : Wulfrum Bar 20-26 à 100.0% (jeu : 16-26 à 100.0%)
+- Treasure Bag (The Perforators) : Crimtane Bar 9-14 à 100.0% (jeu : 15-20 à 100.0%)
+- Treasure Bag (The Perforators) : Vertebra 10-20 à 100.0% (jeu : 15-20 à 100.0%)
+- Treasure Bag (The Plaguebringer Goliath) : Infected Armor Plating 16-20 à 100.0% (jeu : 40-50 à 100.0%)
+- Treasure Bag (The Plaguebringer Goliath) : Plague Cell Canister 13-17 à 100.0% (jeu : 25-30 à 100.0%)
+- Voodoo Demon : Bladecrest Oathsword 1-1 à 4.0% / 1-1 à 6.7% (jeu : 1-1 à 2.0% (condition) + 1-1 à 6.7% (condition) / 1-1 à 2.0% (condition) + 1-1 à 6.7% (condition))
+- Wulfrum Rover : Wulfrum Bar 1-1 à 100.0% / 1-1 à 100.0% (jeu : 1-2 à 100.0% / 1-2 à 100.0%)
+- Wyvern : Essence of Sunlight 1-1 à 100.0% / 1-2 à 100.0% (jeu : 8-10 à 100.0% / 10-12 à 100.0%)
+- XF-09 Ares : Exo Prism 24-32 à 100.0% (jeu : 25-30 à 100.0%)
+- XM-05 Thanatos : Exo Prism 24-32 à 100.0% (jeu : 25-30 à 100.0%)
+- XS-03 Apollo : Exo Prism 24-32 à 100.0% (jeu : 25-30 à 100.0%)
+
+## FullFandom : Source qui ne lâche pas l'objet (38)
+
+- Ares' Exoskeleton ← The Fabricational Quartet (100%)
+- Chain-Saw ← Polyphemalus (100%)
+- Delicious Meat ← The Fabricational Quartet (100%)
+- Draedon's Heart ← The Fabricational Quartet (100%)
+- Essence of Babil ← Jungle Slime (25% (in [[Hardmode]]))
+- Exo Box ← The Fabricational Quartet (100%)
+- Exo Prism ← The Fabricational Quartet (100%)
+- Geyser Shell ← Baby Flak Crab (5%)
+- Heterochromia ← Polyphemalus (100%)
+- Meld Blob ← Solar Pillar ({{dv|20%|25%}})
+- Meld Blob ← Vortex Pillar ({{dv|20%|25%}})
+- Meld Blob ← Nebula Pillar ({{dv|20%|25%}})
+- Meld Blob ← Stardust Pillar ({{dv|20%|25%}})
+- Nystagmus ← Polyphemalus (100%)
+- Oil Bottle ← The Fabricational Quartet (1%)
+- Omega Healing Potion ← XF-09 Ares (100%)
+- Omega Healing Potion ← XM-05 Thanatos (100%)
+- Omega Healing Potion ← XS-03 Apollo (100%)
+- Photon Ripper ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Polypebral Shield ← Polyphemalus (100%)
+- Primordial Ore ← Primordial Rainbow Slime (100%<br/><small>(When killed with any weapon crafted with [[)
+- Radiating Crystal ← Radiator (5%)
+- Refraction Rotor ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Relic of Convergence ← Profaned Guardian (Crystal) (25%)
+- Relic of Resilience ← Profaned Guardian (Rock) (25%)
+- Rusted Jingle Bell ← Baby Ghost Bell (5%)
+- SYNTAX ERROR ← Bohldohr (100%)
+- Soma Prime ← Exo Cube (0.5% (Post-[[The Fabricational Quartet]]/[[Supreme Calamitas)
+- Spine of Thanatos ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Star Flare ← Starborn Princess (100%<br/><small>(After [[Purgatory Arbiter, Umbrus]] has bee)
+- Surge Driver ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Suspicious Looking Jelly Bean ← Moon Lord (100%)
+- Tetrachromancy ← Polyphemalus (100%)
+- The Atom Splitter ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- The Jailor ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Trash Can (pet) ← Trasher (5%)
+- Yharim Bar ← Jungle Dragon, Yharon (100%)
+- Yharim Bar ← The Fabricational Quartet (100%)
+
+## FullFandom : Chance différente (22)
+
+- Caustic Croaker Staff ← Nuclear Toad : page 5.0/1.0 %, jeu 5.0 %
+- Corroded Fossil ← Flak Crab : page 33.33/6.67 %, jeu 33.33 %
+- Corroded Fossil ← Orthocera : page 33.33/6.67 %, jeu 33.33 %
+- Corroded Fossil ← Sulphurous Skater : page 33.33/6.67 %, jeu 33.33 %
+- Corroded Fossil ← Trilobite : page 33.33/6.67 %, jeu 33.33 %
+- Earthen Pike ← Earth Elemental : page 25.0 %, jeu 53.12 %
+- Elder Berry ← Profaned Energy : page 5.0 %, jeu 4.0 %
+- Essence of Babil ← Angry Trapper : page 100.0 %, jeu 33.33 %
+- Hermit's Box of One Hundred Medicines ← Wall of Flesh : page 100.0/10.0 %, jeu 10.0 %
+- Incandescent Nox ← Aetherial Guardian, Olistene : page 25.0/33.33 %, jeu 100 %
+- Ink Bomb ← Cuttlefish : page 1.0/2.0/2.5/4.0/10.0 %, jeu 1.0/2.0 %
+- Ink Bomb ← Giant Squid : page 1.0/2.0/2.5/4.0/10.0 %, jeu 2.5/4.0 %
+- Ink Bomb ← Colossal Squid : page 1.0/2.0/2.5/4.0/10.0 %, jeu 10.0 %
+- Lumenyl ← Devil Fish : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Giant Squid : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Gulper Eel : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Laserfish : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Luminous Corvina : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Viperfish : page 100.0 %, jeu 25.0 %
+- Red Umbrella ← Goozma : page 25.0/33.33 %, jeu 100 %
+- Scuttler's Jewel ← Crawlers : page 10.0 %, jeu 16.67 %
+- Slag Magnum ← Earth Elemental : page 25.0 %, jeu 53.12 %
+
+## FullFandom : Quantité différente (2)
+
+- Essence of Babil ← Angry Trapper : page [(4, 4)], jeu [(1, 1)]
+- Omega Healing Potion ← Purgatory Arbiter, Umbrus : page [(5, 15)], jeu [(15, 25)]
+
+## FullFandom : Non résolu (89)
+
+- Accidated Reactive Core ← Reactive Guardian, Sodis
+- Accidated Reactive Essence ← Jungle
+- Accidated Reactive Essence ← Mushroom
+- Accidated Reactive Essence ← Exosphere
+- Angelinite Ore ← Angel Slime
+- Anomaly 109 ← Mysterious Manager (objet inconnu)
+- Ashes of Annihilation ← XC-39 Oizys
+- Banana Clown armor ← Banana Clown (objet inconnu)
+- Barolegs ← Abyss
+- Bleached Angling Kit ← Disgusting Creature: Dron
+- Blood Orb ← Blood Moon
+- Bloodred Reactive Core ← Reactive Guardian, Sodis
+- Bloodred Reactive Essence ← Desert
+- Bloodred Reactive Essence ← Crimson
+- Bloodred Reactive Essence ← Brimstone Crag
+- Bloodred Reactive Essence ← Pot of Pain
+- Calamity Spawner ← Calamitas (objet inconnu)
+- Catarachedrae ← Blood Moon
+- Catastrophe Clay Ore ← Supreme Catastrophe
+- Cent Striker ← Surface
+- Cheese ← Puff enemies
+- Cosmilite Bar ← Disgusting Creature: Dron
+- Demon Trophy ← Supreme Calamitas (objet inconnu)
+- Discordian Sigil ← Permafrost's Concoction
+- Draedon's Heart ← XB-10 Losbaf
+- Electrical Discharge ← Wulfrum Megamechwyrm
+- Enchanted Tumor ← Boss (objet inconnu)
+- Enchanted Tumor ← Revengeance Mode (objet inconnu)
+- Entropic Armor ← Purgatory Arbiter, Umbrus (objet inconnu)
+- Exo Box ← XB-10 Losbaf
+- Exo Core ← Exo Enemies
+- Exo Prism ← XB-10 Losbaf
+- Exo Prism ← Disgusting Creature: Dron
+- Exo Prism ← Exo Enemies
+- Flashing Light Essence ← Hydrabots Invasion
+- Genesis ← Vision of the Tyrant
+- Geyser Shell ← Bug Net
+- Geyser Shell ← Golden Bug Net
+- Heart of Darkness ← Boss
+- Heart of Darkness ← Revengeance Mode
+- Hive Pod ← Hive_(enemy)
+- Laceline ← Sky Abyss
+- Lacoplasm ← Lacelic Soul
+- Laudanum ← Boss
+- Laudanum ← Revengeance Mode
+- Lethal Disease Canister ← Astral Infection
+- Lethal Disease Canister ← Hydrabots Invasion
+- Mantis Leg Plate ← Reactive Guardian, Sodis (objet inconnu)
+- Meld Chip Ice Cream ← Lunar Events
+- Metabolic Converter ← The Inventors
+- Mirage Jelly (item) ← Mirage Jelly (objet inconnu)
+- Noctic Reactive Core ← Reactive Guardian, Sodis
+- Noctic Reactive Essence ← Corruption
+- Noctic Reactive Essence ← Underworld
+- Noctic Reactive Essence ← Astral Infection
+- Noctic Reactive Essence ← Dungeon
+- Oil Bottle ← The Inventors
+- Parasitic Scepter ← Water Leech
+- Primordial Light Shard ← Godseeker, Yharim
+- Pulsing Night Essence ← Hydrabots Invasion
+- Quark-Gluon Sludge ← Horseslimes of the Goopocalypse
+- Radiating Crystal ← Bug Net
+- Radiating Crystal ← Golden Bug Net
+- Reactor Accelerator ← Reactive Guardian, Sodis
+- Rusted Jingle Bell ← Bug Net
+- Rusted Jingle Bell ← Golden Bug Net
+- Sandy Angling Kit ← Disgusting Creature: Dron
+- Schematics ← Mechanical Horde
+- Skylac Stone ← Sky Abyss
+- Stardust ← Astral Infection
+- Strange Matter ← Rust Slime
+- Stratostone ← Sky Abyss
+- Stress Pills ← Boss
+- Stress Pills ← Revengeance Mode
+- Titan Finger ← Astral Infection
+- Verdantium Ore ← Verdant Slime
+- Voidwave Ink ← Voidwave Squid
+- Waterfreeze Reactive Core ← Reactive Guardian, Sodis
+- Waterfreeze Reactive Essence ← Snow biome
+- Waterfreeze Reactive Essence ← Ocean
+- Waterfreeze Reactive Essence ← Space
+- Waterfreeze Reactive Essence ← Abyss
+- Weaver Lac ← Sky Abyss
+- Wulfrum Blunderbuss ← The Inventors
+- Wulfrum Fusion Array ← The Inventors
+- Wulfrum Prosthesis ← The Inventors
+- Wulfrum Shock Cutter ← The Inventors
+- Yharim Bar ← Godseeker, Yharim
+
+## CalamityPlus : Source qui ne lâche pas l'objet (37)
+
+- Ares' Exoskeleton ← The Fabricational Quartet (100%)
+- Chain-Saw ← Polyphemalus (100%)
+- Delicious Meat ← The Fabricational Quartet (100%)
+- Draedon's Heart ← The Fabricational Quartet (100%)
+- Essence of Babil ← Jungle Slime (25% (in [[Hardmode]]))
+- Exo Box ← The Fabricational Quartet (100%)
+- Exo Prism ← The Fabricational Quartet (100%)
+- Geyser Shell ← Baby Flak Crab (5%)
+- Heterochromia ← Polyphemalus (100%)
+- Meld Blob ← Solar Pillar ({{dv|20%|25%}})
+- Meld Blob ← Vortex Pillar ({{dv|20%|25%}})
+- Meld Blob ← Nebula Pillar ({{dv|20%|25%}})
+- Meld Blob ← Stardust Pillar ({{dv|20%|25%}})
+- Nystagmus ← Polyphemalus (100%)
+- Oil Bottle ← The Fabricational Quartet (1%)
+- Omega Healing Potion ← XF-09 Ares (100%)
+- Omega Healing Potion ← XM-05 Thanatos (100%)
+- Omega Healing Potion ← XS-03 Apollo (100%)
+- Photon Ripper ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Polypebral Shield ← Polyphemalus (100%)
+- Primordial Ore ← Primordial Rainbow Slime (100%<br/><small>(When killed with any weapon crafted with [[)
+- Radiating Crystal ← Radiator (5%)
+- Refraction Rotor ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Relic of Convergence ← Profaned Guardian (Crystal) (25%)
+- Relic of Resilience ← Profaned Guardian (Rock) (25%)
+- Rusted Jingle Bell ← Baby Ghost Bell (5%)
+- Soma Prime ← Exo Cube (0.5% (Post-[[The Fabricational Quartet]]/[[Supreme Calamitas)
+- Spine of Thanatos ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Star Flare ← Starborn Princess (100%<br/><small>(After [[Purgatory Arbiter, Umbrus]] has bee)
+- Surge Driver ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Suspicious Looking Jelly Bean ← Moon Lord (100%)
+- Tetrachromancy ← Polyphemalus (100%)
+- The Atom Splitter ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- The Jailor ← The Fabricational Quartet ({{dv|50%|66.67%}})
+- Trash Can (pet) ← Trasher (5%)
+- Yharim Bar ← Jungle Dragon, Yharon (100%)
+- Yharim Bar ← The Fabricational Quartet (100%)
+
+## CalamityPlus : Chance différente (29)
+
+- Caustic Croaker Staff ← Nuclear Toad : page 5.0/1.0 %, jeu 5.0 %
+- Corroded Fossil ← Flak Crab : page 33.33/6.67 %, jeu 33.33 %
+- Corroded Fossil ← Orthocera : page 33.33/6.67 %, jeu 33.33 %
+- Corroded Fossil ← Sulphurous Skater : page 33.33/6.67 %, jeu 33.33 %
+- Corroded Fossil ← Trilobite : page 33.33/6.67 %, jeu 33.33 %
+- Cosmilamp ← Signus, Envoy of the Devourer : page 25.0/33.33 %, jeu 53.12/55.56 %
+- Earthen Pike ← Earth Elemental : page 25.0 %, jeu 53.12 %
+- Elder Berry ← Profaned Energy : page 5.0 %, jeu 4.0 %
+- Essence of Babil ← Angry Trapper : page 100.0 %, jeu 33.33 %
+- Hermit's Box of One Hundred Medicines ← Wall of Flesh : page 100.0/10.0 %, jeu 10.0 %
+- Incandescent Nox ← Aetherial Guardian, Olistene : page 25.0/33.33 %, jeu 100 %
+- Ink Bomb ← Cuttlefish : page 10.0/20.0/10.0/20.0/33.33 %, jeu 10.0/20.0 %
+- Ink Bomb ← Giant Squid : page 10.0/20.0/10.0/20.0/33.33 %, jeu 10.0/20.0 %
+- Ink Bomb ← Colossal Squid : page 10.0/20.0/10.0/20.0/33.33 %, jeu 33.33 %
+- Lumenyl ← Devil Fish : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Giant Squid : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Gulper Eel : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Laserfish : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Luminous Corvina : page 100.0 %, jeu 50.0 %
+- Lumenyl ← Viperfish : page 100.0 %, jeu 25.0 %
+- Mirror Blade ← Ceaseless Void : page 25.0/33.33 %, jeu 53.12/55.56 %
+- Red Umbrella ← Goozma : page 25.0/33.33 %, jeu 100 %
+- SYNTAX ERROR ← Bohldohr : page 100.0 %, jeu 50.0 %
+- Scuttler's Jewel ← Crawlers : page 10.0 %, jeu 16.67 %
+- Slag Magnum ← Earth Elemental : page 25.0 %, jeu 53.12 %
+- Spy Emblem ← Wall of Flesh : page 25.0/33.33 %, jeu 29.75 %
+- Thunderstorm ← Storm Weaver : page 10.0 %, jeu 39.06/43.21 %
+- Urchin Stinger ← Aquatic Urchin : page 100.0 %, jeu 6.67 %
+- Void Concentration Staff ← Ceaseless Void : page 25.0/33.33 %, jeu 53.12/55.56 %
+
+## CalamityPlus : Quantité différente (2)
+
+- Essence of Babil ← Angry Trapper : page [(4, 4)], jeu [(1, 1)]
+- Omega Healing Potion ← Purgatory Arbiter, Umbrus : page [(5, 15)], jeu [(15, 25)]
+
+## CalamityPlus : Non résolu (89)
+
+- Accidated Reactive Core ← Reactive Guardian, Sodis
+- Accidated Reactive Essence ← Jungle
+- Accidated Reactive Essence ← Mushroom
+- Accidated Reactive Essence ← Exosphere
+- Angelinite Ore ← Angel Slime
+- Anomaly 109 ← Mysterious Manager (objet inconnu)
+- Ashes of Annihilation ← XC-39 Oizys
+- Banana Clown armor ← Banana Clown (objet inconnu)
+- Barolegs ← Abyss
+- Bleached Angling Kit ← Disgusting Creature: Dron
+- Blood Orb ← Blood Moon
+- Bloodred Reactive Core ← Reactive Guardian, Sodis
+- Bloodred Reactive Essence ← Desert
+- Bloodred Reactive Essence ← Crimson
+- Bloodred Reactive Essence ← Brimstone Crag
+- Bloodred Reactive Essence ← Pot of Pain
+- Calamity Spawner ← Calamitas (objet inconnu)
+- Catarachedrae ← Blood Moon
+- Catastrophe Clay Ore ← Supreme Catastrophe
+- Cent Striker ← Surface
+- Cheese ← Puff enemies
+- Cosmilite Bar ← Disgusting Creature: Dron
+- Demon Trophy ← Supreme Calamitas (objet inconnu)
+- Discordian Sigil ← Permafrost's Concoction
+- Draedon's Heart ← XB-10 Losbaf
+- Electrical Discharge ← Wulfrum Megamechwyrm
+- Enchanted Tumor ← Boss (objet inconnu)
+- Enchanted Tumor ← Revengeance Mode (objet inconnu)
+- Entropic Armor ← Purgatory Arbiter, Umbrus (objet inconnu)
+- Exo Box ← XB-10 Losbaf
+- Exo Core ← Exo Enemies
+- Exo Prism ← XB-10 Losbaf
+- Exo Prism ← Disgusting Creature: Dron
+- Exo Prism ← Exo Enemies
+- Flashing Light Essence ← Hydrabots Invasion
+- Genesis ← Vision of the Tyrant
+- Geyser Shell ← Bug Net
+- Geyser Shell ← Golden Bug Net
+- Heart of Darkness ← Boss
+- Heart of Darkness ← Revengeance Mode
+- Hive Pod ← Hive_(enemy)
+- Laceline ← Sky Abyss
+- Lacoplasm ← Lacelic Soul
+- Laudanum ← Boss
+- Laudanum ← Revengeance Mode
+- Lethal Disease Canister ← Astral Infection
+- Lethal Disease Canister ← Hydrabots Invasion
+- Mantis Leg Plate ← Reactive Guardian, Sodis (objet inconnu)
+- Meld Chip Ice Cream ← Lunar Events
+- Metabolic Converter ← The Inventors
+- Mirage Jelly (item) ← Mirage Jelly (objet inconnu)
+- Noctic Reactive Core ← Reactive Guardian, Sodis
+- Noctic Reactive Essence ← Corruption
+- Noctic Reactive Essence ← Underworld
+- Noctic Reactive Essence ← Astral Infection
+- Noctic Reactive Essence ← Dungeon
+- Oil Bottle ← The Inventors
+- Parasitic Scepter ← Water Leech
+- Primordial Light Shard ← Godseeker, Yharim
+- Pulsing Night Essence ← Hydrabots Invasion
+- Quark-Gluon Sludge ← Horseslimes of the Goopocalypse
+- Radiating Crystal ← Bug Net
+- Radiating Crystal ← Golden Bug Net
+- Reactor Accelerator ← Reactive Guardian, Sodis
+- Rusted Jingle Bell ← Bug Net
+- Rusted Jingle Bell ← Golden Bug Net
+- Sandy Angling Kit ← Disgusting Creature: Dron
+- Schematics ← Mechanical Horde
+- Skylac Stone ← Sky Abyss
+- Stardust ← Astral Infection
+- Strange Matter ← Rust Slime
+- Stratostone ← Sky Abyss
+- Stress Pills ← Boss
+- Stress Pills ← Revengeance Mode
+- Titan Finger ← Astral Infection
+- Verdantium Ore ← Verdant Slime
+- Voidwave Ink ← Voidwave Squid
+- Waterfreeze Reactive Core ← Reactive Guardian, Sodis
+- Waterfreeze Reactive Essence ← Snow biome
+- Waterfreeze Reactive Essence ← Ocean
+- Waterfreeze Reactive Essence ← Space
+- Waterfreeze Reactive Essence ← Abyss
+- Weaver Lac ← Sky Abyss
+- Wulfrum Blunderbuss ← The Inventors
+- Wulfrum Fusion Array ← The Inventors
+- Wulfrum Prosthesis ← The Inventors
+- Wulfrum Shock Cutter ← The Inventors
+- Yharim Bar ← Godseeker, Yharim

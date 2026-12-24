@@ -2,17 +2,18 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1900 objets dont les recettes ont changé : 1060 recettes modifiées, 957 créées
+- 1996 objets dont les recettes ont changé : 1050 recettes modifiées, 1076 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
-- 357 recettes du wiki déjà identiques au jeu
-- 70 transmutations Shimmer ajoutées
-- 28 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 31 recettes
+- 360 recettes du wiki déjà identiques au jeu
+- 82 transmutations Shimmer ajoutées
+- 14 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 17 recettes
 
 ## Recettes changées
 
 | Objet | Avant | Après |
 |---|---|---|
 | 22 Hornet Round | (nouvelle) | 1 Auric Bar, 1 Bee Wax @ CosmicAnvil → 222 |
+| AAMG "Disperse" | (nouvelle) | 1 Sky Clearer, 1 Overloaded Combatant Blaster, 1 Decreator, 1 Technicate, 1 Ghoststreaker, 20 Thorium Ore @ AquaticHypercomputerFinished → 1 |
 | Abaddon | (nouvelle) | 1 Any Gold Crown, 5 Unholy Core, 100 Delicious Meat @ MythrilAnvil → 1 |
 | Abandoned Bronze Plating | (nouvelle) | 4 Abandoned Bronze Wall @ BronzeSmelterTile → 1 |
 | Abandoned Bronze Wall | (nouvelle) | 1 Abandoned Bronze Plating @ BronzeSmelterTile → 4 |
@@ -28,8 +29,11 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Abyss Lantern | 6 Smooth Abyss Gravel, 1 Torch @ VoidCondenser → 1 | 6 Smooth Abyss Gravel, 1 Lumenyl @ VoidCondenser → 1 |
 | Abyss Shell Fossil | (nouvelle) | 1 Snail, 30 Sea Prism, 100 Navystone @ Anvils → 1 |
 | Abyss Torch | 3 Torch, 1 Voidstone @ main → 3 | 3 Torch, 1 Lumenyl @ main → 3 |
+| Abyssal Body Armor | (nouvelle) | 10 Hallowed Bar, 8 Lumenyl, 12 Depth Cells, 2 Living Shard @ MythrilAnvil → 1 |
 | Abyssal Diving Gear | 1 Arctic Diving Gear, 1 Depths Charm, 20 Depth Cells, 15 Lumenyl @ MythrilAnvil → 1 | 1 Arctic Diving Gear, 1 Ocean Crest, 1 Depths Charm, 25 Abyss Gravel, 10 Depth Cells, 10 Lumenyl, 20 Essential Essence Bar @ MythrilAnvil → 1 |
 | Abyssal Diving Suit | 1 Abyssal Diving Gear, 1 Anechoic Plating, 5 Luminite Bar, 15 Mollusk Husk @ MythrilAnvil → 1 | 1 Abyssal Diving Gear, 1 Anechoic Plating, 1 Aquatic Emblem, 1 Spelunker's Amulet, 1 Alluring Bait, 1 Lumenous Amulet, 1 Iron Boots, 15 Mollusk Husk, 40 Lumenyl, 40 Depth Cells, 15 Tenebris, 5 Luminite Bar, 25 Essential Essence Bar @ LunarCraftingStation → 1 |
+| Abyssal Greaves | (nouvelle) | 8 Hallowed Bar, 6 Lumenyl, 9 Depth Cells, 2 Living Shard @ MythrilAnvil → 1 |
+| Abyssal Helmet | (nouvelle) | 7 Hallowed Bar, 6 Lumenyl, 9 Depth Cells, 1 Living Shard @ MythrilAnvil → 1 |
 | Abyssal Mirror | 1 Mirage Mirror, 1 Ink Bomb, 20 Depth Cells, 15 Lumenyl @ MythrilAnvil → 1 | 1 Mirage Mirror, 1 Ink Bomb, 8 Shroomite Bar, 10 Dark Plasma, 5 Depth Cells, 5 Lumenyl, 20 Essential Essence Bar, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
 | Abyssal Warhammer | 12 Cryonic Bar @ MythrilAnvil → 1 | 8 Cryonic Bar, 4 Lumenyl @ MythrilAnvil → 1 |
 | Abyssblast Laser Module | (nouvelle) | 1 Draedon's Forge, 20 Stiriatic Bar, 10000 Draedon Power Cell @ AquaticHypercomputerERM → 1 |
@@ -46,7 +50,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Acidic Rain Barrel | (nouvelle) | 1 Blast Barrel, 1 Contaminated Bile, 15 Corroded Fossil @ Anvils → 1 |
 | Active Healing Potion | (nouvelle) | 1 Omega Healing Potion, 2 Bloodred Reactive Essence @ AquaticHypercomputerERM → 1 |
 | Adamantite Forge | 30 Adamantite Ore, 1 Hellforge @ MythrilAnvil → 1 | 30 Adamantite Ore, 1 Hellforge, 15 Alloy Bar @ Anvils → 1 |
-| Adamantite Throwing Axe | 10 Adamantite Bar @ MythrilAnvil → 1 | 1 Adamantite Bar @ MythrilAnvil → 100 |
 | Adrenaline of the Gods | (nouvelle) | 1 Electrolyte Gel Pack, 1 Starlight Fuel Cell, 1 Ectoheart, 10 Auric Bar @ CosmicAnvil → 1 |
 | Advanced Display | 10 Mysterious Circuitry, 10 Dubious Plating, 3 Life Alloy, 20 Glass @ MythrilAnvil → 1 | 10 Dubious Plating, 10 Mysterious Circuitry, 3 Core of Calamity, 20 Glass, 3 Essential Essence Bar @ MythrilAnvil → 1 |
 | Advanced Void Condenser | (nouvelle) | 1 Void Condenser, 5 Esseric Bar, 100 Smooth Skylac Stone @ AquaticHypercomputerERM → 1 |
@@ -54,11 +57,15 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Aerial Hamaxe | 10 Aerialite Bar @ Anvils → 1 | 1 Gusthammer, 1 Windslasher, 2 Aerialite Bar, 10 Cinderplate @ SkyMill → 1 |
 | Aerialite Bar | 3 Aerialite Ore @ Furnaces → 1 | 4 Aerialite Ore @ Furnaces → 1 |
 | Aerialite Brick | 25 Any Stone Block, 1 Aerialite Ore @ Furnaces → 25 | 1 Aerialite Ore, 1 Stone Block @ Furnaces → 1 |
+| Aeries | (nouvelle) | 3 Life Alloy, 1 Venus Magnum, 1 Core of Calamity, 6 Core of Sunlight @ ParticleAcceleratorTile → 1 |
+| Aeries | (nouvelle) | 5 Spectre Bar, 1 Cursed Capper, 5 Shroomite Bar @ MythrilAnvil → 1 |
 | Aero Bolt | (nouvelle) | 1 Spell Tome, 11 Aerialite Bar, 1 Essence of Babil, 3 Daybloom @ Bookcases → 1 |
 | Aero Dynamite | 1 Dynamite @ SkyMill → 1 | 1 Aerialite Bar, 10 Dynamite @ SkyMill → 10 |
 | Aeroplate | (nouvelle) | 1 Essence of Babil, 3 Obsidian @ Hellforge → 3 |
 | Aeroplate | (nouvelle) | 4 Aeroplate Wall @ WorkBenches → 1 |
+| Aeroplate Table | (nouvelle) | 8 Aeroplate @ WorkBenches → 1 |
 | Aeroplate Wall | (nouvelle) | 1 Aeroplate @ WorkBenches → 4 |
+| Aeroplate Work Bench | (nouvelle) | 10 Aeroplate @ main → 1 |
 | Aeroscript | (nouvelle) | 1 Blank Scroll, 1 The Perforators and their Hive, 5 Aerialite Bar, 1 Aerialite Dye @ ScrollPressTile → 1 |
 | Aeroscript | (nouvelle) | 1 Blank Scroll, 1 The Hive Mind, 5 Aerialite Bar, 1 Aerialite Dye @ ScrollPressTile → 1 |
 | Aerospec Breastplate | 20 Aerialite Bar, 2 Feather @ Anvils → 1 | 11 Aerialite Bar, 10 Cloud, 5 Rain Cloud, 2 Feather @ SkyMill → 1 |
@@ -70,7 +77,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Aerospec Leggings | 15 Aerialite Bar, 2 Feather @ Anvils → 1 | 7 Aerialite Bar, 6 Cloud, 3 Rain Cloud, 2 Feather @ SkyMill → 1 |
 | Aestheticus | 5 Aerialite Bar, 10 Sea Prism, 5 Fallen Star @ Anvils → 1 | 10 Meteorite Bar, 5 Aerialite Bar, 10 Mediocre Matter, 1 Alloy Bar @ Anvils → 1 |
 | Aether's Whisper | 1 Plasma Rod, 3 Twisting Nether @ MythrilAnvil → 1 | 1 Ram's Revenge, 1 Lazhar, 1 Spectre Rifle, 3 Twisting Nether @ LunarCraftingStation → 1 |
-| Aetherflux Cannon | 1 Nano Purge, 5 Auric Bar, 12 Tarragon Bar, 8 Divine Bar @ CosmicAnvil → 1 | 1 Heaven Piercer, 1 Onyx Purge, 1 Dual Cane, 5 Auric Bar, 8 Divine Bar @ CosmicAnvil → 1 |
+| Aetherflux Cannon | 1 Nano Purge, 5 Auric Bar, 12 Tarragon Bar, 8 Divine Bar @ CosmicAnvil → 1 | 1 Heaven Piercer, 1 Nano Purge, 1 Dual Cane, 5 Auric Bar, 8 Divine Bar @ CosmicAnvil → 1 |
 | Aflaming Crystalliser | (nouvelle) | 10 Amethyst Staff, 10 Any Gold Bar, 10 Antlion Mandible, 1 Wand of Sparking @ Anvils → 1 |
 | Aged Laboratory Door | 6 Rusted Plating @ Anvils → 1 | 7 Rusted Plating, 1 Dubious Plating @ Anvils → 1 |
 | Aged Laboratory Electric Panel | 7 Rusted Plating, 1 Dubious Plating, 4 Draedon Power Cell @ Anvils → 1 | 7 Rusted Plating, 1 Dubious Plating, 4 Draedon Power Cell, 5 Alloy Bar @ Anvils → 1 |
@@ -95,6 +102,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Ancient Bookcase | 20 Brimstone Slag, 10 Book @ AshenAltar → 1 | 20 Brimstone Slag, 10 Book @ AncientAltar → 1 |
 | Ancient Chair | 4 Brimstone Slag @ AshenAltar → 1 | 4 Brimstone Slag @ AncientAltar → 1 |
 | Ancient Chandelier | 4 Brimstone Slag, 4 Torch, 1 Chain @ AshenAltar → 1 | 4 Brimstone Slag, 4 Unholy Core, 1 Chain @ AncientAltar → 1 |
+| Ancient Crusher | (nouvelle) | 8 Amber, 35 Sturdy Fossil, 3 Essence of Sunlight @ Anvils → 1 |
 | Ancient Door | 6 Brimstone Slag @ AshenAltar → 1 | 6 Brimstone Slag @ AncientAltar → 1 |
 | Ancient Dresser | 16 Brimstone Slag @ AshenAltar → 1 | 16 Brimstone Slag @ AncientAltar → 1 |
 | Ancient Fossil | 100 Any Silt Block @ Furnaces → 1 | 100 Sand Block @ Furnaces → 1 |
@@ -132,7 +140,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Arch Amaryllis | 1 Gleaming Magnolia, 12 Nebula Fragment @ LunarCraftingStation → 1 | 1 Gleaming Magnolia, 10 Nebula Fragment, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
 | Archaic Powder | 1 Ancient Fossil, 1 Ancient Chisel, 3 Ancient Bone Dust, 10 Scorched Bone, 15 Bone @ Anvils → 1 | 1 Ancient Fossil, 1 Demonic Bone Ash, 3 Ancient Bone Dust, 15 Bone @ Anvils → 1 |
 | Archangel Chestplate | (nouvelle) | 3 Divine Bar, 2 Profaned Core @ LunarCraftingStation → 1 |
-| Archangel Greaves | (nouvelle) | 3 Divine Bar @ LunarCraftingStation → 1 |
+| Archangel Greaves | (nouvelle) | 3 Divine Bar, 1 Profaned Core @ LunarCraftingStation → 1 |
 | Archangel Helm | (nouvelle) | 3 Divine Bar, 1 Profaned Core @ LunarCraftingStation → 1 |
 | Archangel Wings | (nouvelle) | 4 Divine Bar, 2 Profaned Core, 1 Angel Wings @ LunarCraftingStation → 1 |
 | Archery Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
@@ -173,6 +181,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Astral Bow | (nouvelle) | 7 Astral Bar @ LunarCraftingStation → 1 |
 | Astral Breastplate | 24 Astral Bar @ LunarCraftingStation → 1 | 12 Astral Bar, 9 Meteorite Bar @ LunarCraftingStation → 1 |
 | Astral Chunk | 8 Dubious Plating, 20 Fallen Star, 30 Stardust @ MythrilAnvil → 1 | 30 Stardust, 20 Astral Monolith, 1 Essential Essence Bar @ MythrilAnvil → 1 |
+| Astral Communicator | (nouvelle) | 1 Martian Distress Beacon, 250 Arean Conduit Plating, 5 Strange Matter @ LunarCraftingStation → 1 |
 | Astral Deus | 1 Astral Deus Trophy @ Bookcases → 1 | 1 Astral Deus Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Astral Hamaxe | 18 Astral Bar @ LunarCraftingStation → 1 | 1 Astral Hammer, 1 Astral Axe, 2 Astral Bar, 20 Disgusting Meat @ LunarCraftingStation → 1 |
 | Astral Hammer | (nouvelle) | 8 Astral Bar @ LunarCraftingStation → 1 |
@@ -209,6 +218,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Auric Tesla Royal Helm | 1 God Slayer Horned Greathelm, 1 Bloodflare Ram Mask, 1 Tarragon Helm, 10 Auric Bar @ CosmicAnvil → 1 | 1 God Slayer Horned Greathelm, 1 Bloodflare Ram Mask, 1 Tarragon Helm, 1 Psychotic Amulet, 12 Auric Bar, 10 Soul of Plight, 35 Yharim Bar @ CosmicAnvil → 1 |
 | Auric Tesla Space Helmet | 1 Silva Horned Hood, 1 Bloodflare Wyvern Helm, 1 Tarragon Horned Helm, 10 Auric Bar @ CosmicAnvil → 1 | 1 Silva Horned Hood, 1 Bloodflare Wyvern Helm, 1 Tarragon Horned Helm, 1 Psychotic Amulet, 12 Auric Bar, 10 Soul of Plight, 35 Yharim Bar @ CosmicAnvil → 1 |
 | Auric Tesla Wire-Hemmed Visage | 1 Silva Masked Cap, 1 Bloodflare Hydra Hood, 1 Tarragon Mask, 10 Auric Bar @ CosmicAnvil → 1 | 1 Silva Masked Cap, 1 Bloodflare Hydra Hood, 1 Tarragon Mask, 1 Psychotic Amulet, 12 Auric Bar, 10 Soul of Plight, 35 Yharim Bar @ CosmicAnvil → 1 |
+| Aurikia-5220 | (nouvelle) | 1 Shellphone, 1 Asgardian Aegis, 1 Cyan Seeking Mechanism, 1 Green Seeking Mechanism, 1 Purple Seeking Mechanism, 1 Red Seeking Mechanism, 1 Yellow Seeking Mechanism, 1 XO-Tell, 1 Q.C.S.T.T., 1 Stat Meter, 5 Exo Prism, 100 Auric Bar, 20 Suspicious Scrap, 3 Reassembled Electronics, 22 Yharim Bar @ DraedonsForge → 1 |
 | Axisdriver | (nouvelle) | 1 Elemental Saw Launcher, 1 Clockwork Bar, 1 Tyranny's End, 1 Infinity, 1 Karasawa, 1 Ace's High, 1 Rubico Prime, 1 Prideful Hunter's Planar Ripper, 1 Miracle Matter @ DraedonsForge → 1 |
 | Azathoth | 1 Terrarian, 5 Shadowspec Bar, 2 Core of Calamity @ DraedonsForge → 1 | 1 Terrarian, 5 Shadowspec Bar, 3 Profaned Core @ DraedonsForge → 1 |
 | Baby Ghost Bell Jar | 1 Baby Ghost Bell, 1 Bottled Water @ main → 1 | 1 Bottle, 1 Baby Ghost Bell @ main → 1 |
@@ -242,6 +252,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Blood Bath | (nouvelle) | 8 Blood Sample, 3 Vertebra, 2 Crimtane Bar @ DemonAltar → 1 |
 | Blood Boiler | 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 6 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
 | Blood Clot Staff | (nouvelle) | 4 Vertebra, 5 Crimtane Bar, 10 Blood Sample @ DemonAltar → 1 |
+| Blood Relic | (nouvelle) | 5 Unholy Core, 2 Soul of Night @ MythrilAnvil → 1 |
 | Bloodbath Dye | (nouvelle) | 1 Bottled Water, 1 Blood Orb @ DyeVat → 1 |
 | Bloodbath Dye | (nouvelle) | 150 Bottled Water, 1 Bloody Vein @ DyeVat → 150 |
 | Bloodfire Arrow | 1 Bloodstone, 1 Blood Orb @ MythrilAnvil → 333 | 1 Bloodstone Bar, 1 Unholy Blood Cells @ LunarCraftingStation → 333 |
@@ -298,6 +309,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Bouncy Spiky Ball | (nouvelle) | 20 Spiky Ball, 1 Pink Gel @ WorkBenches → 20 |
 | Bounding Potion | 1 Bottled Water, 10 Blood Orb @ AlchemyTable → 1 | 1 Bottled Water, 2 Unholy Core @ AlchemyTable → 1 |
 | Bounding Potion | 1 Bottled Water, 1 Pink Gel, 1 Moonglow @ Bottles → 1 | 1 Bottled Water, 1 Bunny, 1 Daybloom @ Bottles → 3 |
+| Brain of the Legendary | (nouvelle) | 1 Brain of Confusion, 10 Entropic Bar, 5 Auric Bar @ DraedonsForge → 1 |
 | Braxaxe | (nouvelle) | 1 Astral Pickaxe, 1 Grax, 1 Any Lunar Pickaxe, 1 Marnite Obliterator, 1 Heaven Piercer, 1 Miracle Matter @ DraedonsForge → 1 |
 | Braxaxe | (nouvelle) | 1 Astral Pickaxe, 1 Grax, 1 Any Lunar Pickaxe, 1 Marnite Obliterator, 1 World Breaker, 1 Miracle Matter @ DraedonsForge → 1 |
 | Breakthrough | (nouvelle) | 20 Enchanted Metal, 15 Boreal Wood, 1 Spectre Paint Scraper @ Hellforge → 1 |
@@ -318,10 +330,13 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Broken Plagued 'Bed' | 10 Plagued Containment Brick @ PlagueInfuser → 1 | 10 Plagued Containment Brick, 5 Wire, 2 Plague Cell Canister @ PlagueInfuser → 1 |
 | Broken Water Filter | (nouvelle) | 20 Sulphurous Sand, 10 Any Iron Bar @ Anvils → 1 |
 | Bronze Smelter | (nouvelle) | 1 Abandoned Bronze Plating, 1 Lava Bucket, 100 Wire @ AquaticHypercomputerERM → 1 |
+| Bronze Table | (nouvelle) | 8 Abandoned Bronze Plating @ BronzeSmelterTile → 1 |
+| Bronze Work Bench | (nouvelle) | 10 Abandoned Bronze Plating @ BronzeSmelterTile → 1 |
 | Bucket of Coal | (nouvelle) | 1 Coal, 6 Obsidian, 1 Empty Bucket, 2 Dark Shard @ Anvils → 1 |
 | Bug Net | (nouvelle) | 3 Any Iron Bar, 5 Silk @ Anvils → 1 |
 | Builder Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Bullet-Filled Shotgun | 100 Musket Ball, 7 Any Iron Bar, 3 Aerialite Bar @ Anvils → 1 | 500 Musket Ball, 12 Any Iron Bar, 3 Hellstone Bar @ Anvils → 1 |
+| Burning Brand | (nouvelle) | 10 Hellstone, 20 Obsidian, 3 Fireblossom @ Hellforge → 1 |
 | Burning Hades Dye | (nouvelle) | 1 Bottled Water, 2 Living Fire Block @ DyeVat → 1 |
 | Burning Sea | 1 Spell Tome, 8 Unholy Core @ Bookcases → 1 | 1 Spell Tome, 5 Unholy Core @ Bookcases → 1 |
 | Butcher | (nouvelle) | 1 Shotgun, 5 Any Cobalt Bar, 3 Illegal Gun Parts @ Anvils → 1 |
@@ -332,14 +347,18 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Calamitas Clone | 1 Calamitas Trophy @ Bookcases → 1 | 1 Calamitas Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Calamitas' Brew | (nouvelle) | 3 Ashes of Calamity, 3 Bottled Water, 1 Brimstone Fish @ ImbuingStation → 3 |
 | Calamitas' Brew | (nouvelle) | 20 Blood Orb, 1 Bottled Water, 1 Ashes of Calamity @ ImbuingStation → 1 |
+| Calamitous Orbit | (nouvelle) | 10 Core of Calamity, 10 Luminite Bar, 10 Life Alloy, 10 Galactica Singularity, 1 Gold Ring @ LunarCraftingStation → 1 |
 | Calamitous Soul Artifact | (nouvelle) | 1 Godly Soul Artifact, 1 Dimensional Soul Artifact, 1 Phantomic Soul Artifact, 1 Eldritch Soul Artifact, 1 Ravenous Soul Artifact, 60 Bloodplate, 5 Ashes of Annihilation, 25 Exodium Cluster @ DemonAltar → 1 |
 | Calamitous Vortex | (nouvelle) | 1 Subsuming Vortex, 1 Ashes of Annihilation @ AquaticHypercomputerERM → 1 |
+| Calamity Sword | (nouvelle) | 1 Swordsplosion @ SCalAltarLarge → 1 |
 | Calcium Potion | 1 Bottled Water, 5 Blood Orb @ AlchemyTable → 1 | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Calcium Potion | 1 Bottled Water, 1 Ancient Bone Dust @ Bottles → 1 | 1 Bottled Water, 1 Bone @ Bottles → 1 |
 | Caliburn | (nouvelle) | 8 Hallowed Bar @ MythrilAnvil → 1 |
 | Calming Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
+| Canopic Jar | (nouvelle) | 1 Clay Pot, 10 Forbidden Fragment, 5 Ectoplasm, 1 Lihzahrd Power Cell @ MythrilAnvil → 1 |
 | Capsule Vault Module | (nouvelle) | 25 Mythril Bar, 100 Wire, 15 Mollusk Husk, 1 The Transformer @ MythrilAnvil → 1 |
 | Carapace Hammer | (nouvelle) | 2 Victide Bar @ Anvils → 1 |
+| Carbon Fiber Fabric | (nouvelle) | 1 Abzu, 1 Main Sequence, 1 The Starborn Moth, 5 Strange Matter, 1 Martian Dye @ ScrollPressTile → 1 |
 | Caribbean Rum | (nouvelle) | 5 Vodka, 20 Blood Orb, 1 Living Shard @ AlchemyTable → 5 |
 | Caribbean Rum | 20 Bottle, 1 Ice Feather @ Kegs → 20 | 5 Vodka, 20 Bamboo, 1 Living Shard @ Kegs → 5 |
 | Carnage Ray | (nouvelle) | 1 Crimson Rod, 1 Wand of Sparking, 1 Amber Staff, 1 Magic Missile, 15 Blood Sample, 10 Purified Gel @ DemonAltar → 1 |
@@ -359,9 +378,10 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Ceaseless Hunger Potion | 4 Bottled Water, 1 Dark Plasma @ AlchemyTable → 4 | 4 Bottled Water, 1 Dark Plasma, 1 Meld Blob @ AlchemyTable → 4 |
 | Ceaseless Hunger Potion | 8 Bottled Water, 10 Blood Orb, 1 Dark Plasma @ AlchemyTable → 8 | 4 Bottled Water, 2 Unholy Core, 1 Dark Plasma @ AlchemyTable → 4 |
 | Celestial Clump | (nouvelle) | 1 Deimos Plushie, 3 Cosmilite Slag, 3 Unholy Essence @ main → 1 |
+| Celestial Geode | (nouvelle) | 10 Exodium Cluster, 5 Solar Fragment, 5 Nebula Fragment @ LunarCraftingStation → 1 |
 | Celestial Jewel | 1 Crown Jewel, 10 Aureus Cell, 25 Stardust @ MythrilAnvil → 1 | 1 Crown Jewel, 3 Teleportation Potion, 15 Aureus Cell, 15 Sea Prism @ MythrilAnvil → 1 |
 | Celestial Magnet | (nouvelle) | 20 Fallen Star, 1 Lucky Horseshoe, 5 Soul of Light, 5 Soul of Night, 3 Any Cobalt Bar @ Anvils → 1 |
-| Celestial Nuke | (nouvelle) | 200 Shock Grenade, 1 Skyfin Bombers, 150 Arean Conduit Plating, 5 Strange Matter, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
+| Celestial Nuke | (nouvelle) | 1 Shock Grenade, 1 Skyfin Bombers, 150 Arean Conduit Plating, 5 Strange Matter, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Celesticus | (nouvelle) | 1 Aestheticus, 1 Trash of Magnus, 1 Ogscule, 5 Fae Dust, 5 Galactica Singularity @ LunarCraftingStation → 1 |
 | Celestus | 1 Elemental Disk, 1 Molten Amputator, 1 Subduction Slicer, 1 Enchanted Axe, 1 Miracle Matter @ DraedonsForge → 1 | 1 Elemental Disk, 1 Alpha Virus, 1 Molten Amputator, 1 Subduction Slicer, 1 Frostcrush Valari, 1 Enchanted Axe, 1 Executioner's Blade, 1 Shattered Sun, 1 Phantasmal Ruin, 1 Pwnagehammer, 1 Luminous Striker, 1 Spear of Paleolith, 20 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
 | Ceremonial Urn | 5 Ashes of Annihilation, 15 Ashes of Calamity @ SCalAltar → 1 | 5 Ashes of Annihilation, 15 Ashes of Calamity @ CosmicAnvil → 1 |
@@ -369,9 +389,19 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Chaos Candle | 1 Water Candle, 1 Zerg Potion, 2 Essence of Chaos @ WorkBenches → 1 | 5 Water Candle, 1 Living Fire Block, 2 Lava Bucket, 144 Celestial Onion @ WorkBenches → 1 |
 | Chaos Serpent Shard | (nouvelle) | 2 Living Shard, 2 Twisted Tendril @ AdamantiteForge → 1 |
 | Chaosplate | 25 Obsidian, 1 Essence of Chaos @ Hellforge → 25 | 1 Essence of Chaos, 3 Obsidian @ Hellforge → 3 |
-| Chaotic Brick | (nouvelle) | 1 Abyss Ore, 1 Any Stone Block @ Furnaces → 10 |
-| Chaotic Brick | (nouvelle) | 4 Chaotic Brick Wall @ WorkBenches → 1 |
-| Chaotic Brick Wall | (nouvelle) | 1 Chaotic Brick @ WorkBenches → 4 |
+| Chaosplate Table | (nouvelle) | 8 Chaosplate @ WorkBenches → 1 |
+| Chaosplate Work Bench | (nouvelle) | 10 Chaosplate @ main → 1 |
+| Chaotic Brick | 50 Any Stone Block, 1 Abyss Ore @ Furnaces → 50 | 1 Abyss Ore, 1 Any Stone Block @ Furnaces → 10 |
+| Char Matter | (nouvelle) | 1 Wood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Rich Mahogany @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Boreal Wood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Palm Wood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Spooky Wood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Ash Wood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Dynasty Wood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Ebonwood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Shadewood @ Furnaces → 1 |
+| Char Matter | (nouvelle) | 1 Pearlwood @ Furnaces → 1 |
 | Charged Dart Blaster | (nouvelle) | 1 Dart Rifle / Dart Pistol, 25 Martian Conduit Plating, 3 Core of Babil, 5 Vortex Fragment, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Charged Wulfrum Battery | (nouvelle) | 25 Wulfrum Bar, 3 Energy Core, 1 Energy Orb @ Anvils → 1 |
 | Charity | (nouvelle) | 1 Cent Striker, 3 Life Alloy, 5 Living Shard @ AquaticHypercomputerVault → 1 |
@@ -382,6 +412,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Chrononimbus | (nouvelle) | 7 Fae Dust, 5 Galactica Singularity, 10 Unholy Essence, 10 Cosmilite Slag, 5 Diamond @ LunarCraftingStation → 1 |
 | Cinder Blossom Staff | 10 Hellstone Bar, 10 Ash Wood, 5 Fireblossom @ Anvils → 1 | 50 Obsidian, 20 Living Fire Block, 10 Hellstone Bar @ Anvils → 1 |
 | Cinderplate | 25 Obsidian, 1 Essence of Sunlight @ Hellforge → 25 | 1 Essence of Sunlight, 3 Obsidian @ Hellforge → 3 |
+| Cinderplate Table | (nouvelle) | 8 Cinderplate @ WorkBenches → 1 |
+| Cinderplate Work Bench | (nouvelle) | 10 Cinderplate @ main → 1 |
 | Cinnamon Roll | (nouvelle) | 5 Everclear, 5 Blood Orb, 1 Beetle Husk @ AlchemyTable → 5 |
 | Cinnamon Roll | 10 Bottle, 1 Turtle Shell @ Kegs → 10 | 5 Everclear, 1 Whiskey, 1 Beetle Husk, 1 Flah @ Kegs → 5 |
 | Cirnogenic Staff | (nouvelle) | 1 Cryogenic Staff, 1 Cold Divinity, 9 Cosmilite Bar, 9 Endothermic Energy, 9 Coyote Venom @ CosmicAnvil → 1 |
@@ -393,7 +425,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Clockwork Bar | (nouvelle) | 1 Gatligator, 1 Venus Magnum, 1 Clockwork Assault Rifle, 3 Life Alloy, 5 Ectoplasm @ MythrilAnvil → 1 |
 | Clockwork Bow | 5 Luminite Bar, 50 Cog @ MythrilAnvil → 1 | 50 Zenith, 5 Blood Orb, 30 Essential Essence Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Cloud in a Bottle | (nouvelle) | 25 Feather, 12 Bottle, 50 Fallen Star @ Anvils → 1 |
-| Cobalt Kunai | 10 Cobalt Bar @ Anvils → 1 | 1 Cobalt Bar @ Anvils → 100 |
 | Cobalt Night Circuit | (nouvelle) | 50 Cobalt Bar, 20 Essence of Eleum, 50 Soul of Night @ AquaticHypercomputerStatic → 1 |
 | Cobalt Shield | (nouvelle) | 10 Any Iron Bar @ Anvils → 1 |
 | Cobalt Skin Potion | (nouvelle) | 5 Cobalt Ore, 1 Ironskin Potion, 5 Soul of Night @ AquaticHypercomputerStatic → 1 |
@@ -405,13 +436,14 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Comet Quasher | 20 Meteorite Bar, 4 Essence of Sunlight, 5 Fallen Star, 12 Stardust @ Anvils → 1 | 25 Meteorite Bar, 5 Ectoplasm @ MythrilAnvil → 1 |
 | Compressed Stone Block | (nouvelle) | 9 Stone Block @ main → 1 |
 | Compressed Stone Block | (nouvelle) | 1 Double Compressed Stone Block @ main → 9 |
-| Condensed Energy | (nouvelle) | 20 Dark Plasma, 20 Primordial Light Shard, 20 Ruinous Soul, 20 Twisting Nether @ SilvaBasin → 1 |
+| Conclave Crossfire | (nouvelle) | 1 Tactical Shotgun, 7 Vortex Fragment @ LunarCraftingStation → 1 |
+| Condensed Energy | (nouvelle) | 20 Dark Plasma, 20 Ruinous Soul, 20 Twisting Nether @ SilvaBasin → 1 |
 | Condenser | (nouvelle) | 8 Any Iron Bar, 5 Glass, 1 Bottle @ Anvils → 1 |
 | Confection | (nouvelle) | 1 Shellshooter, 12 Slice of Cake, 14 Ruinous Soul, 64 Bamboo, 20 Essential Essence Bar @ LunarCraftingStation → 1 |
 | Conference Call | 1 Tactical Shotgun, 12 Vortex Fragment @ LunarCraftingStation → 1 | 1 Handgun, 7 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Consequences of Power | (nouvelle) | 1 Cosmic Viper Engine, 5 Shadowspec Bar, 20 Ashes of Calamity, 15 Abyss Ore, 5 Ascendant Spirit Essence @ DraedonsForge → 1 |
 | Contagion | 1 Phangasm, 5 Shadowspec Bar, 20 Plague Cell Canister @ DraedonsForge → 1 | 1 Phangasm, 1 Confection, 15 Soul of Plight, 5 Shadowspec Bar @ DraedonsForge → 1 |
-| Contaminated Bile | (nouvelle) | 1 Bottled Water, 10 Urchin Stinger @ Bottles → 1 |
+| Contaminated Bile | (nouvelle) | 1 Bottled Water, 1 Urchin Stinger @ Bottles → 1 |
 | Continental Greatbow | 10 Abyss Bar @ MythrilAnvil → 1 | 10 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Cooked Fish | (nouvelle) | 1 Crag Bullhead @ CookingPots → 1 |
 | Cooked Fish | (nouvelle) | 1 Crocodile Herring @ CookingPots → 1 |
@@ -432,7 +464,9 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Corrupted Crusher Blade | (nouvelle) | 6 Demonite Bar, 6 Soul of Night, 6 Cursed Flame @ MythrilAnvil → 1 |
 | Corvid Harbinger Staff | 1 Raven Staff, 8 Cosmilite Bar, 20 Nightmare Fuel @ CosmicAnvil → 1 | 1 Raven Staff, 8 Twisted Netherite Bar, 20 Endothermic Energy, 5 Crystal of the Wicked @ CosmicAnvil → 1 |
 | Cosmic Anvil | 1 Any Hardmode Anvil, 10 Cosmilite Bar, 10 Luminite Bar, 20 Exodium Cluster @ LunarCraftingStation → 1 | 1 Any Hardmode Anvil, 10 Cosmilite Bar, 10 Essence of Zot, 12 Galactica Singularity, 20 Exodium Cluster, 20 Essential Essence Bar @ LunarCraftingStation → 1 |
+| Cosmic Entangler | (nouvelle) | 15 Phantoplasm, 100 Arean Conduit Plating @ LunarCraftingStation → 1 |
 | Cosmic Flah | (nouvelle) | 1 Blessed Flah, 1 Elemental Bar, 1 Haunted Bar, 1 Armored Shell, 1 Dark Plasma, 1 Twisting Nether @ LunarCraftingStation → 2 |
+| Cosmic Immaterializer | 1 Elemental Axe, 1 Ethereal Subjugator, 1 Cosmilamp, 1 Calamari's Lament, 1 Miracle Matter @ DraedonsForge → 1 | 1 Corvid Harbinger Staff, 1 Ancient Ice Chunk, 1 Elemental Axe, 1 Dark Energy Staff, 1 Ethereal Subjugator, 1 Cosmilamp, 1 Calamari's Lament, 1 Energy Staff, 1 Sirius, 20 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
 | Cosmic Rainbow | 1 Rainbow Gun, 5 Luminite Bar, 10 Crystal Shard, 10 Soul of Light @ LunarCraftingStation → 1 | 1 Rainbow Gun, 1 Pearlwood Bow, 5 Meld Bar, 1 Core of Calamity, 5 Life Alloy, 10 Essential Essence Bar @ LunarCraftingStation → 1 |
 | Cosmic Shiv | 1 Elemental Shiv, 10 Cosmilite Bar @ CosmicAnvil → 1 | 1 Elemental Shiv, 8 Cosmilite Bar @ CosmicAnvil → 1 |
 | Cosmic Viper Engine | 1 Tactical Plague Engine, 10 Cosmilite Bar @ CosmicAnvil → 1 | 1 Tactical Plague Engine, 20 Exodium Cluster, 10 Cosmilite Bar @ CosmicAnvil → 1 |
@@ -450,6 +484,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Crate Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Crayfish Pickaxe | (nouvelle) | 2 Victide Bar @ Anvils → 1 |
 | Crescent Moon | 1 Blue Moon, 8 Lumenyl, 4 Ruinous Soul, 20 Exodium Cluster @ MythrilAnvil → 1 | 8 Lumenyl, 3 Ruinous Soul, 16 Exodium Cluster @ LunarCraftingStation → 1 |
+| Crimsaber | (nouvelle) | 20 Crimtane Bar, 5 Soul of Night, 5 Ichor @ DemonAltar → 1 |
 | Crimson Crusher Blade | (nouvelle) | 6 Crimtane Bar, 6 Soul of Night, 6 Ichor @ MythrilAnvil → 1 |
 | Crius Prime | (nouvelle) | 1 Abyss Shocker, 1 Plasma Rifle, 150 Arean Conduit Plating, 5 Strange Matter @ LunarCraftingStation → 1 |
 | Cruel Jewel | 1 Last Prism, 10 Dark Plasma, 20 Ruinous Soul, 30 Divine Bar @ MythrilAnvil → 1 | 1 Last Prism, 10 Dark Plasma, 20 Ruinous Soul, 30 Divine Bar, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
@@ -465,13 +500,17 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Crystal of the Cyborg | (nouvelle) | 1 Energy Orb, 1 Minecart Upgrade Kit, 10 Aureus Cell, 15 Infected Armor Plating, 59 Astral Bar, 1 Eye of the Golem, 7 Essence of Zot @ LunarCraftingStation → 1 |
 | Crystal of the Dryad | (nouvelle) | 10 Parched Scale, 15 Bee Wax, 5 Delicious Meat, 20 Crocodile Scale, 59 Astral Bar, 1 Bloom Stone, 7 Essence of Babil @ LunarCraftingStation → 1 |
 | Crystal of the Wicked | (nouvelle) | 50 Shadow Scale or Tissue Sample, 25 Rotten Matter / Blood Sample, 50 Sparkle Slime Balloon, 255 Ashes of Calamity, 59 Astral Bar, 1 Terraprisma, 7 Essence of Rend @ LunarCraftingStation → 1 |
-| Crystal Piercer | 12 Cryonic Bar @ MythrilAnvil → 1 | 1 Cryonic Bar @ MythrilAnvil → 100 |
 | Crystallic Coin Gun | (nouvelle) | 3 Core of Eleum, 5 Essence of Crystal, 5 Soul of Bright @ AquaticHypercomputerVault → 1 |
 | Crystalline | 1 Wulfrum Knife, 3 Diamond, 3 Fallen Star @ Anvils → 1 | 5 Essence of Crystal, 3 Diamond, 3 Topaz @ Anvils → 1 |
 | Crystalplate | (nouvelle) | 1 Essence of Crystal, 3 Obsidian @ Hellforge → 3 |
+| Crystalplate Table | (nouvelle) | 8 Crystalplate @ WorkBenches → 1 |
+| Crystalplate Work Bench | (nouvelle) | 10 Crystalplate @ main → 1 |
 | Crystyl Crusher | 1 Any Lunar Pickaxe, 1 Blossom Pickaxe, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Any Lunar Pickaxe, 1 Blossom Pickaxe, 1 Large Father, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Cursed Capper | 1 Phoenix Blaster, 5 Essence of Chaos, 5 Essence of Eleum @ Anvils → 1 | 1 Phoenix Blaster, 10 Cursed Flame @ Anvils → 1 |
 | Curseplate | (nouvelle) | 1 Cursed Flame, 3 Obsidian @ Hellforge → 3 |
+| Cyber Booster | (nouvelle) | 12 Mysterious Circuitry, 15 Dubious Plating, 12 Cobalt Bar @ MythrilAnvil → 1 |
+| Cyber Head | (nouvelle) | 8 Mysterious Circuitry, 10 Dubious Plating, 8 Cobalt Bar @ MythrilAnvil → 1 |
+| Cyber Skates | (nouvelle) | 10 Mysterious Circuitry, 12 Dubious Plating, 10 Cobalt Bar @ MythrilAnvil → 1 |
 | Cyberlight Brick | (nouvelle) | 1 Core of Calamity, 5 Zotplate, 5 Luminite Brick, 5 Rusted Plating @ AquaticHypercomputerCapsules → 5 |
 | Cyberlight Striker | (nouvelle) | 1 Daawnlight Spirit Origin, 15 Elemental Bar @ AquaticHypercomputerCapsules → 1 |
 | Daawnlight Spirit Origin | 1 Deadshot Brooch, 15 Mysterious Circuitry, 15 Dubious Plating, 10 Luminite Bar, 5 Vortex Fragment @ MythrilAnvil → 1 | 1 Deadshot Brooch, 10 Luminite Bar, 1 Reassembled Electronics, 4 Essence of Zot, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
@@ -491,6 +530,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Darkecho Greatbow | 12 Cryonic Bar @ MythrilAnvil → 1 | 8 Cryonic Bar @ MythrilAnvil → 1 |
 | Darklight Greatsword | 12 Cryonic Bar, 1 Soul of Light, 1 Soul of Night @ MythrilAnvil → 1 | 12 Cryonic Bar, 5 Fallen Star, 1 Soul of Night, 1 Soul of Light, 4 Essential Essence Bar @ MythrilAnvil → 1 |
 | Dart Sun | (nouvelle) | 10 Cosmilite Bar, 10 Darksun Fragment, 1 Outplanetary Dartshooter, 1 Purgatory Blaster @ AquaticHypercomputerERM → 1 |
+| Daylight | (nouvelle) | 7 Soul of Light, 5 Hellstone Bar @ MythrilAnvil → 1 |
 | Deadshot Brooch | 1 Ranger Emblem, 2 Core of Calamity @ MythrilAnvil → 1 | 1 Ranger Emblem, 3 Core of Calamity @ MythrilAnvil → 1 |
 | Death Candle | (nouvelle) | 1 Water Candle, 1 Demon Potion @ DemonAltar → 1 |
 | Death Valley Duster | 1 Spell Tome, 25 Sturdy Fossil, 2 Ancient Cloth @ Bookcases → 1 | 1 Tradewinds, 5 Any Adamantite Bar, 25 Sturdy Fossil, 1 Forbidden Fragment, 5 Desert Feather @ Bookcases → 1 |
@@ -500,12 +540,15 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Decreator | (nouvelle) | 10 Lethal Disease Canister, 1 Pestilent Defiler @ AquaticHypercomputerFinished → 1 |
 | Decryption Computer | 18 Mysterious Circuitry, 10 Dubious Plating, 100 Wire, 10 Any Copper Bar, 15 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Any Copper Bar, 15 Glass @ Anvils → 1 |
 | Deeepscale Bomb | (nouvelle) | 1 Bomb, 1 Depth Cells, 1 Lumenyl @ main → 1 |
+| Defiled Feather | (nouvelle) | 1 Feather @ DemonAltar → 1 |
 | Deicide | (nouvelle) | 1 Phosphorescent Gauntlet, 1 Wreath of Belial, 1 Shattered Community, 1 Klepticoin, 22 22 Hornet Round @ DraedonsForge → 1 |
 | Deific Amulet | 1 Star Veil, 1 Sweetheart Necklace, 10 Astral Bar @ TinkerersWorkbench → 1 | 1 Charm of Myths, 1 Star Veil, 10 Astral Bar, 10 Meteorite Bar, 15 Sea Prism @ LunarCraftingStation → 1 |
 | Deific Thunderbolt | 1 Stormfront Razor, 15 Unholy Essence, 3 Armored Shell @ MythrilAnvil → 1 | 1 Stormfront Razor, 8 Armored Shell, 15 Unholy Essence, 5 Core of Babil @ LunarCraftingStation → 1 |
 | Delicious Meat | (nouvelle) | 1 Enchanted Metal @ Autohammer → 1 |
-| Demon Core | (nouvelle) | 999 Rot Ball / Tooth Ball, 999 Hardened Honeycomb, 999 Infernal Kris, 999 Bundle o' Bones, 15 Rotten Matter / Blood Sample, 30 Purified Gel @ DemonAltar → 999 |
+| Delicious Worm | (nouvelle) | 1 Master Bait, 1 Delicious Meat @ CookingPots → 1 |
+| Demon Core | (nouvelle) | 1 Rot Ball / Tooth Ball, 1 Hardened Honeycomb, 1 Infernal Kris, 999 Bundle o' Bones, 15 Rotten Matter / Blood Sample, 30 Purified Gel @ DemonAltar → 999 |
 | Demon Wings | 10 Feather, 20 Soul of Flight, 15 Soul of Night @ Anvils → 1 | 10 Feather, 20 Soul of Flight, 25 Soul of Night @ Anvils → 1 |
+| Demonic Pitchfork | (nouvelle) | 15 Rotten Matter, 10 Hellstone Bar, 20 Obsidian, 10 Soul of Night @ Anvils → 1 |
 | Demonshade Breastplate | 18 Shadowspec Bar @ DraedonsForge → 1 | 18 Ashes of Annihilation, 10 Soul of Plight @ DraedonsForge → 1 |
 | Demonshade Greaves | 15 Shadowspec Bar @ DraedonsForge → 1 | 15 Ashes of Annihilation, 7 Soul of Plight @ DraedonsForge → 1 |
 | Demonshade Helm | 12 Shadowspec Bar @ DraedonsForge → 1 | 12 Ashes of Annihilation, 5 Soul of Plight @ DraedonsForge → 1 |
@@ -514,6 +557,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Desert Prowler Pants | 1 Stormlion Mandible, 5 Silk @ Loom → 1 | 1 Desert Feather, 5 Silk @ Loom → 1 |
 | Desert Prowler Shirt | 3 Stormlion Mandible, 10 Silk @ Loom → 1 | 3 Desert Feather, 10 Silk @ Loom → 1 |
 | Destinary | (nouvelle) | 1 Photon Ripper, 1 Zenith, 5 Shadowspec Bar, 20 Soul of Plight @ DraedonsForge → 1 |
+| Determination Breaker | (nouvelle) | 7 Any Iron Bar, 50 Bone @ Anvils → 1 |
 | Dethermination | (nouvelle) | 20 Waterfreeze Reactive Essence @ DraedonsForge → 1 |
 | Devastation | (nouvelle) | 1 Catastrophe Claymore, 5 Luminite Bar, 10 Astral Bar, 10 Meteorite Bar @ LunarCraftingStation → 1 |
 | Devil's Devastation | 1 True Forbidden Oathblade, 8 Cosmilite Bar, 20 Nightmare Fuel @ CosmicAnvil → 1 | 1 Devastation, 1 True Forbidden Oathblade, 8 Cosmilite Bar, 20 Nightmare Fuel @ CosmicAnvil → 1 |
@@ -588,6 +632,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Elementary Orbit | (nouvelle) | 10 Elemental Bar, 1 Calamitous Orbit, 1 Terraformance @ AquaticHypercomputerCapsules → 1 |
 | Elephant Killer | (nouvelle) | 1 Lightning Hawk, 1 Illegal Gun Parts, 15 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Elumplate | 25 Obsidian, 1 Essence of Eleum @ Hellforge → 25 | 1 Essence of Eleum, 3 Obsidian @ Hellforge → 3 |
+| Elumplate Table | (nouvelle) | 8 Elumplate @ WorkBenches → 1 |
+| Elumplate Work Bench | (nouvelle) | 10 Elumplate @ main → 1 |
 | Elysian Arrow | 150 Holy Arrow, 1 Unholy Essence @ MythrilAnvil → 150 | 1 Unholy Essence, 150 Holy Arrow @ LunarCraftingStation → 150 |
 | Elysian Scrawl | (nouvelle) | 1 Blank Scroll, 1 Providence, the Profaned Goddess, 5 Divine Bar, 1 Profaned Flame Dye @ ScrollPressTile → 1 |
 | Elysian Tracers | 1 Moon Walkers, 3 Armored Shell, 3 Twisting Nether, 3 Dark Plasma @ LunarCraftingStation → 1 | 1 Seraph Tracers, 1 Elysian Wings, 1 Gravistar Sabaton, 1 Microxodonta, 5 Cosmilite Bar, 4 Ascendant Spirit Essence, 4 Yharim Bar @ CosmicAnvil → 1 |
@@ -595,7 +641,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Empyrean Cuisses | 15 Meld Blob, 12 Luminite Bar @ LunarCraftingStation → 1 | 18 Meld Bar, 12 Luminite Bar, 3 Core of Babil @ LunarCraftingStation → 1 |
 | Empyrean Knives | 1 Vampire Knives, 1 Monstrous Knives, 3 Twisting Nether @ MythrilAnvil → 1 | 1 Vampire Knives, 1 Monstrous Knives, 8 Cosmilite Bar, 8 Darksun Fragment @ CosmicAnvil → 1 |
 | Empyrean Mask | 10 Meld Blob, 8 Luminite Bar @ LunarCraftingStation → 1 | 12 Meld Bar, 8 Luminite Bar, 2 Core of Babil @ LunarCraftingStation → 1 |
-| Enchanted Axe | 1 Iron Francisca, 5 Fallen Star, 10 Conquest Fragment, 30 Bone @ Anvils → 1 | 100 Iron Francisca / Lead Tomahawk, 5 Fallen Star, 5 Essence of Law, 30 Bone @ Anvils → 1 |
+| Enchanted Axe | 1 Iron Francisca, 5 Fallen Star, 10 Conquest Fragment, 30 Bone @ Anvils → 1 | 1 Iron Francisca / Lead Tomahawk, 5 Fallen Star, 5 Essence of Law, 30 Bone @ Anvils → 1 |
 | Enchanted Butterfly | 1 Gold Butterfly, 1 Monarch Butterfly, 1 Purple Emperor Butterfly, 1 Red Admiral Butterfly, 1 Ulysses Butterfly, 1 Sulphur Butterfly, 1 Tree Nymph Butterfly, 1 Zebra Swallowtail Butterfly, 1 Julia Butterfly, 1 Hell Butterfly @ CrystalBall → 1 | 1 Gold Butterfly, 1 Monarch Butterfly, 1 Purple Emperor Butterfly, 1 Red Admiral Butterfly, 1 Ulysses Butterfly, 1 Sulphur Butterfly, 1 Tree Nymph Butterfly, 1 Zebra Swallowtail Butterfly, 1 Julia Butterfly @ CrystalBall → 1 |
 | Enchanted Metal | (nouvelle) | 3 Frozen Hellstone, 1 Obsidian @ Hellforge → 2 |
 | Enchanted Pearl | 1 White Pearl, 10 Sea Prism, 3 Victide Bar @ Anvils → 1 | 1 Fishing Potion, 8 Crate Potion, 5 Any Evil Flesh, 10 Sea Prism, 3 Victide Bar @ Anvils → 1 |
@@ -604,6 +650,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Encrypted Schematic (Ice) | 10 Mysterious Circuitry, 10 Dubious Plating, 50 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Mysterious Circuitry, 10 Any Iron Bar @ Anvils → 1 |
 | Encrypted Schematic (Jungle) | 10 Mysterious Circuitry, 10 Dubious Plating, 50 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Mysterious Circuitry, 10 Any Iron Bar @ Anvils → 245 |
 | Encrypted Schematic (Planetoid) | 10 Mysterious Circuitry, 10 Dubious Plating, 50 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Mysterious Circuitry, 10 Any Iron Bar @ Anvils → 1 |
+| Encrypted Schematic (Underworld) | 10 Mysterious Circuitry, 10 Dubious Plating, 50 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Mysterious Circuitry, 10 Any Iron Bar @ Anvils → 1 |
 | Endentant Bow | (nouvelle) | 20 Waterfreeze Reactive Essence @ DraedonsForge → 1 |
 | Endo Hydra Staff | 1 Staff of the Frost Hydra, 8 Cosmilite Bar, 20 Endothermic Energy @ CosmicAnvil → 1 | 1 Staff of the Frost Hydra, 8 Twisted Netherite Bar, 20 Nightmare Fuel, 5 Crystal of the Wicked @ CosmicAnvil → 1 |
 | Endogenesis | 1 Cryogenic Staff, 1 Blizzard Staff, 5 Shadowspec Bar, 100 Endothermic Energy, 15 Essence of Eleum @ DraedonsForge → 1 | 1 Cirnogenic Staff, 1 Blizzard Staff, 100 Endothermic Energy, 15 Core of Eleum, 5 Shadowspec Bar @ DraedonsForge → 1 |
@@ -615,11 +662,13 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Entropic Claymore | 18 Meld Blob @ LunarCraftingStation → 1 | 15 Meld Bar @ LunarCraftingStation → 1 |
 | Epidemic Shredder | 20 Chlorophyte Bar, 150 Nanites, 15 Plague Cell Canister @ MythrilAnvil → 1 | 20 Chlorophyte Bar, 150 Essence of Myst, 15 Plague Cell Canister @ MythrilAnvil → 1 |
 | Equanimity | 1 Fishbone Boomerang, 1 Dark Shard, 1 Light Shard, 7 Soul of Light, 7 Soul of Night @ Anvils → 1 | 1 Flamarang, 1 Ice Boomerang, 10 Light Shard, 10 Dark Shard @ Anvils → 1 |
+| Escape Rope | (nouvelle) | 30 Rope, 1 Recall Potion @ WorkBenches → 1 |
 | Eschaton | (nouvelle) | 1 Miracle Matter, 1 Shadowspec Bar, 5 Exoplasm, 1 Rock, 1 Essence of Absolute @ DraedonsForge → 1 |
 | Essence Core | (nouvelle) | 10 Soul Flux, 10 Profaned Core, 10 Orb of Boon @ LunarCraftingStation → 1 |
 | Essence Flayer | 10 Cosmilite Bar @ CosmicAnvil → 1 | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | Essence of Absolute | (nouvelle) | 20 Flahium Bar, 20 Natrisodic Alloy, 20 Twisted Netherite Bar, 20 Shatterite Bar, 20 Divine Bar, 20 Apocalyptic Bar, 20 Omnicidal Sludge Bar, 20 Meld Bar, 20 Enchanted Metal, 1 Something, 10 Thorium Ore @ DraedonsForge → 1 |
 | Essence of Merge | (nouvelle) | 1 Essence of Zot, 1 Essence of Babil, 1 Essence of Myst, 1 Essence of Sunlight, 1 Essence of Crystal, 1 Essence of Eleum, 1 Essence of Law, 1 Essence of Chaos, 1 Essence of Surt, 1 Essence of Rend @ AquaticHypercomputerStatic → 1 |
+| Essential Essence Bar | (nouvelle) | 1 The sword is inside the core, 3 Unholy Blood Cells, 4 Soul Flux, 1 Grandiose Gland, 1 Alloy Bar, 1 Any Cobalt Bar, 1 Any Mythril Bar, 1 Any Adamantite Bar, 1 Hallowed Bar, 1 Chlorophyte Bar, 1 Perennial Bar, 1 Shroomite Bar, 1 Spectre Bar, 1 Abyss Bar, 1 Cryonic Bar, 25 Delicious Meat @ MythrilAnvil → 1 |
 | Esseric Bar | (nouvelle) | 5 Esseric Ore, 20 Skylac Stone, 2 Esseric Scale @ DraedonsForge → 2 |
 | Esseric Brick | (nouvelle) | 2 Esseric Ore, 10 Smooth Skylac Stone @ DraedonsForge → 10 |
 | Esseric Skin Potion | (nouvelle) | 1 Meld Skin Potion, 1 Esseric Bar @ AquaticHypercomputerERM → 1 |
@@ -687,6 +736,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Exotic Pheromones | (nouvelle) | 15 Demonite Bar, 10 Platinum Bar, 7 Feather @ MythrilAnvil → 1 |
 | Exterminative Dart | (nouvelle) | 999 Poison Dart, 1 Galactica Singularity, 1 Ascendant Spirit Essence @ AquaticHypercomputerCapsules → 999 |
 | Exterminator | (nouvelle) | 1 Chemicircle, 1 Aorta, 15 Pulsing Night Essence @ AquaticHypercomputerFinished → 1 |
+| Eye of Architectory | (nouvelle) | 1 Illucenic Eye, 1 Architect Whirlhammer, 10 Nebula Fragment, 8 Luminite Bar @ LunarCraftingStation → 1 |
 | Eye of Light | (nouvelle) | 1 Deathstare Rod, 5 Any Cobalt Bar, 10 Soul of Light @ Anvils → 1 |
 | Eye of Magnus | 1 Lunic Eye, 12 Nebula Fragment @ LunarCraftingStation → 1 | 1 Lunic Eye, 1 Trash of Magnus, 10 Nebula Fragment @ LunarCraftingStation → 1 |
 | Eye of Night | 1 Vile Feeder, 1 Staff of Necrosteocytes, 1 Belladonna Spirit Staff, 1 Imp Staff, 10 Purified Gel @ DemonAltar → 1 | 1 Belladonna Spirit Staff, 1 Staff of Necrosteocytes, 1 Vile Feeder, 1 Imp Staff @ DemonAltar → 1 |
@@ -701,7 +751,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Fathomless Soul Artifact | (nouvelle) | 25 Endoplate, 5 Yharim Bar, 25 Exodium Cluster @ DemonAltar → 1 |
 | Fault Line | 10 Abyss Bar @ MythrilAnvil → 1 | 6 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Feather Crown | 1 Any Gold Crown, 8 Aerialite Bar, 8 Feather @ Anvils → 1 | 1 Any Gold Crown, 6 Aerialite Bar, 8 Feather @ SkyMill → 1 |
-| Feather Knife | 10 Aerialite Bar @ Anvils → 1 | 1 Aerialite Bar @ SkyMill → 100 |
 | Featherfall Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Feller of Evergreens | 18 Any Silver Bar, 18 Rich Mahogany @ Anvils → 1 | 15 Wood, 10 Any Silver Bar, 1 Silver Axe / Tungsten Axe @ Anvils → 1 |
 | Feral Claws | (nouvelle) | 10 Silk @ Anvils → 1 |
@@ -720,16 +769,19 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Flahium Slag | (nouvelle) | 1 Reclaimed Flah, 2 Exo Prism, 1 Miracle Matter, 2 Ashes of Annihilation, 120 Any Silt Block, 1 Flahium Component @ DraedonsForge → 12 |
 | Flak Kraken | 1 Flak Toxicannon, 20 Voidstone, 20 Depth Cells @ MythrilAnvil → 1 | 1 Flak Toxicannon, 20 Depth Cells, 10 Lumenyl, 10 Crocodile Scale @ MythrilAnvil → 1 |
 | Flame Boy Popsicle | (nouvelle) | 1 Miracle Matter, 1 The Last Lightice, 1 Brimblade, 10 Wood, 30 Ice Cream, 5 Shadowspec Bar @ DraedonsForge → 1 |
+| Flaming Ice Bow | (nouvelle) | 1 Ice Bow, 23 Living Fire Block, 23 Ice Block @ MythrilAnvil → 1 |
 | Flare Blade | (nouvelle) | 8 Hellstone Bar @ Hellforge → 1 |
 | Flare Bolt | 10 Hellstone Bar, 5 Fireblossom, 1 Ruby @ Bookcases → 1 | 6 Hellstone Bar, 9 Obsidian, 2 Fireblossom, 1 Lava Bucket @ Bookcases → 1 |
 | Flarefrost Blade | 10 Cryonic Bar, 10 Hellstone Bar, 10 Soul of Light @ MythrilAnvil → 1 | 1 Frost Blade, 1 Flare Blade, 3 Soul of Light, 5 Essential Essence Bar @ MythrilAnvil → 1 |
 | Flarewing Bow | 1 Hellwing Bow, 5 Essence of Sunlight, 50 Living Fire Block, 10 Obsidian @ Anvils → 1 | 1 Hellwing Bow, 5 Essence of Sunlight, 50 Living Fire Block, 10 Obsidian @ MythrilAnvil → 1 |
 | Flarrow | (nouvelle) | 1 Flahium Bar @ DraedonsForge → 4999 |
+| Flask of Fire | 1 Bottled Water, 3 Hellstone @ ImbuingStation → 1 | 1 Bottled Water, 2 Flame @ ImbuingStation → 1 |
 | Flesh of Infidelity | (nouvelle) | 1 Belladonna Spirit Staff, 1 Staff of Necrosteocytes, 1 Scab Ripper, 1 Imp Staff @ DemonAltar → 1 |
 | Fleshly Horn | (nouvelle) | 10 Any Evil Bar, 30 Blood Orb, 15 Demonic Bone Ash, 5 Leather @ DemonAltar → 1 |
 | Flipper Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Floodtide | 12 Victide Bar, 10 Depth Cells, 2 Shark Fin @ MythrilAnvil → 1 | 5 Victide Bar, 2 Shark Fin, 5 Any Adamantite Bar, 10 Depth Cells, 10 Lumenyl, 5 Crocodile Scale @ MythrilAnvil → 1 |
 | Floral Biomass | (nouvelle) | 20 Murky Paste, 20 Blooming Bulb, 20 Living Shard, 20 Herbal Mixture, 20 Lush Fruit Mix, 20 Seed Bag, 20 Mulch, 20 Fungal Chunk @ BotanicPlanter → 1 |
+| Flower of Happiness | (nouvelle) | 1 Sunflower, 5 Fallen Star @ main → 1 |
 | Flowers of Mortality | 1 Wither Blossoms Staff, 5 Luminite Bar, 5 Life Alloy, 5 Stardust Fragment @ MythrilAnvil → 1 | 1 Wither Blossoms Staff, 1 Viral Sprout, 5 Luminite Bar, 5 Galactica Singularity, 10 Elemental Bar, 5 Life Alloy @ LunarCraftingStation → 1 |
 | Fluorescent Vodka | (nouvelle) | 1 Ale, 1 Unicorn Horn, 40 Blood Orb @ AlchemyTable → 1 |
 | Fluorescent Vodka | 10 Bottle, 1 Plum @ Kegs → 10 | 1 Ale, 10 Pixie Dust, 5 Crystal Shard, 1 Unicorn Horn @ Kegs → 1 |
@@ -742,6 +794,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Fractured Ark | 1 Enchanted Sword, 10 Purified Gel, 10 Any Copper Bar @ Anvils → 1 | 10 Char Matter, 1 Starfury, 1 Enchanted Sword / Arkhalis, 5 Gel, 10 Diamond, 12 Alloy Bar @ Anvils → 1 |
 | Fracturing Fist | (nouvelle) | 1 Meteor Fist, 16 Soul of Light, 1 Light Shard, 20 Crystal Shard @ MythrilAnvil → 1 |
 | Freezing Mindustrial Plating | (nouvelle) | 1 Waterfreeze Reactive Core, 1 Elumplate, 1 Navyplate, 1 Lawplate, 1 Mystplate, 1 Aeroplate, 1 Plagueplate, 1 Crystalplate, 1 Endoplate, 1 Zotplate @ AquaticHypercomputerFinished → 1 |
+| Freezing Mindustrial Plating | (nouvelle) | 4 Reinforced Freezeplate Wall @ WorkBenches → 1 |
 | Frightshooter | (nouvelle) | 5 Core of Chaos, 5 Unholy Core, 10 Soul of Fright @ AquaticHypercomputerStatic → 1 |
 | Frigid Bulwark | (nouvelle) | 1 Paladin's Shield, 1 Frozen Turtle Shell, 5 Mollusk Husk, 5 Core of Eleum @ MythrilAnvil → 1 |
 | Frigidflash Bolt | 1 Frost Bolt, 1 Flare Bolt, 5 Essence of Chaos, 5 Essence of Eleum @ Bookcases → 1 | 1 Frost Bolt, 1 Flare Bolt, 2 Essence of Eleum, 2 Essence of Chaos @ Bookcases → 1 |
@@ -751,6 +804,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Frost Bolt | 20 Any Ice Block, 10 Any Snow Block, 2 Shiverthorn, 1 Sapphire @ Bookcases → 1 | 20 Any Ice Block, 2 Shiverthorn, 10 Any Snow Block, 1 Water Bucket @ Bookcases → 1 |
 | Frostcrush Valari | 1 Kylie, 6 Cryonic Bar, 5 Ectoplasm @ MythrilAnvil → 1 | 1 Kylie, 6 Cryonic Bar, 40 Voidstone, 5 Core of Eleum, 2 The sword is inside the core @ IceMachine → 1 |
 | Frostflow Edge | (nouvelle) | 20 Hydrastatic Energy, 20 Skylac Sand, 20 Waterfreeze Reactive Core, 20 Enchanted Metal, 1 RGB Graydron, 20 Rivers of Frost @ AquaticHypercomputerERM → 1 |
+| Frostspark Bullet | (nouvelle) | 1 Frigid Bar, 150 Musket Ball @ IceMachine → 150 |
+| Frostspark Bullet | (nouvelle) | 150 Musket Ball, 1 Cryonic Bar @ IceMachine → 150 |
 | Frozen Chestplate | (nouvelle) | 20 Enchanted Metal, 1 Molten Breastplate @ Hellforge → 1 |
 | Frozen Greaves | (nouvelle) | 15 Enchanted Metal, 1 Molten Greaves @ Hellforge → 1 |
 | Frozen Turtle Shell | (nouvelle) | 3 Turtle Shell, 9 Essence of Eleum @ IceMachine → 1 |
@@ -781,6 +836,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Gel Helm | (nouvelle) | 5 Unpurified Gel, 9 Wulfrum Bar @ Solidifier → 1 |
 | Gel Hood | (nouvelle) | 5 Unpurified Gel, 9 Wulfrum Bar @ Solidifier → 1 |
 | Gel Mask | (nouvelle) | 5 Unpurified Gel, 9 Wulfrum Bar @ Solidifier → 1 |
+| Gel Sword | (nouvelle) | 12 Purified Gel, 30 Gel @ StaticRefiner → 1 |
 | Gelitic Blade | 14 Purified Gel, 14 Blighted Gel @ Solidifier → 1 | 30 Purified Gel, 35 Gel, 10 Aerialite Bar, 3 Alloy Bar @ StaticRefiner → 1 |
 | Gelpick | 18 Purified Gel, 18 Blighted Gel @ Solidifier → 1 | 15 Purified Gel, 30 Gel, 5 Aerialite Bar, 3 Alloy Bar @ StaticRefiner → 1 |
 | Gem Tech Body Armor | 16 Exo Prism, 5 Solar Fragment, 5 Vortex Fragment, 5 Nebula Fragment, 5 Stardust Fragment, 5 Meld Blob, 2 Core of Calamity @ DraedonsForge → 1 | 16 Exo Prism, 5 Galactica Singularity, 3 Profaned Core, 2 Exo Core @ DraedonsForge → 1 |
@@ -811,7 +867,9 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | God Slayer Mask | 10 Cosmilite Bar, 2 Ascendant Spirit Essence @ CosmicAnvil → 1 | 14 Cosmilite Bar, 2 Ascendant Spirit Essence, 2 Soul of Plight @ CosmicAnvil → 1 |
 | God Slayer Slug | 999 Luminite Bullet, 1 Cosmilite Bar @ CosmicAnvil → 999 | 1 Cosmilite Bar, 4 Yharim Bar, 999 Empty Bullet @ CosmicAnvil → 999 |
 | God's Bellows | 18 Meld Blob @ LunarCraftingStation → 1 | 12 Meld Bar @ LunarCraftingStation → 1 |
+| God's Paranoia | 10 Cosmilite Bar @ CosmicAnvil → 1 | 200 Spiky Ball, 1 Cosmilite Bar @ CosmicAnvil → 1 |
 | Godly Soul Artifact | 5 Yharon Soul Fragment, 25 Plagueplate, 25 Exodium Cluster @ CosmicAnvil → 1 | 10 Soul Flux, 25 Plagueplate, 5 Yharon Soul Fragment, 25 Exodium Cluster @ DemonAltar → 1 |
+| Godterminal Arcanoid Base | (nouvelle) | 1 Lunar Arcanoid Base, 10 Cosmilite Bar @ CosmicAnvil → 1 |
 | Gold Flah Brick | (nouvelle) | 1 Flahium Bar, 9999 Any Stone Block, 1 Reclaimed Flah @ DraedonsForge → 9999 |
 | Golden Eagle | (nouvelle) | 1 Golden Eagle @ WorkBenches → 2 |
 | Golden Gun | (nouvelle) | 15 Ichor, 10 Gold Bar @ Anvils → 1 |
@@ -850,7 +908,10 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Hadal Stew | 3 Abyss Gravel, 2 Coastal Demonfish, 1 Bowl @ CookingPots → 1 | 2 Bowl, 1 Honeyfin, 10 Abyss Gravel / Voidstone, 1 Coastal Demonfish @ CookingPots → 2 |
 | Hadarian Wings | (nouvelle) | 4 Hadarian Membrane, 20 Soul of Flight @ MythrilAnvil → 1 |
 | Hades Dye | (nouvelle) | 1 Bottled Water, 2 Living Frost Fire Block @ DyeVat → 1 |
+| Hadopelagic Body Armor | (nouvelle) | 8 Luminite Bar, 10 Abyss Bar, 4 Tarragon Bar, 14 Mollusk Husk @ LunarCraftingStation → 1 |
 | Hadopelagic Echo | (nouvelle) | 1 Eidolic Wail, 20 Reaper Tooth, 20 Lumenyl, 20 Tenebris, 5 Subnautical Plate, 2 Yharim Bar @ CosmicAnvil → 1 |
+| Hadopelagic Greaves | (nouvelle) | 6 Luminite Bar, 8 Abyss Bar, 3 Tarragon Bar, 11 Mollusk Husk @ LunarCraftingStation → 1 |
+| Hadopelagic Helmet | (nouvelle) | 6 Luminite Bar, 7 Abyss Bar, 3 Tarragon Bar, 10 Mollusk Husk @ LunarCraftingStation → 1 |
 | Halibut Cannon | (nouvelle) | 1 Flounder Mortar, 1 Clockwork Bar, 20 Reaper Tooth, 20 Lumenyl, 20 Tenebris, 5 Subnautical Plate, 99 Yharim Bar, 5 Crystal of the Dryad @ CosmicAnvil → 1 |
 | Halley's Inferno | 1 Elf Melter, 8 Lumenyl, 4 Ruinous Soul, 20 Exodium Cluster @ MythrilAnvil → 1 | 6 Lumenyl, 4 Ruinous Soul, 12 Exodium Cluster, 1 Sniper Scope @ LunarCraftingStation → 1 |
 | Hallowed Bar | 4 Hallowed Ore @ AdamantiteForge → 1 | 4 Hallowed Ore, 5 Pixie Dust @ AdamantiteForge → 1 |
@@ -859,7 +920,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Hand Warmer | 10 Silk @ Loom → 1 | 5 Silk, 1 Shiverthorn, 10 Any Snow Block @ Loom → 1 |
 | Handheld Tank | 1 Rocket Launcher, 50 Any Iron Bar, 5 Divine Bar @ MythrilAnvil → 1 | 1 Shroomer, 50 Any Iron Bar, 5 Divine Bar, 1 Tiger Skin, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Hardened Chitin | (nouvelle) | 20 Parched Scale, 20 Stormlion Mandible, 20 Sulphuric Scale, 20 Mollusk Husk, 20 Armored Shell, 20 Subnautical Plate, 20 Reaper Tooth @ Autohammer → 1 |
-| Hardened Honeycomb | (nouvelle) | 1 Hive, 1 Crispy Honey Block, 1 Bee Wax @ Anvils → 20 |
+| Hardened Honeycomb | (nouvelle) | 1 Hive, 1 Crispy Honey Block, 1 Bee Wax @ Anvils → 1 |
 | Harpy Ring | 5 Aerialite Bar, 5 Feather @ Anvils → 1 | 2 Aerialite Bar, 5 Feather, 1 Fallen Star @ SkyMill → 1 |
 | Harvest Staff | 20 Any Wood, 20 Pumpkin, 5 Pumpkin Seed @ Anvils → 1 | 20 Pumpkin, 5 Fallen Star @ Anvils → 1 |
 | Haunted Bar | (nouvelle) | 3 Phantoplasm, 1 Ruinous Soul, 5 Exodium Cluster @ LunarCraftingStation → 1 |
@@ -867,6 +928,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Haunted Brick | (nouvelle) | 1 Haunted Ore, 5 Any Stone Block @ AquaticHypercomputerCapsules → 5 |
 | Haunted Scroll | 10 Any Wood, 5 Soul of Light, 5 Soul of Night, 3 Plate @ Anvils → 1 | 10 Any Wood, 5 Soul of Light, 5 Soul of Night, 1 Bowl @ Anvils → 1 |
 | Heart of the Elements | 1 Elemental in a Bottle, 1 Rare Elemental in a Bottle, 1 Pearl of Enthrallment, 1 Eye of the Storm, 1 Rose Stone, 6 Stardust Fragment @ LunarCraftingStation → 1 | 1 Elemental in a Bottle, 1 Rare Elemental in a Bottle, 1 Pearl of Enthrallment, 1 Eye of the Storm, 1 Rose Stone, 1 Infected Remote, 1 Prehistoric Tablet @ LunarCraftingStation → 1 |
+| Heart Rapier | (nouvelle) | 10 Life Crystal @ MythrilAnvil → 1 |
 | Heartreach Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Heaven Piercer | (nouvelle) | 13 Cosmilite Bar @ CosmicAnvil → 1 |
 | Heavenly Gale | 1 Planetary Annihilation, 1 Telluric Glare, 1 Clockwork Bow, 1 The Ballista, 1 Miracle Matter @ DraedonsForge → 1 | 1 Alluvion, 1 Astreal Defeat, 1 Clockwork Bow, 1 Rose Bow, 1 Galeforce, 1 Elemental Bow, 1 Telluric Glare, 1 The Ballista, 1 Flarewing Bow, 1 Phangasm, 20 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
@@ -874,6 +936,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Heavy Laser Rifle | 15 Mysterious Circuitry, 15 Dubious Plating, 8 Tarragon Bar, 4 Luminite Bar @ MythrilAnvil → 1 | 1 Reassembled Electronics, 8 Tarragon Bar, 4 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Helios Partisan | (nouvelle) | 1 Draconic Destruction, 1 Gravitonomy Pike, 1 Dragon Rage, 1 Violence, 1 XB-∞ Hekate, 1 Brimlash Buster, 1 The Last Mourning, 20 Esseric Bar, 15 Shadowspec Bar, 10 Yharim Bar, 200 Delicious Meat @ DraedonsForge → 1 |
 | Helium Flash | 1 Venusian Trident, 1 Forbidden Sun, 5 Auric Bar, 10 Solar Fragment, 5 Nebula Fragment @ CosmicAnvil → 1 | 1 Venusian Trident, 1 Lashes of Chaos, 1 Forbidden Sun, 20 Solar Fragment, 5 Nebula Fragment, 1 Auric Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
+| Hell Burst | (nouvelle) | 1 Flamelash, 1 Crystal Vile Shard, 2 Dark Shard, 10 Soul of Night, 5 Soul of Fright @ MythrilAnvil → 1 |
 | Hell's Sun | (nouvelle) | 100 Spiky Ball, 10 Unholy Essence, 1 Profaned Core @ LunarCraftingStation → 1 |
 | Hellfire Flamberge | 10 Abyss Bar @ MythrilAnvil → 1 | 15 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Hellion Flower Spear | 10 Perennial Bar @ MythrilAnvil → 1 | 12 Perennial Bar, 1 Chlorophyte Partisan @ MythrilAnvil → 1 |
@@ -884,6 +947,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Herbal Mixture | (nouvelle) | 20 Flah, 20 Moonglow, 20 Daybloom, 20 Fireblossom, 20 Waterleaf, 20 Shiverthorn, 20 Blinkroot @ BotanicPlanter → 1 |
 | Hermes Boots | 10 Silk, 5 Swiftness Potion @ Loom → 1 | 10 Silk, 2 Swiftness Potion @ Loom → 1 |
 | Heron Rod | 8 Aerialite Bar @ Anvils → 1 | 7 Aerialite Bar, 5 Sunplate Block @ SkyMill → 1 |
+| Holographic Chessboard | (nouvelle) | 10 Glass, 10 Any Wood, 1 Fallen Star @ WorkBenches → 1 |
 | Holy Fire Bullet | 333 Exploding Bullet, 1 Unholy Essence @ MythrilAnvil → 333 | 100 Exploding Bullet, 1 Unholy Essence @ LunarCraftingStation → 100 |
 | Holy Mackerel Staff | (nouvelle) | 1 Herring Staff, 1 Crystal Serpent, 10 Hallowed Bar, 20 Soul of Light @ MythrilAnvil → 1 |
 | Holy Mantle | (nouvelle) | 20 Soul of Flight, 5 Ashes of Annihilation, 1 Yharim Bar, 1 Shadowspec Bar @ CosmicAnvil → 1 |
@@ -895,6 +959,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Hornet Round Helm | (nouvelle) | 22 22 Hornet Round, 1 Klepticoin, 22 Abyss Bar, 22 Soul of Plight @ AquaticHypercomputerERM → 1 |
 | Hornet Round Leggings | (nouvelle) | 22 22 Hornet Round, 1 Klepticoin, 22 Abyss Bar, 22 Soul of Plight @ AquaticHypercomputerERM → 1 |
 | Hornet Round Mantleplate | (nouvelle) | 22 22 Hornet Round, 1 Klepticoin, 22 Abyss Bar, 22 Soul of Plight @ AquaticHypercomputerERM → 1 |
+| Hot Ball | (nouvelle) | 1 Molten Bar, 1 Molten Matter @ Hellforge → 50 |
+| HPST "Malign" | (nouvelle) | 20 Thorium Ore, 1 Wrath of the Gods, 1 Wisdom of Survival, 1 Technomagica, 1 Shading Manual @ AquaticHypercomputerFinished → 1 |
 | Hunter Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Hydra | 1 Quad-Barrel Shotgun, 25 Nanites, 25 Vial of Venom @ MythrilAnvil → 1 | 1 Shotgun, 20 Any Iron Bar, 1 Illegal Gun Parts, 20 Ectoplasm @ MythrilAnvil → 1 |
 | Hydrothermic Armor | 20 Abyss Bar @ MythrilAnvil → 1 | 15 Abyss Bar, 8 Hellstone Bar, 3 Core of Chaos, 5 Grandiose Gland @ MythrilAnvil → 1 |
@@ -915,19 +981,20 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Ichorplate | (nouvelle) | 1 Ichor, 3 Obsidian @ Hellforge → 3 |
 | Ifflamator | (nouvelle) | 10 Lethal Disease Canister, 1 Blight Spewer @ AquaticHypercomputerFinished → 1 |
 | Igneous Exaltation | 8 Unholy Core, 8 Essence of Chaos @ MythrilAnvil → 1 | 10 Mollusk Husk, 10 Unholy Core, 5 Essence of Chaos @ MythrilAnvil → 1 |
+| Illucenic Eye | (nouvelle) | 10 Gravitation Potion, 6 Lens, 8 Luminite Bar @ LunarCraftingStation → 1 |
 | Illustrious Knives | 1 Empyrean Knives, 5 Shadowspec Bar, 2 Core of Calamity @ DraedonsForge → 1 | 5 Shadowspec Bar, 3 Profaned Core, 1 Empyrean Knives, 1 Ethereal Knives @ DraedonsForge → 1 |
 | Impact Adjuster | (nouvelle) | 7 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Impaler | (nouvelle) | 1 Stake Launcher, 100 Explosive Powder, 5 Abyss Bar, 75 Living Fire Block @ MythrilAnvil → 1 |
-| Infernal Kris | 10 Hellstone Bar, 10 Ash Wood @ Anvils → 1 | 1 Hellstone Bar, 2 Obsidian @ Anvils → 100 |
 | Infernal Rift | 1 Sky Fracture, 10 Abyss Bar @ MythrilAnvil → 1 | 1 Sky Fracture, 3 Essence of Chaos, 10 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Infernal Wisp Dye | (nouvelle) | 1 Bottled Water, 1 Core of Chaos @ DyeVat → 1 |
 | Inferno Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Infernum Kris | (nouvelle) | 1 Infernal Kris, 3 Soul of Light, 4 Essence of Chaos @ MythrilAnvil → 1 |
 | Infinity | 1 Shredder, 8 Cosmilite Bar, 20 Nightmare Fuel @ CosmicAnvil → 1 | 1 Shredder, 10 Cosmilite Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
+| Innovation | (nouvelle) | 1 Blank Scroll, 1 The Wulfrum Excavator, 5 Energy Orb, 1 Fogbound Dye @ ScrollPressTile → 1 |
 | Interfacer Staff | (nouvelle) | 1 Bucket of Coal, 1000 Martian Conduit Plating, 5 Shadowspec Bar @ DraedonsForge → 1 |
+| Interplanetary Worm Food | (nouvelle) | 25 Cosmilite Slag, 25 Unholy Essence, 150 Arean Conduit Plating @ LunarCraftingStation → 1 |
 | Invisibility Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Ion Blaster | 10 Any Adamantite Bar, 5 Soul of Light @ MythrilAnvil → 1 | 10 Soul of Fright, 7 Any Adamantite Bar @ MythrilAnvil → 1 |
-| Iron Francisca | 7 Iron Bar @ Anvils → 1 | 1 Any Wood, 1 Iron Bar @ Anvils → 100 |
 | Ironskin Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Jake | (nouvelle) | 1 Ark of the Cosmos, 1 Exoblade, 1 Tyrant Shield, 1 Shattered Community @ DraedonsForge → 1 |
 | Jaws of Oblivion | 1 Leviathan Teeth, 6 Reaper Tooth, 15 Lumenyl, 2 Ruinous Soul @ MythrilAnvil → 1 | 1 Leviathan Teeth, 6 Reaper Tooth, 15 Lumenyl, 2 Ruinous Soul @ LunarCraftingStation → 1 |
@@ -940,7 +1007,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Justice and Splendor | (nouvelle) | 1 Divine Intervention, 6 Divine Bar, 2 Bloodstone Bar @ LunarCraftingStation → 1 |
 | Juzie | (nouvelle) | 4 Shattered Start Block, 3 Cherry, 10 Fruit Juice, 50 Glass @ CookingPots → 1 |
 | Karasawa | 1 Large Ruby, 15 Mysterious Circuitry, 25 Dubious Plating, 8 Cosmilite Bar, 20 Nightmare Fuel @ CosmicAnvil → 1 | 1 Large Ruby, 1 Reassembled Electronics, 5 Galactica Singularity, 8 Cosmilite Bar, 20 Nightmare Fuel, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
-| Kelvin Catalyst | 1 Ice Star, 1 Avalanche, 1 Effluvium Bow, 1 Icebreaker, 1 Snowstorm Staff, 10 Essence of Eleum @ Anvils → 1 | 100 Ice Star, 1 Avalanche, 1 Effluvium Bow, 1 Glacial Crusher, 1 Icebreaker, 1 Snowstorm Staff, 10 Essence of Eleum, 2 The sword is inside the core @ IceMachine → 1 |
+| Kelvin Catalyst | 1 Ice Star, 1 Avalanche, 1 Effluvium Bow, 1 Icebreaker, 1 Snowstorm Staff, 10 Essence of Eleum @ Anvils → 1 | 1 Ice Star, 1 Avalanche, 1 Effluvium Bow, 1 Glacial Crusher, 1 Icebreaker, 1 Snowstorm Staff, 10 Essence of Eleum, 2 The sword is inside the core @ IceMachine → 1 |
 | KEX | (nouvelle) | 4 Shattered Start Block, 2 Chocolate Chip Cookie, 15 Essence of Sunlight @ CookingPots → 1 |
 | King Slime | 1 King Slime Trophy @ Bookcases → 1 | 1 King Slime Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Klepticoin | (nouvelle) | 1 Miracle Coin @ main → 100 |
@@ -957,14 +1024,15 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Lava Charm | 3 Lava Bucket, 5 Obsidian, 5 Any Gold Bar @ Anvils → 1 | 5 Char Matter, 5 Hellstone Bar, 25 Obsidian, 5 Any Iron Bar @ Anvils → 1 |
 | Lavender Flah Brick | (nouvelle) | 1 Flahium Bar, 9999 Any Stone Block, 1 Washed Flah @ DraedonsForge → 9999 |
 | Lawplate | (nouvelle) | 1 Essence of Law, 3 Obsidian @ Hellforge → 3 |
+| Lawplate Table | (nouvelle) | 8 Lawplate @ WorkBenches → 1 |
+| Lawplate Work Bench | (nouvelle) | 10 Lawplate @ main → 1 |
 | Lazhar | (nouvelle) | 1 Any Zapinator, 1 Heat Ray, 10 Solar Fragment, 6 Chlorophyte Bar @ LunarCraftingStation → 1 |
 | Lazinator | (nouvelle) | 1 Heat Ray, 1 Space Gun, 1 Orange Zapinator, 3 Vortex Fragment @ LunarCraftingStation → 1 |
-| Lead Tomahawk | 7 Lead Bar @ Anvils → 1 | 1 Any Wood, 1 Lead Bar @ Anvils → 100 |
 | Leather | (nouvelle) | 5 Celestial Onion @ WorkBenches → 1 |
 | Leeching Dagger | (nouvelle) | 3 Rotten Chunk, 4 Demonite Bar, 8 Rotten Matter @ DemonAltar → 1 |
 | Leviathan and Anahita | 1 Leviathan Trophy @ Bookcases → 1 | 1 Leviathan Trophy, 10 Conquest Fragment @ Bookcases → 1 |
-| Life Alloy | 1 Cryonic Bar, 1 Perennial Bar, 1 Abyss Bar @ MythrilAnvil → 1 | 1 Cryonic Bar, 3 Living Shard, 1 Abyss Bar, 1 Perennial Bar, 1 Refined Ferozium, 1 Refined Aegisalt, 1 Refined Violium @ MythrilAnvil → 1 |
-| Life Alloy | (nouvelle) | 5 Life Ore, 2 Ferozium Ore, 2 Aegisalt Ore, 2 Violium Ore @ AdamantiteForge → 1 |
+| Life Alloy | 1 Cryonic Bar, 1 Perennial Bar, 1 Abyss Bar @ MythrilAnvil → 1 | 1 Cryonic Bar, 3 Living Shard, 1 Abyss Bar, 1 Perennial Bar @ MythrilAnvil → 1 |
+| Life Alloy | (nouvelle) | 5 Life Ore @ AdamantiteForge → 1 |
 | Life Crystal | 5 Any Stone Block, 2 Ruby, 1 Healing Potion @ Anvils → 1 | 1 Diamond, 5 Lesser Healing Potion, 2 Ruby, 1 Alloy Bar @ Anvils → 1 |
 | Life Fruit | 10 Planty Mush, 1 Living Shard @ MythrilAnvil → 1 | 1 Living Shard, 1 Life Crystal @ MythrilAnvil → 1 |
 | Lifeforce Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
@@ -1031,6 +1099,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Meld Brick | (nouvelle) | 1 Meld Ore, 5 Any Stone Block @ AquaticHypercomputerCapsules → 5 |
 | Meld Flah | (nouvelle) | 1 Hemorraize, 2 Meld Blob, 2 Astral Ore @ LunarCraftingStation → 1 |
 | Meld Skin Potion | (nouvelle) | 1 Core of Babil, 5 Meld Blob, 1 Cobalt Skin Potion @ AquaticHypercomputerCapsules → 1 |
+| Meld Table | (nouvelle) | 8 Meld Brick @ WorkBenches → 1 |
+| Meld Work Bench | (nouvelle) | 10 Meld Brick @ main → 1 |
 | Merge Flah | (nouvelle) | 1 Cosmic Flah, 1 Core of Calamity, 1 Bloodstone Bar, 1 Ascendant Spirit Essence @ CosmicAnvil → 1 |
 | Meridian | (nouvelle) | 5 Shadowspec Bar, 1 Zenith, 1 Nadir, 1 Ark of the Cosmos @ DraedonsForge → 1 |
 | Metal Detector | (nouvelle) | 10 Wire, 5 Gold Dust, 5 Spelunker Glowstick, 5 Any Gold Bar @ MythrilAnvil → 1 |
@@ -1051,6 +1121,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | MOAB | 1 Frog Leg, 1 Bundle of Horseshoe Balloons, 1 Jetpack, 1 Soul of Fright, 1 Soul of Might, 1 Soul of Sight @ MythrilAnvil → 1 | 5 Soul of Flight, 1 Bundle of Balloons, 1 Lucky Horseshoe, 1 Jetpack, 1 Soul of Sight, 1 Soul of Might, 1 Soul of Fright @ MythrilAnvil → 1 |
 | Mobilite Core | (nouvelle) | 1 Landscapist Mobilite Fragment, 1 Seascapist Mobilite Fragment, 10 Luminite Bar @ AquaticHypercomputerCapsules → 1 |
 | Molecular Manipulator | (nouvelle) | 1 Nullification Pistol, 2 Dark Plasma, 3 Core of Calamity @ LunarCraftingStation → 1 |
+| Molten Bar | (nouvelle) | 4 Molten Ore @ Hellforge → 1 |
 | Molten Flah | (nouvelle) | 1 Derelah, 3 Crocodile Scale, 3 Aureus Cell, 1 Perennial Bar @ Autohammer + eau → 2 |
 | Money Trough | (nouvelle) | 100 Delicious Meat, 1 Alloy Bar, 1 Pink Dye @ Anvils → 1 |
 | Monolith Amalgam | 20 Astral Monolith @ Sawmill → 1 | 20 Astral Monolith @ WorkBenches → 1 |
@@ -1075,6 +1146,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Monsoon | 1 Tsunami, 1 Flarewing Bow, 6 Reaper Tooth, 10 Depth Cells @ MythrilAnvil → 1 | 6 Reaper Tooth, 1 Tsunami, 1 Flarewing Bow, 1 Catastrophe Clayscore, 2 Shark Fin, 10 Depth Cells, 10 Lumenyl, 5 Tenebris, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
 | Monstrous Knives | 50 Throwing Knife, 1 Life Crystal, 5 Lesser Healing Potion @ Anvils → 1 | 200 Throwing Knife, 1 Life Crystal, 5 Lesser Healing Potion, 10 Parched Scale @ Anvils → 1 |
 | Moon Lord | 1 Moon Lord Trophy @ Bookcases → 1 | 1 Moon Lord Trophy, 10 Conquest Fragment @ Bookcases → 1 |
+| Moonlight | (nouvelle) | 7 Soul of Night, 5 Frigid Bar @ MythrilAnvil → 1 |
 | Moonshine | (nouvelle) | 5 Everclear, 5 Blood Orb, 1 Beetle Husk @ AlchemyTable → 5 |
 | Moonshine | 10 Bottle, 1 Life Fruit, 5 Ancient Bone Dust @ Kegs → 10 | 5 Everclear, 1 Ale, 1 Beetle Husk @ Kegs → 5 |
 | Moonstone Crown | 1 Feather Crown, 5 Luminite Bar, 5 Nebula Fragment, 2 Core of Calamity @ LunarCraftingStation → 1 | 1 Feather Crown, 5 Luminite Bar, 5 Galactica Singularity @ LunarCraftingStation → 1 |
@@ -1089,13 +1161,13 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Music Box | (nouvelle) | 12 Brimstone Slag, 3 Essence of Chaos @ AshenAltar → 1 |
 | Mysterious Circuitry | (nouvelle) | 8 Silicon Ore, 1 Wire, 1 Any Gold Bar @ Furnaces → 4 |
 | Mystplate | (nouvelle) | 1 Essence of Myst, 3 Obsidian @ Hellforge → 3 |
-| Mythril Knife | 10 Mythril Bar @ MythrilAnvil → 1 | 1 Mythril Bar @ MythrilAnvil → 100 |
+| Mystplate Table | (nouvelle) | 8 Mystplate @ WorkBenches → 1 |
+| Mystplate Work Bench | (nouvelle) | 10 Mystplate @ main → 1 |
 | Nadir | 1 Elemental Lance, 5 Auric Bar, 8 Darksun Fragment, 5 Twisting Nether @ CosmicAnvil → 1 | 1 Elemental Lance, 1 Twisted Netherite Scythe, 8 Cosmilite Bar, 8 Darksun Fragment, 5 Crystal of the Wicked @ CosmicAnvil → 1 |
 | Nano Purge | 1 Laser Machinegun, 10 Tarragon Bar, 100 Nanites @ MythrilAnvil → 1 | 20 Vortex Fragment, 1 Laser Machinegun, 100 Nanites @ LunarCraftingStation → 1 |
 | Nanoblack Reaper | 1 Molten Amputator, 1 Ghoulish Gouger, 5 Shadowspec Bar, 40 Endothermic Energy, 20 Plague Cell Canister, 400 Nanites @ DraedonsForge → 1 | 1 Ghoulish Gouger, 1 Molten Amputator, 40 Endothermic Energy, 1 Exoblade, 400 Nanites, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Nanotech | 1 Spy Emblem, 1 Vampiric Talisman, 1 Electrician's Glove, 8 Luminite Bar, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Spy Emblem, 1 Raider's Talisman, 1 Moonstone Crown, 1 Electrician's Glove, 8 Luminite Bar, 4 Galactica Singularity, 4 Ascendant Spirit Essence, 4 Yharim Bar @ CosmicAnvil → 1 |
 | Napalm Arrow | 250 Hellfire Arrow, 1 Unholy Core @ MythrilAnvil → 250 | 1 Essence of Chaos, 1 Torch, 250 Wooden Arrow @ Anvils → 250 |
-| Nasty Cholla | 8 Cactus @ WorkBenches → 1 | 1 Acorn @ WorkBenches → 15 |
 | Natrisodic Alloy | (nouvelle) | 2 Accidated Reactive Core, 2 Bloodred Reactive Core, 2 Noctic Reactive Core, 2 Waterfreeze Reactive Core, 10 Natrisodic Cluster, 2 Life Alloy @ AquaticHypercomputerFinished → 1 |
 | Naughty Present | 20 Silk, 5 Ectoplasm @ MythrilAnvil → 1 | 20 Silk, 1 Skull, 10 Any Gold Bar @ MythrilAnvil → 1 |
 | Navy Fishing Rod | 1 Conquest Fragment, 5 Sea Prism, 8 Navystone @ Anvils → 1 | 5 Sea Prism, 8 Navystone @ Anvils → 1 |
@@ -1119,7 +1191,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Noctic Reactive Core | (nouvelle) | 2 Noctic Reactive Essence, 1 Stiriatic Bar, 5 Nebula Fragment, 5 Core of Chaos @ AquaticHypercomputerFinished → 1 |
 | Noctic Weaver | (nouvelle) | 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Nocturnal Odyssey | (nouvelle) | 20 Noctic Reactive Essence @ AquaticHypercomputerERM → 1 |
-| Normality Relocator | 1 Rod of Discord, 30 Stardust Fragment, 5 Cinderplate, 10 Exodium Cluster @ MythrilAnvil → 1 | 1 Psy Rod, 30 Stardust Fragment, 10 Exodium Cluster, 5 Chaosplate @ LunarCraftingStation → 1 |
+| Normality Relocator | 1 Rod of Discord, 30 Stardust Fragment, 5 Cinderplate, 10 Exodium Cluster @ MythrilAnvil → 1 | 1 Rod of Discord, 30 Stardust Fragment, 10 Exodium Cluster, 5 Chaosplate @ LunarCraftingStation → 1 |
 | Nuclear Fury | 1 Razorblade Typhoon, 1 Poseidon, 5 Luminite Bar @ Bookcases → 1 | 1 Razorblade Typhoon, 1 Poseidon, 1 The Generator, 5 Luminite Bar, 10 Soul of Sight, 5 Unicorn Horn, 15 Sea Prism, 5 Crystal of the Wicked @ Bookcases → 1 |
 | Nucleogenesis | 1 Star-Tainted Generator, 1 Statis' Curse, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Star-Tainted Generator, 1 Statis' Curse, 8 Luminite Bar, 4 Galactica Singularity, 4 Ascendant Spirit Essence, 4 Yharim Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | Nychthemeron | (nouvelle) | 30 Spiky Ball, 1 Light Shard, 1 Dark Shard, 2 Any Mythril Bar @ MythrilAnvil → 1 |
@@ -1127,6 +1199,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Obsidian Skin Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Occult Skull Crown | 1 Heart of Darkness, 1 Laudanum, 1 Stress Pills, 3 Twisting Nether @ MythrilAnvil → 1 | 1 Heart of Darkness, 1 Laudanum, 1 Stress Pills, 20 Nightmare Fuel, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
 | Octuple Compressed Stone Block | (nouvelle) | 9 Septuple Compressed Stone Block @ MythrilAnvil → 1 |
+| Oddest Mushroom | (nouvelle) | 1 Odd Mushroom, 1 Decapodita Sprout, 1 Fungal Clump, 50 Glowing Mushroom, 20 Mushroom, 10 Vile Mushroom, 10 Vicious Mushroom, 25 Shroomite Bar, 15 Luminite Bar, 15 Tarragon Bar, 10 Ruinous Soul @ LunarCraftingStation → 1 |
+| Ogscule | (nouvelle) | 1 Ogsculian Burrower Banner @ Solidifier → 1 |
 | Old Duke | 1 Old Duke Trophy @ Bookcases → 1 | 1 Old Duke Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Old Hunter Hat | 1 Desert Prowler Hat, 1 Black Ink @ DyeVat → 1 | 1 Black Ink, 1 Desert Prowler Hat @ Loom → 1 |
 | Old Hunter Pants | 1 Desert Prowler Pants, 1 Black Ink @ DyeVat → 1 | 1 Black Ink, 1 Desert Prowler Pants @ Loom → 1 |
@@ -1144,13 +1218,14 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Onyx Gunblade | (nouvelle) | 2 Lead Broadsword, 30 Obsidian, 99 Musket Ball @ Anvils → 1 |
 | Onyx Staff | (nouvelle) | 1 Aquamarine Staff, 2 Forbidden Fragment, 22 Obsidian @ Anvils → 1 |
 | Opal Striker | 25 Marble Block, 10 Meteorite Bar, 3 Diamond, 3 Amber @ Anvils → 1 | 20 Marble Block, 5 Amber, 3 Diamond, 1 Flintlock Pistol @ Anvils → 1 |
+| OPFT "Sublimate" | (nouvelle) | 1 Ifflamator, 1 Phototerminator, 1 Microhavoc, 1 Arkflammator, 20 Thorium Ore @ AquaticHypercomputerFinished → 1 |
 | Orb of Boon | (nouvelle) | 3 Orb of Myst, 3 Orb of Crystal, 3 Orb of Law, 3 Orb of Zot, 3 Orb of Surt, 3 Cryonic Bar, 3 Lumenyl @ MythrilAnvil → 1 |
 | Orb of Crystal | (nouvelle) | 1 Essence of Crystal, 1 Perennial Bar @ MythrilAnvil → 3 |
 | Orb of Law | (nouvelle) | 1 Essence of Law, 1 Perennial Bar @ MythrilAnvil → 3 |
 | Orb of Myst | (nouvelle) | 1 Essence of Myst, 1 Perennial Bar @ MythrilAnvil → 3 |
 | Orb of Surt | (nouvelle) | 1 Essence of Surt, 1 Perennial Bar @ MythrilAnvil → 3 |
 | Orb of Zot | (nouvelle) | 1 Essence of Zot, 1 Perennial Bar @ MythrilAnvil → 3 |
-| Orichalcum Spiked Gemstone | 10 Orichalcum Bar @ MythrilAnvil → 1 | 1 Orichalcum Bar @ MythrilAnvil → 100 |
+| Ore Spawner Staff | (nouvelle) | 10 Antlion Bar @ Anvils → 1 |
 | Ornate Cloth | (nouvelle) | 10 Desert Feather, 10 Hadarian Membrane, 20 Solar Veil, 10 Effulgent Feather @ Loom → 1 |
 | Ornate Shield | 12 Cryonic Bar, 20 Crystal Shard @ MythrilAnvil → 1 | 5 Cryonic Bar, 10 Crystal Shard @ MythrilAnvil → 1 |
 | Otherworldly Bathtub | 14 Otherworldly Stone @ Sawmill → 1 | 14 Otherworldly Stone @ LunarCraftingStation → 1 |
@@ -1178,7 +1253,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Overloaded Combatant Blaster | (nouvelle) | 1 Coldetecht, 1 Onyx Minigun, 1 Soma Prime, 20 Stiriatic Bar @ AquaticHypercomputerFinished → 1 |
 | Overloaded Sludge | 40 Blighted Gel, 40 Any Evil Block @ DemonAltar → 1 | 40 Blighted Gel, 40 Any Evil Block, 1 Alloy Bar @ DemonAltar → 1 |
 | Palladium Dartshooter | (nouvelle) | 10 Palladium Bar, 100 Poison Dart @ AquaticHypercomputerStatic → 1 |
-| Palladium Javelin | 10 Palladium Bar @ Anvils → 1 | 1 Palladium Bar @ Anvils → 20 |
 | Palladium Light Circuit | (nouvelle) | 50 Palladium Bar, 20 Essence of Sunlight, 50 Soul of Light @ AquaticHypercomputerStatic → 1 |
 | Particle Accelerator | (nouvelle) | 1 Essence of Chaos, 1 Essence of Eleum, 1 Essence of Sunlight, 5 Hallowed Bar, 1 Soul of Fright, 1 Soul of Might, 1 Soul of Sight @ MythrilAnvil → 1 |
 | Pastranion | (nouvelle) | 1 Contaminated Dish, 1 Spaghetti, 10 Exo Prism, 5 Soul of Plight @ DraedonsForge → 1 |
@@ -1243,7 +1317,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Plagued Sofa | 5 Plagued Containment Brick, 2 Silk @ PlagueInfuser → 1 | 5 Plagued Containment Brick, 2 Plague Cell Canister, 2 Silk @ PlagueInfuser → 1 |
 | Plagued Table | 8 Plagued Containment Brick @ PlagueInfuser → 1 | 8 Plagued Containment Brick, 2 Plague Cell Canister @ PlagueInfuser → 1 |
 | Plagued Work Bench | 10 Plagued Containment Brick @ PlagueInfuser → 1 | 10 Plagued Containment Brick, 2 Plague Cell Canister @ PlagueInfuser → 1 |
-| Plaguenade | 100 Beenade, 15 Plague Cell Canister @ MythrilAnvil → 1 | 20 Beenade, 5 Plague Cell Canister @ MythrilAnvil → 100 |
 | Plagueplate | 25 Obsidian, 1 Plague Cell Canister @ Hellforge → 25 | 1 Plague Cell Canister, 3 Obsidian @ Hellforge → 3 |
 | Plantation Staff | 1 Eye of Night, 12 Living Shard @ MythrilAnvil → 1 | 10 Essence of Myst, 1 Optic Staff, 10 Living Shard @ MythrilAnvil → 1 |
 | Plantera | 1 Plantera Trophy @ Bookcases → 1 | 1 Plantera Trophy, 10 Conquest Fragment @ Bookcases → 1 |
@@ -1251,6 +1324,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Plasma Caster | 18 Mysterious Circuitry, 12 Dubious Plating, 8 Tarragon Bar, 4 Luminite Bar @ MythrilAnvil → 1 | 1 Reassembled Electronics, 8 Tarragon Bar, 4 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Plasma Grenade | 15 Mysterious Circuitry, 25 Dubious Plating, 8 Cosmilite Bar, 2 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Reassembled Electronics, 1 Cosmilite Bar, 1 Ascendant Spirit Essence, 1 Yharim Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | Plasma Grenade | (nouvelle) | 3 Unholy Essence, 1 Divine Bar, 1 Cosmilite Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
+| Plasma Rifle | 1 Toxic Flask, 1 Laser Rifle, 6 Vortex Fragment @ LunarCraftingStation → 1 | 7 Tarragon Bar, 1 Musket / The Undertaker, 1 Toxic Flask, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Plasmaflash Bolt | (nouvelle) | 1 Thunder Bolt, 1 Aero Bolt, 1 Forbidden Fragment @ Bookcases → 1 |
 | Poison Pack | (nouvelle) | 50 Spiky Ball, 10 Jungle Spores @ Anvils → 1 |
 | Poisoned Sclera | (nouvelle) | 20 Acidwood, 15 Sulphurous Sand, 5 Seashell @ Anvils → 1 |
@@ -1278,7 +1352,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Profaned Crystal Dart | (nouvelle) | 200 Crystal Dart, 1 Unholy Essence @ AquaticHypercomputerCapsules → 100 |
 | Profaned Fire Dart | (nouvelle) | 200 Cursed Dart, 1 Unholy Essence @ AquaticHypercomputerCapsules → 100 |
 | Profaned Flame Dye | 3 Bottled Water, 5 Unholy Essence @ DyeVat → 3 | 2 Bottled Water, 3 Unholy Essence @ DyeVat → 2 |
-| Profaned Partisan | 1 Spear of Paleolith, 25 Unholy Essence @ MythrilAnvil → 1 | 500 Crystal Piercer, 6 Tarragon Bar, 4 Profaned Core, 25 Unholy Essence @ LunarCraftingStation → 1 |
+| Profaned Partisan | 1 Spear of Paleolith, 25 Unholy Essence @ MythrilAnvil → 1 | 1 Crystal Piercer, 6 Tarragon Bar, 4 Profaned Core, 25 Unholy Essence @ LunarCraftingStation → 1 |
 | Profaned Platform | 1 Profaned Rock @ main → 2 | 1 Profaned Rock @ LunarCraftingStation → 2 |
 | Profaned Rage Potion | (nouvelle) | 1 Rage Potion, 1 Unholy Essence, 1 Fallen Star, 1 Flah @ AlchemyTable → 1 |
 | Profaned Rage Potion | (nouvelle) | 1 Bottled Water, 4 Unholy Core, 1 Unholy Essence @ AlchemyTable → 1 |
@@ -1287,7 +1361,14 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Profaned Slab | 5 Profaned Rock @ AdamantiteForge → 5 | 5 Profaned Rock @ LunarCraftingStation → 5 |
 | Profaned Soul Artifact | 5 Divine Bar, 25 Chaosplate, 25 Exodium Cluster @ MythrilAnvil → 1 | 10 Soul Flux, 25 Cinderplate, 250 Living Holy Fire Block, 15 Divine Bar, 25 Luminite Bar @ DemonAltar → 1 |
 | Profaned Soul Crystal | 1 Profaned Soul Artifact, 5 Shadowspec Bar, 50 Divine Bar, 100 Unholy Essence @ ProfanedCrucible → 1 | 1 Profaned Soul Artifact, 50 Divine Bar, 100 Unholy Essence, 5 Shadowspec Bar, 5 Core of Sunlight, 25 Tarragon Bar, 20 Soul of Plight, 1 Divine Core @ ProfanedCrucible → 1 |
+| Profusion | (nouvelle) | 1 Profusion Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Prominence | (nouvelle) | 7 Fae Dust, 5 Galactica Singularity, 10 Unholy Essence, 10 Cosmilite Slag, 5 Diamond @ LunarCraftingStation → 1 |
+| Prototype Dress | (nouvelle) | 5 Life Alloy, 2 Prototype Plasma Drive Core, 2 Suspicious Scrap @ AquaticHypercomputerVault → 1 |
+| Prototype Headphoned Helm | (nouvelle) | 2 Life Alloy, 1 Prototype Plasma Drive Core, 5 Suspicious Scrap @ AquaticHypercomputerVault → 1 |
+| Prototype Knight Helm | (nouvelle) | 2 Life Alloy, 1 Prototype Plasma Drive Core, 5 Suspicious Scrap @ AquaticHypercomputerVault → 1 |
+| Prototype Siberian Helm | (nouvelle) | 2 Life Alloy, 1 Prototype Plasma Drive Core, 5 Suspicious Scrap @ AquaticHypercomputerVault → 1 |
+| Prototype Springs | (nouvelle) | 3 Life Alloy, 1 Prototype Plasma Drive Core, 2 Suspicious Scrap @ AquaticHypercomputerVault → 1 |
+| Prototype Turret Helm | (nouvelle) | 2 Life Alloy, 1 Prototype Plasma Drive Core, 5 Suspicious Scrap @ AquaticHypercomputerVault → 1 |
 | Providence, the Profaned Goddess | 1 Providence Trophy @ Bookcases → 1 | 1 Providence Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Proviplate | (nouvelle) | 1 Unholy Essence, 3 Obsidian @ Hellforge → 3 |
 | Puffy Abomination | (nouvelle) | 1 Lens, 3 Bunny, 20 Soul of Flight, 5 Soul of Light, 30 Cloud @ Anvils → 1 |
@@ -1300,6 +1381,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Pumplerfaust | (nouvelle) | 1 Gourdler, 5 Core of Babil, 40 Pumpkin, 5 Shroomite Bar @ MythrilAnvil → 1 |
 | Purple Ooze Dye | (nouvelle) | 1 Bottled Water, 1 Parched Scale @ DyeVat → 1 |
 | Purple Seeking Mechanism | 1 Lab Seeking Mechanism, 50 Any Ice Block @ Anvils → 1 | 1 Lab Seeking Mechanism, 20 Cloud @ Anvils → 1 |
+| Q.C.S.T.T. | (nouvelle) | 1 Bygone Chassis, 5 Meteorite Bar, 1 Mana Crystal, 1 Mana Screen Unit, 1 Q.C.S.T.T. Cooling Unit, 1 Q.C.S.T.T. Mana Data Reclaimer, 1 Q.C.S.T.T. Mana Supply Reclaimer, 1 Q.C.S.T.T. Power Supply, 1 Q.C.S.T.T. Processor Reclaimer @ Anvils → 1 |
 | Quadlens Staff | (nouvelle) | 1 Terreye Staff, 1 Nystagmus, 1 Catastrophe Claysiphonophore, 5 Galactica Singularity, 9 Elemental Bar, 5 Life Alloy, 5 Luminite Bar @ LunarCraftingStation → 1 |
 | Quadruple Compressed Stone Block | (nouvelle) | 9 Triple Compressed Stone Block @ Anvils → 1 |
 | Quadruple Compressed Stone Block | (nouvelle) | 1 Quintuple Compressed Stone Block @ Anvils → 9 |
@@ -1332,6 +1414,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Reaver Cuisses | 15 Perennial Bar @ MythrilAnvil → 1 | 10 Perennial Bar, 8 Jungle Spores, 2 Soul of Bright, 1 Chlorophyte Greaves @ MythrilAnvil → 1 |
 | Reaver Headgear | 10 Perennial Bar @ MythrilAnvil → 1 | 6 Perennial Bar, 4 Jungle Spores, 1 Soul of Bright, 1 Chlorophyte Headgear @ MythrilAnvil → 1 |
 | Reaver Helm | 10 Perennial Bar @ MythrilAnvil → 1 | 6 Perennial Bar, 4 Jungle Spores, 1 Soul of Bright, 1 Chlorophyte Helmet @ MythrilAnvil → 1 |
+| Reaver Helmet | (nouvelle) | 1 Essence of Sunlight, 6 Jungle Spores, 8 Perennial Bar @ MythrilAnvil → 1 |
+| Reaver Mask | (nouvelle) | 1 Essence of Sunlight, 6 Jungle Spores, 8 Perennial Bar @ MythrilAnvil → 1 |
 | Reaver Scale Mail | 20 Perennial Bar @ MythrilAnvil → 1 | 15 Perennial Bar, 12 Jungle Spores, 3 Soul of Bright, 1 Chlorophyte Plate Mail @ MythrilAnvil → 1 |
 | Reaver Visage | 10 Perennial Bar @ MythrilAnvil → 1 | 6 Perennial Bar, 4 Jungle Spores, 1 Soul of Bright, 1 Chlorophyte Helmet @ MythrilAnvil → 1 |
 | Recall Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
@@ -1354,6 +1438,14 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Reflective Silver Dye | (nouvelle) | 1 Reflective Dye, 1 Silver Bar @ DyeVat → 1 |
 | Reflective Silver Dye | (nouvelle) | 1 Reflective Dye, 1 Tungsten Bar @ DyeVat → 1 |
 | Regeneration Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
+| Reinforced Acidplate | (nouvelle) | 1 Corroded Fossil, 1 Entropic Bar, 25 Obsidian @ Hellforge → 25 |
+| Reinforced Acidplate | (nouvelle) | 4 Reinforced Acidplate Wall @ WorkBenches → 1 |
+| Reinforced Acidplate Wall | (nouvelle) | 1 Reinforced Acidplate @ WorkBenches → 4 |
+| Reinforced Freezeplate Wall | (nouvelle) | 1 Freezing Mindustrial Plating @ WorkBenches → 4 |
+| Reinforced Noctiplate | (nouvelle) | 1 Noctic Reactive Essence, 1 Entropic Bar, 25 Obsidian @ Hellforge → 25 |
+| Reinforced Noctiplate | (nouvelle) | 4 Reinforced Noctiplate Wall @ WorkBenches → 1 |
+| Reinforced Noctiplate Wall | (nouvelle) | 1 Reinforced Noctiplate @ WorkBenches → 4 |
+| Reinforced Redplate Wall | (nouvelle) | 1 Scorching Mindustrial Plating @ WorkBenches → 4 |
 | Rem's Revenge | 1 Blue Moon, 5 Luminite Bar, 10 Lumenyl @ MythrilAnvil → 1 | 1 Blue Moon, 5 Luminite Bar, 10 Lumenyl @ LunarCraftingStation → 1 |
 | Resilient Candle | (nouvelle) | 1 Peace Candle, 444 Essence of Babil, 445 Soul of Night @ CrystalBall → 1 |
 | Resurrection Butterfly | 5 Life Alloy, 2 Butterfly Dust, 40 Silk, 5 Ectoplasm @ Loom → 1 | 40 Silk, 20 Ectoplasm, 5 Life Alloy, 2 Butterfly Dust, 2003 Gold Butterfly @ Loom → 1 |
@@ -1369,7 +1461,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Rod of Misery | (nouvelle) | 1 Amethyst Hook, 1 Mediocre Matter @ Anvils → 1 |
 | Rods from God | (nouvelle) | 1 Supercharged Dart Blaster, 15 Auric Bar, 20 Core of Sunlight, 100 Soul of Light @ CosmicAnvil → 1 |
 | Rose Bow | (nouvelle) | 1 Pearlwood Bow, 1 Arch Amaryllis, 10 Essence of Crystal, 5 Ruinous Soul, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
-| Rot Ball | (nouvelle) | 1 Rotten Matter, 1 Rotten Chunk, 1 Demonite Bar @ DemonAltar → 100 |
+| Rot Ball | (nouvelle) | 1 Rotten Matter, 1 Rotten Chunk, 1 Demonite Bar @ DemonAltar → 1 |
 | Rox | (nouvelle) | 1 Roxcalibur, 1 Extractinator, 10 Solar Fragment, 1 Golden Key @ LunarCraftingStation → 1 |
 | Roxcalibur | 25 Hellstone Bar, 10 Soul of Night, 5 Essence of Chaos, 10 Obsidian, 100 Any Stone Block, 2 Amethyst @ Anvils → 1 | 25 Hellstone Bar, 10 Soul of Night, 5 Essence of Chaos, 10 Obsidian, 100 Stone Block, 2 Amethyst, 12 Alloy Bar @ Anvils → 1 |
 | Rubber Mortar Round | 100 Mortar Round, 5 Pink Gel @ WorkBenches → 100 | 5 Pink Gel, 100 Mortar Round @ LunarCraftingStation → 100 |
@@ -1382,6 +1474,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Rusted Plating | 25 Any Stone Block, 1 Any Iron Bar @ HeavyWorkBench → 25 | 1 Any Iron Bar, 3 Any Stone Block @ HeavyWorkBench → 3 |
 | Rusty Beacon Prototype | (nouvelle) | 20 Sulphuric Scale, 10 Any Iron Bar @ Anvils → 1 |
 | Rusty Chest | 8 Hardened Sulphurous Sandstone, 2 Any Iron Bar @ Anvils → 1 | 1 Chest, 5 Sulphuric Scale @ Anvils → 1 |
+| Rusty Flamethrower | (nouvelle) | 25 Dubious Plating, 30 Mysterious Circuitry, 10 Mythril Bar, 20 Soul of Sight @ MythrilAnvil → 1 |
 | Rusty Medallion | (nouvelle) | 20 Sulphuric Scale, 10 Any Iron Bar @ Anvils → 1 |
 | Salt Water Bolt | (nouvelle) | 1 Water Bolt, 1 Water Bucket, 1 Salt Booklet @ main → 1 |
 | Sandstorm in a Bottle | (nouvelle) | 10 Desert Feather, 50 Sandstone Block, 1 Bottle, 70 Sand Block @ Anvils → 1 |
@@ -1391,8 +1484,10 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | SAUS | (nouvelle) | 4 Shattered Start Block, 10 Hadal Stew, 5 Bowl of Soup, 20 Dubious Plating @ CookingPots → 1 |
 | Sausage Maker | (nouvelle) | 8 Blood Sample, 4 Vertebra, 5 Crimtane Bar @ DemonAltar → 1 |
 | Scalar Esseric Brick | (nouvelle) | 2 Esseric Ore, 1 Esseric Scale @ AquaticHypercomputerERM → 10 |
+| Schematic (Sunken Sea) | 10 Mysterious Circuitry, 10 Dubious Plating, 50 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Mysterious Circuitry, 10 Any Iron Bar @ Anvils → 1 |
 | Scorched Earth | 1 Scorpio, 15 Any Adamantite Bar, 10 Darksun Fragment, 50 Solar Fragment @ CosmicAnvil → 1 | 1 Blissful Bombardier, 10 Darksun Fragment, 50 Solar Fragment, 15 Any Adamantite Bar, 99 Yharim Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | Scorching Mindustrial Plating | (nouvelle) | 1 Bloodred Reactive Core, 1 Bloodplate, 1 Chaosplate, 1 Cinderplate, 1 Fuelplate, 1 Curseplate, 1 Ichorplate, 1 Dustplate, 1 Proviplate, 1 Ashplate @ AquaticHypercomputerFinished → 1 |
+| Scorching Mindustrial Plating | (nouvelle) | 4 Reinforced Redplate Wall @ WorkBenches → 1 |
 | Scorpio | 1 Snowman Cannon, 6 Nebula Fragment, 100 Nanites @ LunarCraftingStation → 1 | 1 Snowman Cannon, 1 Grenade Launcher, 1 Rocket Launcher, 20 Vortex Fragment @ MythrilAnvil → 1 |
 | Screwdriver | (nouvelle) | 5 Fluorescent Vodka, 30 Blood Orb, 5 Hallowed Ore @ AlchemyTable → 5 |
 | Screwdriver | 10 Bottle, 1 Diamond @ Kegs → 10 | 5 Fluorescent Vodka, 1 Hemagrape, 5 Hallowed Ore @ Kegs → 5 |
@@ -1405,12 +1500,17 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Sea Minnow Jar | 1 Sea Minnow, 1 Bottled Water @ main → 1 | 1 Bottle, 1 Sea Minnow @ main → 1 |
 | Sea Stone Shuriken | (nouvelle) | 2 Sea Stone Bar @ Anvils → 100 |
 | Sea Stone Sickle | (nouvelle) | 8 Sea Stone Bar @ Anvils → 1 |
+| Sea-Imbued Key | (nouvelle) | 20 Lumenyl, 20 Depth Cells, 50 Prism Shard, 150 Navystone, 150 Voidstone, 10 Mollusk Husk, 1 The sword is inside the core @ EutrophicShelf → 1 |
 | Seabow | (nouvelle) | 2 Victide Bar @ Anvils → 1 |
 | Seadragon | 1 Megalodon, 9 Phantoplasm, 10 Sea Prism, 3 Armored Shell @ MythrilAnvil → 1 | 1 Megalodon, 1 Obsidigun, 9 Phantoplasm, 3 Armored Shell, 10 Sea Prism, 15 Depth Cells, 15 Lumenyl, 5 Tenebris, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
 | Seafoam Bomb | 25 Bomb, 10 Sea Prism, 1 Conquest Fragment @ Anvils → 1 | 25 Bomb, 10 Sea Prism @ Anvils → 1 |
 | Seafood | 20 Sulphurous Sand, 10 Starfish, 5 Shark Fin @ Anvils → 1 | 20 Sand Block, 10 Starfish, 5 Water Bucket @ Anvils → 1 |
 | Sealed Singularity | 1 Duststorm in a Bottle, 3 Dark Plasma @ MythrilAnvil → 1 | 1 Duststorm in a Bottle, 3 Dark Plasma @ LunarCraftingStation → 1 |
 | Seascapist Mobilite Fragment | (nouvelle) | 10 Shatterite Bar, 10 Core of Eleum @ AquaticHypercomputerVault → 1 |
+| Seashatter Breastplate | (nouvelle) | 1 Mollusk Shellplate, 12 Shatterite Bar @ AquaticHypercomputerVault → 1 |
+| Seashatter Conch Helmet | (nouvelle) | 1 Mollusk Shellmet, 5 Shatterite Bar, 8 Sea Prism @ AquaticHypercomputerVault → 1 |
+| Seashatter Leggings | (nouvelle) | 1 Mollusk Shelleggings, 8 Shatterite Bar @ AquaticHypercomputerVault → 1 |
+| Seashatter Snail Mask | (nouvelle) | 1 Mollusk Shellmet, 5 Shatterite Bar, 20 Navystone @ AquaticHypercomputerVault → 1 |
 | Seashell Boomerang | (nouvelle) | 2 Victide Bar @ Anvils → 1 |
 | Seashine Sword | 3 Conquest Fragment, 7 Sea Prism, 10 Navystone @ Anvils → 1 | 7 Sea Prism, 10 Navystone @ Anvils → 1 |
 | Security Chest | 8 Laboratory Plating, 2 Any Iron Bar @ Anvils → 1 | 4 Mysterious Circuitry, 4 Dubious Plating, 10 Laboratory Plating, 2 Any Iron Bar @ Anvils → 1 |
@@ -1435,21 +1535,23 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Shadow's Descent | (nouvelle) | 1 Razorblade Typhoon, 1 Death Sickle, 3 Ascendant Spirit Essence, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Shadowbolt Staff | 1 Shadowbeam Staff, 2 Ruinous Soul, 1 Armored Shell @ MythrilAnvil → 1 | 3 Armored Shell, 2 Haunted Bar, 1 Shadowbeam Staff, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
 | Shadowflame Hades Dye | (nouvelle) | 1 Bottled Water, 2 Living Demon Fire Block @ DyeVat → 1 |
+| Shadowspec Bar | 1 Auric Bar, 1 Exo Prism, 1 Ashes of Annihilation @ DraedonsForge → 1 | 20 Shadowspec Ore, 31 Entropic Frond, 10 Auric Sludge Remnant, 3 Auric Bar, 3 Tarragon Bar, 3 Exo Core, 10 Ashes of Annihilation, 5 Strange Matter, 5 Subnautical Plate, 17 Profaned Core, 17 Orb of Boon, 14 Blighted Lens @ DraedonsForge → 1 |
 | Shadowspec Dye | 10 Bottled Water, 1 Shadowspec Bar @ DyeVat → 10 | 2 Bottled Water, 1 Shadowspec Bar @ DyeVat → 2 |
 | Shadowspectre Tracers | (nouvelle) | 1 Seraph Tracers, 1 Lunarspectre Tracers, 5 Shadowspec Bar @ AquaticHypercomputerERM → 1 |
-| Shard of Antumbra | 18 Meld Blob @ LunarCraftingStation → 1 | 1 Meld Bar @ LunarCraftingStation → 100 |
 | Shardlight Pickaxe | 18 Cryonic Bar @ MythrilAnvil → 1 | 7 Cryonic Bar @ MythrilAnvil → 1 |
 | Shattered Sun | 1 Radiant Star, 6 Divine Bar @ MythrilAnvil → 1 | 1 Radiant Star, 1 Molten Piercer, 6 Divine Bar @ LunarCraftingStation → 1 |
 | Shattering Potion | (nouvelle) | 2 Crumbling Potion, 1 Vine @ AlchemyTable → 1 |
 | Shattering Potion | (nouvelle) | 1 Bottled Water, 3 Unholy Core, 1 Vine @ AlchemyTable → 1 |
 | Shatterite Bar | (nouvelle) | 3 Shatterite Ore, 1 Shattered Prism, 1 Hallowed Bar, 1 Victide Bar @ MythrilAnvil → 1 |
 | Shatterite Brick | (nouvelle) | 1 Shatterite Ore, 5 Any Stone Block @ AquaticHypercomputerVault → 5 |
+| Shatterite Table | (nouvelle) | 8 Shatterite Brick @ WorkBenches → 1 |
+| Shatterite Work Bench | (nouvelle) | 10 Shatterite Brick @ main → 1 |
 | Shatterspectre Tracers | (nouvelle) | 1 Fairy Boots, 1 Hellfire Treads, 10 Shatterite Bar @ AquaticHypercomputerVault → 1 |
 | Shifting Sands Dye | (nouvelle) | 1 Bottled Water, 1 Desert Feather @ DyeVat → 1 |
 | Shimmerspark | 12 Cryonic Bar @ MythrilAnvil → 1 | 6 Cryonic Bar @ MythrilAnvil → 1 |
 | Shine Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Shiny Red Balloon | 1 White String, 10 Cloud @ Solidifier → 1 | 80 Gel, 40 Cloud, 1 White String @ Solidifier → 1 |
-| Shock Grenade | (nouvelle) | 2 Grenade, 1 Bomb, 5 Stratus Brick @ WorkBenches → 100 |
+| Shock Grenade | (nouvelle) | 2 Grenade, 1 Bomb, 5 Stratus Brick @ WorkBenches → 1 |
 | Shoe Spikes | (nouvelle) | 5 Any Iron Bar, 10 Spike @ Anvils → 1 |
 | SHPC | 1 Prototype Plasma Drive Core, 4 Suspicious Scrap, 10 Any Mythril Bar, 5 Soul of Fright, 5 Soul of Might, 5 Soul of Sight @ MythrilAnvil → 1 | 1 Prototype Plasma Drive Core, 4 Suspicious Scrap, 10 Any Mythril Bar @ MythrilAnvil → 1 |
 | Shredder | 1 Frostbite Blaster, 1 Bullet-Filled Shotgun, 5 Luminite Bar @ MythrilAnvil → 1 | 1 Frostbite Blaster, 1 Shotgun, 5 Galactica Singularity, 5 Life Alloy, 5 Luminite Bar @ LunarCraftingStation → 1 |
@@ -1503,14 +1605,17 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Sky Clearer | (nouvelle) | 20 Stiriatic Bar, 1 Karasawa, 1 Tyranny's End, 1 Gluehunter @ DraedonsForge → 1 |
 | Sky Mill | (nouvelle) | 10 Sunplate Block, 5 Cloud, 3 Rain Cloud @ Anvils → 1 |
 | Sky Stabber | (nouvelle) | 100 Spiky Ball, 10 Cloud, 4 Aerialite Bar @ SkyMill → 1 |
+| Skyalcon Spallation | (nouvelle) | 1 Calamari's Lament, 1 Miracle Matter @ DraedonsForge → 1 |
 | Skyfringe Pickaxe | 15 Aerialite Bar @ Anvils → 1 | 7 Aerialite Bar, 3 Sunplate Block @ SkyMill → 1 |
+| Skylac Table | (nouvelle) | 8 Smooth Skylac Stone @ AdvancedVoidCondenserTile → 1 |
+| Skylac Work Bench | (nouvelle) | 10 Smooth Skylac Stone @ AdvancedVoidCondenserTile → 1 |
 | Skyline Wings | 10 Aerialite Bar, 5 Feather @ Anvils → 1 | 1 Fledgling Wings, 5 Feather, 3 Fallen Star, 5 Sunplate Block @ Anvils → 1 |
 | Slime God Dye | 1 Pink Statigel Dye, 1 Blue Statigel Dye @ DyeVat → 2 | 1 Pink Statigel Dye, 1 Blue Statigel Dye, 1 Purified Gel @ DyeVat → 2 |
+| Slime Gun | (nouvelle) | 30 Gel, 4 Any Iron Bar @ Anvils → 1 |
 | Slime Staff | 6 Any Wood, 40 Gel @ Anvils → 1 | 6 Any Wood, 40 Gel, 10 Pink Gel @ Anvils → 1 |
 | Slimelgamation | (nouvelle) | 1 The Amalgam, 1 Assortegelatin, 5 Yharon Soul Fragment, 4 Yharim Bar @ CosmicAnvil → 1 |
 | Slimelgamation | (nouvelle) | 1 The Amalgam, 1 Assortegelatin, 5 Quark-Gluon Sludge, 4 Yharim Bar @ CosmicAnvil → 1 |
 | Slimy Wisdom Tooth | (nouvelle) | 1 Gem of Exodygen, 1 Rotten Dogtooth, 3 Omnicidal Sludge Bar, 3 Shadowspec Bar @ DraedonsForge → 1 |
-| Sludge Splotch | 50 Blighted Gel, 8 Shadow Scale or Tissue Sample @ main → 1 | 15 Blighted Gel, 1 Any Evil Flesh @ main → 100 |
 | Smoldering Seahorses | (nouvelle) | 7 Seahorse, 2 Fireblossom Seeds, 13 Disgusting Meat, 1 Book @ Anvils → 1 |
 | Smooth Abyss Gravel | 2 Smooth Abyss Gravel Platform @ main → 1 | 2 Smooth Abyss Gravel Platform @ VoidCondenser → 1 |
 | Smooth Abyss Gravel | 4 Smooth Abyss Gravel Wall @ WorkBenches → 1 | 4 Smooth Abyss Gravel Wall @ VoidCondenser → 1 |
@@ -1538,6 +1643,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Soul Flux | (nouvelle) | 5 Soul of Light, 5 Soul of Night, 5 Soul of Flight, 5 Soul of Might, 5 Soul of Sight, 5 Soul of Fright, 5 Soul of Plight @ MythrilAnvil → 1 |
 | Soul Piercer | 10 Cosmilite Bar @ CosmicAnvil → 1 | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | Spark Spreader | 10 Any Gold Bar, 1 Ruby, 12 Gel @ Anvils → 1 | 1 Char Matter, 1 Flare Gun, 1 Ruby, 12 Gel @ Anvils → 1 |
+| Sparkle Slime Balloon | (nouvelle) | 2 Pink Gel, 1 Crystal Shard @ Anvils → 10 |
 | Spear of Destiny | 1 Cursed Dagger, 7 Hallowed Bar, 5 Soul of Fright, 5 Soul of Might, 5 Soul of Sight @ MythrilAnvil → 1 | 7 Hallowed Bar, 5 Soul of Light, 5 Soul of Fright @ MythrilAnvil → 1 |
 | Spear of Liberty | (nouvelle) | 7 Hallowed Bar, 5 Soul of Night, 5 Soul of Fright @ MythrilAnvil → 1 |
 | Spectralstorm Cannon | 1 Firestorm Cannon, 6 Solar Fragment, 10 Ectoplasm @ LunarCraftingStation → 1 | 1 Firestorm Cannon, 20 Vortex Fragment, 10 Ectoplasm @ LunarCraftingStation → 1 |
@@ -1557,7 +1663,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Squirrel Baron Staff | (nouvelle) | 1 Squirrel Knight Staff, 5 Mollusk Husk, 50 Prism Shard, 1 Surf Clam @ Anvils → 1 |
 | Squirrel Count Staff | (nouvelle) | 1 Squirrel Viscount Staff, 14 Solar Fragment, 5 Unholy Core @ LunarCraftingStation → 1 |
 | Squirrel Duke Staff | (nouvelle) | 1 Squirrel Count Staff, 2 Ruinous Soul, 15 Corroded Fossil, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
-| Squirrel King Staff | (nouvelle) | 1 Squirrel Prince Staff, 7 Primordial Light Shard, 1 Minigun @ DraedonsForge → 1 |
+| Squirrel King Staff | (nouvelle) | 1 Squirrel Prince Staff, 1 Minigun @ DraedonsForge → 1 |
 | Squirrel Knight Staff | (nouvelle) | 1 Squirrel Squire Staff, 10 Any Evil Flesh, 20 Any Iron Bar @ Anvils → 1 |
 | Squirrel Prince Staff | (nouvelle) | 1 Squirrel Duke Staff, 14 Auric Bar, 12 Divine Bar @ CosmicAnvil → 1 |
 | Squirrel Squire Staff | 10 Any Wood, 1 Acorn @ WorkBenches → 1 | 10 Dirt Block, 1 Squirrel @ WorkBenches → 1 |
@@ -1660,20 +1766,20 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Subduction Slicer | 10 Abyss Bar @ MythrilAnvil → 1 | 9 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Sugars of Calamity | (nouvelle) | 10 Glowing Mushroom, 2 Demonic Bone Ash, 20 Gel @ AlchemyTable → 1 |
 | Sulphur Sea | 1 Aquatic Scourge Trophy @ Bookcases → 1 | 1 Aquatic Scourge Trophy, 10 Conquest Fragment @ Bookcases → 1 |
-| Sulphurous Breastplate | 20 Acidwood, 20 Sulphuric Scale @ Anvils → 1 | 20 Sulphuric Scale, 50 Urchin Stinger, 20 Acidwood, 20 Sulphurous Sand @ Anvils → 1 |
-| Sulphurous Helmet | 10 Acidwood, 10 Sulphuric Scale @ Anvils → 1 | 10 Sulphuric Scale, 15 Urchin Stinger, 10 Acidwood, 10 Sulphurous Sand @ Anvils → 1 |
-| Sulphurous Leggings | 15 Acidwood, 15 Sulphuric Scale @ Anvils → 1 | 15 Sulphuric Scale, 30 Urchin Stinger, 15 Acidwood, 15 Sulphurous Sand @ Anvils → 1 |
+| Sulphurous Breastplate | 20 Acidwood, 20 Sulphuric Scale @ Anvils → 1 | 20 Sulphuric Scale, 1 Urchin Stinger, 20 Acidwood, 20 Sulphurous Sand @ Anvils → 1 |
+| Sulphurous Helmet | 10 Acidwood, 10 Sulphuric Scale @ Anvils → 1 | 10 Sulphuric Scale, 1 Urchin Stinger, 10 Acidwood, 10 Sulphurous Sand @ Anvils → 1 |
+| Sulphurous Leggings | 15 Acidwood, 15 Sulphuric Scale @ Anvils → 1 | 15 Sulphuric Scale, 1 Urchin Stinger, 15 Acidwood, 15 Sulphurous Sand @ Anvils → 1 |
 | Sulphurskin Potion | 1 Bottled Water, 5 Blood Orb @ AlchemyTable → 1 | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
-| Sulphurskin Potion | 1 Bottled Water, 1 Sulphurous Sand, 1 Waterleaf @ Bottles → 1 | 1 Bottled Water, 15 Sulphurous Sand, 15 Urchin Stinger @ Bottles → 1 |
+| Sulphurskin Potion | 1 Bottled Water, 1 Sulphurous Sand, 1 Waterleaf @ Bottles → 1 | 1 Bottled Water, 15 Sulphurous Sand, 1 Urchin Stinger @ Bottles → 1 |
 | Summit Breaker | (nouvelle) | 20 Enchanted Metal, 15 Boreal Wood, 1 Molten Pickaxe @ Hellforge → 1 |
 | Summoning Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Sun God Staff | 1 Sun Spirit Staff, 1 Moon Stone, 3 Soul of Fright, 3 Soul of Might, 3 Soul of Sight @ MythrilAnvil → 1 | 1 Sun Spirit Staff, 5 Essence of Sunlight, 3 Soul of Sight, 3 Soul of Might, 3 Soul of Fright @ MythrilAnvil → 1 |
 | Sun Spirit Staff | 5 Amber, 3 Antlion Mandible, 10 Palm Wood @ Anvils → 1 | 20 Sandstone Brick, 2 Essence of Zot, 3 Alloy Bar @ Anvils → 1 |
-| Sunwitch | (nouvelle) | 1 Rage of the Cosmos, 1 Adrenaline of the Gods, 1 Stamina of the Vengeful, 20 Primordial Light Shard @ DraedonsForge → 1 |
+| Sunwitch | (nouvelle) | 1 Rage of the Cosmos, 1 Adrenaline of the Gods, 1 Stamina of the Vengeful @ DraedonsForge → 1 |
 | Super Dummy | 1 Target Dummy @ main → 1 | 1 Target Dummy @ Anvils → 1 |
 | Superball Bullet | (nouvelle) | 150 Meteor Shot, 1 Parched Scale @ Anvils → 150 |
 | Supercharged Dart Blaster | (nouvelle) | 1 Charged Dart Blaster, 1 Cryophobia, 1 Monkey Darts, 10 Ruinous Soul, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
-| Supernova | 1 Sealed Singularity, 1 Star of Destruction, 1 Totality Breakers, 1 Ballistic Poison Bomb, 1 Miracle Matter @ DraedonsForge → 1 | 1 Totality Breakers, 1 Ballistic Poison Bomb, 1 Celestial Nuke, 1 Profaned Nucleus, 1 Star of Destruction, 1 Unsealed Singularity, 1 Sealed Singularity, 1 Duststorm in a Bottle, 200 Shock Grenade, 1 Penumbra, 1 Miracle Matter @ DraedonsForge → 1 |
+| Supernova | 1 Sealed Singularity, 1 Star of Destruction, 1 Totality Breakers, 1 Ballistic Poison Bomb, 1 Miracle Matter @ DraedonsForge → 1 | 1 Totality Breakers, 1 Ballistic Poison Bomb, 1 Celestial Nuke, 1 Profaned Nucleus, 1 Star of Destruction, 1 Unsealed Singularity, 1 Sealed Singularity, 1 Duststorm in a Bottle, 1 Shock Grenade, 1 Penumbra, 1 Miracle Matter @ DraedonsForge → 1 |
 | Supreme Bait Tackle Box Fishing Station | 1 Lavaproof Tackle Bag, 5 Master Bait, 5 Mollusk Husk @ Anvils → 1 | 1 Angler Hat, 1 Angler Vest, 1 Angler Pants, 1 Angler Tackle Bag, 5 Fishing Potion, 5 Crate Potion, 5 Sonar Potion, 5 Master Bait, 5 Soul of Light, 5 Soul of Night, 10 Sea Prism @ Anvils → 65 |
 | Supreme Healing Potion | 4 Super Healing Potion, 3 Bloodstone @ Bottles → 4 | 1 Super Healing Potion, 8192 Delicious Meat @ LunarCraftingStation → 1 |
 | Supreme Mana Potion | 15 Super Mana Potion, 1 Phantoplasm @ Bottles → 15 | 1 Super Mana Potion, 1 Phantoplasm @ LunarCraftingStation → 1 |
@@ -1731,7 +1837,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Tarragon Horned Helm | 12 Tarragon Bar, 6 Divine Bar @ MythrilAnvil → 1 | 7 Tarragon Bar, 6 Divine Bar @ LunarCraftingStation → 1 |
 | Tarragon Leggings | 18 Tarragon Bar, 12 Divine Bar @ MythrilAnvil → 1 | 11 Tarragon Bar, 12 Divine Bar @ LunarCraftingStation → 1 |
 | Tarragon Mask | 12 Tarragon Bar, 6 Divine Bar @ MythrilAnvil → 1 | 7 Tarragon Bar, 6 Divine Bar @ LunarCraftingStation → 1 |
-| Tarragon Throwing Dart | 12 Tarragon Bar @ MythrilAnvil → 1 | 1 Tarragon Bar @ LunarCraftingStation → 333 |
 | Tarragon Visage | 12 Tarragon Bar, 6 Divine Bar @ MythrilAnvil → 1 | 7 Tarragon Bar, 6 Divine Bar @ LunarCraftingStation → 1 |
 | Tarragon Wings | 20 Soul of Flight, 10 Tarragon Bar @ MythrilAnvil → 1 | 5 Tarragon Bar, 30 Soul of Flight @ LunarCraftingStation → 1 |
 | Taser | 7 Mysterious Circuitry, 5 Dubious Plating, 4 Aerialite Bar, 7 Sea Prism @ Anvils → 1 | 5 Dubious Plating @ Anvils → 1 |
@@ -1742,7 +1847,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Teleportation Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Temple Key | (nouvelle) | 15 Jungle Spores, 15 Rich Mahogany, 15 Soul of Night, 15 Soul of Light @ MythrilAnvil → 1 |
 | Temporal Floe Sword | (nouvelle) | 15 Cryonic Bar, 15 Sea Prism, 10 Ectoplasm, 5 Spectre Bar, 2 The sword is inside the core @ IceMachine → 1 |
-| Temporal Umbrella | 1 Virid Vanguard, 1 Saros Possession, 1 Umbrella, 1 Top Hat, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Saros Possession, 15 Soul of Plight, 1 Umbrella, 1 Top Hat, 5 Shadowspec Bar @ DraedonsForge → 1 |
+| Temporal Umbrella | 1 Virid Vangar, 1 Saros Possession, 1 Umbrella, 1 Top Hat, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Saros Possession, 15 Soul of Plight, 1 Umbrella, 1 Top Hat, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Tendon Tides | (nouvelle) | 1 Tenebris Tides, 7 Bloodstone Bar, 5 Grandiose Gland, 10 Soul of Plight @ LunarCraftingStation → 1 |
 | Tenebreus Tides | 1 Amidias' Trident, 1 Atlantis, 1 Influx Waver, 50 Lumenyl @ LunarCraftingStation → 1 | 1 Amidias' Trident, 1 Atlantis, 1 Influx Waver, 20 Sea Prism, 25 Tenebris, 50 Lumenyl @ LunarCraftingStation → 1 |
 | Tenebris Tides | (nouvelle) | 1 Tenebreus Tides, 1 Typhon's Greed, 10 Luminite Bar, 50 Tenebris, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
@@ -1782,13 +1887,13 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | The Crimson | 1 Brain of Cthulhu Trophy @ Bookcases → 1 | 1 Brain of Cthulhu Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Dance of Light | 1 Sky Fracture, 1 Lunar Flare, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Sky Fracture, 1 Lunar Flare, 1 Wrath of the Ancients, 50 Soul of Bright, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | The Desert Scourge | 1 Desert Scourge Trophy @ Bookcases → 1 | 1 Desert Scourge Trophy, 10 Conquest Fragment @ Bookcases → 1 |
-| The Destroyer | 1 Destroyer Trophy @ Bookcases → 1 | 1 Destroyer Trophy, 10 Conquest Fragment @ Bookcases → 1 |
+| The Destroyer | (nouvelle) | 1 Destroyer Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Devourer of Cods | 8 Cosmilite Bar @ CosmicAnvil → 1 | 10 Cosmilite Bar, 10 Yharim Bar @ CosmicAnvil → 1 |
 | The Devourer of Gods | 1 Devourer of Gods Trophy @ Bookcases → 1 | 1 Devourer of Gods Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Dragonfolly | 1 Dragonfolly Trophy @ Bookcases → 1 | 1 Dragonfolly Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Dreaming Ghost | (nouvelle) | 1 Resurrection Butterfly, 1 Energy Staff, 15 Yharon Soul Fragment, 20 Cosmilite Bar, 4 Yharim Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | The Dreaming Ghost | (nouvelle) | 1 Resurrection Butterfly, 1 Energy Staff, 15 Quark-Gluon Sludge, 20 Cosmilite Bar, 4 Yharim Bar, 5 Crystal of the Dryad @ CosmicAnvil → 1 |
-| The Eater of Worlds | 1 Eater of Worlds Trophy @ Bookcases → 1 | 1 Eater of Worlds Trophy, 10 Conquest Fragment @ Bookcases → 1 |
+| The Eater of Ireland | 1 Eater of Worlds Trophy @ Bookcases → 1 | 1 Eater of Worlds Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Enforcer | (nouvelle) | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | The Eye of Cthulhu | 1 Eye of Cthulhu Trophy @ Bookcases → 1 | 1 Eye of Cthulhu Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The First Fracturer | (nouvelle) | 1 Night's Edge / Bloody Edge, 22 Soul of Light, 2 Light Shard @ MythrilAnvil → 1 |
@@ -1817,6 +1922,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | The Sevens Striker | 1 Coin Gun, 7 Platinum Coin, 77 Gold Coin, 12 Luminite Bar, 3 Twisting Nether @ MythrilAnvil → 1 | 1 Coin Gun, 1 Clockwork Bar, 1 Orange Zapinator, 7 Platinum Coin, 77 Gold Coin, 5 Twisted Tendril @ CosmicAnvil → 1 |
 | The Slime God | 1 Slime God Trophy @ Bookcases → 1 | 1 Slime God Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Sponge | 1 Rover Drive, 10 Mysterious Circuitry, 20 Dubious Plating, 5 Cosmilite Bar, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 The Absorber, 1 Aquatic Heart, 1 Flame-Licked Shell, 1 Trinket of Chi, 1 Amidias' Spark, 1 Ursa Sergeant, 1 Permafrost's Concoction, 1 Reassembled Electronics, 5 Cosmilite Bar, 4 Ascendant Spirit Essence, 100 Yharim Bar, 5 Crystal of the Dryad @ CosmicAnvil → 1 |
+| The Starborn Moth | (nouvelle) | 1 Starborn Moth Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Swarmer | 1 Bee Gun, 1 Wasp Gun, 6 Stardust Fragment @ LunarCraftingStation → 1 | 20 Vortex Fragment, 1 Bee Gun, 1 Wasp Gun @ LunarCraftingStation → 1 |
 | The sword is inside the core | (nouvelle) | 1 Broken Hero Sword, 1 Frost Core, 1 Forbidden Fragment @ MythrilAnvil → 1 |
 | The Twins | 1 Retinazer Trophy @ Bookcases → 1 | 1 Spazmatism Trophy / Retinazer Trophy, 10 Conquest Fragment @ Bookcases → 1 |
@@ -1835,10 +1941,9 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Titan Scale Potion | (nouvelle) | 4 Bottled Water, 4 Unholy Core, 1 Vine @ AlchemyTable → 4 |
 | Titan Tides | (nouvelle) | 1 Tendon Tides, 150 Arean Conduit Plating, 5 Strange Matter, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
 | Titanium Forge | 30 Titanium Ore, 1 Hellforge @ MythrilAnvil → 1 | 30 Titanium Ore, 1 Hellforge, 15 Alloy Bar @ Anvils → 1 |
-| Titanium Shuriken | 10 Titanium Bar @ MythrilAnvil → 1 | 1 Titanium Bar @ MythrilAnvil → 100 |
 | Tomatus | (nouvelle) | 7 Char Matter, 7 Hellstone Bar @ Anvils → 1 |
 | Tome of Fates | 1 Spell Tome, 18 Meld Blob @ Bookcases → 1 | 9 Meld Bar, 1 Spell Tome @ Bookcases → 1 |
-| Tooth Ball | (nouvelle) | 1 Blood Sample, 1 Vertebra, 1 Crimtane Bar @ DemonAltar → 100 |
+| Tooth Ball | (nouvelle) | 1 Blood Sample, 1 Vertebra, 1 Crimtane Bar @ DemonAltar → 1 |
 | Totality Breakers | 50 Molotov Cocktail, 10 Solar Veil @ MythrilAnvil → 1 | 50 Molotov Cocktail, 10 Solar Veil, 1 Consecrated Water, 1 Desecrated Water, 1 Spent Fuel Container @ MythrilAnvil → 1 |
 | Totality Tides | (nouvelle) | 1 Titan Tides, 5 Raw Miracle, 40 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
 | Toxibow | 15 Acidwood, 12 Sulphuric Scale @ Anvils → 1 | 15 Sulphuric Scale, 20 Acidwood @ Anvils → 1 |
@@ -1915,23 +2020,25 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Urchin Spear | (nouvelle) | 4 Victide Bar @ Anvils → 1 |
 | Vampiric Talisman | 1 Raider's Talisman, 1 Rotten Dogtooth, 10 Solar Veil, 1 Broken Bat Wing @ MythrilAnvil → 1 | 10 Solar Veil, 1 Spy Emblem @ MythrilAnvil → 1 |
 | Veering Wind | 30 Any Ice Block, 3 Feather, 5 Fallen Star, 10 Cloud @ Bookcases → 1 | 1 Frost Bolt, 3 Feather, 5 Fallen Star, 20 Cloud @ Bookcases → 1 |
+| Vehement Gemstone | (nouvelle) | 1 Void Vortex, 1 HPST "Malign", 1 The Prince / The Princess, 1 Crius Prime, 1 Staff of Blushie, 1 Grand Purification, 1 Clamor Noxus, 1 Calamitous Vortex, 1 Mistlestorm, 1 Lacelinous Nocturne, 1 Interfacer Staff, 1 Ice Barrage, 1 Eidolon Staff, 1 Evercoldance, 1 Omega Ray, 1 Aetherflux Cannon, 1 Hadopelagic Echo, 1 Rainbow Party Cannon, 1 A M S, 4 Raw Miracle @ DraedonsForge → 1 |
 | Vehement Prayer | (nouvelle) | 5 Entropic Bar, 10 Ashes of Annihilation @ SCalAltarLarge → 1 |
 | Vein Burster | (nouvelle) | 5 Vertebra, 5 Crimtane Bar, 15 Blood Sample @ DemonAltar → 1 |
 | Venusian Trident | 1 Inferno Fork, 2 Ruinous Soul, 1 Twisting Nether @ MythrilAnvil → 1 | 1 Inferno Fork, 2 Haunted Bar, 1 Twisting Nether @ LunarCraftingStation → 1 |
 | Verdant | (nouvelle) | 1 Quagmire, 6 Tarragon Bar @ LunarCraftingStation → 1 |
-| Verdantium Bar | (nouvelle) | 4 Verdantium Ore, 2 Refined Violium @ AdamantiteForge → 1 |
+| Verdantium Bar | (nouvelle) | 4 Verdantium Ore @ AdamantiteForge → 1 |
 | Verium Bullet | 100 Wooden Arrow, 1 Cryonic Bar @ MythrilAnvil → 100 | 100 Musket Ball, 1 Cryonic Bar @ MythrilAnvil → 100 |
-| Vermillion Angel | (nouvelle) | 1 Wrathwing, 1 Phantasmal Ruin, 15 Bloodstone Bar, 15 Soul of Plight, 5 Shadowspec Bar @ DraedonsForge → 1 |
+| Vermillion Angel | 1 Wrathwing, 1 Luminous Striker, 5 Shadowspec Bar, 50 Bloodstone, 15 Soul of Night @ DraedonsForge → 1 | 1 Wrathwing, 1 Phantasmal Ruin, 15 Bloodstone Bar, 15 Soul of Plight, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Victide Bar | (nouvelle) | 1 Parched Scale, 5 Victide Ore @ AquaticHypercomputer → 1 |
 | Victide Bar | 2 Conquest Fragment, 2 Coral, 2 Starfish, 2 Seashell @ Furnaces → 1 | 1 Parched Scale, 1 Coral, 1 Starfish, 1 Seashell @ Furnaces → 1 |
 | Vigorous Candle | (nouvelle) | 1 Peace Candle, 128 Essence of Sunlight, 277 Soul of Light @ CrystalBall → 1 |
 | Viral Sprout | 10 Perennial Bar @ MythrilAnvil → 1 | 12 Perennial Bar, 6 Chlorophyte Bar, 1 Pygmy Staff, 1 Venom Staff @ MythrilAnvil → 1 |
-| Virid Vangar | (nouvelle) | 1 Igneous Exaltation, 1 Blade Staff, 3 Rear Gar, 8 Tarragon Bar @ LunarCraftingStation → 1 |
+| Virid Vangar | 1 Igneous Exaltation, 1 Viral Sprout, 12 Tarragon Bar @ MythrilAnvil → 1 | 1 Igneous Exaltation, 1 Blade Staff, 3 Rear Gar, 8 Tarragon Bar @ LunarCraftingStation → 1 |
 | Viscera | 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 4 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
 | Vitreomance | (nouvelle) | 1 Quadlens Staff, 1 Flowers of Mortality, 1 Virid Vangar, 1 Godspawn Helix Staff, 1 Miracle Matter @ DraedonsForge → 1 |
 | Vivid Clarity | 1 Elemental Ray, 1 Phantasmal Fury, 1 Shadowbolt Staff, 1 Ultra Liquidator, 1 Miracle Matter @ DraedonsForge → 1 | 1 Elemental Ray, 1 Arch Amaryllis, 1 Thorn Blossom, 1 The Prince, 1 The Princess, 1 Asteroid Staff, 1 Ultra Liquidator, 1 Phantasmal Fury, 1 Shadowbolt Staff, 1 Hellwing Staff, 1 Helium Flash, 1 Venusian Trident, 20 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
 | Vodka | (nouvelle) | 5 Fluorescent Vodka, 30 Blood Orb, 5 Hallowed Ore @ AlchemyTable → 5 |
 | Vodka | 10 Bottle, 10 Purified Gel, 10 Stardust @ Kegs → 10 | 5 Fluorescent Vodka, 40 Hay, 5 Hallowed Ore @ Kegs → 5 |
+| Void Artifact | (nouvelle) | 15 Entropic Bar, 20 Entropic Frond, 5 Auric Bar @ DraedonsForge → 1 |
 | Void Candelabra | 5 Smooth Voidstone, 3 Torch @ VoidCondenser → 1 | 5 Smooth Voidstone, 3 Lumenyl @ VoidCondenser → 1 |
 | Void Candle | 4 Smooth Voidstone, 1 Torch @ VoidCondenser → 1 | 4 Smooth Voidstone, 1 Lumenyl @ VoidCondenser → 1 |
 | Void Chandelier | 4 Smooth Voidstone, 4 Torch, 1 Chain @ VoidCondenser → 1 | 4 Smooth Voidstone, 4 Lumenyl, 1 Chain @ VoidCondenser → 1 |
@@ -1943,13 +2050,16 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Voidragon | 1 Seadragon, 1 Dragon's Breath, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Megaskeet, 1 Seadragon, 30 Soul of Fright, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Voidstone Slab | 4 Voidstone Slab Wall @ WorkBenches → 1 | 4 Voidstone Slab Wall @ VoidCondenser → 1 |
 | Voidstone Slab Wall | 1 Voidstone Slab @ WorkBenches → 4 | 1 Voidstone Slab @ VoidCondenser → 4 |
+| Voidwave Ink | (nouvelle) | 5 Voidstone, 1 Laceline @ DraedonsForge → 1 |
 | Voltage Regulation System | 10 Mysterious Circuitry, 10 Dubious Plating, 10 Tarragon Bar, 10 Luminite Bar @ MythrilAnvil → 1 | 1 Reassembled Electronics, 5 Tarragon Bar, 5 Luminite Bar @ LunarCraftingStation → 1 |
 | Voltaic Climax | 1 Magnetic Meltdown, 8 Cosmilite Bar, 8 Darksun Fragment @ CosmicAnvil → 1 | 1 Magnetic Meltdown, 8 Darksun Fragment @ CosmicAnvil → 1 |
 | Vortex Dart | (nouvelle) | 200 Poison Dart, 1 Vortex Fragment @ AquaticHypercomputerVault → 200 |
 | Vortexpopper | 1 Xenopopper, 12 Vortex Fragment @ LunarCraftingStation → 1 | 1 Xenopopper, 1 Clockwork Bar, 20 Vortex Fragment, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Vulcanite Lance | 10 Abyss Bar @ MythrilAnvil → 1 | 10 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
+| Wakasagihime | (nouvelle) | 99 Bubble, 9 Feather, 9 Shark Fin, 9 Soul of Flight, 1 Lihzahrd Power Cell @ main + eau → 1 |
 | Wall of Flesh | 1 Wall of Flesh Trophy @ Bookcases → 1 | 1 Wall of Flesh Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Wand of Sparking | 5 Any Wood, 3 Torch, 1 Fallen Star @ Anvils → 1 | 5 Wood, 3 Torch, 10 Gel @ Anvils → 1 |
+| War, Horseman of the Apocalypse | (nouvelle) | 13 Auric Bar, 300 Bloodbath Dye, 17 Cosmilite Bar, 1 Iron Shortsword @ CosmicAnvil → 1 |
 | Warloks' Moon Fist | 1 Golem Fist, 8 Lumenyl, 4 Ruinous Soul, 20 Exodium Cluster @ MythrilAnvil → 1 | 1 Fire Gauntlet, 20 Luminite Bar, 51 Ectoplasm, 20 Lumenyl @ LunarCraftingStation → 1 |
 | Warmth Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Water Walking Boots | 5 Leather, 5 Water Walking Potion @ Loom → 1 | 2 Water Walking Potion, 5 Silk @ Anvils → 1 |
@@ -1958,7 +2068,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Waterfrosia | (nouvelle) | 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Waterfrost Dart | (nouvelle) | 100 Poison Dart, 1 Waterfreeze Reactive Essence @ AquaticHypercomputerERM → 100 |
 | Wave Pounder | 12 Mysterious Circuitry, 18 Dubious Plating, 8 Tarragon Bar, 4 Luminite Bar @ MythrilAnvil → 1 | 1 Reassembled Electronics, 8 Tarragon Bar, 4 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
-| Web Ball | 30 Cobweb @ main → 1 | 2 Silk @ main → 2000 |
 | Weightless Candle | (nouvelle) | 1 Peace Candle, 357 Essence of Eleum, 3422 Soul of Flight @ CrystalBall → 1 |
 | Whipped Bouquet Blade | (nouvelle) | 1 Flower of Fire, 1 Flower of Frost, 1 Jungle Rose, 1 Obsidian Rose, 1 Sky Blue Flower, 5 Daybloom, 5 Fireblossom, 10 Duck, 5 Pink Pearl, 10 Pink Dye, 5 Bright Pink Dye, 10 Lumenyl, 50 Auric Bar, 60 Cosmilite Bar, 2 Ascendant Spirit Essence @ CosmicAnvil → 1 |
 | Whiskey | (nouvelle) | 5 Ale, 40 Blood Orb, 1 Unicorn Horn @ AlchemyTable → 5 |
@@ -1984,6 +2093,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Wrath of the Gods | (nouvelle) | 1 Wrath of the Dragons, 1 Event Horizon, 5 Ashes of Annihilation, 10 Ascendant Spirit Essence, 1 Rock, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Wrath of the Machines | (nouvelle) | 1 Oil Bottle, 1 Silver Heart, 1 Nameless Rat, 1 Eternal Pillow @ DraedonsForge → 1 |
 | Wrath Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
+| Writings of the Creator | (nouvelle) | 1 Carbon Fiber Fabric, 1 Emperor, 1 Edda, 1 Scroll of Rebirth, 1 Sickly Parchment, 1 Stratosphere, 1 Viral Paper, 1 The Voidlands, 1 Woven Fragments of Destruction, 1 Goozma, 5 Auric Sludge Remnant, 1 Shadowspec Bar, 1 Shadowspec Dye @ ScrollPressTile → 1 |
 | Wulfrum Acrobatics Pack | 10 Wulfrum Bar, 1 Energy Core, 3 Chain @ Anvils → 1 | 30 Wulfrum Bar, 6 Feather, 1 Energy Orb @ Anvils → 1 |
 | Wulfrum Armor | (nouvelle) | 12 Wulfrum Bar, 1 Energy Core @ Anvils → 1 |
 | Wulfrum Axe | (nouvelle) | 14 Wulfrum Bar @ Anvils → 1 |
@@ -1997,7 +2107,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Wulfrum Headgear | (nouvelle) | 5 Wulfrum Bar, 1 Energy Core @ Anvils → 1 |
 | Wulfrum Helm | (nouvelle) | 5 Wulfrum Bar, 1 Energy Core @ Anvils → 1 |
 | Wulfrum Helmet | (nouvelle) | 5 Wulfrum Bar, 1 Energy Core @ Anvils → 1 |
-| Wulfrum Knife | 10 Wulfrum Bar @ Anvils → 1 | 1 Wulfrum Bar @ Anvils → 100 |
 | Wulfrum Leech Dagger | (nouvelle) | 4 Wulfrum Bar @ Anvils → 1 |
 | Wulfrum Leggings | (nouvelle) | 8 Wulfrum Bar, 1 Energy Core @ Anvils → 1 |
 | Wulfrum Lure | 5 Wulfrum Bar, 1 Energy Core @ Anvils → 1 | 1 Navy Fishing Rod, 1 Wulfrum Fishing Pole, 20 Bone, 1 Energy Core @ Anvils → 1 |
@@ -2005,8 +2114,6 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Wulfrum Mining Helmet | (nouvelle) | 1 Wulfrum Hardhat, 1 Wulfrum Lenses @ Anvils → 1 |
 | Wulfrum Scaffold Kit | 10 Wulfrum Bar, 1 Energy Core @ Anvils → 1 | 40 Wulfrum Bar, 10 Desert Feather, 1 Energy Orb @ Anvils → 1 |
 | Wulfrum Scaffold Kit | (nouvelle) | 40 Wulfrum Bar, 1 Graydron, 1 Energy Orb @ Anvils → 99 |
-| Wulfrum Screwdriver | (nouvelle) | 5 Screwdriver, 30 Blood Orb, 5 Vortex Fragment @ AlchemyTable → 5 |
-| Wulfrum Screwdriver | 10 Wulfrum Bar @ Anvils → 1 | 5 Screwdriver, 30 Wulfrum Bar, 5 Vortex Fragment @ Kegs → 5 |
 | Wulfrum Signal Transmitter | (nouvelle) | 5 Wulfrum Bar, 1 Wulfrum Battery @ Anvils → 1 |
 | Wulfrum Staff | (nouvelle) | 12 Wulfrum Bar @ Anvils → 1 |
 | Wulfrum Treasure Pinger | 10 Wulfrum Bar @ main → 1 | 50 Wulfrum Bar, 3 Energy Core, 1 Energy Orb @ Anvils → 1 |
@@ -2028,17 +2135,18 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Zerg Potion | 1 Bottled Water, 2 Purified Gel, 2 Fireblossom @ AlchemyTable → 1 | 1 Bottled Water, 256 Delicious Meat, 1 Demonic Bone Ash @ AlchemyTable → 1 |
 | Zerg Potion | 1 Bottled Water, 5 Blood Orb, 2 Purified Gel @ AlchemyTable → 1 | 1 Bottled Water, 2 Unholy Core, 256 Delicious Meat @ AlchemyTable → 1 |
 | Zotplate | (nouvelle) | 1 Essence of Zot, 3 Obsidian @ Hellforge → 3 |
+| Zotplate Table | (nouvelle) | 8 Zotplate @ WorkBenches → 1 |
+| Zotplate Work Bench | (nouvelle) | 10 Zotplate @ main → 1 |
 | Zweihandromeda | (nouvelle) | 1 Stratus Sphere, 1 Galileo Gladius, 1 Crescent Moon, 1 Night's Gaze, 25 Lumenyl, 37 Depth Cells, 4 Ascendant Spirit Essence, 8 Auric Bar @ CosmicAnvil → 1 |
 
-## Objets de Terraria (166 avec une recette du wiki ; ancienne recette gardée en plus en Calamity++ : 47)
+## Objets de Terraria (170 avec une recette du wiki ; ancienne recette gardée en plus en Calamity++ : 47)
 
-Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), Angel Wings, Anklet of the Wind, Archery Potion (ancienne gardée), Bacon, Battle Potion (ancienne gardée), Bezoar, Black Lens, Blizzard in a Bottle, Bloodbath Dye, Blue Acid Dye, Bug Net, Builder Potion (ancienne gardée), Burning Hades Dye, Calming Potion (ancienne gardée), Celestial Magnet, Chlorophyte Dye, Clay Pot, Cloud in a Bottle (ancienne gardée), Cobalt Shield, Cooked Fish, Crate Potion (ancienne gardée), Dangersense Potion (ancienne gardée), Demon Wings, Enchanted Sword (ancienne gardée), Endurance Potion (ancienne gardée), Fairy Wings, Featherfall Potion (ancienne gardée), Feral Claws, Fire Gauntlet, Fishing Potion (ancienne gardée), Flipper Potion (ancienne gardée), Fogbound Dye, Frog Leg, Frozen Turtle Shell, Gel Dye, Gender Change Potion (ancienne gardée), Gills Potion (ancienne gardée), Glass, Glowing Mushroom Dye, Gravitation Potion (ancienne gardée), Grim Dye, Guide Voodoo Doll, Hades Dye, Hallowed Bar, Hand Warmer, Heartreach Potion (ancienne gardée), Hermes Boots, Hook of Dissonance, Hunter Potion (ancienne gardée), Ice Boomerang, Ice Machine, Ice Mirror, Ice Skates, Infernal Wisp Dye, Inferno Potion (ancienne gardée), Invisibility Potion (ancienne gardée), Ironskin Potion (ancienne gardée), Lava Charm, Leather, Life Crystal, Life Fruit, Lifeforce Potion (ancienne gardée), Lihzahrd Power Cell, Living Flame Dye, Living Ocean Dye, Living Rainbow Dye, Loki's Dye, Love Potion (ancienne gardée), Lucky Horseshoe, Magic Lantern, Magic Mirror, Magic Power Potion (ancienne gardée), Magic Quiver, Mana Regeneration Potion (ancienne gardée), Martian Conduit Plating, Martian Dye, Metal Detector, Midnight Rainbow Dye, Mining Potion (ancienne gardée), Mirage Dye, Money Trough, Muramasa, Music Box, Naughty Present, Negative Dye, Night Owl Potion (ancienne gardée), Night's Edge, Obsidian Rose (ancienne gardée), Obsidian Skin Potion (ancienne gardée), Pharaoh's Mask, Pharaoh's Robe, Phase Dye, Pink Vase, Pixie Dye, Pumpkin Moon Medallion, Purple Ooze Dye, Radar, Rage Potion (ancienne gardée), Recall Potion (ancienne gardée), Red Acid Dye, Reflective Copper Dye, Reflective Dye, Reflective Gold Dye, Reflective Metal Dye, Reflective Obsidian Dye, Reflective Silver Dye, Regeneration Potion (ancienne gardée), Rocket I, Sandstorm in a Bottle (ancienne gardée), Shadow Dye, Shadow Key, Shadowflame Hades Dye, Shifting Sands Dye, Shine Potion (ancienne gardée), Shiny Red Balloon, Shoe Spikes, Shroomite Breastplate, Shroomite Headgear, Shroomite Helmet, Shroomite Leggings, Shroomite Mask, Shuriken, Skiphs' Blood, Sky Mill, Slime Staff, Snow Globe, Sonar Potion (ancienne gardée), Spectre Hood, Spectre Mask, Spectre Pants, Spectre Robe, Spelunker Potion (ancienne gardée), Starfury (ancienne gardée), Stink Potion (ancienne gardée), Stone Block, Summoning Potion (ancienne gardée), Swiftness Potion (ancienne gardée), Target Dummy, Teleportation Potion (ancienne gardée), Temple Key, Terra Blade, Thorns Potion (ancienne gardée), Throwing Knife, Titan Potion (ancienne gardée), Titanium Forge, Truffle Worm, Turtle Helmet, Turtle Leggings, Turtle Scale Mail, Turtle Shell, Twilight Dye, Ultrabright Torch, Umbrella, Unicorn Wisp Dye, Wand of Sparking, Warmth Potion (ancienne gardée), Water Walking Boots, Water Walking Potion (ancienne gardée), Wisp Dye, Wormhole Potion (ancienne gardée), Wrath Potion (ancienne gardée), Zenith
+Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), Angel Wings, Anklet of the Wind, Archery Potion (ancienne gardée), Bacon, Battle Potion (ancienne gardée), Bezoar, Black Lens, Blizzard in a Bottle, Bloodbath Dye, Blue Acid Dye, Bug Net, Builder Potion (ancienne gardée), Burning Hades Dye, Calming Potion (ancienne gardée), Celestial Magnet, Chlorophyte Dye, Clay Pot, Cloud in a Bottle (ancienne gardée), Cobalt Shield, Cooked Fish, Crate Potion (ancienne gardée), Dangersense Potion (ancienne gardée), Demon Wings, Enchanted Sword (ancienne gardée), Endurance Potion (ancienne gardée), Fairy Wings, Featherfall Potion (ancienne gardée), Feral Claws, Fire Gauntlet, Fishing Potion (ancienne gardée), Flask of Fire, Flipper Potion (ancienne gardée), Fogbound Dye, Frog Leg, Frozen Turtle Shell, Gel Dye, Gender Change Potion (ancienne gardée), Gills Potion (ancienne gardée), Glass, Glowing Mushroom Dye, Gravitation Potion (ancienne gardée), Grim Dye, Guide Voodoo Doll, Hades Dye, Hallowed Bar, Hand Warmer, Heartreach Potion (ancienne gardée), Hermes Boots, Hook of Dissonance, Hunter Potion (ancienne gardée), Ice Boomerang, Ice Machine, Ice Mirror, Ice Skates, Infernal Wisp Dye, Inferno Potion (ancienne gardée), Invisibility Potion (ancienne gardée), Ironskin Potion (ancienne gardée), Lava Charm, Leather, Life Crystal, Life Fruit, Lifeforce Potion (ancienne gardée), Lihzahrd Power Cell, Living Flame Dye, Living Ocean Dye, Living Rainbow Dye, Loki's Dye, Love Potion (ancienne gardée), Lucky Horseshoe, Magic Lantern, Magic Mirror, Magic Power Potion (ancienne gardée), Magic Quiver, Mana Regeneration Potion (ancienne gardée), Martian Conduit Plating, Martian Dye, Metal Detector, Midnight Rainbow Dye, Mining Potion (ancienne gardée), Mirage Dye, Money Trough, Muramasa, Music Box, Naughty Present, Negative Dye, Night Owl Potion (ancienne gardée), Night's Edge, Obsidian Rose (ancienne gardée), Obsidian Skin Potion (ancienne gardée), Pharaoh's Mask, Pharaoh's Robe, Phase Dye, Pink Vase, Pixie Dye, Pumpkin Moon Medallion, Purple Ooze Dye, Radar, Rage Potion (ancienne gardée), Recall Potion (ancienne gardée), Red Acid Dye, Reflective Copper Dye, Reflective Dye, Reflective Gold Dye, Reflective Metal Dye, Reflective Obsidian Dye, Reflective Silver Dye, Regeneration Potion (ancienne gardée), Rocket I, Sandstorm in a Bottle (ancienne gardée), Shadow Dye, Shadow Key, Shadowflame Hades Dye, Shifting Sands Dye, Shine Potion (ancienne gardée), Shiny Red Balloon, Shoe Spikes, Shroomite Breastplate, Shroomite Headgear, Shroomite Helmet, Shroomite Leggings, Shroomite Mask, Shuriken, Skiphs' Blood, Sky Mill, Slime Gun, Slime Staff, Snow Globe, Sonar Potion (ancienne gardée), Sparkle Slime Balloon, Spectre Hood, Spectre Mask, Spectre Pants, Spectre Robe, Spelunker Potion (ancienne gardée), Starfury (ancienne gardée), Stink Potion (ancienne gardée), Stone Block, Summoning Potion (ancienne gardée), Swiftness Potion (ancienne gardée), Target Dummy, Teleportation Potion (ancienne gardée), Temple Key, Terra Blade, The Destroyer, Thorns Potion (ancienne gardée), Throwing Knife, Titan Potion (ancienne gardée), Titanium Forge, Truffle Worm, Turtle Helmet, Turtle Leggings, Turtle Scale Mail, Turtle Shell, Twilight Dye, Ultrabright Torch, Umbrella, Unicorn Wisp Dye, Wand of Sparking, Warmth Potion (ancienne gardée), Water Walking Boots, Water Walking Potion (ancienne gardée), Wisp Dye, Wormhole Potion (ancienne gardée), Wrath Potion (ancienne gardée), Zenith
 
 ## Noms introuvables (par nombre de recettes bloquées)
 
-- objet : Auric Sludge Remnant — 2
+- objet : Onyx Gun Parts — 3
 - objet : Crab — 2
-- objet : Onyx Gun Parts — 2
 - objet : Abandoned Bronze Platform — 1
 - objet : Alien Biomass — 1
 - objet : Aquatic Biomass — 1
@@ -2047,20 +2155,7 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Desolace — 1
 - objet : Exotic Bundle of Balloons — 1
 - objet : Goomageddon (Lore) — 1
-- objet : Goozma (Lore) — 1
-- objet : Green Demon Head — 1
-- objet : HPST "Malign" — 1
 - objet : Infested Paper — 1
 - objet : Insect Biomass — 1
-- objet : Musket Undertaker — 1
-- objet : Ogsculian Burrower Banner — 1
-- objet : Profusion (Lore) — 1
-- objet : Q.C.S.T.T. — 1
-- objet : Sanctified Spark — 1
-- objet : Sharanga — 1
 - objet : Spirit of the Nightmare — 1
-- objet : The Exosphere (Lore) — 1
-- objet : The Starborn Moth (Lore) — 1
-- objet : The Wulfrum Excavator (Lore) — 1
 - objet : Visceral Biomass — 1
-- objet : XO-Tell — 1

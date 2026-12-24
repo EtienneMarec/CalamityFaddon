@@ -2,62 +2,49 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (40)
+## PNJ (38)
 
-- Aetherial Guardian, Olistene
 - Amazon
-- Arc
+- Amazon Prime
 - Artificial Sentience System, AX-P03
 - Birdest Up, Kulu-Yharon-Ku
-- Catfish (enemy)
 - Cinder
+- Conquest
 - Cyrogen
+- Cyrogen's Shield
+- Death
+- Derellect Plug
 - Dihidrogen Monoxide
 - Disgusting Creature: Dron
-- Dragon
 - DWN-∞, Zero
-- Empyreon
+- Famine
 - Fatal Circuit
-- Garon
-- Giant Skeleton
+- Glacier
 - Godseeker, Yharim
-- Goozma
-- Green Phantom
-- Lav'e Rugamarius
-- Mechawyrm
-- Mega Flocko
+- Horseslime Apparition
+- Horseslime Barrier
 - Monstro
+- Necroghast
+- Necroplasm
 - Nihil, the Fathomless Seeker
 - Poobis Prime
-- Profusion, the Viral God
 - Provig
 - Serial Designation N
 - Soul of the Eternal Intellect of Infinite Verboten Knowledge
-- The Cauldron
-- The Fallen Ascended Master, Xeroc
+- The Guardian Archer
 - The Rot
-- The Starborn Moth
-- The Unimaginable Deity, Yald'xoroath
-- Twisted Tyrant, Bizhaarim
 - Vision of the Tyrant
 - Void Hydra
+- War
+- Wulfrum Megamechwyrm Body
+- Wulfrum Megamechwyrm Head
+- Wulfrum Megamechwyrm Tail
 - XB-10 HuY
-- XC-39 "Oizys"
+- XC-39 Oizys
 - Youkai Miko
 
-## Objets (14)
+## Objets (3)
 
-- AAMG "Disperse"
 - Bloodinator 1
-- Deadflower
-- Divine Hunters Staff
 - Edgeterrence
-- Genisis
-- God's Paranoia
-- HPST "Malign"
-- Onyx Overlord's Gunsaw
-- OPFT "Sublimate"
-- P.G.D.R.
-- Plagued Minecart
-- Rusty Flamethrower
 - UserGrahkon/Sandbox
