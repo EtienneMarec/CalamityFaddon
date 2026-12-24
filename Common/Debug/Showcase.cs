@@ -80,6 +80,11 @@ namespace CalamityFandom.Common.Debug
         public float Zoom { get; set; } = 1f;
         /// <summary>Right clicks on the target every second (accessories with a right click).</summary>
         public bool RightClick { get; set; }
+        /// <summary>Buff given at the start (class name), mostly for a pet or a minion.</summary>
+        public string Buff { get; set; }
+        /// <summary>Furniture placed on the ground under the start, between two chests, then right clicked with this item in the inventory.</summary>
+        public string Place { get; set; }
+        public string PlaceItem { get; set; }
         public bool HidePlayer { get; set; }
         public bool Ui { get; set; }
     }
@@ -380,6 +385,11 @@ namespace CalamityFandom.Common.Debug
             player.velocity = Vector2.Zero;
             camera = anchor;
 
+            if (scene.Buff != null)
+                player.AddBuff(ModContent.Find<ModBuff>(scene.Buff.Contains('/') ? scene.Buff : "CalamityFandom/" + scene.Buff).Type, 36000);
+            if (scene.Place != null)
+                PlaceFurniture(player, scene, x);
+
             target = -1;
             targetType = 0;
             float side = 1f;
@@ -455,6 +465,28 @@ namespace CalamityFandom.Common.Debug
                     if (Main.tile[x, y].HasTile && Main.tile[x, y].TileType == type)
                         return (x, y - height);
             throw new InvalidOperationException($"no {name} tile in this world");
+        }
+
+        private static void PlaceFurniture(Player player, ShowcaseScene scene, int x)
+        {
+            int y = Ground(x);
+            for (int i = x - 14; i <= x + 14; i++)
+                for (int j = y - 12; j <= y; j++)
+                {
+                    if (j < y)
+                        WorldGen.KillTile(i, j, noItem: true);
+                    else
+                        WorldGen.PlaceTile(i, j, TileID.GrayBrick, mute: true, forced: true);
+                }
+            foreach (int offset in new[] { -10, 9 })
+                WorldGen.PlaceChest(x + offset, y - 1);
+            int type = ModContent.Find<ModTile>(scene.Place.Contains('/') ? scene.Place : "CalamityFandom/" + scene.Place).Type;
+            WorldGen.PlaceObject(x, y - 1, type, mute: true);
+            bool placed = Main.tile[x, y - 1].HasTile && Main.tile[x, y - 1].TileType == type;
+            if (scene.PlaceItem != null)
+                player.inventory[1].SetDefaults(FindItem(scene.PlaceItem));
+            bool clicked = placed && TileLoader.RightClick(x, y - 1);
+            Send('L', $"{scene.Place}: placed {placed}, right click {clicked}, item left {!player.inventory[1].IsAir}");
         }
 
         private static int FindNpc(string name)
