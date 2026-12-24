@@ -11,7 +11,7 @@
 }}
 
 
-The '''Mobilite Core''' is a craftable [[covering]] that provides a 25 tile dash which deals massive damage.
+The '''Mobilite Core''' is a craftable [[covering]] that provides a 25 tile dash which deals massive damage: ramming an enemy deals 100 [[melee]] damage, knocks it back and makes the player immune to damage for a quarter of a second.
 
 == Crafting ==
 === Recipe ===

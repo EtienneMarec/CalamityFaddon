@@ -13,7 +13,7 @@
 | element1 = Smash
 }}
 
-The '''Reefclaw Hamaxe''' is a craftable [[Pre-Hardmode]] [[hammer]].
+The '''Carapace Hammer''' is a craftable [[Pre-Hardmode]] [[hammer]] with 60% hammer power, crafted from [[Victide Bar]]s.
 
 {{Modifier|harvest}}
 

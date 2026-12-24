@@ -14,6 +14,10 @@
 |auto=yes
 |stack=1}}
 
+The '''Wisdom of Survival''' is a craftable Epilogue [[magic weapon]]. It slowly casts a large water orb that passes through enemies and blocks for 2 seconds, hitting them several times. The orb then bursts into 6 smaller homing drops which each deal 25% of the weapon's damage.
+
+{{modifier|magic}}
+
 ==Crafting ==
 
 ===Recipe===

@@ -14,7 +14,7 @@
 | element1 = Smash
 }}
 
-The '''Wulfrum Hammer''' is a craftable [[Pre-Hardmode]] [[hammer]].
+The '''Wulfrum Hammer''' is a craftable [[Pre-Hardmode]] [[hammer]], crafted from [[Wulfrum Bar]]s. With 45% hammer power, it is one of the first hammers that can be obtained.
 
 {{modifier|harvestalt}}
 

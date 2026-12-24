@@ -20,7 +20,7 @@
 | element1 = Slash
 | element2 = Magic
 |name=Scintilla Shredder}}
-The '''Elemental Shredder''' is a craftable Godseeker Mode [[ranged weapon]]. Holding left click will charge the saw, which will causes it to spin. Letting go of left click shoots out the saw, which shoots out blasts with slightly homing properties. The saw will return to the player after a short period of time. If left click is not let go, the saw will still do contact damage and shoot out blasts. Right-clicking while the saw is launched will call it with increased velocity. When the saw returns to the player, it causes an explosion and shoots out 6 blasts. This ability has a cooldown of 10 seconds.
+The '''Elemental Saw Launcher''' is a craftable Godseeker Mode [[ranged weapon]]. Holding left click will charge the saw, which will causes it to spin. Letting go of left click shoots out the saw, which shoots out blasts with slightly homing properties. The saw will return to the player after a short period of time. If left click is not let go, the saw will still do contact damage and shoot out blasts. Right-clicking while the saw is launched will call it with increased velocity. When the saw returns to the player, it causes an explosion and shoots out 6 blasts. This ability has a cooldown of 10 seconds.
 
 {{Modifier|ranged}}
 

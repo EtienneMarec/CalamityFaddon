@@ -15,7 +15,7 @@
 }}
 
 
-'''Blazing Powder''' is a craftable [[Hardmode]] [[coverings|covering]] that creates an astral fireball every other ranged attack.
+'''Blazing Powder''' is a craftable [[Hardmode]] [[coverings|covering]] that creates an astral fireball every other ranged attack. The fireball is thrown toward the cursor and deals 25 ranged damage, which increases with the ranged damage bonuses of the player.
 
 == Crafting ==
 === Recipe ===

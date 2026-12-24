@@ -23,7 +23,7 @@
 }}
 {{summoned|Fakenado|type=minion}}
 
-The '''Sand Sharknado Staff''' is a craftable [[summon weapon]]. Upon use, it summons a fakenado to fight for you by firing miniature high-velocity shark plushies at nearby enemies.
+The '''Fakenado Staff''' is a craftable [[summon weapon]]. Upon use, it summons a fakenado to fight for you by firing miniature high-velocity shark plushies at nearby enemies.
 
 {{Modifier|summon}}
 

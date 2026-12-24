@@ -17,7 +17,7 @@
 }}
 }}
 
-The '''Aquatic Shardtone''' is a [[Hardmode]] [[Equipment|covering]] that drops from [[The Forbidden Lantern]]. While equipped, it provides the following effects: 
+The '''Aquatic Shardstone''' is a [[Hardmode]] [[Equipment|covering]] that drops from [[The Forbidden Lantern]]. While equipped, it provides the following effects: 
 *Hitting an enemy will cause a shadow shatter to appear from its body.
 **If the player continuous to damage the enemy, the shadow shatter will slowly grow, linearly increasing its strength. However, if the enemy is killed or the player stops attacking it for 1 second, the shadow shatter will quickly burst out of the enemy.
 **Compared to most [[minions]], the shadow shatter has a unique health value, which is equal to the amount of damage the player has dealt to the enemy it burst out. If the enemy was killed, the shadow shatter will have extra 15% health. Additionally, it has 15 [[defense]] and 7% [[Damage Reduction|damage reduction]]. Each ram will deal 33% of its maximum HP with no chance for a critical strike. There can be only 4 shadow shatters present at the same time.

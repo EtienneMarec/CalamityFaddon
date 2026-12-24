@@ -12,7 +12,7 @@
 | use = 14
 }}
 
-'''Reinforced Acidplate Wall''' is a background [[wall]] crafted with [[Reinforced Acidplate]].
+'''Reinforced Noctiplate Wall''' is a background [[wall]] crafted with [[Reinforced Noctiplate]].
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

@@ -9,7 +9,7 @@
 | hardmode = yes
 }}
 
-The '''Shattered Gar''' is a [[grab bag]]-type [[Fishing|fish]] that can be caught in the [[Sunken Sea]] after [[The Forbidden Lantern]] has been defeated. When opened, the player will receive between 2 to 5 [[Shatterite Ore]].
+The '''Shattered Carp''' is a [[grab bag]]-type [[Fishing|fish]] that can be caught in the [[Sunken Sea]] after [[The Forbidden Lantern]] has been defeated. When opened, the player will receive between 2 to 5 [[Shatterite Ore]].
 
 == Drops ==
 {| class="terraria"

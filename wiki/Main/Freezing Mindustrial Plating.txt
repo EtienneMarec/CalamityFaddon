@@ -16,7 +16,7 @@
 | epilogue = yes
 }}
 
-'''Reinforced Freezeplate''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [[block]].
+'''Freezing Mindustrial Plating''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [[block]].
 
 == Crafting ==
 === Recipe ===

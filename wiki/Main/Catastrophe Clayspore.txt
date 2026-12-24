@@ -30,7 +30,7 @@
 | mana = 8
 }}
 
-The '''Catastophe Clayspore''' is a craftable [[Hardmode]] [[wand]]. When used it fires out one of three damaging projectiles, which will inflict numerous [[debuffs]] on hit, depending on their color.
+The '''Catastrophe Clayspore''' is a craftable [[Hardmode]] [[wand]]. When used it fires out one of three damaging projectiles, which will inflict numerous [[debuffs]] on hit, depending on their color.
 
 {{modifier|magic}}
 

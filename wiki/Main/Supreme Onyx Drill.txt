@@ -14,7 +14,7 @@
 | sell = {{value|5}}
 }}
 
-The '''Supreme Drill''' is a craftable Epilogue [[drill]]. It can mine blocks up to {{item|Thorium Ore}}
+The '''Supreme Onyx Drill''' is a craftable Epilogue [[drill]]. It has 400% pickaxe power and 3 blocks of additional reach, and can mine blocks up to {{item|Thorium Ore}}.
 
 {{Modifier|harvest}}
 

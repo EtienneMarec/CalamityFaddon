@@ -29,7 +29,7 @@
 | element2 = Slash
 }}
 
-The '''Catastophe Clayscore''' is a craftable [[Hardmode]] [[bow]]. When used, it fires out one of three damaging projectiles, which will inflict numerous [[debuffs]] on hit, depending on their color.
+The '''Catastrophe Clayscore''' is a craftable [[Hardmode]] [[bow]]. When used, it fires out one of three damaging projectiles, which will inflict numerous [[debuffs]] on hit, depending on their color.
 
 {{modifier|ranged}}
 

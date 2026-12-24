@@ -19,7 +19,7 @@
 }}
 {{Item drops infobox
 | Any [[Surface]] enemy |1|0.5%}}
-'''Cent Striker''' is a [[Pre-Hardmode]] [[ranged weapon]]. Its just a normal coin shooter.
+'''Cent Striker''' is a [[Pre-Hardmode]] [[ranged weapon]]. It's just a normal coin shooter: it uses coins as [[ammunition]] and has no damage of its own, so its damage only depends on the coins used.
 
 {{modifier|ranged}}
 

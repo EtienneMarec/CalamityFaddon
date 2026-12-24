@@ -16,7 +16,7 @@
 | element1 = Stab
 }}
 
-The '''Palladium Dartshooter''' is a craftable [[Hardmode]] [[Dart guns|dart gun]] that fires 2 darts at a time. it can later be upgraded into the [[Earthshooter]]
+The '''Palladium Dartshooter''' is a craftable [[Hardmode]] [[Dart guns|dart gun]] that fires 2 darts at a time. It can later be upgraded into the [[Earthshooter]]
 {{Modifier|ranged}}
 
 == Crafting ==

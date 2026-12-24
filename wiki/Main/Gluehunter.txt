@@ -21,7 +21,7 @@
 | element2 = Water
 | element3 = Dark
 }}
-The '''Gluehanter''' is a craftable Post-[[Purgatory Arbiter, Umbrus]] [[gun]]. It slowly fires high velocity homing bullets.
+The '''Gluehunter''' is a craftable Post-[[Purgatory Arbiter, Umbrus]] [[gun]]. It slowly fires high velocity bullets which home in on enemies within about 56 blocks and inflict [[Evercold]] for 5 seconds. The bullets keep the effects of the ammunition used.
 
 == Crafting ==
 === Recipes ===

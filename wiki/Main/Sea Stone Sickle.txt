@@ -9,7 +9,7 @@
 | sell = {{value|0|0|0|2}}
 | research = 1
 }}
-The '''Sea Stone Sickle''' is a craftable [[Melee weapons|Melee weapon]]. 
+The '''Sea Stone Sickle''' is a craftable [[Pre-Hardmode]] [[Melee weapons|melee weapon]]. It is swung like a [[sword]] and does not swing automatically by itself. 
 
 == Crafting ==
 === Recipe ===

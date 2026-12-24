@@ -13,7 +13,7 @@
 | hardmode = yes
 | element1 = Magic
 | element2 = Stab
-}}The '''Titanium Drill''' is a [[Hardmode]] [[drill]], and is part of the set of items crafted with Catastrophe Clay Ore. it shares statistics with the Titanium Drill. Similarly to most drills, it cannot be reforged with size, speed, or [[knockback]] [[modifiers]].
+}}The '''Catastrophe Claybore''' is a [[Hardmode]] [[drill]], and is part of the set of items crafted with Catastrophe Clay Ore. it shares statistics with the Titanium Drill. Similarly to most drills, it cannot be reforged with size, speed, or [[knockback]] [[modifiers]].
 
 It can mine all blocks before [[Chlorophyte Ore]] and [[Lihzahrd Brick]]s.
 ==Crafting==

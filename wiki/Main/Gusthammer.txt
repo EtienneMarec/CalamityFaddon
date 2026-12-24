@@ -14,7 +14,7 @@
 | element1 = Smash
 }}
 
-The '''Gusthammer''' is a craftable [[Pre-Hardmode]] [[hammer]].
+The '''Gusthammer''' is a craftable [[Pre-Hardmode]] [[hammer]] with 70% hammer power. It is the hammer counterpart of the [[Windslasher]].
 
 {{Modifier|harvest}}
 == Crafting ==

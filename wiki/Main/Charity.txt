@@ -18,7 +18,7 @@
 | debufftip = Drop more money on death
 | element1 = Stab
 }}
-'''Charity''' is a [[Hardmode]] [[ranged weapon]]. Its just a normal coin shooter.
+'''Charity''' is a [[Hardmode]] [[ranged weapon]]. It's just a coin shooter: it uses coins as [[ammunition]]. It adds 15 damage to Copper Coins, 60 to Silver Coins, 240 to Gold Coins and 960 to Platinum Coins, and is faster than the [[Cent Striker]].
 
 {{modifier|ranged}}
 

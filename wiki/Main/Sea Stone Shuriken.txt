@@ -11,7 +11,7 @@
 | sell = {{value|0|0|0|2}}
 | research = 99
 }}
-'''Sea Stone Shurikens''' are craftable, consumable [[throwing weapon]]s that can pierce up to 2 [[enemies]]. 
+'''Sea Stone Shurikens''' are craftable, consumable [[throwing weapon]]s that can pierce up to 2 [[enemies]]. A thrown shuriken has a 25% chance to be dropped when it breaks. 
 
 == Crafting ==
 === Recipe ===

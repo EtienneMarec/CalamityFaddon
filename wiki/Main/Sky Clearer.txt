@@ -26,7 +26,7 @@
 | element1 = Holy
 | element2 = Water
 }}
-The '''Sky Clearer''' is a craftable Post-[[Purgatory Arbiter, Umbrus]] [[gun]]. It slowly fires homing bullets that explode into 3 more once they hit anything.
+The '''Sky Clearer''' is a craftable Post-[[Purgatory Arbiter, Umbrus]] [[gun]]. It turns any bullet into a homing bullet that explodes into 3 more once they hit anything.
 
 == Crafting ==
 === Recipe ===

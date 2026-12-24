@@ -18,7 +18,7 @@
 | element2 = Stab
 }}
 
-The '''True Excalibur Shortsword''' is a craftable [[Hardmode]] [[shortsword]] that autoswings. On each swing, it fires a projectile that pierces twice before stopping on the third [[enemy]]. The projectile only moves horizontally to the left or right.
+The '''True Caliburn''' is a craftable [[Hardmode]] [[shortsword]] that autoswings. On each swing, it fires a projectile that pierces twice before stopping on the third [[enemy]]. The projectile only moves horizontally to the left or right.
 
 {{modifier|melee}}
 

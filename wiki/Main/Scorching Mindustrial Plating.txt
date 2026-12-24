@@ -16,7 +16,7 @@
 | epilogue = yes
 }}
 
-'''Reinforced Redplate''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [[block]].
+'''Scorching Mindustrial Plating''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [[block]].
 
 == Crafting ==
 === Recipe ===

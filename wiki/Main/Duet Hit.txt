@@ -36,7 +36,7 @@
 }}
 
 
-The '''Duel Hit''' is a [[Hardmode]] [[whip]] that, upon striking an enemy, creates temporary snowflakes that chases nearby enemies, dealing 20 damage and inflicting debuffs to them on contact. The summoned snowflakes ignores 30 enemy [[defense]]. If a snowflake is already summoned, attacking with the whip will reset its timer instead of creating a new one. 
+The '''Duet Hit''' is a [[Hardmode]] [[whip]] that, upon striking an enemy, creates temporary snowflakes that chases nearby enemies, dealing 20 damage and inflicting debuffs to them on contact. The summoned snowflakes ignores 30 enemy [[defense]]. If a snowflake is already summoned, attacking with the whip will reset its timer instead of creating a new one. 
 
 
 == Crafting ==

@@ -19,7 +19,7 @@
 |{{summoned|Blue Fairy|type=minion}}
 |}
 
-'''Lunerspectre Tracers''' are Godseeker Mode [[Equipment|covering]] that is an upgrade to [[Shatterspectre Tracers]]. They are considered a side-grade to [[Seraph Tracers]]. While equipped, they provide the following effects:
+'''Lunarspectre Tracers''' are Godseeker Mode [[Equipment|covering]] that is an upgrade to [[Shatterspectre Tracers]]. They are considered a side-grade to [[Seraph Tracers]]. While equipped, they provide the following effects:
 
 *12 [[defense]]
 *5 increased life regen (2.5 HP/s)

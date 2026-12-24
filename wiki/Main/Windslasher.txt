@@ -13,7 +13,7 @@
 | toolspeed = 16
 }}
 
-The '''Windslasher''' is a craftable [[Pre-Hardmode]] [[axe]].
+The '''Windslasher''' is a craftable [[Pre-Hardmode]] [[axe]] with 125% axe power. It is the axe counterpart of the [[Gusthammer]].
 
 {{Modifier|harvest}}
 == Crafting ==

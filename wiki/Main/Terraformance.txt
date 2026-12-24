@@ -7,7 +7,7 @@
 | stack = 1
 | hardmode = yes
 }}
-The '''Nightform''' is a [[Hardmode]] [[coverings|covering]], it increases the players max mana by 25% .
+The '''Terraformance''' is a craftable [[Hardmode]] [[coverings|covering]] that increases the player's maximum mana by 25% at any time, unlike the [[Nightform]] which only works at night.
 
 == Crafting ==
 === Recipe ===

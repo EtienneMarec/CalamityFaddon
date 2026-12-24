@@ -1,9 +1,9 @@
 {{distinguish|Leeching Dagger|a shortsword dropped by The Hive Mind}} 
 {{item infobox | type = Weapon | tooltip = Drains a percentage of enemy health on hit<br/>Cannot inflict critical hits<br/>Shortflurry attacks make the weapon unconsumable for 3 seconds | damage = 1 | damagetype = melee | use = 56 | knockback = 0 | auto = yes | stack = 999 | rare = 1 | sell = {{value|0|0|10}}
 | element1 = Stab | element2 = Machine }} 
-[[File:Wulfrum Leech Dagger (demo).gif|frame|Wulfrum Leeching Dagger in action. Note the differing damage values between the [[Shark]] and the [[Perforator Cyst]].]]
+[[File:Wulfrum Leech Dagger (demo).gif|frame|Wulfrum Leech Dagger in action. Note the differing damage values between the [[Shark]] and the [[Perforator Cyst]].]]
 
-The '''Wulfrum Leeching Dagger''' is a consumable Pre-[[Hardmode]] [[shortsword]] crafted with [[Wulfrum Bar]]s. It always deals 1 damage to enemies, regardless of any modifiers or attack boosts the player may have, and it cannot inflict critical hits. Whenever an enemy is struck with this weapon, their health is decreased by 0.5% of their max health, ignoring all defense and damage reduction. Upon hitting an enemy with the weapon, it breaks. 
+The '''Wulfrum Leech Dagger''' is a consumable Pre-[[Hardmode]] [[shortsword]] crafted with [[Wulfrum Bar]]s. It always deals 1 damage to enemies, regardless of any modifiers or attack boosts the player may have, and it cannot inflict critical hits. Whenever an enemy is struck with this weapon, their health is decreased by 0.5% of their max health, ignoring all defense and damage reduction. Upon hitting an enemy with the weapon, it breaks. 
 
 When the weapon's [[Shortstrike]] ability activates, the weapon becomes unconsumable for the next 3 seconds.
 

@@ -30,7 +30,7 @@
 | element2 = Stab
 }}
 
-The '''Doctrine Spear''' is a craftable Godseeker Mode [[spear]]. It fires 4 orbs that inflict different debuffs.
+The '''Doctrine Spear''' is a craftable Godseeker Mode [[spear]]. Each thrust also fires 4 homing orbs that pass through blocks. Each orb inflicts a different debuff for 3 seconds: [[Plague]], [[Brimstone Flames]], [[tgc:Frostburn|Frostburn]] and [[tgc:Ichor (debuff)|Ichor]].
 
 
 == Projectile Types ==

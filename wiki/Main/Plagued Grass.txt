@@ -11,7 +11,7 @@
 | hardmode = yes
 }}
 
-'''Plagued Stone''' is an [[Unobtainable features|unobtainable]] [[Hardmode]] [[block]] which replaces [[tgc:Grass|Jungle Grass]] in the [[Plagued Jungle]] [[biome]] upon its creation.
+'''Plagued Grass''' is an [[Unobtainable features|unobtainable]] [[Hardmode]] [[block]] which replaces [[tgc:Grass|Jungle Grass]] in the [[Plagued Jungle]] [[biome]] upon its creation.
 
 {{Master Template Tiles
 | show-main = yes

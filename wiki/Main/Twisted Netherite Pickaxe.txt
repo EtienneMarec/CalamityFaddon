@@ -21,7 +21,7 @@
 | element2 = stab
 }}
 
-The '''Twisted Netherite Shovel''' is a craftable Godseeker Mode [[pickaxe]] that inflicts the [[Wither]] debuff on hit. It can mine up to [[Auric Ore]].
+The '''Twisted Netherite Pickaxe''' is a craftable Godseeker Mode [[pickaxe]] that inflicts the [[Wither]] debuff on hit. It can mine up to [[Auric Ore]].
 
 {{modifier|harvest}}
 

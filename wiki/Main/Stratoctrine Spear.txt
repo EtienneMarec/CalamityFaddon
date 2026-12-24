@@ -21,7 +21,7 @@
 | element2 = Stab
 }}
 
-The '''Stratoctrine Spear''' is a craftable Godseeker Mode [[spear]]. It creates 2 flying blades that inflict moon burnt.
+The '''Stratoctrine Spear''' is a craftable Godseeker Mode [[spear]]. Each thrust also creates 2 flying blades which deal half of its damage, home in on enemies for 3 seconds, hit up to twice and inflict [[Nightwither]] (Moon Burnt) for 3 seconds.
 
 
 == Projectile Types ==

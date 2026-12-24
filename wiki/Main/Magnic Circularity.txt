@@ -27,7 +27,7 @@
 }}
 
 
-The '''Magnic Circularity''' is an Epilogue [[yoyos|yo-yo]] that pulls enemies closer to it.
+The '''Magnic Circularity''' is an Epilogue [[yoyos|yo-yo]] that pulls enemies closer to it. It attracts every enemy within about 19 blocks, except [[bosses]] and enemies immune to [[knockback]], and inflicts [[Ancient Astral Blight]] for 4 seconds on hit. It can stay out indefinitely.
 
 {{modifier|melee}}
 

@@ -9,7 +9,7 @@
 }}
 {{item drops infobox|
 [[Wall of Flesh]]|1|100%}}
-The '''Nightform''' is a [[Hardmode]] [[coverings|covering]], it increases the players max mana by 25% during Nighttime
+The '''Nightform''' is a [[Hardmode]] [[coverings|covering]], it increases the player's maximum mana by 25% during nighttime. The [[Terraformance]] gives the same bonus at any time.
 
 == Crafting ==
 
