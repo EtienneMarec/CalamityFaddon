@@ -486,6 +486,20 @@
      ]
     }
    ]
+  },
+  "CalamityMod/SupremeCalamitas": {
+   "full": true,
+   "color": "FFA500",
+   "lines": [
+    {
+     "on": "final",
+     "text": "Fine... things are about to get calamitous!"
+    },
+    {
+     "on": "finalAgain",
+     "text": "Do you think you can survive my final calamity once more?"
+    }
+   ]
   }
  }
 }

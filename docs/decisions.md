@@ -8501,7 +8501,14 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
   Rien pendant la Boss Rush ni quand le boss est apprivoisé. « After the first attack » d'Umbrus : 10 s. Couleurs choisies. Les trois phrases de mort d'Umbrus se suivent à 3 s.
 - Pas fait : voix d'Umbrus (aucun son), phrase de Yharon pour le Yharic Orb, rage du Devourer (Calamity n'a pas cet état).
 - Supreme Calamitas dans un monde For the Worthy (Full Fandom, `worthy` de `WikiData/messages.json`) : les deux phrases du cinquième bullet hell sont dites.
-  Pas fait : l'attaque de 6 % de vie (section « On the For the worthy seed » de sa page, une dizaine d'étapes) et ses deux phrases, à faire dans un lot à part.
+- Supreme Calamitas dans un monde For the Worthy (Full Fandom, `Common/Legacy/SupremeCalamitasWorthy.cs`), section « On the For the worthy seed » :
+  - Attaque de 6 % de vie : étapes et durées de la page (76 s). **[technique]** L'IA de Calamity reste dans son état d'incantation (arène,
+    invincibilité), les tirs viennent de nous. Sepulcher meurt sans cœur : un cœur invisible et intouchable le garde en vie.
+  - **[choix]** Anneaux de 12 Brimstone Darts ; tirs du ciel au rythme du cinquième bullet hell ; ses propres tirs : un Hellblast visé toutes les 80 images,
+    au-dessus du joueur ; frères : une image sur deux (tout à demi-vitesse). Un gros coup qui la passe sous 6 % la remonte à 6 %. Pas pendant le Boss Rush.
+  - Projectiles tirés par elle et ses serviteurs : vitesse x 1,5 (pas les éclats des Fireblasts et Gigablasts). Arène de 91 x 88 blocs, agrandie ou réduite selon la phase
+    comme chez Calamity. Champ de force 30 % plus petit, taille normale pendant une charge.
+  - Écarté : « only if you have Yharim's eye equipped » (le combat ne pourrait plus finir) : phrase retirée de la page.
 
 ### Répliques des PNJ de ville (24/12, `WikiData/town_quotes.json`, `Common/WikiData/WikiTownLines.cs`)
 

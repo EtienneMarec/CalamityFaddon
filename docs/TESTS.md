@@ -3664,6 +3664,8 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] XP-00 Hypnos (les deux modes) : quatre phrases de Draedon la première fois, « Proceed when ready. » s'il est déjà vaincu ; deux au début de la phase 2, quatre à sa mort.
 - [ ] Adult Eidolon Wyrm (Full Fandom) : une phrase à l'arrivée, puis à 80, 60, 40, 20, 5 et 1 % de vie.
 - [ ] Supreme Calamitas dans un monde For the Worthy : au cinquième bullet hell, « The problem is not your brother. The problem is your cousin. ».
+- [ ] Même combat, à 6 % de vie : elle dit « Fine... things are about to get calamitous! », devient invincible 76 s (anneaux de fléchettes, Maelstrom, Sepulcher, les
+      deux frères au ralenti, dix Soul Seekers, crânes), puis tout disparaît et le combat finit normalement. Arène nettement plus petite dès le début.
 
 ## Décisions en attente (pas des tests)
 

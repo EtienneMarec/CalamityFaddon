@@ -221,6 +221,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 *Supreme Calamitas will emit an extremely loud sound randomly if the game detects that headphones or another audio device is plugged in, giving the player the "Tinnitus" debuff in real life.
 
 === On the For the worthy seed ===
+''These changes only apply in [[Fandom Accuracy|Full Fandom]].''
 
 * All projectiles summoned by Supreme Calamitas and her minions move 50% faster.
 * Supreme Calamitas’s shield is 30% smaller, except during a dash attack, in which it reverts to its normal size temporarily.
@@ -239,7 +240,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 *** 5 seconds later, a ring of 10 Supreme Soul Seekers attack alongside Supreme Calamitas. They are invincible.
 *** 5 seconds later, Brimstone Flame Skulls will start spawning.
 *** 15 seconds later, all of Supreme Calamitas’s attacks will cease and all of her minions will vanish.
-** The end of the fight will proceed as usual, with Supreme Calamitas becoming vulnerable again at 6% HP, but only if you have Yharim's eye equipped.
+** The end of the fight will proceed as usual, with Supreme Calamitas becoming vulnerable again at 6% HP.
 
 === Summons ===
 {{infobox wrapper|direction = row|float = none
