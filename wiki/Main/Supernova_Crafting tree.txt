@@ -229,10 +229,10 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 *** {{item|Sulphurous Sand}} × 20
 *** {{item|Crocodile Scale}} × 10
 ** {{item|Celestial Nuke}} × 1 <small>([[Ancient Manipulator]])</small>
-*** {{item|Shock Grenade}} × 200 <small>([[Work Bench]])</small>
-**** {{item|Grenade}} × 4
-**** {{item|Bomb}} × 2
-**** {{item|Stratus Brick}} × 10 <small>([[Ancient Manipulator]])</small>
+*** {{item|Shock Grenade}} × 1 <small>([[Work Bench]])</small>
+**** {{item|Grenade}} × 2
+**** {{item|Bomb}} × 1
+**** {{item|Stratus Brick}} × 5 <small>([[Ancient Manipulator]])</small>
 ***** {{item|Stone Block}} (or similar) × 50
 ***** {{item|Lumenyl}} × 3
 ***** {{item|Ruinous Soul}} × 1
@@ -251,7 +251,7 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 ****** {{item|Bottle}} × 1 <small>([[Furnace]])</small>
 ******* {{item|Glass}} × 1 <small>([[Furnace]])</small>
 ******** {{item|Sand Block}} (or similar) × 2
-***** {{item|Urchin Stinger}} × 10
+***** {{item|Urchin Stinger}} × 1
 **** {{item|Corroded Fossil}} × 15
 *** {{item|Arean Conduit Plating}} × 150
 *** {{item|Strange Matter}} × 5
@@ -313,7 +313,7 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 **** {{item|Essence of Rend}} × 35
 ** {{item|Sealed Singularity}} × 1 <small>(see above)</small>
 ** {{item|Duststorm in a Bottle}} × 1 <small>(see above)</small>
-** {{item|Shock Grenade}} × 200 <small>(see above)</small>
+** {{item|Shock Grenade}} × 1 <small>(see above)</small>
 ** {{item|Penumbra}} × 1 <small>([[Cosmic Anvil]])</small>
 *** {{item|Ruinous Soul}} × 6
 *** {{item|Twisted Netherite Bar}} × 8
@@ -334,7 +334,7 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 * {{item|Shadow Scale}} × 500
 * {{item|Sparkle Slime Balloon}} × 500
 * {{item|Frozen Hellstone}} × 414
-* {{item|Grenade}} × 306
+* {{item|Grenade}} × 302
 * {{item|Sand Block}} × 302
 * {{item|Rotten Matter}} × 250
 * {{item|Soul of Light}} × 242
@@ -375,7 +375,7 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 * {{item|Hellstone}} × 33
 * {{item|Iron Ore}} × 33
 * {{item|Meteorite}} × 33
-* {{item|Bomb}} × 29
+* {{item|Bomb}} × 27
 * {{item|Living Shard}} × 27
 * {{item|Meld Blob}} × 24
 * {{item|Twisted Tendril}} × 24
@@ -404,7 +404,6 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 * {{item|Hallowed Seeds}} × 10
 * {{item|Solar Veil}} × 10
 * {{item|Terraprisma}} × 10
-* {{item|Urchin Stinger}} × 10
 * {{item|Essence of Chaos}} × 9
 * {{item|Ruinous Soul}} × 7
 * {{item|Yharon Soul Fragment}} × 7
@@ -433,6 +432,7 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 * {{item|Profaned Guardian Trophy}} × 1
 * {{item|Profaned Nucleus}} × 1
 * {{item|Spent Fuel Container}} × 1
+* {{item|Urchin Stinger}} × 1
 * {{item|Yharim Bar}} × 1
 </div>
 <!-- End of the generated tree -->
