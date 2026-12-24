@@ -23,30 +23,31 @@ When threatened by [[enemies]], she will defend herself with the [[Cinquedea]].
 
 == Items sold ==
 {{inventory
-|Cinquedea|{{gc|9}}|
-|Glaive|{{gc|3}}|
-|Kylie|{{gc|9}}|
-|Old Die|{{gc|40}}|
+|Cinquedea|{{mode|{{gc|9}}|{{value|0|4|0|0}}}}|
+|Glaive|{{mode|{{gc|3}}|{{value|0|1|40|0}}}}|
+|Kylie|{{mode|{{gc|9}}|Not sold}}|
+|Old Die|{{mode|{{gc|40}}|{{value|0|4|0|0}}}}|
 |Bear's Eye|{{pc|5}}|
 |Tiger Climbing Gear|{{gc|5}}|
-|Invisibility Potion|{{gc|1}}|
-|Night Owl Potion|{{gc|1}}|
-|Dangersense Potion|{{gc|1}}|
-|Gel Dart|{{sc|2}}{{cc|50}}|After [[The Slime God]] has been defeated.
+|Invisibility Potion|{{mode|{{gc|1}}|Not sold}}|
+|Night Owl Potion|{{mode|{{gc|1}}|Not sold}}|
+|Dangersense Potion|{{mode|{{gc|1}}|Not sold}}|
+|Gel Dart|{{mode|{{sc|2}}{{cc|50}}|Not sold}}|After [[The Slime God]] has been defeated.
 |Slick Cane|{{gc|25}}|In [[Hardmode]].
-|Thief's Dime|{{pc|1}}|After the [[Pirate Invasion]] has been defeated.
+|Thief's Dime|{{mode|{{pc|1}}|{{value|0|36|0|0}}}}|After the [[Pirate Invasion]] has been defeated.
 |Bouncing Betty|{{sc|4}}|After defeating any [[Mechanical Boss]].
 |Latcher Mine|{{sc|3}}|After defeating any Mechanical Boss.
 |Deep Wounder|{{gc|60}}|After [[Calamitas]] has been defeated.
 |Monkey Darts|{{sc|4}}| After [[Plantera]] has been defeated.
-|Glove of Precision|{{pc|1}}|After Plantera has been defeated.
-|Glove of Recklessness|{{pc|1}}|After Plantera has been defeated.
-|Ethereal Extorter|{{pc|10}}|After the [[Golem]] has been defeated.
-|Celestial Reaper|{{pc|20}}|After the [[Moon Lord]] has been defeated.
-|Sylvan Slasher|{{pc|50}}|After [[Providence]] has been defeated.
-|Venerated Locket|{{value|0|0|0|0|20}}|After [[The Devourer of Gods]] has been defeated.
-|Dragon Scales|{{value|0|0|0|0|0|1}}|After defeating [[Jungle Dragon, Yharon]].
+|Glove of Precision|{{mode|{{gc|60}}|{{value|0|48|0|0}}}}|After Plantera has been defeated.
+|Glove of Recklessness|{{mode|{{gc|60}}|{{value|0|48|0|0}}}}|After Plantera has been defeated.
+|Ethereal Extorter|{{mode|{{pc|1}}|{{value|0|60|0|0}}}}|After the [[Golem]] has been defeated.
+|Celestial Reaper|{{mode|{{pc|2}}|{{value|1|0|0|0}}}}|After the [[Moon Lord]] has been defeated.
+|Sylvan Slasher|{{pc|5}}|After [[Providence]] has been defeated.
+|Venerated Locket|{{mode|{{pc|25}}|{{value|1|40|0|0}}}}|After [[The Devourer of Gods]] has been defeated.
+|Dragon Scales|{{mode|{{pc|40}}|{{value|1|50|0|0}}}}|After defeating [[Jungle Dragon, Yharon]].
 }}
+In Calamity++, the Bandit keeps the shop of the Calamity Mod: some conditions differ, and [[Momentum Capacitor]] ({{value|0|36|0|0}}) and [[IV Drip on the Rocks]] ({{value|0|5|0|0}}) are also sold.
 
 == Refund ==
 When the player selects the Bandit's "Refund" option after [[tgc:Modifiers#Reforging|reforging]] at the [[Goblin Tinkerer]] any number of times, the Bandit will return 1/5 of the money spent on those reforges. The Bandit can only return the money spent on reforges, and only in that world. The Bandit has three unique quotes when using this option.

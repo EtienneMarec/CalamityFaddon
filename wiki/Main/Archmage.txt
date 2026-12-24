@@ -31,26 +31,27 @@ When threatened by [[enemies]], he will defend himself with a dark ice crystal. 
 
 == Items sold ==
 {{inventory
-|Warmth Potion|{{gc|2}}|
-|Coldheart Icicle|{{gc|36}}| If the player has the [[Community modifications|Calamity Community Remix]] {{fantag|Calamity Community Remix}} mod enabled, 
+|Warmth Potion|{{mode|{{gc|2}}|Not sold}}|
+|Coldheart Icicle|{{mode|{{gc|36}}|Not sold}}| If the player has the [[Community modifications|Calamity Community Remix]] {{fantag|Calamity Community Remix}} mod enabled, 
 |Frostbite Blaster|{{gc|36}}|
 |Icicle Trident|{{gc|36}}|
 |Ice Star|{{sc|5}}|
 |Arctic Bear Paw|{{gc|48}}|After defeating all [[Mechanical Boss]]es.
 |Frosty Flare|{{sc|8}}|After defeating all Mechanical Bosses.
 |Cryophobia|{{gc|36}}|After defeating all Mechanical Bosses.
-|Cryogenic Staff|{{gc|48}}|After defeating all Mechanical Bosses.
+|Cryogenic Staff|{{mode|{{gc|48}}|{{value|0|36|0|0}}}}|After defeating all Mechanical Bosses.
 |Absolute Zero|{{gc|80}}|After defeating the [[Frost Moon]].
 |Eternal Blizzard|{{gc|80}}|After defeating the Frost Moon.
 |Winter's Fury|{{gc|80}}|After defeating the Frost Moon.
-|Icy Bullet|{{cc|80}}|After defeating the Frost Moon.
-|Icicle Arrow|{{cc|80}}|After defeating the Frost Moon.
-|Permafrost's Concoction|{{gc|36}}|
+|Icy Bullet|{{mode|{{cc|80}}|Not sold}}|After defeating the Frost Moon.
+|Icicle Arrow|{{mode|{{cc|80}}|Not sold}}|After defeating the Frost Moon.
+|Permafrost's Concoction|{{mode|{{gc|36}}|{{value|0|24|0|0}}}}|
 |Super Mana Potion|{{sc|15}}|
-|Delicious Meat|{{gc|20}}|
-|Magic Scarf and Hat|{{pc|5}}|
+|Delicious Meat|{{mode|{{gc|20}}|Not sold}}|
+|Magic Scarf and Hat|{{mode|{{pc|5}}|{{value|0|24|0|0}}}}|
 |Blood Rune|{{gc|1}}|When the player possesses an [[Ice Barrage]].
 }}
+In Calamity++, the Archmage keeps the shop of the Calamity Mod: some conditions differ, and [[Frigid Monolith]] ({{value|0|25|0|0}}) is also sold.
 
 == Names ==
 *The Archmage will always be named Permafrost.

@@ -8369,3 +8369,18 @@ En Calamity++, armures de Calamity inchangées. En Full Fandom, défense, stats,
 - **[choix]** Objets de Spy non consommés : Hydrothermic Hood 50 %, Titan Heart Mantle 45 %, Statigel Mask 34 % ; la plus forte chance compte.
 - Laissés comme Calamity : texte de la Gem Tech, pourcentages des dégâts continus d'Omega Blue et de Reaver, 25 % de régénération de la Tarragon
   melee, détail des flammes Hydrothermic.
+
+### Boutiques des PNJ (24/12, `Common/WikiData/WikiShops.cs`, `WikiData/shops.json`, Full Fandom seulement)
+
+En Calamity++, boutiques de Calamity inchangées. En Full Fandom, 161 objets de 20 PNJ sont vendus au prix et aux conditions des pages « Town NPCs/Items
+sold », Archmage, Sea King et Bandit (tableaux de Calamity 2.0.1.005, plus quelques ajouts du Fandom).
+
+- **[technique]** Appliqué à l'ouverture de la boutique : certains prix changent en Hardmode et après Moon Lord. Pour les marchands de Terraria, les
+  objets s'ajoutent. Pour l'Archmage, le Sea King et le Bandit, la page donne toute la boutique : les autres objets de Calamity disparaissent ; pylônes et objets
+  de notre mod restent.
+- **[choix]** Bandit : son tableau donnait des prix fous (Dragon Scales 1 Klepticoin, Venerated Locket 20 Cosmilite Coins, Celestial Reaper 20 platine,
+  Ethereal Extorter 10, Sylvan Slasher 50, gants 1). Les pages des objets donnent les prix de 2022 : elles sont suivies, le tableau est corrigé.
+- **[choix]** « After destroying a Shadow Orb / Crimson Heart » : objets de l'autre monde, donc vendus dans un monde Corruption / Crimson une fois un
+  orbe ou un cœur détruit (les deux dans un monde « drunk »). Même règle pour Brain of Confusion et Worm Scarf.
+- **[choix]** Coldheart Icicle chez l'Archmage : la page demande l'addon « Community Remix », dont le contenu fait partie du mod ; toujours vendu.
+- **[choix]** Truffle Worm après Duke Fishron, Bloodworm sans condition (page du Sea King).

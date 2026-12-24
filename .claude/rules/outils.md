@@ -57,6 +57,7 @@ python tools/check_debuffs.py                   # debuffs des pages / debuffs re
 python tools/gen_debuffs.py                     # debuffs des armes et du contact des ennemis de Calamity en Full Fandom (page, puis 2.0.1.005) -> WikiData/debuffs.json (-v : détail)
 python tools/check_armor.py                     # armures de Calamity : infobulles des pages / stats mesurées en jeu, par mode -> reports/armor.md (après selftest)
 python tools/gen_armor.py                       # armures de Calamity en Full Fandom (page moins mesure Calamity++) -> WikiData/armor.json (-v : détail)
+python tools/gen_shops.py                       # boutiques des PNJ des pages (Town NPCs/Items sold, Archmage, Sea King, Bandit) -> WikiData/shops.json (Full Fandom)
 python tools/gen_debuff_modes_page.py          # page Debuffs by mode de wiki/ (debuffs qui diffèrent entre les modes ; après selftest.py --debuffs)
 python tools/check_sources.py                   # objets impossibles à obtenir en jeu (après selftest.py --mode all) -> reports/sources.md
 python tools/check_asset_paths.py               # chemins d'images et de sons du code qui ne mènent à aucun fichier

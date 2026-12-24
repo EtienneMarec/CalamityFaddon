@@ -3593,6 +3593,13 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] `/wikigive Auric Tesla Royal Helm, Auric Tesla Body Armor, Auric Tesla Cuisses` : rester immobile 2 s augmente les dégâts affichés
       sur l'arme (+20 %), bouger les fait redescendre.
 
+## 311. Boutiques des PNJ (Full Fandom)
+
+- [ ] Merchant : après l'Eye of Cthulhu, vend l'Archery Potion à 2 or (4 en Hardmode, 8 après Moon Lord).
+- [ ] Bandit : vend Kylie, Night Owl Potion et Dangersense Potion ; ne vend plus la Momentum Capacitor (Witch Doctor, après les trois
+      boss mécaniques).
+- [ ] Archmage : vend la Warmth Potion et la Coldheart Icicle ; ses pylônes sont toujours en vente quand il est heureux.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

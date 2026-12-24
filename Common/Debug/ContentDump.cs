@@ -117,7 +117,9 @@ namespace CalamityFandom.Common.Debug
                     .GroupBy(p => p.tile).ToDictionary(g => TileKey(g.Key), g => g.Select(p => ItemKey(p.item))),
                 shops = NPCShopDatabase.AllShops.Select(s => new
                 {
-                    npc = NpcKey(s.NpcType), items = s.ActiveEntries.Select(e => ItemKey(e.Item.type)).Distinct()
+                    npc = NpcKey(s.NpcType),
+                    items = s.ActiveEntries.Select(e => ItemKey(e.Item.type)).Concat(WikiShops.Sold.Where(e => e.npc == s.NpcType).Select(e => ItemKey(e.item))).Distinct(),
+                    prices = s.ActiveEntries.Where(e => e.Item.shopSpecialCurrency < 0).GroupBy(e => ItemKey(e.Item.type)).ToDictionary(g => g.Key, g => g.First().Item.shopCustomPrice ?? g.First().Item.value)
                 }),
                 shimmer = Enumerable.Range(1, ItemLoader.ItemCount - 1).Where(i => ItemID.Sets.ShimmerTransformToItem[i] > 0)
                     .Select(i => new { item = ItemKey(i), result = ItemKey(ItemID.Sets.ShimmerTransformToItem[i]) })

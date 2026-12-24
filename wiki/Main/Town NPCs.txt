@@ -201,7 +201,7 @@ In [[Revengeance Mode]], the price of the [[Nurse]]'s healing scales with progre
 {{ajax|Town NPCs/Nurse Price Scaling|width=30%}}
 
 == Items sold==
-Some vanilla NPCs have new items sold under certain conditions.
+Some vanilla NPCs have new items sold under certain conditions. The conditions below are those of [[Fandom Accuracy|Full Fandom]]; in Calamity++, the shops are those of the Calamity Mod and some conditions differ.
 {{ajax|Town NPCs/Items sold|width=70%}}
 
 ==Quotes==

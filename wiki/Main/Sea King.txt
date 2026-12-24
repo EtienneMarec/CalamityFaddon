@@ -39,13 +39,14 @@ When threatened by [[enemies]], he will defend himself with [[Snap Clam]]s.
 |Amidias' Trident|{{gc|2}}|
 |Magical Conch|{{gc|2}}|
 |Polyp Launcher|{{gc|2}}|
-|Gills Potion|{{gc|1}}|
-|Water Walking Potion|{{gc|1}}|
-|Flipper Potion|{{gc|1}}|
-|Caustic Tear|{{gc|3}}|After the [[Acid Rain]] is defeated
-|Truffle Worm|{{gc|10}}|After [[Duke Fishron]] is defeated
-|Bloodworm|{{pc|2}}|
+|Gills Potion|{{mode|{{gc|1}}|Not sold}}|
+|Water Walking Potion|{{mode|{{gc|1}}|Not sold}}|
+|Flipper Potion|{{mode|{{gc|1}}|Not sold}}|
+|Caustic Tear|{{mode|{{gc|3}}|Not sold}}|After the [[Acid Rain]] is defeated
+|Truffle Worm|{{mode|{{gc|10}}|{{value|0|25|0|0}}}}|After [[Duke Fishron]] is defeated
+|Bloodworm|{{mode|{{pc|2}}|{{value|1|0|0|0}}}}|
 }}
+In Calamity++, the Sea King keeps the shop of the Calamity Mod: some conditions differ.
 
 == Help ==
 {{float file box|[[File:Amidias' Blessing Bubble.png]]|Bubble}}
