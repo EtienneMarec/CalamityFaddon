@@ -11,7 +11,7 @@
 | auto = yes
 | use = {{mode|15|39}}
 | velocity = 24
-| tooltip = Fires flare rockets
+| tooltip = {{mode|Fires flare rockets|<br/>Launches a crystalline missile high into the sky, raining holy fire on the cursor<br/>The missile relentlessly seeks out a target before bursting into a massive explosion}}
 | hardmode = yes
 | postml = yes
 | debuff = Holy Flames
@@ -37,6 +37,9 @@ The '''Blissful Bombardier''' is a Godseeker Mode [[launcher]] dropped by [[Prov
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

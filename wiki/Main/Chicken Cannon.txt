@@ -10,7 +10,7 @@
 | rare = 15
 | sell = {{value|0|30}}
 | velocity = 14.5
-| tooltip = Fires chicken flares which create enormous incendiary explosions<br/>Right click to detonate all airborne rockets
+| tooltip = {{mode|Fires chicken flares which create enormous incendiary explosions<br/>Right click to detonate all airborne rockets|<br/>Fires chicken flares which create enormous [[Dragon Fire]] explosions}}
 | hardmode = yes
 | postml = yes
 | proj = Chicken Rocket.png
@@ -35,6 +35,7 @@ The '''Chicken Cannon''' is a Godseeker Mode [[launchers|launcher]] that can be 
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Chicken Cannon's explosions only deal 15% damage to [[Supreme Calamitas]]' Supreme Soul Seekers.
 
 [[File:Chicken Cannon (demo).gif|frame|left|The Chicken Cannon in action. Note its excessively large explosion radius. Additionally note the right click detonating the rocket in midair.]]

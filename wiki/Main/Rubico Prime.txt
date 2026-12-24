@@ -6,7 +6,7 @@
 | critical = 44%
 | knockback = 10
 | use = {{mode|300|50}}
-| tooltip = Semi-automatic sniper that fires in 5 second bursts<br/>Fires impact rounds that have an increased crit multiplier
+| tooltip = {{mode|Semi-automatic sniper that fires in 5 second bursts<br/>Fires impact rounds that have an increased crit multiplier|<br/>A powerful sniper rifle that must reload after 5 shots<br/>Fires impact rounds that deal increased critical damage}}
 | velocity = 12
 | stack = 1
 | rare = 14
@@ -26,6 +26,9 @@ The '''Rubico Prime''' is a craftable Godseeker Mode [[gun]] that is the direct 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The weapon itself is a reference to the [http://warframe.wikia.com/wiki/Rubico_Prime Rubico Prime] from the video game ''[[wikipedia:Warframe|Warframe]]''.

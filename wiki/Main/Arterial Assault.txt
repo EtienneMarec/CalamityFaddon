@@ -6,7 +6,7 @@
 | knockback = 4.25
 | auto = yes
 | stack = 1
-| tooltip = Fires a chain of 5 arrows from the sky<br/>Wooden arrows are converted into homing bloodfire arrows
+| tooltip = {{mode|Fires a chain of 5 arrows from the sky<br/>Wooden arrows are converted into homing bloodfire arrows|<br/>Fires a group of 5 homing blood arrows<br/>These blood arrows burst into blood orbs upon striking an enemy<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]}}
 | debuff = Brimstone Flames
 | debuffchance = 100%
 | debufftip = Rapid health loss
@@ -29,6 +29,9 @@ The '''Arterial Assault''' is a craftable Godseeker Mode [[bow]] made from [[Blo
 
 {{-}}
 {{Bloodstone}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

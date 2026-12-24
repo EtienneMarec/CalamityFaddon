@@ -6,7 +6,7 @@
 | knockback = {{mode|7.5|3.5}}
 | use = {{mode|12|30}}
 | velocity = 25
-| tooltip = Launches a spiky harpoon infested with toxins<br/>Releases bacteria when returning to the player
+| tooltip = {{mode|Launches a spiky harpoon infested with toxins<br/>Releases bacteria when returning to the player|<br/>Launches a vile chained harpoon infested with toxins<br/>Harpoons stick into enemies and inflict [[Sulphuric Poisoning]] for a long time<br/>After being impaled for one second, harpoons rip themselves back out and spray damaging gores<br/>Press Right Click to manually rip out all harpoons, dealing bonus damage<br/>Enemies close to death are dragged back with returning harpoons and executed when they reach you<br/>Executions heal you for 25 health and launch an additional harpoon automatically}}
 | auto = yes
 | stack = 1
 | rare = 13
@@ -36,6 +36,9 @@ The '''Septic Skewer''' is a Godseeker Mode [[ranged weapon]] that drops from [[
 {{Modifier|ranged}}
 
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

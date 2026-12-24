@@ -6,7 +6,7 @@
 | knockback = 3
 | auto = yes
 | stack = 1
-| tooltip = Fires a laser
+| tooltip = {{mode|Fires a laser|<br/>Hold down to charge up a decimating titanium blast<br/>Longer hold time increases power, leading to more damage, size, and knockback<br/>Power is capped when the cannon's sights have fully converged}}
 | rare = 5
 | sell = {{value|0|7|20}}
 | velocity = 6
@@ -24,6 +24,7 @@ The '''Titanium Railgun''' is a craftable [[Hardmode]] [[gun]] that fires a lase
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not have an [[Adamantite Bar|Adamantite]] gun counterpart.
 
 == Tips ==

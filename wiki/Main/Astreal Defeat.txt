@@ -10,7 +10,7 @@
 | use = 20
 | stack = 1
 | velocity = 4
-| tooltip = Ethereal bow of the tyrant king's mother<br/>The mother strongly discouraged acts of violence throughout her life<br/>Though she kept this bow close, to protect her family in times of great disaster<br/>All arrows are converted to Astreal Arrows that emit flames as they travel
+| tooltip = {{mode|Ethereal bow of the tyrant king's mother<br/>The mother strongly discouraged acts of violence throughout her life<br/>Though she kept this bow close, to protect her family in times of great disaster<br/>All arrows are converted to Astreal Arrows that emit flames as they travel|<br/>All arrows are converted to Astreal Arrows that emit flames as they travel}}
 | hardmode = yes
 | postml = yes
 | debuff = Shadowflame
@@ -39,6 +39,7 @@ The '''Astreal Defeat''' is a craftable Godseeker Mode [[bow]]. It autofires str
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon's spirit flames tend to home in on [[Town NPCs]] or other players in multiplayer. This behavior can make it difficult to use to its full potential.
 
 {{Master Template Weapons

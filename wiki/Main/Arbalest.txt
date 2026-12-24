@@ -9,7 +9,7 @@
 | critical = 24%
 | knockback = 4
 | velocity = 12
-| tooltip = Fires a volley of 10 high-speed arrows<br/>Arrows start off small and grow in size with continuous fire<br/>Arrow damage, spread and knockback scale with arrow size
+| tooltip = {{mode|Fires a volley of 10 high-speed arrows<br/>Arrows start off small and grow in size with continuous fire<br/>Arrow damage, spread and knockback scale with arrow size|<br/>Fires a volley of 6 high-speed arrows<br/>Arrows start off small and grow in size with continuous fire<br/>Arrow damage, spread and knockback scale with arrow size}}
 | stack =  1
 | auto = yes
 | hardmode = yes
@@ -21,6 +21,9 @@
 The '''Arbalest''' is a [[Hardmode]] [[repeater]] that drops from [[The Twins]]. When fired, four volleys of unevenly spread arrows are shot. The arrows initially start at 50% of their original size, damage, and knockback, but with each use, the arrows eventually reach a cap of 150% of their original stats, along with gaining an increased spread. After the cap is reached, the next use resets all three stats back to 50%.
 
 {{Modifier|ranged}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 ==Trivia ==
 *An [[wikipedia:Arbalest|arbalest]] was a late variation of the crossbow coming into use in Europe during the 12th century.

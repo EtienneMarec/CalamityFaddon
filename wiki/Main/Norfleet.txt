@@ -6,7 +6,7 @@
 | auto = yes
 | damage = {{mode|354|5678}}
 | knockback = 15
-| tooltip = Fire everything!
+| tooltip = {{mode|Fire everything!|<br/>Fires a cluster of erratic energy spheres that each contain a different element<br/>Every three shots the weapon must recharge its energy to reload<br/>'Blows up everything!'}}
 | rare = 14
 | sell = {{value|0|28}}
 | use = {{mode|75|70}}
@@ -27,6 +27,7 @@ The '''Norfleet''' is a Godseeker Mode [[ranged]] [[weapon]] that drops from [[T
 {{Modifier|ranged}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 *Similarly to the Starmada, this weapon fires faster the longer the player uses it, and emits a particle ring to indicate when the maximum fire rate has been reached. However, it still fires very slowly, even at the maximum fire rate.
 

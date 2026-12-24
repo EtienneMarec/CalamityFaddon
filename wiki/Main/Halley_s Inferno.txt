@@ -11,7 +11,7 @@
 | use = {{mode|30|25}}
 | critical = 24%
 | velocity = {{mode|14.6|12}}
-| tooltip = Halley came sooner than expected<br/>Fires a flaming comet<br/>50% chance to not consume gel<br/>Right click to zoom out
+| tooltip = {{mode|Halley came sooner than expected<br/>Fires a flaming comet<br/>50% chance to not consume gel<br/>Right click to zoom out|<br/>Fires a burst of intensely concentrated lunar fire jets<br/>Right Click to rapid-fire Starbursts that inflict Voidfrost<br/>Generates Starbursts when hitting enemies, depending on your accuracy<br/>Press the assigned hotkey to toggle long-range scope mode<br/>Uses gel for ammo<br/>'Halley arrived sooner than expected'}}
 | hardmode = yes
 | postml = yes
 | debuff = Moon Burnt
@@ -40,6 +40,7 @@
 *The name of the weapon is the reference to [[wikipedia:Halley's_Comet|Halley's comet]], a comet that can be seen from Earth roughly every 75 years.
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 * Enemy defense, or defense in general, is quite ineffective against this weapon, due to the immensely high amount of damage it deals per shot.
 {{Stratus}}

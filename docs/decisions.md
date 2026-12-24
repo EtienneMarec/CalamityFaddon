@@ -6923,6 +6923,32 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - **[choix]** Laissés : **Profaned Shard** (la page se contredit : « Underground » dans l'infobulle, Hallow ou Underworld dans le texte), **Rift Reeler**
   (trois à cinq lignes, quatre dans le jeu), **Hermit's Box** (Calamity fait déjà réapparaître tout le monde avec toute sa vie), **MOAB**.
 
+### Armes à distance de 2022 en Full Fandom (24/12)
+
+- **[choix]** 42 armes à distance tirent de nouveau comme sur leur page (`Common/Legacy/FullFandomRangedWeapons.cs` et
+  `FullFandomRangedWeapons2.cs`, une classe par arme ; base `OldGun<T>` de `Common/Legacy/OldWeapon.cs`), avec leurs
+  projectiles repris de Calamity 2.0.1.005 (`Content/Legacy/Projectiles/Ranged/LegacyRanged1224.cs` et `LegacyRanged1224b.cs`).
+  Calamity++ garde les armes de Calamity.
+- **La page passe avant le code de 2022** quand les deux diffèrent (valeur du code entre parenthèses) :
+  - Ace's High : une ligne de 3 cartes ; Angelic Shotgun : 8 balles (5 à 7), rayon à 500 % (300 %) ;
+  - Anti-materiel Rifle : les balles autres que Musket Ball font 130 % ; Flarewing Bow : 5 flèches (4) ;
+  - Arterial Assault : Brimstone Flames 6 s (3 s) ; Eternal Blizzard : Frostburn 5 s (3 s) ; Telluric Glare : Holy Flames 2 s (3 s) ;
+  - Blissful Bombardier : Holy Flames (Dragonfire) ; Blood Boiler : Burning Blood seul (et Brimstone Flames) ;
+  - Chicken Cannon : 15 % des dégâts aux Soul Seekers ; Pristine Annihilation : 50 % à Storm Weaver ;
+  - Crackshot Colt : ricochet à 200 % (250 %) ; Ultima : rayons à 150 % (100 %), leurs étincelles ne changent pas ;
+  - Opal Striker : quatre balles par salve, aucune économisée ; Soma Prime : 50 % de munitions économisées (80 %) ;
+  - Pristine Annihilation : flammes à 100 % (94 %), quatre nuages à 120 % (trois à 96 %) ;
+  - SDFMG : 20 % de chance de tirer la roquette d'eau à la place de la balle (en plus) ; P90 : un tir toutes les 2 images ;
+  - Scorched Earth : la roquette explose après 5 s (2,5 s) ; Shredder : 3 images entre deux tirs (4) ; Tyranny's End : use 55 (60) ;
+  - Septic Skewer : bactéries à 40 % (17,5 %), Sulphuric Poisoning (Venom) 3 s, durée **[choix]** ;
+  - Universal Genesis : les étoiles ne donnent plus God Slayer Inferno.
+- Soma Prime : Shred de sa page (`Content/Buffs/SomaShred.cs`), 750 PV par seconde pendant 6 s, 10 % de chance par balle. Celui de
+  Calamity se cumule et grandit avec le joueur.
+- Titanium Railgun : la page (« Fires a laser ») décrit la version d'avant juin 2022, reprise telle quelle : rayon instantané qui
+  traverse 5 ennemis, sans charge.
+- **[choix]** Voidragon : les tentacules restent (la page n'en parle pas), sans leur Demon Flames.
+- **[technique]** L'auto-test tire une fois avec chaque arme, clic gauche puis clic droit, avec sa munition de base.
+
 ### Armes de Spy de 2022 en Full Fandom (24/12)
 
 - **[choix]** 31 armes de Spy tirent de nouveau comme sur leur page (`Common/Legacy/FullFandomRogueWeapons.cs`, une classe

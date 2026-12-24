@@ -10,7 +10,7 @@
 | auto = yes
 | use = {{mode|20|17}}
 | velocity = {{mode|6|12}}
-| tooltip = Fires a string of opal strikes
+| tooltip = {{mode|Fires a string of opal strikes|<br/>Fires a chargeable heated energy bolt that pierces<br/>Fully charged shots deal extra damage, move faster and inflict [[Hellfire]]}}
 | proj = Opal Strike.png
 | projcaption = Opal Strike
 | element1 = Holy
@@ -26,6 +26,9 @@ The '''Opal Striker''' is a craftable [[Pre-Hardmode]] [[gun]] that is an upgrad
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Although the projectiles appear to grow in size as they travel, their hit profile does not change from that of a standard bullet.

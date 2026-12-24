@@ -7,7 +7,7 @@
 | rare = 8
 | sell = {{value|0|16}}
 | auto = yes
-| tooltip = Fires two barracudas that latch onto enemies
+| tooltip = {{mode|Fires two barracudas that latch onto enemies|<br/>Fires four barracudas that latch onto enemies and shred them}}
 | use = 20
 | velocity = 15
 | hardmode = yes
@@ -24,6 +24,9 @@ The '''Barracuda Gun''' is a craftable [[Hardmode]] [[ranged weapon]] that is an
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

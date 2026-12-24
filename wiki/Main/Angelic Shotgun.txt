@@ -4,7 +4,7 @@
 | stack = 1
 | auto = yes
 | damagetype = Ranged
-| tooltip = Each shot casts a radiant beam of holy light from the sky<br/>Converts musket balls into illuminated bullets<br/>Fighting ‘til the war’s won
+| tooltip = {{mode|Each shot casts a radiant beam of holy light from the sky<br/>Converts musket balls into illuminated bullets<br/>Fighting ‘til the war’s won|<br/>Each shot casts a radiant beam of [[Holy Flames]] from the sky<br/>Musket balls convert into hallow-point rounds which also empower the beam<br/>'Fighting 'til the war's won'}}
 | damage = 96
 | knockback = 3
 | rare = 12
@@ -30,6 +30,9 @@ The '''Angelic Shotgun''' is a craftable Godseeker Mode [[gun]]. Each time the w
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The item's tooltip is a reference to the song "Angel with a Shotgun" by [[wikipedia:The Cab|The Cab]].

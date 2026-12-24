@@ -4,7 +4,7 @@
 | auto = yes
 | damagetype = Ranged
 | damage = {{mode|68|3170}}
-| tooltip = Fires a spread of plasma blasts
+| tooltip = {{mode|Fires a spread of plasma blasts|<br/>Left Click fires a spread of starshots<br/>Right Click fires a concussive short range starburst<br/>Starshots can be accelerated by firing when the starburst goes off<br/>Perfect timing reduces spread and increases damage<br/>Imperfect timing still increases damage, but heavily increases spread<br/>Uses fallen stars, 50% chance to save ammo<br/>'Etoile, et toi'}}
 | knockback = 15
 | rare = 10
 | sell = {{value|0|20}}
@@ -28,6 +28,9 @@ The '''Starfleet''' is a craftable Godseeker Mode [[ranged weapon]] and is an up
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Grinding the [[Astral Deus]] is an efficient way of obtaining Fallen Stars.

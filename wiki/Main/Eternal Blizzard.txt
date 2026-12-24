@@ -10,7 +10,7 @@
 | auto = yes
 | velocity = 11
 | use = 18
-| tooltip = Fires an additional icicle arrow that shatters on impact
+| tooltip = {{mode|Fires an additional icicle arrow that shatters on impact|<br/>Fires an additional icicle arrow that freezes into a falling icicle}}
 | hardmode = yes
 | debuff = Frostburn
 | debufftip = It's either really hot or really cold. Either way it REALLY hurts
@@ -24,6 +24,9 @@ The '''Eternal Blizzard''' is a [[Hardmode]] [[bow]] that auto-fires, and is sol
 
 {{Modifier|ranged}}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

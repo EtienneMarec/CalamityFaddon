@@ -8,7 +8,7 @@
 | knockback = 9.50
 | auto = yes
 | stack = 1
-| tooltip = Converts musket balls into .50 caliber sniper rounds that rip apart enemy defense and DR<br/>If you crit the target a second swarm of bullets will fire
+| tooltip = {{mode|Converts musket balls into .50 caliber sniper rounds that rip apart enemy defense and DR<br/>If you crit the target a second swarm of bullets will fire|<br/>Converts musket balls into .50 caliber sniper rounds that rip apart enemy defense and cause enemies to become [[Marked]]<br/>Unleashes a second swarm of bullets on hit, with additional bullets on critical strikes}}
 | rare = 14
 | velocity = 12
 | sell = {{value|0|36}}
@@ -34,6 +34,9 @@ This weapon's bullets inflict the [[Marked]] [[debuff]] onto enemies, decreasing
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *If used in conjunction with the set bonus of [[Silva armor]], it is possible to massively heal upon shooting an enemy.

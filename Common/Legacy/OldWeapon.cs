@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Debug;
 using CalamityMod;
@@ -49,6 +50,46 @@ namespace CalamityFandom.Common.Legacy
         }
     }
 
+    /// <summary>
+    /// <see cref="OldWeapon{T}"/> whose class has gained methods since 2022 (weapon held by a projectile, magazine, right click...): they are
+    /// switched off, the ones written here decide alone.
+    /// </summary>
+    public abstract class OldGun<T> : OldWeapon<T> where T : ModItem
+    {
+        private delegate bool AskPlayer(T self, Player player);
+        private delegate bool AskAmmo(T self, Item ammo, Player player);
+        private delegate void Act(T self, Player player);
+        private delegate void Style(T self, Player player, Rectangle heldItemFrame);
+        private delegate float Speed(T self, Player player);
+        private delegate void Stats(T self, Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback);
+
+        /// <summary>Chance not to consume ammo.</summary>
+        protected virtual float AmmoSaved => 0f;
+
+        public override bool CanConsumeAmmo(Item weapon, Item ammo, Player player) => Main.rand.NextFloat() >= AmmoSaved;
+
+        public override void Load()
+        {
+            base.Load();
+            Replace(nameof(ModItem.CanUseItem), (AskPlayer _, T _, Player _) => true);
+            Replace(nameof(ModItem.AltFunctionUse), (AskPlayer _, T _, Player _) => false);
+            Replace(nameof(ModItem.CanConsumeAmmo), (AskAmmo _, T _, Item _, Player _) => true);
+            Replace(nameof(ModItem.HoldItem), (Act _, T _, Player _) => { });
+            Replace(nameof(ModItem.UseItemFrame), (Act _, T _, Player _) => { });
+            Replace(nameof(ModItem.UseAnimation), (Act _, T _, Player _) => { });
+            Replace(nameof(ModItem.UseStyle), (Style _, T _, Player _, Rectangle _) => { });
+            Replace(nameof(ModItem.UseTimeMultiplier), (Speed _, T _, Player _) => 1f);
+            Replace(nameof(ModItem.UseSpeedMultiplier), (Speed _, T _, Player _) => 1f);
+            Replace(nameof(ModItem.ModifyShootStats), (Stats _, T _, Player _, ref Vector2 _, ref Vector2 _, ref int _, ref int _, ref float _) => { });
+        }
+
+        private static void Replace(string method, Delegate with)
+        {
+            if (typeof(T).GetMethod(method, BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly) is { } current)
+                MonoModHooks.Add(current, with);
+        }
+    }
+
     /// <summary>Fires every weapon of <see cref="OldWeapon{T}"/> during the self-test, with and without a stealth strike.</summary>
     public class OldWeapons : ModSystem
     {
@@ -79,8 +120,9 @@ namespace CalamityFandom.Common.Legacy
                 try
                 {
                     int normal = FireOnce(item, start, false), stealth = FireOnce(item, start, true);
-                    bool legacy = ProjectileLoader.GetProjectile(item.shoot) is { Mod.Name: "CalamityFandom" };
-                    if (legacy && normal > 0 && stealth > 0)
+                    // A gun may fire its own ammo
+                    bool legacy = item.useAmmo > 0 || ProjectileLoader.GetProjectile(item.shoot) is { Mod.Name: "CalamityFandom" };
+                    if (legacy && normal > 0 && (stealth > 0 || !item.CountsAsClass<RogueDamageClass>()))
                         fine++;
                     else
                         test.Expect(false, $"{name}, weapon of 2022: {normal} damage, stealth strike {stealth}, own projectile {legacy}");
@@ -97,7 +139,10 @@ namespace CalamityFandom.Common.Legacy
             test.Expect(fine == Items.Count, $"weapons of 2022: {fine} of {Items.Count} fire and hit");
         }
 
-        /// <summary>Uses the weapon once at a large target 7 blocks away and returns the damage dealt in four seconds.</summary>
+        /// <summary>
+        /// Uses the weapon once at a large target 7 blocks away and returns the damage dealt in four seconds. The button is held for two seconds; the
+        /// second use is the stealth strike of Spy weapons, the right click of the others.
+        /// </summary>
         private static int FireOnce(Item item, Vector2 start, bool stealth)
         {
             foreach (Projectile projectile in Main.projectile)
@@ -121,10 +166,22 @@ namespace CalamityFandom.Common.Legacy
             Vector2 position = player.Center, velocity = new(item.shootSpeed, 0f);
             int type = item.shoot, damage = item.damage;
             float knockback = item.knockBack;
+            player.channel = true;
+            player.itemAnimation = player.itemAnimationMax = player.itemTime = player.itemTimeMax = item.useAnimation;
+            if (stealth && !item.CountsAsClass<RogueDamageClass>() && ItemLoader.AltFunctionUse(item, player))
+                player.altFunctionUse = 2;
+            if (item.useAmmo > 0)
+            {
+                player.inventory[54] = new Item(ContentSamples.ItemsByType.Values.First(i => i.ammo == item.useAmmo).type, 999);
+                player.PickAmmo(item, out type, out float speed, out damage, out knockback, out _, true);
+                velocity = new(speed, 0f);
+            }
+            ItemLoader.HoldItem(item, player);
             ItemLoader.ModifyShootStats(item, player, ref position, ref velocity, ref type, ref damage, ref knockback);
             ItemLoader.Shoot(item, player, new EntitySource_ItemUse_WithAmmo(player, item, 0), position, velocity, type, damage, knockback);
             for (int tick = 0; tick < 240; tick++)
             {
+                player.channel = tick < 120;
                 for (int i = 0; i < Main.maxProjectiles; i++)
                     if (Main.projectile[i].active)
                         Main.projectile[i].Update(i);

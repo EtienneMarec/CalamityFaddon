@@ -8,7 +8,7 @@
 | velocity = 18
 | auto = yes
 | stack = 1
-| tooltip = Casts a continuous stream of plasma bolts<br/>Over time the bolts are replaced with powerful lasers<br/>Bolts power up into solid beams as you continue shooting<br/>90% chance to not consume ammo
+| tooltip = {{mode|Casts a continuous stream of plasma bolts<br/>Over time the bolts are replaced with powerful lasers<br/>Bolts power up into solid beams as you continue shooting<br/>90% chance to not consume ammo|<br/>Casts a continuous stream of plasma bolts<br/>Over time bolts power up into solid beams as you continue shooting<br/>66% chance to save ammo}}
 | rare = 14
 | sell = {{value|0|28}}
 | hardmode = yes
@@ -28,6 +28,9 @@
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *As Ultima converts all arrows into plasma bolts and beams, it is best paired with [[Bloodfire Arrow]]s as they have the highest base damage.

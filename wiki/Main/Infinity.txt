@@ -8,7 +8,7 @@
 | rare = 14
 | sell = {{value|0|36}}
 | use = {{mode|18|4}}
-| tooltip = Fires a barrage of energy bolts that split and bounce<br/>Right click to fire a barrage of normal bullets<br/>They say infinity is neverending, yet you hold it in your hands
+| tooltip = {{mode|Fires a barrage of energy bolts that split and bounce<br/>Right click to fire a barrage of normal bullets<br/>They say infinity is neverending, yet you hold it in your hands|<br/>Fires a twin stream of energy bolts that split<br/>Ignores 20 points of enemy Defense<br/>80% chance to save ammo<br/>'They say infinity is neverending, yet you hold it in your hands'}}
 | velocity = {{mode|12|6}}
 | hardmode = yes
 | postml = yes
@@ -23,6 +23,9 @@ The '''Infinity''' is a craftable Godseeker Mode [[gun]] that is the upgraded ve
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The Infinity is a reference to the [https://borderlands.fandom.com/wiki/Infinity gun of the same name] from ''[[wikipedia:Borderlands 2|Borderlands 2]]''.

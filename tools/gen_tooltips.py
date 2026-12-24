@@ -87,6 +87,13 @@ PAGES = [
     # Armes de Spy qui font déjà ce que dit la page
     "Defective Sphere", "Sand Dollar", "Stellar Knife", "Throwing Brick", "Totality Breakers", "Turbulance", "Web Ball", "Sacrifice",
     "Mythril Knife", "Grave Grimreaver", "Tarragon Throwing Dart", "Utensil Poker", "Sludge Splotch",
+    # Armes à distance (Common/Legacy/FullFandomRangedWeapons.cs et FullFandomRangedWeapons2.cs)
+    "Ace's High", "Angelic Shotgun", "Anti-materiel Rifle", "Arbalest", "Arterial Assault", "Astreal Defeat", "Barracuda Gun",
+    "Blissful Bombardier", "Blood Boiler", "Chicken Cannon", "Condemnation", "Crackshot Colt", "Eternal Blizzard",
+    "Flarewing Bow", "Flurrystorm Cannon", "Halley's Inferno", "Infinity", "Magnomaly Cannon", "Megalodon", "Mineral Mortar",
+    "Norfleet", "Opal Striker", "P90", "Pristine Annihilation", "Realm Ravager", "Rubico Prime", "SDFMG", "Scorched Earth",
+    "Scorpio", "Septic Skewer", "Shredder", "Slag Magnum", "Soma Prime", "Spectralstorm Cannon", "Starfleet", "Telluric Glare",
+    "The Storm", "Titanium Railgun", "Tyranny's End", "Ultima", "Universal Genesis", "Voidragon",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

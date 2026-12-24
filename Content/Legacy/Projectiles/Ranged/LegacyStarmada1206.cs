@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             {
                 Vector2 vel = new Vector2(Main.rand.Next(-40, 41), Main.rand.Next(-40, 41));
                 vel = vel.SafeNormalize(Vector2.UnitY) * Main.rand.Next(12, 36);
-                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 221, 0f, 0f, 100, default, 2f);
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, Projectile.ai[1] == 1f ? 173 : 221, 0f, 0f, 100, default, 2f);
                 dust.noGravity = true;
                 dust.position = Projectile.Center + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11));
                 dust.velocity = vel;

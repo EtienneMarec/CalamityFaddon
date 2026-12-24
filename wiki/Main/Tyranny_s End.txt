@@ -6,7 +6,7 @@
 | critical = 39%
 | knockback = 9.5
 | use = 55
-| tooltip = Pierce the heart of even the most heavily-armored foe<br/>Fires a .70 caliber sniper round that bypasses enemy defense and DR<br/>Rounds mark enemies for death and summon a swarm of additional bullets on crits
+| tooltip = {{mode|Pierce the heart of even the most heavily-armored foe<br/>Fires a .70 caliber sniper round that bypasses enemy defense and DR<br/>Rounds mark enemies for death and summon a swarm of additional bullets on crits|<br/>Converts musket balls into .70 caliber sniper rounds that deal devastating damage<br/>Causes enemies to become [[Marked]] and bypasses defense<br/>Critical hits summon a swarm of 6 additional bullets<br/>'Pierce the heart of even the most heavily-armored foe'}}
 | velocity = 12
 | stack = 1
 | auto = yes
@@ -33,6 +33,9 @@ Bullets fired from the Tyranny's End inflict the [[Marked]] [[debuff]] onto enem
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *It is recommended to focus on critical strike chance bonuses if you use the Tyranny's End, as critical strikes will greatly increase its DPS.

@@ -10,7 +10,7 @@
 | rare = 10
 | sell = {{value|0|20}}
 | velocity = {{mode|20|15}}
-| tooltip = BOOM<br/>Right click to fire a nuke
+| tooltip = {{mode|BOOM<br/>Right click to fire a nuke|<br/>Hold Left Click to fire a barrage of homing nano missiles and charge energy<br/>Maximum charge is reached after firing 3 barrages<br/>Right Click while holding Left Click at max charge to launch a nano nuke<br/>Nano nukes deal massive damage and reset the cooldown of missile barrages}}
 | hardmode = yes
 | proj = Big Nuke.gif
 | projcaption = Big Nuke
@@ -32,6 +32,9 @@ Left-click gives a fully automatic rapid-fire stream of homing rockets that infl
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Against worm enemies like [[Astral Deus]], the Scorpio is spectacularly effective, often requiring no other equipment aside from reasonable armor.

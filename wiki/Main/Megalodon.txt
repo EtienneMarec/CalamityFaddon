@@ -10,7 +10,7 @@
 | use = {{mode|6|4}}
 | stack = 1
 | velocity = {{mode|16|2}}
-| tooltip = 50% chance to not consume ammo<br/>Fires streams of water every other shot
+| tooltip = {{mode|50% chance to not consume ammo<br/>Fires streams of water every other shot|<br/>Loads a 30 round magazine of bullets and pressurized water jets that are rapidly unleashed<br/>After firing, the gun unleashes a powerful homing rocket before reloading<br/>Rocket damage is based on how many shots hit<br/>50% chance to save ammo}}
 | hardmode = yes
 | element1 = Water
 | element2 = Dark
@@ -26,6 +26,9 @@ The '''Megalodon''' is a craftable [[Hardmode]] [[gun]] and an upgrade to the [[
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The weapon is named after a prehistoric shark, the [[wikipedia:Megalodon|Megalodon]], which was the largest shark that ever lived.

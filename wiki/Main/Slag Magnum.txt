@@ -9,7 +9,7 @@
 | sell = {{value|0|7|20}}
 | use = 15
 | velocity = 12
-| tooltip = Converts musket balls into fossil shards that split into additional shards on death
+| tooltip = {{mode|Converts musket balls into fossil shards that split into additional shards on death|<br/>Converts musket balls into fossil shards that inflict [[Armor Crunch]] and split into additional shards on impact}}
 | stack = 1
 | hardmode = yes
 | debuff=Armor Crunch
@@ -30,6 +30,9 @@
 The '''Slag Magnum''' is a [[Hardmode]] [[gun]] that is dropped by [[Earth Elemental]]s. When [[Musket Ball]]s are used as [[ammo]], it fires a special bullet that inflicts the [[Armor Crunch]] [[debuff]] on targets for a short time, which reduces their defense by 15, and splits into 4 small shards on impact which deal 35% of the original bullet's damage.
 
 {{Modifier|ranged}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Because of the high armor reduction, it is much more effective on enemies with high defense. This means it can be quite potent as a support weapon throughout the entire rest of the game.

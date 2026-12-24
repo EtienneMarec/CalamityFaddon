@@ -10,7 +10,7 @@
 | auto = yes
 | velocity= {{mode|12|5}}
 | use = 32
-| tooltip = The myth, the legend, the weapon that drops more frames than any other<br/>Fires a barrage of energy bolts that split and bounce<br/>Right click to fire a barrage of normal bullets
+| tooltip = {{mode|The myth, the legend, the weapon that drops more frames than any other<br/>Fires a barrage of energy bolts that split and bounce<br/>Right click to fire a barrage of normal bullets|<br/>Fires a barrage of energy bolts that split and bounce<br/>'The myth, the legend, the weapon that drops more frames than any other'}}
 | hardmode = yes
 | postml = yes
 | element1 = Magic
@@ -28,6 +28,7 @@ The '''Shredder''' is a craftable Godseeker Mode [[gun]]. The primary fire (left
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Shredder's secondary fire (right-click) can use any type of bullet ammo and will ''not'' change used bullets into [[Musket Ball]]s.
 *This weapon can cause extreme lag when fired continuously. The secondary fire will cause more lag with bullets that create many particles, such as [[Chlorophyte Bullet]]s, [[Holy Fire Bullet]]s or [[Acid Round]]s.
 

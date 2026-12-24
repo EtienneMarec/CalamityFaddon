@@ -41,7 +41,7 @@ SPDX-License-Identifier = "LicenseRef-Calamity AND CC-BY-NC-SA-3.0"
 
 # Sprites from older Calamity versions (Content/Legacy/ ports, taken from Calamity's repository)
 [[annotations]]
-path = "Content/Legacy/**/*.png"
+path = ["Content/Legacy/**/*.png", "Content/Legacy/**/*.ogg"]
 precedence = "closest"
 SPDX-FileCopyrightText = "Azafure, LLC"
 SPDX-License-Identifier = "LicenseRef-Calamity"

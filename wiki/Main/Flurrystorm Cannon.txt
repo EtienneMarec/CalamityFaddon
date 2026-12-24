@@ -7,7 +7,7 @@
 | damage = {{mode|12|10}}
 | damagetype = ranged
 | use = 8
-| tooltip = Fires a chain of snowballs that become faster over time<br/>Has a chance to also fire an ice chunk that shatters into shards<br/>50% chance to not consume snowballs
+| tooltip = {{mode|Fires a chain of snowballs that become faster over time<br/>Has a chance to also fire an ice chunk that shatters into shards<br/>50% chance to not consume snowballs|<br/>Fires a chain of snowballs that become faster over time<br/>Has a chance to also fire an ice chunk that shatters into shards<br/>50% chance to save ammo}}
 | velocity = 18
 | knockback = 1.2
 | sell = {{value|0|0|80}}
@@ -42,6 +42,9 @@ The '''Flurrystorm Cannon''' is a craftable [[Pre-Hardmode]] [[ranged weapon]]. 
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

@@ -11,7 +11,7 @@
 | use = 9
 | stack = 1
 | velocity = 18
-| tooltip = 75% chance to not consume ammo<br/>Fires void blasts that explode every other shot
+| tooltip = {{mode|75% chance to not consume ammo<br/>Fires void blasts that explode every other shot|<br/>Loads a 50 round magazine of alternating bullets and concentrated void blasts<br/>When all bullets are fired, the gun unleashes an enormous jet of abyssal fire<br/>The power of the abyssal fire scales with the amount of shots hit<br/>66% chance to save ammo<br/>'Fade to black'}}
 | hardmode = yes
 | postml = yes
 | epilogue = yes
@@ -32,6 +32,9 @@ The '''Voidragon''' is a craftable Epilogue [[developer]] [[gun]] which is the u
 === Used In ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 {{-}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *This item used to be known as "Megafleet", and consumed [[Fallen Star]]s to fire explosive blue blasts similar to the weapon's current void blasts.

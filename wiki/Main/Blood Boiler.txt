@@ -5,7 +5,7 @@
 | knockback = 4
 | damagetype = Ranged
 | velocity = {{mode|12|9.5}}
-| tooltip = Fires a stream of lifestealing bloodfire<br/>Uses your health as ammo<br/>25% chance to not consume ammo
+| tooltip = {{mode|Fires a stream of lifestealing bloodfire<br/>Uses your health as ammo<br/>25% chance to not consume ammo|<br/>Fires twin streams of bloodfire that returns to you<br/>Returning bloodfire reduces [[Potion Sickness]] if it struck an enemy<br/>Uses your health as ammo<br/>20% chance to save health}}
 | debuff = Burning Blood
 | debufftip = Your blood is on fire
 | debuffduration = 4 seconds
@@ -36,6 +36,9 @@ The '''Blood Boiler''' is a craftable Godseeker Mode [[Flamethrowers|flamethrowe
 
 === Used In ===
 {{recipes|ingredient={{PAGENAME}}}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 == Trivia ==
 *If the player is killed by the Blood Boiler's self-damage, the death messages ''"<PlayerName> suffered from severe anemia."'' or ''"<PlayerName> was unable to obtain a blood transfusion."'' will display.
 {{-}}

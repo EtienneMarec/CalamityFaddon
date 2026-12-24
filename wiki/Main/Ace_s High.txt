@@ -8,7 +8,7 @@
 | knockback = 6
 | use = 12
 | stack = 1
-| tooltip = Fires a string of cards with varying effects based on card type<br/>Hearts grant lifesteal. Spades pierce and ignore immunity frames.<br/>Diamonds explode. Clubs split into three.
+| tooltip = {{mode|Fires a string of cards with varying effects based on card type<br/>Hearts grant lifesteal. Spades pierce and ignore immunity frames.<br/>Diamonds explode. Clubs split into three.|<br/>Fires a string of cards with varying effects based on card type<br/>Hearts grant lifesteal<br/>Spades pierce enemies<br/>Diamonds violently explode<br/>Clubs split into three}}
 | rare = 15
 | sell = {{value|0|30}}
 | hardmode = yes
@@ -48,6 +48,9 @@ The '''Ace's High''' is a craftable Godseeker Mode [[gun]]. It automatically fir
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 {{-}}

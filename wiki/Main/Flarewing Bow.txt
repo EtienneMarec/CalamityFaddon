@@ -10,7 +10,7 @@
 | auto = yes
 | velocity = {{mode|16|18}}
 | use = {{mode|30|35}}
-| tooltip = Shoots a spread of 5 arrows<br/>Wooden arrows are converted into bouncing obsidian bats
+| tooltip = {{mode|Shoots a spread of 5 arrows<br/>Wooden arrows are converted into bouncing obsidian bats|<br/>Shoots a spread of 3 arrows<br/>Wooden arrows are converted into obsidian bats which home in after piercing once}}
 | hardmode = yes
 | proj = Flare Bat.gif
 | projcaption = Obsidian Bat
@@ -28,6 +28,9 @@ The '''Flarewing Bow''' is a craftable [[Hardmode]] [[bow]]. When used, it auto-
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

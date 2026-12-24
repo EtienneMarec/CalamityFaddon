@@ -11,7 +11,7 @@
 | auto = yes
 | use = {{mode|14|20}}
 | velocity = {{mode|28|12}}
-| tooltip = Fires a spread of arrows from the sky<br/>Converts wooden arrows into lightning bolts
+| tooltip = {{mode|Fires a spread of arrows from the sky<br/>Converts wooden arrows into lightning bolts|<br/>Fires a spread of homing lightning bolts and arrows from the sky<br/>Converts wooden arrows into powerful lightning bolts}}
 | hardmode = yes
 | postml = yes
 | proj = Storm Bolt.png
@@ -32,6 +32,9 @@
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Use this bow against enemies that linger near the top of the screen such as [[The Devourer of Gods]] or very bulky enemies like [[Polterghast]], as either will mitigate the inaccuracy of the bow.

@@ -5,7 +5,7 @@
 | use = {{mode|33|60}}
 | knockback = {{mode|5|20}}
 | auto = yes
-| tooltip = Shoots an onyx bomb that explodes into sand sharks on death
+| tooltip = {{mode|Shoots an onyx bomb that explodes into sand sharks on death|<br/>Shoots an onyx bomb that explodes into huge area damage<br/>Uses rockets for ammo}}
 | stack = 1
 | rare = 5
 | sell = {{value|0|7|20}}
@@ -32,6 +32,9 @@ The '''Mineral Mortar''' is a craftable [[Hardmode]] [[Launchers|launcher]] that
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 {{-}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Since the sharks released by the weapon slightly home towards the player, one can kite them into enemies for additional damage if desired.

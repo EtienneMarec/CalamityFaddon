@@ -11,7 +11,7 @@
 | velocity = 16
 | auto = yes
 | use = {{mode|2|3}}
-| tooltip = It came from the edge of Terraria<br/>50% chance to not consume ammo
+| tooltip = {{mode|It came from the edge of Terraria<br/>50% chance to not consume ammo|<br/>66% chance to save ammo<br/>'It came from the edge of Terraria'}}
 | hardmode = yes
 | postml = yes
 | proj = Fishron rocket.png
@@ -31,6 +31,9 @@ The '''SDFMG''' (or '''Space Duke Fishron Machine Gun''') is a craftable Godseek
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

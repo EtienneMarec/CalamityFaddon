@@ -10,7 +10,7 @@
 | auto = yes
 | use = 2
 | velocity = 18
-| tooltip = 50% chance to not consume ammo<br/>It's a bullet hose
+| tooltip = {{mode|50% chance to not consume ammo<br/>It's a bullet hose|<br/>Unleashes a stream of armor-piercing rounds at an incredible rate<br/>Armor-piercing rounds ignore 30 defense<br/>50% chance to save ammo<br/>'It's a bullet hose'}}
 | hardmode = yes
 | element1 = Stab
 }}
@@ -27,6 +27,7 @@ The '''P90''' can be bought from the [[Arms Dealer]] after the [[Wall of Flesh]]
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *When using [[Acid Round]]s as ammo, its damage is reduced by 25%.
 *Due to its uniquely low stats, it can only receive a limited range of modifiers compared to other weapons.
 

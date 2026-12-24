@@ -8,7 +8,7 @@
 | velocity = 15
 | stack = 1
 | rare = 15
-| tooltip = Launches a powerful exo rocket to nuke anything and everything<br/>Rockets are surrounded by an invisible damaging aura and split into damaging beams on hit<br/>66% chance to not consume rockets
+| tooltip = {{mode|Launches a powerful exo rocket to nuke anything and everything<br/>Rockets are surrounded by an invisible damaging aura and split into damaging beams on hit<br/>66% chance to not consume rockets|<br/>Launches a powerful exo rocket to nuke anything and everything with Miracle Blight<br/>Rockets are surrounded by an invisible damaging aura and split into damaging beams on hit<br/>50% chance to save ammo}}
 | sell = {{value|0|50}}
 | hardmode = yes
 | postml = yes
@@ -50,6 +50,9 @@ In Calamity++, it inflicts Miracle Blight instead of these debuffs.
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 {{-}}
 {{Exo}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

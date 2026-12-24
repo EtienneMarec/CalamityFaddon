@@ -8598,6 +8598,73 @@ Projectiles: {
 	LegacyTalonLargeProj.DisplayName: Huge Terror Talon
 	LegacyUrchinStingerProj.DisplayName: Stinger
 	LegacySulphuricAcidBubbleFriendly.DisplayName: Acid Bubble
+	LegacyCardHeart.DisplayName: Heart
+	LegacyCardSpade.DisplayName: Spade
+	LegacyCardDiamond.DisplayName: Diamond
+	LegacyCardClub.DisplayName: Club
+	LegacyCardClubSplit.DisplayName: Club
+	LegacyIlluminatedBullet.DisplayName: Illuminated Bullet
+	LegacyAngelicBeam.DisplayName: Angelic Beam
+	LegacyAMRShot.DisplayName: AMR
+	LegacyAMR2.DisplayName: AMR
+	LegacyBloodfireArrowProj.DisplayName: Bloodfire Arrow
+	LegacyAstrealArrow.DisplayName: Astreal Arrow
+	LegacyAstrealFlame.DisplayName: Flame
+	LegacyMechanicalBarracuda.DisplayName: Barracuda
+	LegacyNuke.DisplayName: Nuke
+	LegacyDragonDust.DisplayName: Dust
+	LegacyBloodBoilerFire.DisplayName: Blood
+	LegacyChickenRocket.DisplayName: Chicken Rocket
+	LegacyChickenExplosion.DisplayName: Kentucky Fried Explosion
+	LegacyChickenCannonHeld.DisplayName: Chicken Cannon
+	LegacyCondemnationArrow.DisplayName: Condemning Arrow
+	LegacyCondemnationArrowHoming.DisplayName: Condemning Echo
+	LegacyCondemnationHoldout.DisplayName: Condemnation
+	LegacyCrackshotBlast.DisplayName: Blast
+	LegacyCrackshotCoin.DisplayName: Coin
+	LegacyIcicleArrowProj.DisplayName: Icicle Arrow
+	LegacyFlareBat.DisplayName: Bat
+	LegacyFlurrystormCannonShooting.DisplayName: Flurrystorm Cannon
+	LegacyFlurrystormIceChunk.DisplayName: Ice Chunk
+	LegacyFlurrystormIceShard.DisplayName: Ice Shard
+	LegacyHalleysComet.DisplayName: Halley's Comet
+	LegacyMagnomalyRocket.DisplayName: Nuke
+	LegacyMagnomalyAura.DisplayName: Magnomaly Aura
+	LegacyMagnomalyExplosion.DisplayName: Explosion
+	LegacyMagnomalyBeam.DisplayName: Beam
+	LegacyOnyxSharkBomb.DisplayName: Shark
+	LegacySandyWaifuShark.DisplayName: Shark
+	LegacyNorfleetCannon.DisplayName: Norfleet
+	LegacyNorfleetComet.DisplayName: Comet
+	LegacyNorfleetExplosion.DisplayName: Explosion
+	LegacySplittingBlast.DisplayName: Blast
+	LegacyOpalStrike.DisplayName: Strike
+	LegacyPristineFire.DisplayName: Fire
+	LegacyPristineSecondary.DisplayName: Fire
+	LegacyRealmRavagerBullet.DisplayName: Explosive Bullet
+	LegacyImpactRound.DisplayName: Impact Round
+	LegacyFishronRPG.DisplayName: RPG
+	LegacyScorchedEarthRocket.DisplayName: Rocket
+	LegacyScorchedEarthBlast.DisplayName: Earth Scorcher
+	LegacyScorchedEarthClusterBomb.DisplayName: Cluster Bomb
+	LegacyMiniRocket.DisplayName: Rocket
+	LegacyBigNuke.DisplayName: Big Nuke
+	LegacySepticSkewerHarpoon.DisplayName: Septic Skewer
+	LegacySepticSkewerBacteria.DisplayName: Bacteria
+	LegacySlagRound.DisplayName: Round
+	LegacyFossilShard.DisplayName: Shard
+	LegacyTelluricGlareArrow.DisplayName: Radiant Arrow
+	LegacyBolt.DisplayName: Bolt
+	LegacyPiercingBullet.DisplayName: Piercing Blow
+	LegacyUltimaBowProjectile.DisplayName: Ultima
+	LegacyUltimaBolt.DisplayName: Ultima Bolt
+	LegacyUltimaRay.DisplayName: Ultima Ray
+	LegacyUltimaSpark.DisplayName: Ultima Spark
+	LegacyUniversalGenesisStarcaller.DisplayName: Starcaller Shot
+	LegacyUniversalGenesisStar.DisplayName: Star
+	LegacyVoidragonTentacle.DisplayName: Voidragon Tentacle
+	LegacyVoidragon.DisplayName: Blast
+	LegacyTitRail.DisplayName: Blast
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -10120,6 +10187,11 @@ Buffs: {
 	DemonFlames: {
 		DisplayName: Demon Flames
 		Description: Another flames debuff...
+	}
+
+	SomaShred: {
+		DisplayName: Shred
+		Description: Bleeding out
 	}
 
 	EmbersofCivilization: {

@@ -8,7 +8,7 @@
 | knockback = 5
 | damagetype = Ranged
 | velocity = 11
-| tooltip = Fires an intense helix of flames that explode into a column of fire<br/>Right click to fire a short ranged cloud of lingering flames
+| tooltip = {{mode|Fires an intense helix of flames that explode into a column of fire<br/>Right click to fire a short ranged cloud of lingering flames|<br/>Fires an intense helix of [[Holy Flames]] that burst into a column of smoke<br/>Right Click to disperse a limited supply of flammable crystalline powder that restores over time<br/>Powder can be ignited, causing it to explode for extra damage<br/>Both helix flames and other nearby explosions can ignite the powder<br/>Uses gel for ammo<br/>Tales of legends past radiate around you...}}
 | rare = 12
 | sell = {{value|0|24}}
 | stack = 1
@@ -34,6 +34,7 @@ The '''Pristine Annihilation''' is a Godseeker Mode [[Flamethrowers|flamethrower
 {{Modifier|ranged}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The primary fire has a fixed use time of 15 ticks, and the secondary fire has a fixed use time of 20 ticks; as a result, no modifier can increase or decrease the firing rate of the weapon.
 *[[Storm Weaver]] takes only 50% damage from the Pristine Annihilation.
 

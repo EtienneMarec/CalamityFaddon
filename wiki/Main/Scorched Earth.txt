@@ -7,7 +7,7 @@
 | use = {{mode|32|60}}
 | knockback = {{mode|8.7|6.5}}
 | velocity = {{mode|12.6|15}}
-| tooltip = Fires a burst of four fuel-air rockets which explode into cluster bombs<br/>Each burst consumes two rockets each<br/>Burns your targets to a fine crisp
+| tooltip = {{mode|Fires a burst of four fuel-air rockets which explode into cluster bombs<br/>Each burst consumes two rockets each<br/>Burns your targets to a fine crisp|<br/>Fires a burst of four heat seeking missiles that rapidly accelerate after a short delay<br/>All rockets explode into napalm cluster bombs on impact<br/>50% chance to save ammo<br/>'Burns your targets to a fine crisp'}}
 | stack = 1
 | auto = yes
 | rare = 14
@@ -44,6 +44,9 @@ The '''Scorched Earth''' is a craftable Godseeker Mode [[launcher]] which is an 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

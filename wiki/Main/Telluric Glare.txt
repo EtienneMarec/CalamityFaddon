@@ -9,7 +9,7 @@
 | stack = 1
 | auto = yes
 | velocity = 18
-| tooltip = Fires volleys of four colossal radiant arrows which can pass through walls
+| tooltip = {{mode|Fires volleys of four colossal radiant arrows which can pass through walls|<br/>Rapidly fires volleys of arrows<br/>Every other arrow is converted into radiant greatarrows which pierce but quicky disappear after striking<br/>Wooden arrows are converted into more powerful greatarrows that deal increased damage}}
 | use = {{mode|20|24}}
 | hardmode = yes
 | postml = yes
@@ -35,6 +35,9 @@ The '''Telluric Glare''' is a Godseeker Mode [[bow]] that is dropped from [[Prov
 [[File:Telluric Glare (demo).gif|frame|left|The Telluric Glare in use.]]
 
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

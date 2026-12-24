@@ -10,7 +10,7 @@
 | auto = yes
 | use = {{mode|12|11}}
 | velocity = {{mode|9.5|10}}
-| tooltip = 70% chance to not consume flares<br/>Fires a storm of lost souls and flares
+| tooltip = {{mode|70% chance to not consume flares<br/>Fires a storm of lost souls and flares|<br/>Fires a barrage of spectral [[Moon Burnt]] flares that builds up a searing heat in the weapon<br/>While cooling down, heat-seeking phantoms are continuously released<br/>Firing for too long overheats the weapon, leaving it unusable for a short period and inflicting you with [[Moon Burnt]]<br/>However, triggering overheat releases a powerful burst of souls and resets heat<br/>Press Right Click to put away the weapon, which preserves its heat<br/>33% chance to save ammo<br/>'Ectoplasmic blast rated visor mandatory'}}
 | hardmode = yes
 | debuff = On Fire!
 | debufftip = Losing life
@@ -38,6 +38,9 @@ The '''Spectralstorm Cannon''' is a craftable [[Hardmode]] [[ranged weapon]] and
 {{recipes|ingredient={{PAGENAME}}}}
 |}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

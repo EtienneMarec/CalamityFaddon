@@ -3410,6 +3410,39 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Ceasing Void ou Sigmund (tué plusieurs fois) : l'armure God Slayer tombe en entier (casque, plastron, jambières), jamais une pièce seule.
 - [ ] Destroyer of Sanity ou Pandora : au moins une arme à chaque victoire, parfois deux ou trois.
 
+## 299. Armes à distance de 2022 (Full Fandom)
+
+`/wikigive Ace's High, Angelic Shotgun, Anti-materiel Rifle, Arbalest, Arterial Assault, Barracuda Gun`
+`/wikigive Blissful Bombardier, Blood Boiler, Chicken Cannon, Condemnation, Crackshot Colt, Eternal Blizzard`
+`/wikigive Flarewing Bow, Flurrystorm Cannon, Halley's Inferno, Infinity, Magnomaly Cannon, Megalodon, Norfleet`
+`/wikigive Mineral Mortar, Opal Striker, P90, Pristine Annihilation, Rubico Prime, SDFMG, Scorched Earth`
+`/wikigive Scorpio, Septic Skewer, Shredder, Slag Magnum, Soma Prime, Spectralstorm Cannon, Starfleet`
+`/wikigive Telluric Glare, The Storm, Titanium Railgun, Tyranny's End, Ultima, Universal Genesis, Voidragon`
+
+- [ ] Ace's High : trois cartes à la suite ; cœur : soigne, pique : traverse, carreau : explose, trèfle : se divise en trois.
+- [ ] Angelic Shotgun (Musket Balls) : 8 balles, et un rayon du ciel vers le curseur ; Arbalest : volée de flèches de plus en plus grosses.
+- [ ] Anti-materiel Rifle et Tyranny's End (Musket Balls) : un critique fait arriver un essaim de balles autour de l'ennemi.
+- [ ] Arterial Assault et The Storm : flèches tombées du ciel vers le curseur.
+- [ ] Barracuda Gun : deux barracudas qui mordent l'ennemi et y restent accrochés.
+- [ ] Blood Boiler : tire en consommant de la vie, les flammes reviennent soigner ; Blissful Bombardier : fusées et poussières de feu.
+- [ ] Chicken Cannon : clic droit = toutes les fusées en l'air explosent.
+- [ ] Condemnation : clic gauche tenu = charge des flèches puis les lâche ; clic droit tenu = tir continu.
+- [ ] Crackshot Colt : clic droit = lance une pièce de cuivre ; tirer dessus renvoie la balle vers l'ennemi le plus proche.
+- [ ] Eternal Blizzard : flèche de glace en plus, qui éclate ; Flarewing Bow (Wooden Arrows) : 5 chauves-souris qui rebondissent.
+- [ ] Flurrystorm Cannon : l'arme tourne et tire boules, blocs et éclats de glace ; Halley's Inferno : comète, clic droit = zoom.
+- [ ] Infinity et Shredder : décharges qui se divisent ; clic droit = balles normales.
+- [ ] Magnomaly Cannon : roquettes entourées d'une aura et de rayons ; Megalodon : un jet d'eau un tir sur deux.
+- [ ] Mineral Mortar : bombe qui éclate en requins ; Norfleet : plusieurs comètes à la fois, forte secousse.
+- [ ] Opal Striker : salve de quatre tirs ; P90 : flot continu de balles ; Rubico Prime : cinq tirs, puis une pause.
+- [ ] Pristine Annihilation : hélice de flammes, clic droit = nuages qui restent en l'air.
+- [ ] Scorched Earth : quatre fusées puis des grappes ; Scorpio : fusées, clic droit = bombe nucléaire.
+- [ ] Septic Skewer : le harpon revient en semant des bactéries ; Slag Magnum : éclats de fossile.
+- [ ] Soma Prime : l'ennemi touché saigne parfois (-750 PV par seconde) ; SDFMG : roquettes d'eau parmi les balles.
+- [ ] Spectralstorm Cannon : fusées éclairantes et âmes ; Starfleet : gerbe d'éclats de plasma.
+- [ ] Telluric Glare : quatre grandes flèches qui traversent les murs ; Titanium Railgun : rayon instantané, sans charge.
+- [ ] Ultima : clic tenu, des rayons remplacent peu à peu les traits ; Universal Genesis : étoiles tombées du ciel ;
+      Voidragon : une décharge violette un tir sur deux.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur
