@@ -1,5 +1,5 @@
 {
- "_doc": "Texts of the wiki page Status messages that differ from the ones of Calamity (Full Fandom, Common/WikiData/WikiMessages.cs). Keys: Mods.CalamityMod.<key>. Written by hand.",
+ "_doc": "Texts of the wiki page Status messages that differ from the ones of Calamity (Full Fandom, Common/WikiData/WikiMessages.cs). Keys: Mods.CalamityMod.<key>. worthy: only in a For the Worthy world. Written by hand.",
  "full": {
   "Status.Progression.SkyOreText": "The ground is glittering with cyan light.",
   "Status.Progression.AbyssDropsText": "The ocean depths are trembling.",
@@ -57,6 +57,10 @@
   "Status.Boss.SCalDesparationText2": "What is you're problem?",
   "Status.Boss.SCalDesparationText3": "Like, just stop.",
   "Status.Boss.SCalDesparationText4": "This won't get you anywhere."
+ },
+ "worthy": {
+  "Status.Boss.SCalBH5Text": "The problem is not your brother. The problem is your cousin.",
+  "Status.Boss.SCalBH5TextRematch": "You're just a pea in my bowl."
  },
  "devourerHead": [
   "THERE CAN BE ONLY LIGHT!",

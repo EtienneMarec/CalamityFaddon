@@ -27,6 +27,7 @@ namespace CalamityFandom.Common.WikiData
         private class MessagesFile
         {
             public Dictionary<string, string> Full { get; set; } = new();
+            public Dictionary<string, string> Worthy { get; set; } = new();
             public string[] DevourerHead { get; set; }
             public string[] DevourerTail { get; set; }
             public string LunaticCultist { get; set; }
@@ -51,6 +52,11 @@ namespace CalamityFandom.Common.WikiData
                 test.Expect(wrong.Length == 0, $"messages du wiki : {texts.Full.Count} textes en place ({string.Join(", ", wrong.Take(5))})");
                 test.Expect(DevourerDialogue("Head")?.Pages[0].Lines[0].Contains(texts.DevourerHead[0]) == true
                     && DevourerDialogue("Phases")?.Pages[0].Lines[0].Contains("POWER OF A WORM") == true, "messages du wiki : textes du Devourer of Gods");
+                string before = Language.GetTextValue("Mods.CalamityMod.Status.Boss.SCalBH5Text");
+                SetWorthy(true);
+                test.Expect(texts.Worthy.All(t => Language.Exists("Mods.CalamityMod." + t.Key) && Language.GetTextValue("Mods.CalamityMod." + t.Key) == t.Value), "messages du wiki : phrases For the Worthy");
+                SetWorthy(false);
+                test.Expect(Language.GetTextValue("Mods.CalamityMod.Status.Boss.SCalBH5Text") == before, "messages du wiki : phrases habituelles remises");
                 pending.Clear();
                 BossRushDialogueSystem.StartDialogue(BossRushDialoguePhase.TierThreeComplete);
                 test.Expect(pending.Count == 2 && BossRushDialogueSystem.Phase == BossRushDialoguePhase.None, "messages du wiki : dialogue du Boss Rush");
@@ -64,17 +70,44 @@ namespace CalamityFandom.Common.WikiData
             pending.Clear();
         }
 
-        public override void OnWorldUnload() => pending.Clear();
+        public override void OnWorldUnload()
+        {
+            pending.Clear();
+            SetWorthy(false);
+        }
+
+        private static readonly Dictionary<string, string> usual = new();
+
+        private static void SetText(string key, string text) =>
+            typeof(LocalizedText).GetProperty(nameof(LocalizedText.Value)).GetSetMethod(true).Invoke(Language.GetText("Mods.CalamityMod." + key), new object[] { text });
+
+        /// <summary>Lines said only in a For the Worthy world, put back when leaving it.</summary>
+        private static void SetWorthy(bool worthy)
+        {
+            if (worthy == usual.Count > 0 || Language.ActiveCulture.LegacyId != (int)GameCulture.CultureName.English)
+                return;
+            foreach ((string key, string text) in worthy ? texts.Worthy : new Dictionary<string, string>(usual))
+            {
+                if (worthy)
+                    usual[key] = Language.GetTextValue("Mods.CalamityMod." + key);
+                SetText(key, text);
+            }
+            if (!worthy)
+                usual.Clear();
+        }
+
+        // Every side: a line is broadcast as a key and read by each client
+        public override void PostUpdateEverything() => SetWorthy(Main.getGoodWorld);
 
         /// <summary>Also called when the language changes: the texts are read again from the files each time.</summary>
         public override void OnLocalizationsLoaded()
         {
             if (texts == null || Language.ActiveCulture.LegacyId != (int)GameCulture.CultureName.English)
                 return;
-            MethodInfo setValue = typeof(LocalizedText).GetProperty(nameof(LocalizedText.Value)).GetSetMethod(true);
+            usual.Clear();
             foreach ((string key, string text) in texts.Full)
                 if (Language.Exists("Mods.CalamityMod." + key))
-                    setValue.Invoke(Language.GetText("Mods.CalamityMod." + key), new object[] { text });
+                    SetText(key, text);
             string[] phases = new[] { "DoGSpawn", "DoGSubphase1", "DoGPhase2", "DoGPhase3" }.Select(k => texts.Full["Status.Boss." + k]).ToArray();
             Rewrite(DevourerDialogue("Head"), texts.DevourerHead);
             Rewrite(DevourerDialogue("Phases"), phases);
