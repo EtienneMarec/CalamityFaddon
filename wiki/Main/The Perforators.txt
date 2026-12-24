@@ -20,7 +20,7 @@
 | Vein Burster|1|{{dv|25%|33.33%}}
 | Eviscerator|1|{{dv|25%|33.33%}}
 | Blood Clot Staff|1|{{dv|25%|33.33%}}
-| Tooth Ball|{{dv|30-50|50-75}}|{{dv|25%|33.33%}}
+| Tooth Ball|{{mode|{{dv|30-50|50-75}}|1}}|{{dv|25%|33.33%}}
 | Bloody Worm Tooth|1|100%
 | Bloodstained Glove|1|{{dv|25%|33.33%}}
 | Healing Potion|5-15|100%

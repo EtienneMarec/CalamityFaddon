@@ -24,7 +24,7 @@
 | element1 = Unholy
 }}
 |{{item drops infobox
-|1= [[The Hive Mind]]|2=30-50 / {{expert|50-75}}|3={{dv|25%|33.33%}}
+|1= [[The Hive Mind]]|2={{mode|{{dv|30-50|50-75}}|1}}|3={{dv|25%|33.33%}}
 }}
 }}
 

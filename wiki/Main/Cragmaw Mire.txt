@@ -22,8 +22,8 @@ Phase 2=[[File:Cragmaw Mire (Phase 2).png]]
 | immune4 = Irradiated
 | immune5 = Sulphuric Poisoning
 | money = {{value|0|3|60}}
-| Spent Fuel Container | 1 | 100% (Tier 2)<br/>10% (Tier 3)
-| Nuclear Rod | 1 | 100% (Tier 2)<br/>10% (Tier 3)
+| Spent Fuel Container | 1 | {{mode|100% (Tier 2)<br/>10% (Tier 3)|100%}}
+| Nuclear Rod | 1 | {{mode|100% (Tier 2)<br/>10% (Tier 3)|100%}}
 | Nucleate Gello | 1 | 100% (Tier 2)<br/>10% (Tier 3)
 | Septic Skewer | 1 | {{dv|25%|33%}} (Tier 3)
 | hardmode = yes

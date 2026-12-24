@@ -24,7 +24,7 @@
 | element3 = Bomb
 }}
 |{{item drops infobox
-| [[Cragmaw Mire]] | 1 | 100% (Tier 2)<br/>10% (Tier 3)
+| [[Cragmaw Mire]] | 1 | {{mode|100% (Tier 2)<br/>10% (Tier 3)|100%}}
 }}
 }}
 

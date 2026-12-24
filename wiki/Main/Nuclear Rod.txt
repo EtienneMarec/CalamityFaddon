@@ -13,7 +13,7 @@
 | sell = {{value|0|4|80}}
 }}
 |{{item drops infobox
-| [[Cragmaw Mire]] | 1 | 100% (Tier 2)<br/>10% (Tier 3)
+| [[Cragmaw Mire]] | 1 | {{mode|100% (Tier 2)<br/>10% (Tier 3)|100%}}
 }}
 }}
 

@@ -55,7 +55,7 @@
 | Shadethrower|1|{{dv|25%|33.33%}}
 | Shadowdrop Staff|1|{{dv|25%|33.33%}}
 | Dank Staff|1|{{dv|25%|33.33%}}
-| Rot Ball|{{dv|30-50|50-75}}|{{dv|25%|33.33%}}
+| Rot Ball|{{mode|{{dv|30-50|50-75}}|1}}|{{dv|25%|33.33%}}
 | Rotten Brain|1|100%
 | Filthy Glove|1|{{dv|25%|33.33%}}
 | Healing Potion|5-15|100%

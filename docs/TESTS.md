@@ -3608,6 +3608,11 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] Calamity++ : un Cobalt Kunai se fabrique à l'unité (10 Cobalt Bar) et ne s'épuise pas.
 - [ ] Delicious Meat : s'empile dans les deux modes ; en Full Fandom, elle est mangée et donne 2 h de buff.
 
+## 313. Butin des Acid Rain
+
+- [ ] Full Fandom : `/wikispawn Cragmaw Mire` avant le Polterghast, le tuer : Nuclear Rod, Spent Fuel Container et Nucleate Gello tombent.
+- [ ] Bestiaire : le Skyfin montre les Skyfin Bombers (paliers 2 et 3) et l'Acid Eel le Vitriolic Viper (palier 3).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

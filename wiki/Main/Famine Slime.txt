@@ -14,7 +14,7 @@
 | immune6 = Irradiated
 | Sulphuric Scale| 1-2 | 100%
 | Apocalyptic Ore| 10-26 | 100%
-| Urchin Stinger| 15-25 |100%
+| Urchin Stinger| {{mode|15-25|1}} |100%
 | debuff=Sulphuric Poisoning
 | debuffchance=100%
 | duration = 3 seconds

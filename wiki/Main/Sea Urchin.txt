@@ -9,7 +9,7 @@
 | knockback = {{dv|20%|28%}}
 | banner = yes
 | money = {{cc|80}}
-| Urchin Stinger| 15-25 | 100%
+| Urchin Stinger| {{mode|15-25|1}} | 100%
 | immune1 = Kami Flu
 | hurt = NPC_Hit_1.wav
 | killed = NPC_Killed_15.wav

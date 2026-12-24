@@ -25,7 +25,7 @@
 | element5 = Machine
 }}
 |{{item drops infobox
-| [[Nova]] (After [[Astrum Aureus]] has been defeated)|1| 14.29%
+| [[Nova]] (After [[Astrum Aureus]] has been defeated)|1| {{mode|14.29%|10%}}
 }}
 }}
 

@@ -122,9 +122,16 @@ def parse_drops(positional):
             problems.append(tok[:60])
             i += 1
             continue
+        # « {{dv|5%|6%}} (Tier 3) » : palier écrit après la chance
+        tier = re.fullmatch(r"([^()]*%[^()%]*)\s*(\(Tiers? [^()]*\))\s*", chance_raw)
+        if tier and not note:
+            chance_raw, note = tier.groups()
         qty, chance = parse_qty(qty_raw) or (1, 1), parse_chance(chance_raw)
         if not name or chance is None:
             problems.append(name or tok[:60])
+            if name and "%" in chance_raw:
+                # Plusieurs chances (« 100% (Tier 2)<br/>10% (Tier 3) ») : objet cité, la règle du jeu reste en Full Fandom
+                drops.append({"item": name, "listed": True, "unread": True})
             continue
         drop = {"item": name, "min": qty[0], "max": qty[1], "chance": round(chance, 6)}
         if together:
@@ -173,6 +180,7 @@ def condition_text(note):
     t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]?\]?", r"\1", t)
     t = re.sub(r"\{\{.*", "", t)
     t = re.sub(r"[()\[\]]", "", t)
+    t = re.sub(r"^\s*(Tiers? [23](?: & 3)?)\s*$", r"\1 of the Acid Rain", t)
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -238,6 +246,10 @@ def parse_condition(note):
         if words in rest:
             cond["preHardmode"] = True
             rest = rest.replace(words, "")
+    # Paliers des Acid Rain, comme dans Calamity : 2 après l'Aquatic Scourge, 3 après le Polterghast
+    tier = re.fullmatch(r"tiers? (2|3)(?: & 3)?", rest)
+    if tier:
+        return {"downed": ["polterghast" if rest == "tier 3" else "aquatic scourge"], "keep": True} if rest != "tier 2" else None
     if "before defeating providence" in rest:
         cond["notDowned"] = "providence"
         rest = rest.replace("before defeating providence", "")
@@ -295,7 +307,7 @@ def bags_by_mode(text):
     views = {mode: parse_bags(pick_mode(text, mode)) for mode in ("fandom", "plus")}
     bags = {}
     key = lambda d: json.dumps(d, sort_keys=True)
-    for boss in set(views["fandom"]) | set(views["plus"]):
+    for boss in dict.fromkeys([*views["fandom"], *views["plus"]]):
         f, p = views["fandom"].get(boss, {"drops": []}), views["plus"].get(boss, {"drops": []})
         fk, pk = {key(d) for d in f["drops"]}, {key(d) for d in p["drops"]}
         drops = [d if key(d) in fk else {**d, "modes": ["plus"]} for d in p["drops"]]
@@ -538,7 +550,7 @@ def main():
     sources = {f: OUR_MAIN for f in os.listdir(OUR_MAIN) if f.endswith(".txt")}
     index = {p["file"]: p for p in json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8")).values()}
 
-    npcs, problems, conditional = {}, {}, []
+    npcs, problems, conditional, kept = {}, {}, [], {}
     for fname in sorted(sources):
         page = index.get(fname)
         if not page or page.get("kind") != "content" or not page.get("infobox", "").startswith("npc"):
@@ -553,12 +565,18 @@ def main():
         drops, bad = drops_by_mode(positional)
         if bad:
             problems[page["title"]] = bad
+        unread = [d for d in drops if d.pop("unread", False)]
+        drops = [d for d in drops if d not in unread]
         if drops:
+            kept[page["title"]] = unread
             npcs[page["title"]] = {"page": fname, "boss": "boss" in (page.get("type") or "").lower(), "drops": drops}
             conditional += [(page["title"], d["item"], d["note"]) for d in drops if d.get("note")]
 
     generic_drops, generic_skipped = [], []
     item_page_stats = add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped)
+    for title, unread in kept.items():
+        have = {d["item"] for d in npcs[title]["drops"]}
+        npcs[title]["drops"] += [d for d in unread if d["item"] not in have]
     conditional += [(t, d["item"], d["note"]) for t, v in npcs.items() for d in v["drops"] if d.get("note") and d.get("itemPage")]
 
     # Alias de noms de PNJ (comme pour les éléments) : redirections, glossaire, nom de l'infobox

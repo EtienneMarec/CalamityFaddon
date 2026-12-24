@@ -16,7 +16,7 @@
 | element1 = Stab
 }}
 |{{item drops infobox
-|[[Wulfrum Excavator]] {{fantag|Calamity: Community Remix}}|100-150|{{dv|25%|33%}}
+|[[Wulfrum Excavator]] {{fantag|Calamity: Community Remix}}|{{mode|100-150|1}}|{{dv|25%|33%}}
 }}
 }}
 

@@ -8401,3 +8401,14 @@ Les recettes du wiki en donnaient pourtant 100 d'un coup, dans les deux modes.
 - **[choix]** Plasma Grenade : reste réutilisable (déjà le cas en 2022) ; sa recette n'en donne qu'une, pour des lingots de fin de jeu. Page corrigée.
 - **[choix]** Recettes de 2022 ajoutées au wiki : Fantasy Talisman (100, la page la dit fabricable) et Gel Dart (333, en plus du Bandit).
 - **[technique]** Rot Ball, Tooth Ball et Hardened Honeycomb restent dans le tirage groupé de Calamity (sa chance), avec la quantité de la page.
+
+### Butins à deux chances et paliers des Acid Rain (24/12, `tools/gen_loot.py`, `Common/WikiData/WikiLoot.cs`)
+
+- **[technique]** Un objet de la page dont l'outil ne sait pas lire la chance (« 33.33% (Tier 2) / 6.67% (Tier 3) ») est maintenant noté « cité » dans
+  `loot.json`. Avant, le Full Fandom le retirait de l'ennemi comme s'il n'était pas sur la page : Corroded Fossil (Flak Crab, Orthocera, Sulphurous Skater,
+  Trilobite), Caustic Croaker Staff (Nuclear Toad), Nuclear Rod et Spent Fuel Container (Cragmaw Mire). La règle de Calamity reste.
+- **[choix]** « Tier 2 » d'un butin = après l'Aquatic Scourge, « Tier 3 » = après le Polterghast, comme dans le code de Calamity. Suivi dans tous les modes :
+  Skyfin Bombers (Skyfin), Vitriolic Viper (Acid Eel) ; Cadaverous Carrion, Toxicant Twister et Septic Skewer attendent le palier 3.
+- **[choix]** Cragmaw Mire en Full Fandom : Nuclear Rod et Spent Fuel Container à 100 % au palier 2, 10 % au palier 3 (page, 2022). Calamity++ : 100 %.
+- **[choix]** Stellar Cannon et Starbuster Core : 14,29 % en Full Fandom (page), 10 % en Calamity++. La condition du jeu reste (après Astrum Aureus) ; la collision
+  avec une Unicorn, écrite sur la page du Stellar Culex, n'est pas faite.

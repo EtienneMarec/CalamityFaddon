@@ -21,7 +21,7 @@
 | element2 = Smash
 }}
 |{{item drops infobox
-| [[Queen Bee]] | 30-50 /<br/>{{expert|50-75}} | {{dv|25%|33.33%}}
+| [[Queen Bee]] | {{mode|{{dv|30-50|50-75}}|1}} | {{dv|25%|33.33%}}
 }}
 }}
 

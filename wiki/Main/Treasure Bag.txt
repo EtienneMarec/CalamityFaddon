@@ -197,7 +197,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Shadethrower}}
 |33.33%||1
 |-
-|{{item|Rot Ball}}||33.33%||50-75
+|{{item|Rot Ball}}||33.33%||{{mode|50-75|1}}
 |- class="bottomline"
 |{{item|Dank Staff}}||33.33%||1
 |- class="bottomline"
@@ -235,7 +235,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Eviscerator}}||33.33%||1
 |-
-|{{item|Tooth Ball}}||33.33%||50-75
+|{{item|Tooth Ball}}||33.33%||{{mode|50-75|1}}
 |- class="bottomline"
 |{{item|Blood Clot Staff}}||33.33%||1
 |- class="bottomline"

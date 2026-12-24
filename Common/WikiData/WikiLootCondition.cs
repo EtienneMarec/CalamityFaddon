@@ -71,6 +71,7 @@ namespace CalamityFandom.Common.WikiData
             ["astrum deus"] = () => DownedBossSystem.downedAstrumDeus,
             ["astral deus"] = () => DownedBossSystem.downedAstrumDeus,
             ["providence"] = () => DownedBossSystem.downedProvidence,
+            ["aquatic scourge"] = () => DownedBossSystem.downedAquaticScourge,
             ["polterghast"] = () => DownedBossSystem.downedPolterghast,
             ["storm weaver"] = () => DownedBossSystem.downedStormWeaver,
             ["ceaseless void"] = () => DownedBossSystem.downedCeaselessVoid,

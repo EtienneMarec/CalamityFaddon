@@ -24,7 +24,7 @@
 | element1 = Unholy
 }}
 |{{item drops infobox
-|[[The Perforators]]|30-50 / {{expert|50-75}}|{{dv|25%|33.33%}}
+|[[The Perforators]]|{{mode|{{dv|30-50|50-75}}|1}}|{{dv|25%|33.33%}}
 }}
 }}
 

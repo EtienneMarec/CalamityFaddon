@@ -120,6 +120,17 @@ namespace CalamityFandom.Content.Items.Accessories
             tier2.OnSuccess(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(ModContent.ItemType<NucleateGello>()));
             var tier3 = new Terraria.GameContent.ItemDropRules.LeadingConditionRule(DropHelper.If(_ => DownedBossSystem.downedPolterghast));
             tier3.OnSuccess(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(ModContent.ItemType<NucleateGello>(), 10));
+            if (Common.Config.FandomMode.IsFull)
+            {
+                // Page of the Cragmaw Mire: same chances for its two other drops (always 100% in Calamity 2.2)
+                int[] others = { ModContent.ItemType<CalamityMod.Items.Accessories.NuclearFuelRod>(), ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.SpentFuelContainer>() };
+                npcLoot.RemoveWhere(r => r is Terraria.GameContent.ItemDropRules.CommonDrop drop && others.Contains(drop.itemId));
+                foreach (int item in others)
+                {
+                    tier2.OnSuccess(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(item));
+                    tier3.OnSuccess(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(item, 10));
+                }
+            }
             npcLoot.Add(tier2);
             npcLoot.Add(tier3);
             Common.WikiData.WikiLoot.Keep.Add(tier2);
@@ -181,6 +192,15 @@ namespace CalamityFandom.Content.Items.Accessories
                 foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.AcidRain.CragmawMire>(), false))
                     r.ReportDroprates(rates, new Terraria.GameContent.ItemDropRules.DropRateInfoChainFeed(1f));
                 t.Expect(rates.Any(r => r.itemId == ModContent.ItemType<NucleateGello>()), "le Cragmaw Mire lâche le Nucleate Gello");
+                t.Expect(rates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.SpentFuelContainer>()), "le Cragmaw Mire lâche le Spent Fuel Container");
+                bool Drops(string npc, string item) => Main.ItemDropsDB.GetRulesForNPCID(ModContent.Find<ModNPC>("CalamityMod", npc).Type, false).SelectMany(r =>
+                {
+                    var found = new System.Collections.Generic.List<Terraria.GameContent.ItemDropRules.DropRateInfo>();
+                    r.ReportDroprates(found, new Terraria.GameContent.ItemDropRules.DropRateInfoChainFeed(1f));
+                    return found;
+                }).Any(r => r.itemId == ModContent.Find<ModItem>("CalamityMod", item).Type);
+                t.Expect(Drops("Skyfin", "SkyfinBombers") && Drops("AcidEel", "VitriolicViper"), "butin des paliers des Acid Rain (Skyfin, Acid Eel)");
+                t.Expect(Drops("FlakCrab", "CorrodedFossil") && Drops("NuclearToad", "CausticCroakerStaff"), "butin à deux chances gardé (Flak Crab, Nuclear Toad)");
             });
         }
     }

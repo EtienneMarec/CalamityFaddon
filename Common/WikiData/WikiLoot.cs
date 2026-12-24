@@ -430,8 +430,12 @@ namespace CalamityFandom.Common.WikiData
                 for (int i = 0; i < rule.ChainedRules.Count; i++)
                 {
                     int index = i;
-                    Visit(rule.ChainedRules[i].RuleToChain, rule.ChainedRules[i] is Chains.TryIfSucceeded
-                        ? page => rule.ChainedRules[index] = new Chains.TryIfSucceeded(page) : null);
+                    Visit(rule.ChainedRules[i].RuleToChain, rule.ChainedRules[i] switch
+                    {
+                        Chains.TryIfSucceeded => page => rule.ChainedRules[index] = new Chains.TryIfSucceeded(page),
+                        Chains.TryIfDoesntFillConditions => page => rule.ChainedRules[index] = new Chains.TryIfDoesntFillConditions(page),
+                        _ => null
+                    });
                 }
             }
             var rules = Main.ItemDropsDB.GetRulesForNPCID(npc, false).Where(r => Rates(new[] { r }).Any(d => d.itemId == item)).ToList();
@@ -561,6 +565,9 @@ namespace CalamityFandom.Common.WikiData
                     condition = WikiLootCondition.TryCreate(drop.Condition, drop.ConditionText);
                     if (condition == null || drop.Group > 0 && drop.GroupAlways)
                     {
+                        // Full Fandom: the game keeps its own condition, with the chance of the page (Starbuster Core)
+                        if (!boss && condition == null && Resolve(drop) is > 0 and var cited && avail.ContainsKey(cited))
+                            UsePageRatesInside(npc, cited, drop, npcData);
                         Conditional++;
                         continue;
                     }

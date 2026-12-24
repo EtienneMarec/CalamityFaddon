@@ -24,7 +24,7 @@
 | element3 = Stab
 }}
 |{{item drops infobox
-| [[Sea Urchin]]<br/>[[Aquatic Urchin]]<br/>[[Famine Slime]]| 15-25 |100%
+| [[Sea Urchin]]<br/>[[Aquatic Urchin]]<br/>[[Famine Slime]]| {{mode|15-25|1}} |100%
 }}
 }}
 

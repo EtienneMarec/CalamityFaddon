@@ -13,7 +13,7 @@
 | debuffchance = 100%
 | duration = 2 seconds
 | debufftip = Your skin is burning off
-| Urchin Stinger| 15-25 | 100%
+| Urchin Stinger| {{mode|15-25|1}} | 100%
 | immune1 = Confused
 | immune2 = Kami Flu
 | immune3 = Irradiated
