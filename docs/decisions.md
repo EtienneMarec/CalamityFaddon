@@ -8496,3 +8496,9 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - **[choix]** Seuils de vie : ceux de la page de chaque boss, chaque phrase une fois par combat ; un gros coup qui passe plusieurs seuils ne dit que la dernière. Rage : 30 s au moins entre deux phrases.
   Rien pendant la Boss Rush ni quand le boss est apprivoisé. « After the first attack » d'Umbrus : 10 s. Couleurs choisies. Les trois phrases de mort d'Umbrus se suivent à 3 s.
 - Pas fait : voix d'Umbrus (aucun son), phrase de Yharon pour le Yharic Orb, rage du Devourer (Calamity n'a pas cet état), phrases « For the Worthy » de Supreme Calamitas.
+
+### Répliques des PNJ de ville (24/12, `WikiData/town_quotes.json`, `Common/WikiData/WikiTownLines.cs`)
+
+- Phrases des sections Quotes que le Bandit, le Sea King, le Sloome et The Big Cheese ne disaient pas. **[choix]** Une discussion sur quatre prend une de ces phrases quand sa condition est remplie.
+- Phrases qui ne parlent que du contenu de Calamity : Full Fandom. Celles qui parlent du contenu du mod (Hydrogen, Raggedy Plush, Spy's Lootbox, The Derellect, Drunk Princess) : les deux modes.
+- Pas fait : remise de la Raggedy Plush au Bandit (Bandits Gift sans page), Disassembly Drone (absent), Metanova (autre mod), humeurs du Sloome, insulte de The Big Cheese.

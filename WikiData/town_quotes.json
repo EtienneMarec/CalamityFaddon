@@ -1,0 +1,82 @@
+{
+ "_doc": "Lines of the Quotes sections of town NPC pages that the NPCs did not say (Common/WikiData/WikiTownLines.cs, where the conditions are). full: Full Fandom only. {0}: name of the NPC of the condition. Written by hand.",
+ "npcs": {
+  "CalamityMod/Bandit": [
+   {
+    "when": "NameLaura",
+    "full": true,
+    "text": "The nice thing about maps is that I can track anything that has fallen."
+   },
+   {
+    "when": "ScrapBoss",
+    "text": "the eyrs, the-th-their-... ANGER!!!1!"
+   },
+   {
+    "when": "SpysLootbox",
+    "text": "Ohohoho my boy I just joined the IRS and will no longer be selling anythi- you made this shiny new covering out of all my wares? ohohoho, nevermind then."
+   },
+   {
+    "when": "BrimstoneWitch",
+    "full": true,
+    "text": "Hey, hey, has Calamitas seriously moved in here with us? Why???"
+   },
+   {
+    "when": "Snowman",
+    "text": "H-hey, has anyone seen a stuffed pig around?"
+   },
+   {
+    "when": "Snowman",
+    "text": "Ugh, make it quick."
+   },
+   {
+    "when": "Snowman",
+    "text": "Buy something already! I've got things to do!"
+   },
+   {
+    "when": "RaggedyPlush",
+    "text": "Hey wait, that stuffed animal, it's mine! Give that back!"
+   }
+  ],
+  "CalamityMod/SeaKing": [
+   {
+    "when": "Homeless",
+    "full": true,
+    "text": "Thank you for your service, my child, but I am afraid I am without a home now."
+   },
+   {
+    "when": "BloodMoon",
+    "full": true,
+    "text": "I'm never keen on these nights. They're so violent."
+   },
+   {
+    "when": "Hydrogen",
+    "text": "And what remains of Ilmeris vanishes, just like that?"
+   },
+   {
+    "when": "Hydrogen",
+    "text": "I wonder what I could have preserved before the sea's final destruction."
+   },
+   {
+    "when": "Angler",
+    "full": true,
+    "text": "Meet me at {0}'s house at night. We're going to throw him to the Trashers."
+   },
+   {
+    "when": "DrunkPrincess",
+    "text": "Rumor has it {0} drinks to forget her troubled past."
+   }
+  ],
+  "CalamityFandom/Sloome": [
+   {
+    "when": "Draedon",
+    "text": "That robot guy... I feel I seen it before."
+   }
+  ],
+  "CalamityFandom/TheBigCheese": [
+   {
+    "when": "NameJames",
+    "text": "Buy Jraft mac n' cheese."
+   }
+  ]
+ }
+}

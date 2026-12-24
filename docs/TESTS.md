@@ -3658,6 +3658,7 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Lancer le Boss Rush : une seule phrase, « Hmm? Ah, another contender. Very well, may the ritual commence! », et le premier boss arrive sans long dialogue.
 - [ ] Yharon et Garon : une phrase à l'arrivée, deux à 55 % de vie, une à la mort ; en sortant de l'arène, « Are you trying to escape? ».
 - [ ] Olistene et Umbrus (les deux modes) : une phrase à l'arrivée et à chaque changement de phase ; Umbrus en dit trois après sa mort.
+- [ ] Parler plusieurs fois au Bandit avec une Raggedy Plush sur soi : « Hey wait, that stuffed animal, it's mine! » de temps en temps.
 - [ ] Mourir de la Plague : « ... didn't vaccinate. » ou « ...'s flesh was melted by the plague. ».
 
 ## Décisions en attente (pas des tests)
