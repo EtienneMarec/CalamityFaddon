@@ -120,8 +120,31 @@ def shrink_gif(data, limit):
 
 
 def source_key(rel):
-    """Empreinte du fichier source : un sprite remplacé est renvoyé."""
-    return sha1(open(os.path.join(ROOT, rel), "rb").read())
+    """Empreinte du fichier source : un sprite remplacé est renvoyé. Relue seulement si sa date ou sa taille a changé."""
+    path = os.path.join(ROOT, rel)
+    st = os.stat(path)
+    cache = _hashes if _hashes is not None else load_hashes()
+    known = cache.get(rel)
+    if not known or known[:2] != [st.st_mtime_ns, st.st_size]:
+        known = cache[rel] = [st.st_mtime_ns, st.st_size, sha1(open(path, "rb").read())]
+    return known[2]
+
+
+_hashes = None
+HASHES = os.path.join(OUT, "hashes.json")
+
+
+def load_hashes():
+    global _hashes
+    _hashes = load_json(HASHES, {})
+    return _hashes
+
+
+def save_hashes():
+    if _hashes is not None:
+        with open(HASHES + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(_hashes, f)
+        os.replace(HASHES + ".tmp", HASHES)
 
 
 def file_description(rel, title):
@@ -298,6 +321,7 @@ def cmd_files(args, wiki):
     if files is None:
         sys.exit("Lancer d'abord tools/miraheze_export.py")
     source = {t: source_key(files[t]) for t in selected(files, args)}
+    save_hashes()
     todo = [t for t in source if state["files"].get(t) != source[t] or args.only]
     print(f"{len(todo)} fichiers à comparer avec le wiki")
     errors, done, sent = [], 0, []
