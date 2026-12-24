@@ -71,6 +71,9 @@ PAGES = [
     "Nuclear Rod", "Star-Tainted Generator", "Shield of the Ocean", "Depths Charm", "The Bee", "Unstable Granite Core", "Starbuster Core",
     "Laudanum",
     # Objets refaits en Full Fandom (Common/Legacy/FullFandomOldWeapons3.cs)
+    "Flesh Totem", "Eye of Desolation", "Necroplasmic Beacon", "Caustic Tear", "Profaned Shard", "Astral Chunk", "Dragoon Drizzlefish",
+    "Anechoic Plating", "Chromatic Orb", "Enchanted Butterfly", "Little Light", "Radiating Crystal", "Fish of Eleum", "Sunbeam Fish",
+    "Rose Stone", "Cosmic Plushie", "Delicious Meat",
     "Exoblade", "Rusty Beacon Prototype", "Star Swallower Containment Unit", "Mutated Truffle", "Wulfrum Digging Turtle",
     "Cosmolight", "Celestial Jewel",
     # Ailes (Common/Legacy/FullFandomWings.cs)
@@ -163,8 +166,8 @@ def main():
         # Touche : [nom], remplacé dans le jeu par la touche choisie (WikiTooltips) ; « </br> » est une faute de la page
         text = clean_text(re.sub(r"\{\{key\|([^}|]*)\}\}", r"[\1]", raw).replace("</br>", "<br/>").replace("{{sic}} ", ""))
         # Ligne ajoutée par Calamity, qui connaît la charge
-        # et défense, que le jeu affiche déjà
-        text = "\n".join(line for line in text.split("\n") if "[CHARGE]" not in line and not re.fullmatch(r"\d+ defense", line))
+        # et défense ou « Consumable », que le jeu affiche déjà
+        text = "\n".join(line for line in text.split("\n") if "[CHARGE]" not in line and not re.fullmatch(r"\d+ defense|Consumable", line))
         if len(classes) != 1 or not text:
             sys.exit(f"{title} : classe de Calamity ou infobulle introuvable ({classes})")
         full[classes[0]] = text

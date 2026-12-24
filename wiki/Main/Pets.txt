@@ -107,6 +107,7 @@ The Calamity Mod currently adds 16 [[tgc:Pet|pets]] and 5 [[tgc:Light Pet|light 
 **Crimson Heart, Shadow Orb, Magic Lantern, Radiator, or Sparks pet: +1 to light level
 **Fairy, Flickerwick, or Baby Ghost Bell pet: +2 to light level
 **Wisp, Suspicious Looking Eye, or [[Strange Orb|Ocean Spirit]] pet: +3 to light level
+**In Calamity++, as in the Calamity Mod, only the Little Light, and the Baby Ghost Bell and the Ocean Spirit while underwater, make the Abyss less dark.
 
 {{Master Template Tools
 | show-main = yes

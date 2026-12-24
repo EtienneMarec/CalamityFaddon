@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Pet Summon
 | stack = 1
-| tooltip = The crystal contains traces of holothurin<br/>Summons a radiator light pet<br/>Provides a small amount of light in the abyss
+| tooltip = {{mode|The crystal contains traces of holothurin<br/>Summons a radiator light pet<br/>Provides a small amount of light in the abyss|<br/>Summons a radiator light pet<br/>'The crystal contains traces of holothurin'}}
 | rare = 3
 | use = 19
 | buff = Radiator (buff)| bufflink = no

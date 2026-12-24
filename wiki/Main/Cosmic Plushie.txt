@@ -4,7 +4,7 @@
 |{{item infobox
 | type = Pet Summon
 | stack = 1
-| tooltip = Summons the devourer of the cosmos...?<br/>Sharp objects possibly included<br/>Suppresses friendly red devils
+| tooltip = {{mode|Summons the devourer of the cosmos...?<br/>Sharp objects possibly included<br/>Suppresses friendly red devils|<br/>Summons the devourer of the cosmos...?<br/>'Sharp objects possibly included'}}
 | rare = 14
 | use = 19
 | buff = Chibii Devourer (buff) | bufflink = no

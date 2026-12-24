@@ -4,7 +4,7 @@
 | rare = 11
 | use = 45
 | stack = 1
-| tooltip = A shard of the unholy flame<br/>Summons the Profaned Guardians when used in the Underground during daytime<br/>Not consumable
+| tooltip = {{mode|A shard of the unholy flame<br/>Summons the Profaned Guardians when used in the Hallow or Underworld during daytime<br/>Not consumable|<br/>Summons the Profaned Guardians when used in the Hallow or Underworld<br/>Not consumable<br/>'Her Guardians seek the holder of such vast stolen power.'}}
 | hardmode = yes
 | postml = yes
 | sell = No value
@@ -19,6 +19,10 @@
 The '''Profaned Shard''' is a Godseeker Mode item dropped by the [[Yggdrasil Ent]], [[Desert Scourge]], and [[Cnidrion]] used to [[Summoning items|summon]] the [[Profaned Guardians]] [[boss]] in [[The Hallow]] or [[The Underworld]] during [[Day|daytime]].
 
 {{-}}
+
+== Notes ==
+*In the [[Fandom Accuracy|Full Fandom]] mode it can only be used during the day. In Calamity++, as in the Calamity Mod, it can be used at any time.
+
 {{Master Template Consumables
 |show-main = yes
 |show-other = yes

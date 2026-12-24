@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Light Pet
 | stack = 1
-| tooltip =It's been looking for you for a long time.<br/>Summons a small construct that follows you and provides a great amount of light<br/>Provides a large amount of light in the abyss
+| tooltip ={{mode|It's been looking for you for a long time.<br/>Summons a small construct that follows you and provides a great amount of light<br/>Provides a large amount of light in the abyss|<br/>Summons a small construct that follows you and provides a great amount of light<br/>Reduces the darkness intensity of the abyss<br/>'It's been looking for you for a long time'}}
 | rare = 13
 | use = 19
 | sell = {{value|0|15}}

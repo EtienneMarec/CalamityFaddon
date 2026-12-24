@@ -6,6 +6,10 @@
 
 '''Flesh Totem Cooldown''' is a [[debuff]] that the player is afflicted by for 20 seconds after damage reduction ability from the [[Flesh Totem]] or [[Core of the Blood God]] is activated. While the debuff is active, the ability cannot be activated again.
 {{-}}
+
+== Notes ==
+*This debuff is only inflicted in the [[Fandom Accuracy|Full Fandom]] mode: in Calamity++, neither covering halves contact damage.
+
 {{Master Template Buffs
 | show-main = yes
 | show-debuffs = yes

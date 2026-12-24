@@ -1,6 +1,6 @@
 {{item infobox
 | type = Grab bag
-| tooltip = Right click to extract essence
+| tooltip = {{mode|Right click to extract essence|<br/>'Caught in Tundra'}}
 | stack = 9999
 | consumable = True
 | rare = 2

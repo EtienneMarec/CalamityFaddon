@@ -9,7 +9,7 @@
 | auto = yes
 | use = 20
 | velocity = 11
-| tooltip = Fires an inaccurate spread of fireballs<br/>The brimstone sac appears to contain fuel<br/>Revenge is a dish best served flaming hot
+| tooltip = {{mode|Fires an inaccurate spread of fireballs<br/>The brimstone sac appears to contain fuel<br/>Revenge is a dish best served flaming hot|<br/>Fires an assortment of hellfire and brimstone fireballs<br/>Sometimes fires a larger splitting fireball<br/>The brimstone sac appears to contain fuel<br/>'Revenge is a dish best served flaming hot'}}
 | debuff = Brimstone Flames
 | debuffduration = 2 seconds (Main Red Fireball)<br/>1.5 seconds (Split Red Fireball)
 | debufftip = Rapid health loss

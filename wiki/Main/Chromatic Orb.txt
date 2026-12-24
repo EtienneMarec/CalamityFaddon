@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Light Pet
 | stack = 1
-| tooltip = It glows warmly in your hand<br/>Summons an ancient dragon light pet that highlights nearby enemies and danger sources<br/>Provides a small amount of light in the abyss
+| tooltip = {{mode|It glows warmly in your hand<br/>Summons an ancient dragon light pet that highlights nearby enemies and danger sources<br/>Provides a small amount of light in the abyss|<br/>Summons an ancient dragon light pet that highlights nearby enemies and danger sources<br/>'It glows warmly in your hand'}}
 | rare = 9
 | use = 19
 | hardmode = yes

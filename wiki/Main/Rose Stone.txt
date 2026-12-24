@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = One of the ancient relics<br/>Summons a brimstone elemental to fight for you
+| tooltip = {{mode|One of the ancient relics<br/>Summons a brimstone elemental to fight for you|<br/>Summons a Brimstone Elemental to fight for you<br/>The elemental has reduced opacity if visibility is disabled}}
 | sell = {{value|0|4|80}}
 | rare = 5
 | damage = 60

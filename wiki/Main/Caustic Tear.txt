@@ -4,7 +4,7 @@
 | use = 45
 | stack = 1
 | consumable = true
-| tooltip = Causes an acidic downpour in the Sulphurous Sea<br/>Not consumable
+| tooltip = {{mode|Causes an acidic downpour in the Sulphurous Sea<br/>Not consumable|<br/>Causes an acidic downpour in the Sulphurous Sea}}
 | sell = No value
 }}
 {{distinguish|Torrential Tear|which is used to toggle the [[Rain]] [[event]]}}
@@ -16,6 +16,10 @@ The '''Caustic Tear''' is a [[Pre-Hardmode]] item used to [[Summoning items|summ
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 {{-}}
+
+== Notes ==
+*It is kept after use in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, as in the Calamity Mod, it stacks and is consumed.
+
 {{Master Template Consumables
 |show-main = yes
 |show-other = yes

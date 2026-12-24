@@ -2,7 +2,7 @@
 {{item infobox
 | type = Light Pet
 | stack = 1
-| tooltip = Feed him butterflies to keep him strong!<br/>Summons a mysterious dragonfly light pet<br/>Provides a small amount of light in the abyss
+| tooltip = {{mode|Feed him butterflies to keep him strong!<br/>Summons a mysterious dragonfly light pet<br/>Provides a small amount of light in the abyss|<br/>Summons a mysterious dragonfly light pet<br/>'Feed him butterflies to keep him strong!'}}
 | rare = 5
 | use = 19
 | buff = Sparks (buff)| bufflink = no

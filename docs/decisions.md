@@ -5472,8 +5472,7 @@ une capacité d'armure.
   enlève pas.
 - **[choix]** God Slayer : 45 s dans Calamity, ramené à 35 s (page) dans les deux modes (à trancher, « Décisions en attente »).
   Les autres durées sont celles de Calamity.
-- **[choix]** Flesh Totem Cooldown : pas fait. Le Flesh Totem de Calamity 2.2.2 a été refait (âmes perdues quand on est
-  touché) et n'a plus la capacité de réduction des dégâts que décrit la page.
+- **[choix]** Flesh Totem Cooldown : fait le 24/12, en Full Fandom seulement (voir « Objets d'invocation, Flesh Totem et lumière des abysses »).
 
 ### Seashatter armor (03/12, `Content/Items/Armor/Seashatter/SeashatterArmor.cs`)
 
@@ -8412,3 +8411,16 @@ Les recettes du wiki en donnaient pourtant 100 d'un coup, dans les deux modes.
 - **[choix]** Cragmaw Mire en Full Fandom : Nuclear Rod et Spent Fuel Container à 100 % au palier 2, 10 % au palier 3 (page, 2022). Calamity++ : 100 %.
 - **[choix]** Stellar Cannon et Starbuster Core : 14,29 % en Full Fandom (page), 10 % en Calamity++. La condition du jeu reste (après Astrum Aureus) ; la collision
   avec une Unicorn, écrite sur la page du Stellar Culex, n'est pas faite.
+
+### Objets d'invocation, Flesh Totem et lumière des abysses (24/12, `FullFandomSummonItems.cs`, `FullFandomAbyssLight.cs`)
+
+Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
+- Eye of Desolation : la nuit seulement. Necroplasmic Beacon : consommé. Caustic Tear : gardé après usage, ne s'empile plus.
+- **[choix]** Profaned Shard : le jour seulement, dans le Hallow ou l'Underworld. L'infobulle de la page disait « Underground », le texte « The Hallow or The
+  Underworld » (comme 2.0.1.005) : l'infobulle est corrigée. **Profaned Core** (40 cases) attend toujours une réponse.
+- Flesh Totem : dégâts de contact divisés par deux, puis débuff Flesh Totem Cooldown de 20 s, partagé avec le Core of the Blood God. Les effets de Calamity
+  (mana, effigie) ne s'appliquent pas.
+- **[choix]** L'esquive d'un ennemi avec un bouclier (Notes de la page) ne lance pas la recharge.
+- **[choix]** Familiers lumineux dans les Abysses (page Pets) : +1 = 0,1 d'obscurité en moins, +2 = 0,2, +3 = 0,4 (0,4 = Little Light de Calamity). Ceux que la page
+  ne cite pas suivent 2.0.1.005 (Chromatic Orb +1 ; familiers du Pumpking, du Golem et de l'Empress +3).
+- **[technique]** 17 infobulles de pages reprises, l'objet faisant déjà ce qu'elles disent ; la ligne « Consumable », que le jeu affiche seul, est retirée.

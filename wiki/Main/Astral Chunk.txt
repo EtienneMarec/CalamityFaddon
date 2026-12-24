@@ -3,7 +3,7 @@
 | rare = 7
 | use = 45
 | stack = 1
-| tooltip = Summons the Astrageldon Slime when used in the astral infection during daytime<br/>Not consumable
+| tooltip = {{mode|Summons the Astrageldon Slime when used in the astral infection during daytime<br/>Not consumable|<br/>Summons Astrum Aureus when used in the Astral Infection<br/>Not consumable<br/>'The Infection's fortress has found another target.'}}
 | sell = No value
 | hardmode = yes
 }}	

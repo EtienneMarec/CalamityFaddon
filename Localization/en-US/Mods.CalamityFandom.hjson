@@ -10750,6 +10750,11 @@ Buffs: {
 		Description: Your cloak is recharging
 	}
 
+	FleshTotemCooldown: {
+		DisplayName: Flesh Totem Cooldown
+		Description: The Flesh Totem effect is recharging
+	}
+
 	TarragonImmunityCooldown: {
 		DisplayName: Tarragon Immunity Cooldown
 		Description: Your immunity is recharging

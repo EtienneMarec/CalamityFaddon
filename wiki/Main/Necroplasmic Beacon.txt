@@ -2,7 +2,7 @@
 | type = Summoning
 | use = 45
 | stack = 1
-| tooltip = It's spooky<br/>Summons Polterghast when used in the dungeon<br/>Consumable
+| tooltip = {{mode|It's spooky<br/>Summons Polterghast when used in the dungeon<br/>Consumable|<br/>Summons Polterghast when used in the Dungeon<br/>Despawns on the surface<br/>Not consumable<br/>'The wails of the spirits disturbed something far more terrifying.'}}
 | rare = 12
 | hardmode = yes
 | postml = yes
@@ -16,6 +16,9 @@ Attempting to use the item while the player is not in the Dungeon, Polterghast i
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*It is consumed in the [[Fandom Accuracy|Full Fandom]] mode only. In Calamity++, as in the Calamity Mod, it is kept after use.
 
 == Trivia ==
 *Its sprite resembles the torch seen on the logo of ''[[wikipedia:Darkest Dungeon|Darkest Dungeon]]''.

@@ -4,7 +4,7 @@
 | rare = 3
 | stack = 1
 | sell = {{value|0|0|80}}
-| tooltip = Reduces creature's ability to detect you in the abyss<br/>Reduces the defense reduction that the abyss causes
+| tooltip = {{mode|Reduces creature's ability to detect you in the abyss<br/>Reduces the defense reduction that the abyss causes|<br/>Abyss creatures are less likely to see you<br/>Mitigates the defense reduction from the abyss' pressure}}
 }}
 
 '''Anechoic Plating''' is a pre-hardmode [[covering]] found in [[Shadow Chest]]s in the [[Abyss]]. It reduces Abyss creatures' ability to detect you, and also reduces the defense reduction from the Abyss to one third.

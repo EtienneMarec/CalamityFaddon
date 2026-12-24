@@ -3613,6 +3613,15 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] Full Fandom : `/wikispawn Cragmaw Mire` avant le Polterghast, le tuer : Nuclear Rod, Spent Fuel Container et Nucleate Gello tombent.
 - [ ] Bestiaire : le Skyfin montre les Skyfin Bombers (paliers 2 et 3) et l'Acid Eel le Vitriolic Viper (palier 3).
 
+## 314. Objets d'invocation, Flesh Totem et lumière des abysses
+
+Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, Profaned Shard, Flesh Totem, Radiating Crystal`
+
+- [ ] Eye of Desolation : ne marche que la nuit ; Profaned Shard : que le jour (Hallow ou Underworld).
+- [ ] Necroplasmic Beacon : disparaît une fois utilisé dans le Dungeon ; Caustic Tear : reste.
+- [ ] Flesh Totem : le premier contact fait moitié moins mal, puis débuff de 20 s ; pas d'effigie au-dessus de la tête.
+- [ ] Un familier lumineux (Wisp, Radiator) rend les Abysses un peu moins sombres.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 // "Cooldown" debuffs from the wiki (03/12): Calamity 2.2.2 handles them as cooldowns (Calamity's icons); the
 // wiki makes them debuffs. These debuffs mirror Calamity's cooldown (same remaining time), with no other effect:
 // Calamity is what blocks the ability. Choices: docs/decisions.md, "Débuffs de recharge".
-// Flesh Totem Cooldown: Calamity 2.2.2's Flesh Totem no longer has a damage reduction ability, so no debuff.
+// Flesh Totem Cooldown: Full Fandom only, where the Flesh Totem halves contact damage again (Common/Legacy/FullFandomAccessories.cs).
 
 namespace CalamityFandom.Content.Buffs.Cooldowns
 {
@@ -58,6 +58,18 @@ namespace CalamityFandom.Content.Buffs.Cooldowns
     public class TarragonImmunityCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => TarragonImmunity.ID;
+    }
+
+    /// <summary>Wiki: Flesh Totem Cooldown.txt — 20 s after a halved contact hit (Flesh Totem, Core of the Blood God).</summary>
+    public class FleshTotemCooldown : ModBuff
+    {
+        public override void SetStaticDefaults()
+        {
+            Main.debuff[Type] = true;
+            Main.buffNoSave[Type] = true;
+            BuffID.Sets.NurseCannotRemoveDebuff[Type] = true;
+            BuffID.Sets.LongerExpertDebuff[Type] = false;
+        }
     }
 
     public class ArmorCooldownPlayer : ModPlayer

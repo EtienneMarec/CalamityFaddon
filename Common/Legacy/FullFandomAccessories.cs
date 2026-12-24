@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using CalamityFandom.Common.Config;
+using CalamityFandom.Content.Buffs.Cooldowns;
 using CalamityMod;
 using CalamityMod.Buffs.DamageOverTime;
 using CalamityMod.Buffs.StatDebuffs;
@@ -110,6 +111,7 @@ namespace CalamityFandom.Common.Legacy
                 p.endurance += 0.08f;
                 Of(p).BloodGod = true;
             });
+            Add<FleshTotem>(p => Of(p).FleshTotem = true);
             Add<UnholyTonic>(p => Flask(p, p.ZoneCorrupt));
             Add<ViciousTonic>(p => Flask(p, p.ZoneCrimson));
             Add<DeadshotBrooch>(p => Artemis(p, 0.1f));
@@ -232,8 +234,9 @@ namespace CalamityFandom.Common.Legacy
             }
             static bool Near(float a, float b) => Math.Abs(a - b) < 0.001f;
 
-            int expected = 24 + FullFandomAccessories2.Count + FullFandomAccessories3.Count;
+            int expected = 25 + FullFandomAccessories2.Count + FullFandomAccessories3.Count;
             test.Expect(Effects.Count == expected, $"wiki accessories: {Effects.Count}/{expected} hooked");
+            test.Expect(Of(Wear<FleshTotem>()).FleshTotem == full && Wear<FleshTotem>().Calamity().fleshTotem != full, "Flesh Totem: halves contact damage in Full Fandom only");
             Player blood = Wear<ChaliceOfTheBloodGod>();
             test.Expect(Of(blood).BloodGod == full && Near(blood.endurance, 0.08f) == full, $"Core of the Blood God: 8% damage reduction in Full Fandom only ({blood.endurance})");
             Player scarf = Wear<BloodyWormScarf>();
@@ -268,11 +271,11 @@ namespace CalamityFandom.Common.Legacy
         public const float AbyssLight = 0.4f;
         private const int ContactCooldown = 60 * 20, VeilCooldown = 60 * 70, FallTime = 60 * 5, SabatonCooldown = 60 * 8, FireballDelay = 60 * 10;
 
-        public bool Crush, BlazingCore, BloodGod, Eldritch, Raider, Vampiric, Dogtooth, Veil, Ursa, Extinction, Insignia, Sheath, Sabaton, Arcanum, SandShark, ReaperShark;
+        public bool Crush, BlazingCore, BloodGod, Eldritch, Raider, Vampiric, Dogtooth, Veil, Ursa, Extinction, Insignia, Sheath, Sabaton, Arcanum, SandShark, ReaperShark, FleshTotem;
         /// <summary>Tooth necklaces: "all of the player's stats will increase".</summary>
         public float AllStats;
         private float abyssLife;
-        private int contactTimer, fallTimer, sabatonTimer, fireballTimer;
+        private int fallTimer, sabatonTimer, fireballTimer;
 
         /// <summary>Critical hits counted by the Raider's Talisman: kept without the talisman, lost on death and on leaving the world.</summary>
         public int RaiderCrits;
@@ -286,7 +289,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override void ResetEffects()
         {
-            Crush = BlazingCore = BloodGod = Eldritch = Raider = Vampiric = Dogtooth = Veil = Ursa = Extinction = Insignia = Sheath = Sabaton = Arcanum = SandShark = ReaperShark = false;
+            Crush = BlazingCore = BloodGod = Eldritch = Raider = Vampiric = Dogtooth = Veil = Ursa = Extinction = Insignia = Sheath = Sabaton = Arcanum = SandShark = ReaperShark = FleshTotem = false;
             abyssLife = AllStats = 0f;
         }
 
@@ -300,8 +303,6 @@ namespace CalamityFandom.Common.Legacy
 
         public override void PostUpdateMiscEffects()
         {
-            if (contactTimer > 0)
-                contactTimer--;
             if (sabatonTimer > 0)
                 sabatonTimer--;
 
@@ -393,9 +394,10 @@ namespace CalamityFandom.Common.Legacy
 
         public override void ModifyHitByNPC(NPC npc, ref Player.HurtModifiers modifiers)
         {
-            if (!BloodGod || contactTimer > 0)
+            int cooldown = ModContent.BuffType<FleshTotemCooldown>();
+            if (!BloodGod && !FleshTotem || Player.HasBuff(cooldown))
                 return;
-            contactTimer = ContactCooldown;
+            Player.AddBuff(cooldown, ContactCooldown);
             modifiers.FinalDamage *= 0.5f;
         }
 
