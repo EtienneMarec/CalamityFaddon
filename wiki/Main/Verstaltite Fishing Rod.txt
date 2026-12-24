@@ -5,7 +5,7 @@
 | fish = 35
 | rare = 5
 | sell = {{value|0|7|20}}
-| tooltip = Increased fishing power when in the tundra<br/>The ancient alloy's prismatic qualities are perfect for attracting fish
+| tooltip = {{mode|Increased fishing power when in the tundra<br/>The ancient alloy's prismatic qualities are perfect for attracting fish|<br/>Increases fishing power by 1.1x when in the tundra<br/>The ancient alloy's prismatic qualities are perfect for attracting fish}}
 | hardmode = yes
 | proj = Verstaltite Fishing Rod (bobber).png
 | projcaption = Bobber

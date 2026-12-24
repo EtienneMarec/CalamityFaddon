@@ -4,7 +4,7 @@
 |type = Potion
 | use = 30
 | consumable = yes
-| tooltip = Permanently increases Adrenaline Mode damage by 15% and damage reduction by 5%<br/>Revengeance drop
+| tooltip = {{mode|Permanently increases Adrenaline Mode damage by 15% and damage reduction by 5%<br/>Revengeance drop|<br/>Permanently increases Adrenaline Mode damage by 20% and damage reduction by 5%<br/>Revengeance}}
 | rare = 4
 | sell = No value
 | stack = 1
@@ -20,6 +20,9 @@ The '''Electrolyte Gel Pack''' is a [[permanent power-up]] item obtained from th
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == See also ==
 *The three items that increase the duration of [[Rage Meter|Rage Mode]]: the [[Mushroom Plasma Root]], the [[Infernal Blood]], and the [[Red Lightning Container]].

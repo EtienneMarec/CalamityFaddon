@@ -1,6 +1,6 @@
 {{item infobox
 | type = Furniture
-| tooltip = Offer Ashes of Calamity at this altar to summon the Witch<br/>Doing so will create a square arena of blocks, with the altar at its center<br/>During the battle, heart pickups only heal for half as much
+| tooltip = {{mode|Offer Ashes of Calamity at this altar to summon the Witch<br/>Doing so will create a square arena of blocks, with the altar at its center<br/>During the battle, heart pickups only heal for half as much|<br/>Offer Ashes of Calamity at this altar to summon the Witch<br/>Doing so will create a square arena, with the altar at its center<br/>The Witch enrages while you are outside of the arena<br/>Hovering over the altar while using ruler measurements will display a temporary arena box<br/>Used for special crafting}}
 | placeable = yes
 | stack = 9999
 | auto = yes
@@ -21,6 +21,7 @@ The '''Altar of the Accursed''' is a craftable Godseeker Mode [[furniture]] item
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The Altar of the Accursed cannot be destroyed by [[explosive]]s.
 *The Altar of the Accursed can be highlighted by the [[Spelunker Potion]] effect.
 

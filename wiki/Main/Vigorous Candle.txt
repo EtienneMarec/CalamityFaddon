@@ -15,13 +15,14 @@
 | buff = Vigor| bufflink = no
 | bufftip = Its brilliant light suffuses those nearby with hope
 | duration = Infinite (while in vicinity)
-| tooltip = When placed, nearby players regenerate 0.4% of their maximum health per second<br/>This regeneration is at full power even while moving and bypasses Revengeance Mode caps<br/>'Its brilliant light suffuses those nearby with hope'
+| tooltip = {{mode|When placed, nearby players regenerate 0.4% of their maximum health per second<br/>This regeneration is at full power even while moving and bypasses Revengeance Mode caps<br/>'Its brilliant light suffuses those nearby with hope'|<br/>Right Click when placed to regenerate 0.4% of your maximum health per second<br/>This regeneration is at full power even while moving<br/>This cannot be stacked with other Candle buffs<br/>'Its brilliant light suffuses those nearby with hope'}}
 | hardmode = yes
 }}
 
 The '''Vigorous Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Vigor''' [[buff]] to all players within a 120x86 rectangular area, which causes players to regenerate 0.4% of their maximum health each second. The life regen bypasses the [[Revengeance Mode]] cap and will consistently give off its boost, even if the player is moving.
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Since a player is 2 tiles wide and just under 3 tiles tall and the candle buffs a 120x86 area, covering a large area with no gaps can be done by placing candles every 243 blocks horizontally and 176 blocks vertically.
 **Covering the entire accessible area of a large map with the candle's buff would require 385 candles, costing {{value|192|50}}.
 ***For medium worlds, it would take 260 candles, costing {{pc|130}}. For small worlds, it would take 119 candles, costing {{value|59|50}}.

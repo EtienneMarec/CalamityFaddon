@@ -1,6 +1,6 @@
 {{item infobox
 |type = Potion
-|tooltip = Gives mana sickness and hurts you when used, but you regenerate mana extremely quickly even when moving or casting spells
+|tooltip = {{mode|Gives mana sickness and hurts you when used, but you regenerate mana extremely quickly even when moving or casting spells|<br/>Restores 60 mana per second<br/>Inflicts [[Mana Sickness]] when used}}
 |stack = 9999
 |rare = 7
 |use = 17
@@ -23,6 +23,7 @@ The '''Astral Injection''' is a craftable [[Hardmode]] [[Buff Potions|buff potio
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Astral Injections may also be obtained from [[Astral Crate]]s once [[Astrum Aureus]] has been defeated.
 *This item essentially acts as a mana potion that restores 900 Mana, over a time of 5 seconds, which is superior to [[Supreme Mana Potion]]s later in the game. However, they are not automatically consumed by the [[Mana Flower]] or [[Ethereal Talisman]] and are arguably harder to obtain en masse.
 *The damage inflicted by using this item does not get affected by [[Defense]] or [[Damage Reduction]], and will not reset adrenaline while fighting a [[boss]].

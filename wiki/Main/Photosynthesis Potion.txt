@@ -1,6 +1,6 @@
 {{item infobox
 |type = Potion
-|tooltip = You regen life quickly while not moving, this effect is five times as strong during daytime<br/>Dropped hearts heal more HP
+|tooltip = {{mode|You regen life quickly while not moving, this effect is five times as strong during daytime<br/>Dropped hearts heal more HP|<br/>Dropped hearts heal 5 more HP}}
 |stack = 9999
 |rare = 4
 |use = 17
@@ -18,6 +18,7 @@ The '''Photosynthesis Potion''' is a craftable [[Hardmode]] [[buff potion]]. Upo
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The boosted life regeneration from the Photosynthesis buff is overridden by the effects of the [[Shiny Stone]], the [[Demonshade Breastplate]], the [[Cosmic Freeze]] buff, and [[Draedon's Heart]].
 *Although the tooltip says the regeneration is 5 times stronger during the daytime, it provides up to 34 regeneration at its peak instead of the expected 30.
 

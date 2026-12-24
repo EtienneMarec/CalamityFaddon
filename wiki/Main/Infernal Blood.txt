@@ -5,7 +5,7 @@
 |type = Potion
 | use = 30
 |consumable = yes
-|tooltip = Permanently increases the duration of Rage Mode by 1 second<br/>Revengeance drop
+|tooltip = {{mode|Permanently increases the duration of Rage Mode by 1 second<br/>Revengeance drop|<br/>Permanently increases the duration of Rage Mode by 1 second<br/>Revengeance}}
 |hardmode = yes
 | rare = 8
 | stack = 1

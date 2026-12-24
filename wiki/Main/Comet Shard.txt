@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Permanently increases maximum mana by 50
+| tooltip = {{mode|Permanently increases maximum mana by 50|<br/>Permanently increases maximum mana by 60<br/>Can only be used once and requires the max amount of Mana Crystals consumed}}
 | stack = 1
 |consumable = yes
 | rare = 4
@@ -11,6 +11,9 @@
 | image2caption = Stars after using the Comet Shard
 }}
 The '''Comet Shard''' is a [[permanent power-up]] item that can only be consumed once, and upon consumption, increases the player's maximum [[mana]] by 50. It is obtained by aggroing a [[Nova]] and getting it to charge into [[Astral Ore]]. Upon collision with the ore, the Nova will die as usual, but will drop the Comet Shard. There are two other items that function identically to this: the [[Ethereal Core]] and the [[Phantom Heart]]. Each of these may only be used once and after that the player must use the other items to increase their maximum mana. With all three consumed, the player's maximum mana is capped at 350.
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == See also ==
 *The four items that increase the player's maximum life, as an extension to [[Life Fruit]]s: the [[Sambucus Fruit]], the [[Miracle Fruit]], the [[Hemagrape]], and the [[Dragonfruit]].

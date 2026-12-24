@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Mount Summon
 | stack = 1
-| tooltip = Summons a brimrose mount
+| tooltip = {{mode|Summons a brimrose mount|<br/>Summons a rideable Brimrose mount}}
 | rare = 12
 | use = 19
 | buff = Brimrose Mount (buff) | bufflink = no

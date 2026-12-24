@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = Causes the player to disappear while not attacking<br/>Holding different types of rogue weapons give the player boosts<br/>Different types of rogue weapons spawn different projectiles on hit<br/>Stealth generation is increased by 10%
+| tooltip = {{mode|Causes the player to disappear while not attacking<br/>Holding different types of rogue weapons give the player boosts<br/>Different types of rogue weapons spawn different projectiles on hit<br/>Stealth generation is increased by 10%|<br/>8% increased stealth generation<br/>Turns the player into a shadow with glowing eyes<br/>Visual effects can be disabled with the Stealth Invisibility config}}
 | stack = 9999
 | rare = 3
 | use = 17
@@ -48,6 +48,7 @@ For stealth strikes, the additional projectiles only trigger for the first five 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The player will turn visible if any [[bosses]] are alive.
 *All spawned projectiles have a cooldown of half-second before it can be released again
 *Spawned projectiles have a varying damage value proportionate to the projectile's damage. They have a damage softcap of 60, any higher is 90% less effective.

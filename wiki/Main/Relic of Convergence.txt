@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Tool
 | use = 25
-| tooltip = Creates a profaned crystal that charges power<br/>Holding out the crystal slows the player down<br/>At the end of its life, the crystal heals the player for 70 HP
+| tooltip = {{mode|Creates a profaned crystal that charges power<br/>Holding out the crystal slows the player down<br/>At the end of its life, the crystal heals the player for 70 HP|<br/>Creates a profaned crystal at the cursor that channels a healing aura before shattering<br/>All players within the area of effect are healed for 50 HP<br/>Allies gain 50% extra healing<br/>Holding out the crystal reduces the damage of all summons, decreases defense, and increases incoming damage<br/>Never once had I known kindness. Neither my peers or family had a shred of compassion for me.<br/>I wished for someone I could confide. A presence that cleansed me of anxiety.<br/>And when I saw Her radiant smile when we met, I knew I had finally found it.}}
 | rare = 11
 | sell = {{value|0|24|0|0}}
 | stack = 1
@@ -17,6 +17,7 @@
 The '''Relic of Convergence''' is a Godseeker Mode usable [[tool]] that is dropped by the Crystal [[Profaned Guardian]]. When held out, it slows the player's movement speed by 50% and charges up over the course of four seconds, creating an aura around the player. When fully charged, the aura will converge on to the player, healing them for 70 HP.
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Unlike most healing items, this item can be used as many times as the player wants with no cooldown.
 *This can be useful for class playthroughs, as items such as the [[Vampire Knives]] or the [[Pearl God]] can heal the player, but require using a weapon outside of your class. This item heals regardless.
 {{-}}

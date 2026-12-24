@@ -15,11 +15,12 @@
 | buff = Spite| bufflink = no
 | bufftip = Its hateful glow flickers with ire
 | duration = Infinite (while in vicinity)
-| tooltip = When placed, nearby enemies take 5% more damage.<br/>This extra damage bypasses enemy damage reduction and defense<br/>'Its hateful glow flickers with ire'
+| tooltip = {{mode|When placed, nearby enemies take 5% more damage.<br/>This extra damage bypasses enemy damage reduction and defense<br/>'Its hateful glow flickers with ire'|<br/>Right Click when placed to deal 1.07x damage to all enemies<br/>The extra 0.07x damage bypasses enemy defense and damage reduction<br/>This cannot be stacked with other Candle buffs<br/>'Its hateful glow flickers with ire'}}
 | hardmode = yes
 }}The '''Spiteful Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Spite''' [[buff]] to all players within 120x86 rectangular area, which causes [[enemies]] to take 5% more damage from all sources, regardless of their damage reduction stat.
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This does not affect enemies with more than 99% DR such as [[Sepulcher]] and [[adult Eidolon Wyrm]]s.
 *Since a player is 2 tiles wide and just under 3 tiles tall and the candle buffs a 120x86 area, covering a large area with no gaps can be done by placing candles every 243 blocks horizontally and 176 blocks vertically.
 **Covering the entire accessible area of a large map with the candle's buff would require 385 candles, costing {{value|192|50}}.

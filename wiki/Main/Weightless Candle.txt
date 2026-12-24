@@ -15,13 +15,14 @@
 | buff = Limber| bufflink = no
 | bufftip = The floating flame seems to uplift your very spirit
 | duration = Infinite (while in vicinity)
-| tooltip = When placed, nearby players gain 10% movement speed, 10% wing time, and 5% acceleration<br/>'The floating flame seems to uplift your very spirit'
+| tooltip = {{mode|When placed, nearby players gain 10% movement speed, 10% wing time, and 5% acceleration<br/>'The floating flame seems to uplift your very spirit'|<br/>Right Click when placed to gain 10% increased movement speed, wing time and acceleration<br/>This cannot be stacked with other Candle buffs<br/>'The floating flame seems to uplift your very spirit'}}
 | hardmode = yes
 }}
 
 The '''Weightless Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Limber''' [[buff]] to all players within a 120x86 rectangular area, which boosts boost movement speed by 10%, flight time by 10% and movement acceleration by 5%.
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Since a player is 2 tiles wide and just under 3 tiles tall and the candle buffs a 120x86 area, covering a large area with no gaps can be done by placing candles every 243 blocks horizontally and 176 blocks vertically.
 **Covering the entire accessible area of a large map with the candle's buff would require 385 candles, costing {{value|192|50}}.
 ***For medium worlds, it would take 260 candles, costing {{pc|130}}. For small worlds, it would take 119 candles, costing {{value|59|50}}.

@@ -8,23 +8,31 @@
   "Aestheticus": "Fires crystals that explode and slow enemies down\nThis weapon scales with all your damage stats at once",
   "Affliction": "Gives you and all other players on your team +1 life regen,\n+10% max life, 7% damage reduction, 13 defense, and 10% increased damage",
   "AlluringBait": "30 increased fishing power during the day\n45 increased fishing power during the night\n60 increased fishing power during a solar eclipse\nGreatly increases chance of catching potion ingredient fish",
+  "AltarOfTheAccursedItem": "Offer Ashes of Calamity at this altar to summon the Witch\nDoing so will create a square arena of blocks, with the altar at its center\nDuring the battle, heart pickups only heal for half as much",
   "AmbrosialAmpoule": "You emit light\n7% increased damage reduction and increased life regen\nFreeze, chill, and frostburn immunity",
   "AncientAltar": "Used for special crafting",
   "AncientFossil": "Increases pick speed by 15% while underground",
   "AngelTreads": "Extreme Speed!\n36% increased running acceleration\nIncreased flight time\nGreater mobility on ice\nWater and lava walking\nImmunity to the On Fire! debuff\nTemporary immunity to lava",
+  "AntiCystOintment": "Favorite this item to prevent perforator cysts from spawning near you",
+  "AntiTumorOintment": "Favorite this item to prevent hive cysts from spawning near you",
   "Apathanull": "Casts cosmic tentacles to spear your enemies\nCan randomly fire a brimstone tentacle for immense damage",
   "Apollyon": "No longer cursed\nDrops brimstone fireballs from the sky occasionally\n15% increase to all damage\nBrimstone fire rains down while invincibility is active\nTemporary immunity to lava, greatly reduces lava burn damage, and 25% increased damage while in lava",
   "AqueousHunterDrone": "Small novelties created to easily transport and fire plasma, strangely popular with humans\nSummons a biomechanical frog that vomits plasma onto enemies",
   "ArchaicPowder": "20% increased mining speed, 5% damage reduction, and +10 defense while underground or in the underworld",
   "ArcticBearPaw": "The savage mauling that fits in your pocket\nFires spiritual claws that ignore walls and confuse enemies",
+  "ArcturusAstroidean": "Increases fishing power if used in the Astral Infection or Sulphurous Sea",
+  "AridArtifact": "Summons a sandstorm\nThe sandstorm will happen shortly after this item is used\nNot consumable",
   "AscendantInsignia": "10% increased damage when under 50% life\n10% increased melee speed\n10% increased melee and true melee damage\nMelee attacks and melee projectiles inflict holy fire\nTemporary immunity to lava\nIncreased melee knockback",
+  "AstralInjection": "Gives mana sickness and hurts you when used, but you regenerate mana extremely quickly even when moving or casting spells",
   "AureateBooster": "Mach speed with style!\nHorizontal speed: 8\nAcceleration multiplier: 1.5\nGood vertical speed\nFlight time: 80\n10% increased movement speed while wearing the Reaver Armor",
   "AureusCell": "Grants increased mana regeneration and magic power",
   "AuricOre": "Laced with the dormant power of a deity",
   "BadgeofBravery": "15% increased melee speed\nIncreases melee damage and melee crit by 5%\n+5 armor penetration",
   "Baguette": "Minor improvements to all stats\nBoosts the effects of Red Wine\n[c/FCE391:je suis Monte]",
   "BladedgeRailbow": "Fires 4 arrows at once\nFires 2 additional leaves",
+  "BleachBall": "Favorite this item to prevent the Aquatic Scourge from naturally spawning near you",
   "BloodBath": "Drenches your foes in blood\n\"Whose blood will be spilt in the Bloodbath? Who will the victors be? How many will survive? Good luck...\"",
+  "Bloodfin": "The wonders of angiogenesis\nGrants a buff that boosts life regen for 10 seconds\nThe life regen boost is stronger if below 75% health",
   "BloodflareCore": "You lose up to half your defense after taking damage\nLost defense regenerates over time\nYou gain 1 health for every 1 defense gained as it regenerates",
   "BloodstainedGlove": "Stealth strikes have +10 armor penetration and heal for 1 HP",
   "BloodyMary": "Boosts damage by 15%, movement speed by 10%, melee speed by 15% and crit chance by 7% during a Blood Moon\nReduces life regen by 2 and defense by 4%",
@@ -34,10 +42,14 @@
   "BotanicPiercer": "Fires a lance beam",
   "BotanicPlanter": "Used for special crafting",
   "BouncingEyeball": "Throws an eyeball that bounces off of surfaces.\nCritical chance is doubled during a blood moon\nStealth strikes cause the eyeballs to move much faster and bounce more energetically",
+  "BoundingPotion": "Grants 5% increased jump speed, 25 extra blocks of fall damage resistance, and increased jump height",
   "Brimlance": "Creates brimstone explosions on enemy hits",
+  "Brimrose": "Summons a brimrose mount",
   "BrimstoneSword": "Summons brimstone geysers on hit\nRight click to throw like a javelin that explodes on hit",
+  "BrokenWaterFilter": "Favorite this item to disable natural Acid Rain spawns",
   "BubonicRound": "Explodes into acid that inflicts the plague\nDoes more damage the higher the target's defense",
   "CadaverousCarrion": "Summons a geyser on the ground",
+  "CalciumPotion": "Grants immunity to fall damage",
   "CaribbeanRum": "Boosts life regen by 2, movement speed by 10% and wing flight time by 20%\nMakes you floaty and reduces defense by 10%",
   "CelestialOnion": "Alien power pulses inside its layers\nConsuming it does something that cannot be reversed",
   "Celestus": "Throws a disk that splits into multiple disks on enemy hits\nStealth strikes reverse direction and home in on enemies after returning to the player",
@@ -47,10 +59,13 @@
   "CinderArrow": "Explodes into fire shards",
   "CinnamonRoll": "Boosts mana regeneration rate and multiplies all fire-based debuff damage by 1.5\nReduces defense by 10%",
   "CoinofDeceit": "Stealth strikes only expend 85% of your max stealth\n6% increased Spy crit chance",
+  "CometShard": "Permanently increases maximum mana by 50",
   "CorrosiveSpine": "10% increased movement speed\nAll Spy weapons inflict venom and spawn clouds on enemy hits\nYou release a ton of clouds everywhere on hit",
+  "CorruptionEffigy": "When placed down, nearby players have their movement speed and crit chance increased by 10%\nNearby players also suffer a 5% decrease to their damage reduction",
   "CosmiliteBar": "A chunk of highly-resistant cosmic steel",
   "Cosmolight": "Advances time immediately to the next dawn, noon, dusk or midnight\nDoes not work while a boss is alive",
   "CrawCarapace": "5% increased damage reduction\nEnemies take damage when they touch you",
+  "CrimsonEffigy": "When placed down nearby players have their damage increased by 15% and defense by 10\nNearby players also suffer a 10% decrease to their maximum health",
   "CrownJewel": "Boosts life regen even while under the effects of a damaging debuff\nWhile under the effects of a damaging debuff you will gain 8 defense",
   "CryoKey": "Summons Cryogen when used in the tundra\nNot consumable",
   "CryogenicStaff": "Summons an animated ice construct to protect you\nFire rate and range increase the longer it targets an enemy",
@@ -66,9 +81,12 @@
   "DisgustingMeat": "Mmm... a delicacy, to be sure!\nBest served cold",
   "DivineProvidence": "The searing core of the profaned goddess\n10% damage reduction\nBeing hit creates a miniature sun that lingers, dealing damage to nearby enemies\nThe sun will slowly drag enemies into it\nOnly one sun can be active at once\nProvides a moderate amount of light in the Abyss",
   "DryadsTear": "Explodes and splits into homing terra shards on death",
+  "Ectoheart": "Permanently increases Adrenaline Mode damage by 15% and damage reduction by 5%\nRevengeance drop",
+  "ElectrolyteGelPack": "Permanently increases Adrenaline Mode damage by 15% and damage reduction by 5%\nRevengeance drop",
   "ElysianWings": "Blessed by the Profaned Flame\nHorizontal speed: 9.75\nAcceleration multiplier: 2.7\nGreat vertical speed\nFlight time: 240\nTemporary immunity to lava and 15% increased movement speed",
   "EpidemicShredder": "Contrary to its name, it will probably cause an epidemic if used incorrectly\nThrows a plagued boomerang that releases plague seekers when it hits tiles or enemies\nStealth strikes cause the boomerang to release plague seekers constantly as it travels",
   "EssenceofHavoc": "The essence of chaotic creatures",
+  "EtherealCore": "Permanently increases maximum mana by 50",
   "EtherealTalisman": "15% increased magic damage, 5% increased magic critical strike chance, and 10% decreased mana usage\n+150 max mana\nIncreases pickup range for mana stars\nYou automatically use mana potions when needed if visibility is on",
   "EutrophicShelf": "Used for special crafting",
   "Everclear": "Boosts damage by 25%\nReduces life regen by 10 and defense by 30%",
@@ -80,6 +98,7 @@
   "FadedIdolatry": "Loyalty\nFor each Fiery Draconid you have summoned, you gain 1 minion slot",
   "FeatherCrown": "15% increased Spy projectile velocity\nStealth strikes cause feathers to fall from the sky on enemy hits",
   "Fireball": "Multiplies all fire-based debuff damage by 1.5\nReduces life regen by 1",
+  "FollyFeed": "Summons a monstrosity",
   "FragmentsOfAnotherWorld": "Knowledge\nBoosts melee speed by 10%, ranged velocity by 25%, Spy damage by 15%, max minions by 2, and reduces mana cost by 15%",
   "FrostBarrier": "You will freeze enemies near you when you are struck\nYou are immune to the chilled debuff",
   "FrostFlare": "All melee attacks and projectiles inflict frostburn\nImmunity to frostburn, chilled, and frozen\nBeing above 75% life grants 10% increased damage\nBeing below 25% life grants 20 defense and 15% increased max movement speed and acceleration\nGrants resistance against cold attacks",
@@ -91,6 +110,8 @@
   "Goobow": "Fires two streams of slime",
   "GrandGelatin": "10% increased movement and jump speed\n5% reduced stealth cost\n+20 max life and mana\nStanding still boosts life and mana regen",
   "GrapeBeer": "Reduces defense by 3% and movement speed by 5%",
+  "Grax": "Hitting an enemy will greatly boost your defense, melee damage, and melee crit for a short time\nRight click to use without hammering down walls or chopping down trees",
+  "GreatbayPickaxe": "Can mine Demonite, Crimtane and Meteorite",
   "GuidelightofOblivion": "Shadows dream of endless fire, flames devour and embers swoop\nSummons a lantern turret to fight for you",
   "HadalMantle": "Fueled by the fury of the depths\nHorizontal speed: 7.75\nAcceleration multiplier: 1.5\nAverage vertical speed\nFlight time: 180\n5% increased damage while wearing the Hydrothermic Armor",
   "HailstormBullet": "Can hit up to three times\nBreaks into ice shards on last impact",
@@ -98,11 +119,13 @@
   "HarpyRing": "10% increased movement speed\nBoosts your maximum flight time by 20%",
   "Havocfish": "The horns lay a curse on those who touch it\nRight click to extract essence",
   "HeavenlyGale": "Converts wooden arrows into gilded exo arrows\nArrows rain down from above the cursor which rapidly gust sideways upon enemy hits\nUpon gusting, a large slash is created, trailed by heavenly lightning.",
+  "HeronRod": "Increased fishing power in space.\nA silent head and beak lanced down and plucked it out by the head,\nand the beak swallowed the little fish while its tail waved frantically.",
   "HolofibreImmolator": "Using extra mass gained from collision with solid materials, it causes extra damage\nFires a burst of unstable matter that does significant damage after striking a tile\nBefore striking a tile, the matter pierces infinitely but deals little damage",
   "HoneyDew": "5% increased damage reduction, plus 9 defense and increased life regen while in the Jungle\nPoison and Venom immunity\nHoney-like life regen with no speed penalty\nMost bee/hornet enemies and projectiles do 75% damage to you",
   "IllustriousKnives": "Throws a flurry of homing knives that can heal the user and restore their mana",
   "InfectedJewel": "Boosts life regen even while under the effects of a damaging debuff\nWhile under the effects of a damaging debuff you will gain 11 defense\nPress [Astral Teleport] to teleport to a random location while no bosses are alive",
   "InfectedRemote": "There’s a faded note written on it in green\nOnly the first line is readable: ‘She won’t afflict you, I promise!’\nSummons a Plague Elemental\nConsumes all of the remaining minion slots on use\nMust be used from the hotbar\nIncreased power based on the number of minion slots used",
+  "InfernalBlood": "Permanently increases the duration of Rage Mode by 1 second\nRevengeance drop",
   "InkBomb": "Throws several ink bombs when hit that explode in a confusing cloud of ink\nGain a lot of stealth when struck\nThis effect has a 20s cooldown before it can occur again",
   "InterstellarStompers": "Tap the DOWN key to increase your fall speed for 5 seconds\nThis has a 8 second cooldown\nStriking the ground with increased fall speed will cause an astral explosion",
   "IronBoots": "Allows you to fall faster in liquids",
@@ -125,9 +148,12 @@
   "Moonshine": "Increases defense by 10 and damage reduction by 5%\nReduces life regen by 1",
   "MoonstoneCrown": "15% increased Spy projectile velocity\nStealth strikes summon lunar flares on enemy hits\nSpy projectiles very occasionally summon moon sigils behind them",
   "MoscowMule": "Boosts damage and knockback by 9% and critical strike chance by 3%\nReduces life regen by 2",
+  "MushroomPlasmaRoot": "Permanently increases the duration of Rage Mode by 1 second\nRevengeance drop",
   "MutatedTruffle": "Summons a gaseous Old Duke to fight for you\nWhen below 50% life, it moves much faster and additionally spawns gassy clouds on hit",
+  "NavyFishingRod": "While held, slowly electrifies nearby enemies.\nThe sea is a city.\nJust below are highways, boulevards, streets and roundabouts bustling with submarine traffic.",
   "NecklaceofVexation": "Revenge\n20% increased damage when under 50% life\nAll attacks inflict Cursed Inferno and Venom while wearing Reaver armor",
   "Nidhogg": "A large and slow weapon, the concussive force of its projectiles do well in clearing large groups\nFires a devastating high velocity blast with absurd knockback",
+  "NormalityRelocator": "I'll be there in the blink of an eye\nPress [Normality Relocator] to teleport to the position of the mouse\nFall speed is doubled for 30 frames after teleporting\nTeleportation is disabled while Chaos State is active\nWorks while in the inventory",
   "NuclearFuelRod": "Minions release an irradiated aura on enemy hits\n+1 max minion",
   "Nucleogenesis": "Increased max minions by 4, does not stack with downgrades\n15% increased minion damage\nIncreased minion knockback\nMinions inflict a variety of debuffs\nMinions spawn damaging sparks on enemy hits",
   "OasisElementalinaBottle": "Summons a sand elemental to heal you\n;D",
@@ -140,9 +166,11 @@
   "OverloadedSludge": "It looks corrupted\nSummons the Slime God\nNot consumable",
   "Ozzathoth": "Fires cosmic orbs that blast nearby enemies with lasers\nA very agile yoyo\nDestroy the universe in the blink of an eye",
   "PhalanxSurge": "Laser weapon used by heavy infantry units in Yharim's army",
+  "PhantomHeart": "Permanently increases maximum mana by 50",
   "PhoenixFlameBarrage": "Baptism by holy fire\nCasts a barrage of fire from the sky",
   "PhosphorescentGauntlet": "Mythical tool of the forsaken fishron used to vaporize half of the universe's creators.\nReleases rapid sulphurous punches\nOn use, you lunge in the direction of the mouse\nOn collision, you are knocked back",
   "Photosynthesis": "Casts an energy ray that splits into energy on enemies hits\nMore energy is created the farther along the ray the enemy hit is",
+  "PhotosynthesisPotion": "You regen life quickly while not moving, this effect is five times as strong during daytime\nDropped hearts heal more HP",
   "PlanebreakersPouch": "15% increased ranged damage, 5% increased ranged critical strike chance, and 20% reduced ammo usage\n5 increased defense, 2 increased life regen, and 15% increased pick speed\nGreatly increases arrow speed and grants a 20% chance to not consume arrows",
   "PoleWarper": "Magnetic devices which tear at foes by propelling themselves off their opposite counterparts\nIncredibly dangerous\nSummons a pair of floating magnets that repel each other and relentlessly swarm enemies",
   "Portabulb": "Summons Plantera when used in the jungle\nNot consumable",
@@ -152,12 +180,16 @@
   "RadiantOoze": "You emit light and regen life more quickly at night",
   "RaidersTalisman": "Whenever you crit an enemy with a Spy weapon your Spy damage increases\nThis effect can stack up to 150 times\nMax Spy damage boost is 15%\nSpy Crit Level: [LEVEL HERE]",
   "ReaperToothNecklace": "A grisly trophy from the ultimate predator\n15% increased damage\nIncreases armor penetration by 15\nSummons a smart Reaper Shark to protect you\nIt can be controlled directly with the cursor while a summoning weapon is held, and will benefit from all minion bonuses",
+  "RedLightningContainer": "Permanently increases the duration of Rage Mode by 1 second\nRevengeance drop",
   "RedWine": "Reduces life regen by 1",
+  "RelicOfConvergence": "Creates a profaned crystal that charges power\nHolding out the crystal slows the player down\nAt the end of its life, the crystal heals the player for 70 HP",
+  "ResilientCandle": "When placed, nearby players' defense blocks 5% more damage\n'Neither rain nor wind can snuff its undying flame'",
   "Rock": "The first object Xeroc ever created",
   "RottenBrain": "10% increased damage when below 75% life\n5% decreased movement speed when below 50% life\nShade rains down when you are hit",
   "RottenDogtooth": "Makes Stealth strikes inflict Armor Crunch, deal 10% more damage and cost 1 less unit of stealth.",
   "RuinMedallion": "Stealth strikes only expend 50% of your max stealth\n6% increased Spy damage, and 6% increased Spy crit chance",
   "Rum": "Boosts life regen by 2 and movement speed by 10%\nReduces defense by 5%",
+  "RustedJingleBell": "Summons a baby ghost bell light pet\nProvides a moderate amount of light while underwater",
   "RustyBeaconPrototype": "Summons a long-abandoned drone to support you\nThe drone slowly follows your cursor and inflicts Irradiated to nearby enemies",
   "SacredStrawberry": "Though somewhat bland, what taste can be described is unlike any other experienced\nPermanently increases maximum life by 25\nCan only be used if the max amount of life fruit has been consumed",
   "SamsaraSlicer": "Throws a disk that has a chance to generate several disks if enemies are near it\nA max of three disks can be active at a time\nStealth strikes travel slower and are rapidly orbited by the smaller disks",
@@ -166,20 +198,26 @@
   "SanguineTangerine": "It has a distinctly sweet flavor and a strong aroma\nPermanently increases maximum life by 25\nCan only be used if the max amount of life fruit has been consumed",
   "Screwdriver": "Multiplies piercing projectile damage by 1.05\nReduces life regen by 1",
   "SeaSpiritAmulet": "Attacks inflict the Crush Depths debuff\nGrants immunity to the Crush Depth debuff\nWhile in the abyss you gain 10% increased max life",
+  "ShadowPotion": "Causes the player to disappear while not attacking\nHolding different types of rogue weapons give the player boosts\nDifferent types of rogue weapons spawn different projectiles on hit\nStealth generation is increased by 10%",
   "Shellshooter": "Converts wooden arrows into slow, powerful shells",
   "ShieldoftheOcean": "Increased defense by 5 when submerged in liquid\nIncreases movement speed and life regen while wearing the Victide armor",
   "ShortCircuit": "A slow, simple electric weapon, meant only for low ranking guards.\nShoots a hook that attaches to enemies and electrocutes them before returning",
   "SigilofCalamitas": "15% increased magic damage and 10% decreased mana usage\n+100 max mana\nIncreases pickup range for mana stars",
   "SilvaBasin": "Used for special crafting",
   "SilvaWings": "The purest of nature\nHorizontal speed: 11\nAcceleration multiplier: 2.8\nExcellent vertical speed\nFlight time: 270\nThe Silva revive heals you to half health while wearing the Silva armor",
+  "SirenproofEarMuffs": "Favorite this item to prevent Anahita from spawning near you",
   "SlimePuppetStaff": "Summons a slime ball that follows your cursor\nSlime balls will connect to eachother when close",
+  "SlurperPole": "Can fish in lava.\nIt is the burning lava of the soul that has a furnace within--a very volcano of grief and sorrow.",
+  "SoaringPotion": "Increases flight time and horizontal flight speed by 10%\nRestores a fraction of your wing flight time after a true melee strike\nThe amount of flight time restored scales with your melee stats and weapon swing speed",
   "SoulofCryogen": "The magic of the ancient ice castle is yours\nCounts as wings\nHorizontal speed: 6.25\nAcceleration multiplier: 1\nAverage vertical speed\nFlight time: 120\n7% increase to all damage\nAll melee attacks and projectiles inflict frostburn\nIcicles rain down as you fly",
   "SpectralVeil": "The inside of the cloak is full of teeth...\nAllows you to dodge attacks\nThe dodge has a 70 second cooldown\nThis cooldown is shared with all other dodges and reflects\nProvides 10% increased movement speed\nStealth generates 20% faster while moving",
   "SpelunkersAmulet": "Spelunker effect and 15% increased mining speed",
+  "SpitefulCandle": "When placed, nearby enemies take 5% more damage.\nThis extra damage bypasses enemy damage reduction and defense\n'Its hateful glow flickers with ire'",
   "SproutingArrow": "Travels incredibly quickly and explodes into more arrows when it hits a certain velocity",
   "StarBeamRye": "Boosts max mana by 50, magic damage by 8%,\nand reduces mana usage by 10%\nReduces defense by 6% and life regen by 1",
   "StarTaintedGenerator": "+2 max minions, does not stack with downgrades\n7% minion damage\nMinion attacks spawn astral explosions and inflict several debuffs",
   "StarbusterCore": "Summons release an astral explosion on enemy hits\n+1 max minion",
+  "StarlightFuelCell": "Permanently increases Adrenaline Mode damage by 15% and damage reduction by 5%\nRevengeance drop",
   "StarlightWings": "Wings of the Nightingale\nHorizontal speed: 7.5\nAcceleration multiplier: 1\nAverage vertical speed\nFlight time: 150\n5% increased damage and critical strike chance while wearing the Daedalus Armor",
   "StarspawnHelixStaff": "Summons blighted probes to protect you",
   "StaticRefiner": "Used for special crafting",
@@ -201,6 +239,7 @@
   "TheHive": "Launches a variety of rockets",
   "TheMaelstrom": "Fires charged Reaper Sharks that explode into water\nDoes extra damage to enemies shot at point-blank range",
   "ThePrince": "Casts a holy fireball that explodes into 6 flames\nSo you're telling me that the prince exploded, and then turned into a flower?\n-Dain, the sailor druid",
+  "ThiefsDime": "Those scurvy dogs don’t know the first thing about making bank\nSummons a coin that revolves around you and steals money from enemies",
   "TimeBolt": "There should be no boundary to human endeavor.\nStealth strikes can hit more enemies and create a larger time field",
   "TitanHeart": "Also used at the Astral Beacon",
   "ToxicHeart": "Summons a plague aura around you that damages nearby enemies\nMakes you immune to the Plague debuff",
@@ -212,12 +251,16 @@
   "VampiricTalisman": "Spy projectiles give lifesteal on crits\n12% increased Spy damage",
   "VengefulSunStaff": "Summons a solar god spirit to protect you\nThere can only be one spirit",
   "VeriumBolt": "There is no escape!\nHomes in after striking an enemy",
+  "VerstaltiteFishingRod": "Increased fishing power when in the tundra\nThe ancient alloy's prismatic qualities are perfect for attracting fish",
   "ViciousTonic": "7% increased damage reduction and +3 defense while in the crimson",
+  "VigorousCandle": "When placed, nearby players regenerate 0.4% of their maximum health per second\nThis regeneration is at full power even while moving and bypasses Revengeance Mode caps\n'Its brilliant light suffuses those nearby with hope'",
   "VitalJelly": "10% increased movement and jump speed",
   "VividClarity": "Fires five randomized beams of elemental energy at the cursor\nOn enemy and tile hits, beams either explode into a big flash,\nsummon an additonal laser from the sky,\nor split into energy orbs\nIts majesty inspires a stroke of unparalleled genius",
   "Vodka": "Boosts damage by 6% and critical strike chance by 2%\nReduces life regen by 1 and defense by 5%",
   "VoidEaterMarionette": "Summons an aerial mechworm to fight for you",
   "VoltaicJelly": "+1 max minions\nMinion attacks inflict Electrified",
+  "VoodooDemonVoodooDoll": "Favorite this item to prevent voodoo demons from spawning near you",
+  "WeightlessCandle": "When placed, nearby players gain 10% movement speed, 10% wing time, and 5% acceleration\n'The floating flame seems to uplift your very spirit'",
   "Whiskey": "Boosts damage and knockback by 4% and critical strike chance by 2%\nReduces defense by 5%",
   "WhiteWine": "Boosts magic damage by 10%\nReduces defense by 6% and life regen by 1",
   "WingsofRebirth": "Absolutely Fabulous\nHorizontal speed: 12\nAcceleration multiplier: 3\nExcellent vertical speed\nFlight time: 361",
@@ -229,9 +272,29 @@
   "YharonSoulFragment": "A shard of the soul of a godlike phoenix"
  },
  "fullBuffs": {
+  "AstralInjectionBuff": [
+   "Astral Injection",
+   "Extreme mana recovery"
+  ],
+  "BloodfinBoost": [
+   "Bloodfin Boost",
+   "Don't let the blood get to your head"
+  ],
   "BloodyMaryBuff": [
    "Bloody Mary",
    "Damage, critical strike chance, movement speed, and melee speed boosted during a Blood Moon, life regen and defense reduced"
+  ],
+  "BlueCandleBuff": [
+   "Limber",
+   "The floating flame seems to uplift your very spirit"
+  ],
+  "BoundingBuff": [
+   "Bounding",
+   "Increased jump height, jump speed, and fall damage resistance"
+  ],
+  "CalciumBuff": [
+   "Calcium",
+   "You are immune to fall damage"
   ],
   "CaribbeanRumBuff": [
    "Caribbean Rum",
@@ -240,6 +303,14 @@
   "CinnamonRollBuff": [
    "Cinnamon Roll",
    "Mana regen rate and fire debuff damage boosted, defense reduced"
+  ],
+  "CorruptionEffigyBuff": [
+   "Corruption Effigy",
+   "The corruption empowers you"
+  ],
+  "CrimsonEffigyBuff": [
+   "Crimson Effigy",
+   "The crimson empowers you"
   ],
   "EverclearBuff": [
    "Everclear",
@@ -269,6 +340,18 @@
    "Moscow Mule",
    "Damage, critical strike chance, and knockback boosted, life regen reduced"
   ],
+  "PhotosynthesisBuff": [
+   "Photosynthesis",
+   "Life regen boosted, more during daytime, and hearts heal more HP"
+  ],
+  "PinkCandleBuff": [
+   "Vigor",
+   "Its brilliant light suffuses those nearby with hope"
+  ],
+  "PurpleCandleBuff": [
+   "Adamant Will",
+   "Neither wind nor rain can snuff its undying flame"
+  ],
   "PurpleHazeBuff": [
    "Fluorescent",
    "You feel lively"
@@ -284,6 +367,14 @@
   "ScrewdriverBuff": [
    "Screwdriver",
    "Piercing projectile damage boosted, life regen reduced"
+  ],
+  "ShadowBuff": [
+   "Shadow",
+   "You're invisible, certain rogue weapons give and gain buffs, and stealth generation is boosted."
+  ],
+  "Soaring": [
+   "Soaring",
+   "Increased wing flight time and speed\nTrue melee hits restore wing flight time"
   ],
   "StarBeamRyeBuff": [
    "Star Beam Rye",
@@ -308,6 +399,10 @@
   "WhiteWineBuff": [
    "White Wine",
    "Magic damage boosted, life regen and defense reduced"
+  ],
+  "YellowCandleBuff": [
+   "Spite",
+   "Its hateful glow flickers with ire"
   ]
  }
 }

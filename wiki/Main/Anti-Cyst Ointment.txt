@@ -1,7 +1,7 @@
 {{item infobox
 | type = Tool
 | stack = 1
-| tooltip = Favorite this item to prevent perforator cysts from spawning near you
+| tooltip = {{mode|Favorite this item to prevent perforator cysts from spawning near you|<br/>Toggle this item to prevent hive cysts from spawning near you<br/>Press Right Click to toggle<br/>Spawns are currently disabled}}
 | rare = 1
 | sell = {{value|0|0|20}}
 }}
@@ -11,6 +11,10 @@ The '''Anti-Cyst Ointment''' is a craftable [[Pre-Hardmode]] [[spawn-blocking]] 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Tools
 | show-main = yes

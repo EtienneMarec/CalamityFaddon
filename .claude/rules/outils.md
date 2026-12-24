@@ -18,6 +18,7 @@ python tools/gen_stats.py                       # infobox -> WikiData/stats.json
 python tools/crate_loot.py                      # affiche le contenu des caisses de pêche lu sur le wiki (appliqué par gen_loot.py)
 python tools/gen_recipes.py                     # Recipes_*_register -> WikiData/recipes.json
 python tools/gen_element_pages.py               # code des éléments -> pages du wiki (lancé par build_data.py)
+python tools/gen_spy_types.py                   # type des armes de Spy (catégories des pages) -> WikiData/spy_types.json (Shadow Potion)
 python tools/gen_sprites.py                     # sprites du wiki -> Assets/Overrides/Generated/ (renommés ; Full Fandom)
 python tools/gen_trophies.py                    # masques et trophées des boss du mod -> Assets/WikiTrophies/ + textes
 python tools/gen_banners.py                     # bannières des ennemis du mod -> Assets/WikiBanners/ + textes

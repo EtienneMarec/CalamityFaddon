@@ -1,7 +1,7 @@
 {{item infobox
 | type = Summoning
 | stack = 1
-| tooltip = Summons a sandstorm<br/>The sandstorm will happen shortly after this item is used<br/>Not consumable
+| tooltip = {{mode|Summons a sandstorm<br/>The sandstorm will happen shortly after this item is used<br/>Not consumable|<br/>Summons a sandstorm<br/>The sandstorm will happen shortly after the item is used<br/>If used during a sandstorm, the sandstorm will stop some time afterward}}
 | rare = 5
 | use = 20
 | hardmode = yes

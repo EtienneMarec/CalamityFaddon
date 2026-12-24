@@ -1,7 +1,7 @@
 {{item infobox
 | type = Bait
 | bait = 40
-| tooltip = Increases fishing power if used in the Astral Infection or Sulphurous Sea
+| tooltip = {{mode|Increases fishing power if used in the Astral Infection or Sulphurous Sea|<br/>Increases fishing power by 1.1x when in the Astral Infection or Sulphurous Sea}}
 | rare = 3
 | sell = {{value|0|0|10}}
 | stack = 9999

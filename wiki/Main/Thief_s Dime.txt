@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Those scurvy dogs don’t know the first thing about making bank<br/>Summons a coin that revolves around you and steals money from enemies
+| tooltip = {{mode|Those scurvy dogs don’t know the first thing about making bank<br/>Summons a coin that revolves around you and steals money from enemies|<br/>Summons Goldie the spy coin to collect nearby coins and light your way<br/>'Once worthless treasure, now a relic of a thief's companionship'}}
 | buy = {{value|1}}
 | sell = {{value|0|7|20}}
 | rare = 5
@@ -18,6 +18,7 @@
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The orbiting coin is boosted by [[Spy stealth]] as internally the coin uses Spy damage.
 *No coins will be dropped if the hit enemy was spawned from a [[tgc:Statues|statue]].
 *While it is considered a Spy covering, it may be worth picking up for Melee players due to its short ranged nature.

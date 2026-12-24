@@ -6894,7 +6894,24 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - **[choix]** **Bloodflare Core** : défense perdue = dégâts reçus, jusqu'à la moitié de la défense ; elle revient de 40 points par seconde (page ; 15 en
   2022), 1 PV par point. Plus d'immunité au recul.
 - **[choix]** **Giant Pearl** : rayon de 120 px, 7,5 blocs (la page disait 3, corrigé) ; éteinte pendant un boss.
-- **[technique]** Pas refait : Seraph Tracers (ses vitesses d'aile sont encore à comparer).
+- **[technique]** Pas refait : Seraph Tracers, déjà traités comme les « Celestial Tracers » du Fandom (section des ailes).
+
+### Potions, bougies, effigies et petits objets de 2022 en Full Fandom (24/12)
+
+`Common/Legacy/FullFandomSmallItems.cs` : une trentaine d'objets font ce que dit leur page. Calamity++ garde les effets de Calamity 2.2.
+
+- **[technique]** Bougies et effigies : donnent leur effet autour d'elles (120 x 86 blocs, zone de Terraria), sans clic droit ni durée. Valeurs de la page :
+  5 % de défense utile, 5 % de dégâts en plus, 5 % d'accélération, effigies à 5 % de réduction perdue ou 15 % de dégâts et 10 de défense.
+- **[choix]** **Photosynthesis Potion** : 6 de régénération immobile la nuit, 34 le jour (page), même pendant un boss (2022 la réduisait).
+- **[choix]** **Shadow Potion** : invisible sans attaquer et hors boss, 400 d'agressivité en moins (non chiffré par la page). Type d'arme lu dans les
+  catégories des pages (`tools/gen_spy_types.py` -> `WikiData/spy_types.json`). Trou noir : 1 s sur place, n'attire pas les ennemis.
+- **[choix]** **Bloodfin** : 5 de régénération, 10 sous un effet de dégâts continus, 4 de plus sous 75 % de vie.
+- **[choix]** **Relic of Convergence** : cristal de 2022, soigne 70 PV au seul porteur après 4 s ; vitesse divisée par deux (page).
+- **[choix]** **Thief's Dime** : redevient un accessoire (pièce de 100 de dégâts de Spy qui vole de l'argent) ; familier en Calamity++.
+- **[technique]** Objets qui bloquent un spawn : il faut les mettre en favori, plus de clic droit. Cœurs de mana : 50 au lieu de 60 ; cœurs
+  d'Adrenaline : 15 % au lieu de 20 %. Cœurs ramassés contre Supreme Calamitas : 10 PV.
+- **[choix]** Laissés : **Profaned Shard** (la page se contredit : « Underground » dans l'infobulle, Hallow ou Underworld dans le texte), **Rift Reeler**
+  (trois à cinq lignes, quatre dans le jeu), **Hermit's Box** (Calamity fait déjà réapparaître tout le monde avec toute sa vie), **MOAB**.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

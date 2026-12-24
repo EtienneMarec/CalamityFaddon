@@ -5,7 +5,7 @@
 | damagetype = melee
 | damage = 9
 | pick = 55
-| tooltip = Can mine Demonite, Crimtane and Meteorite
+| tooltip = {{mode|Can mine Demonite, Crimtane and Meteorite|<br/>Can mine Demonite, Crimtane, Meteorite, Sea Prisms and Sea Prism Crystals}}
 | knockback = 2
 | rare = 2
 | use = 15

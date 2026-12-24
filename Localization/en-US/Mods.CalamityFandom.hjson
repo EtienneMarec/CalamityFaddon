@@ -8537,6 +8537,9 @@ Projectiles: {
 	RadioactiveCloud1.DisplayName: Corrosive Cloud
 	RadioactiveCloud2.DisplayName: Corrosive Cloud
 	RadioactiveCloud3.DisplayName: Corrosive Cloud
+	OrbitingDime.DisplayName: Thief's Dime
+	ConvergingCrystal.DisplayName: Relic of Convergence
+	ShadowBlackHole.DisplayName: Black Hole
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -13598,6 +13601,7 @@ FullFandomHydra: {
 
 FlameCube.Crash: "{0} crashed the Brimthrone at full speed."
 
+AstralInjectionDeath: "{0}'s blood vessels burst from drug overdose."
 ManaBurnTip: The excess of mana sears your body and mind
 
 Keybinds: {

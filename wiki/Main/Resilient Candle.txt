@@ -15,11 +15,12 @@
 | buff = Adamant Will| bufflink = no
 | bufftip = Neither wind nor rain can snuff its undying flame
 | duration = Infinite (while in vicinity)
-| tooltip = When placed, nearby players' defense blocks 5% more damage<br/>'Neither rain nor wind can snuff its undying flame'
+| tooltip = {{mode|When placed, nearby players' defense blocks 5% more damage<br/>'Neither rain nor wind can snuff its undying flame'|<br/>Right Click when placed to make defense block 15% more damage<br/>(65% in Classic, 90% in Expert, and 115% in Master)<br/>This cannot be stacked with other Candle buffs<br/>'Neither rain nor wind can snuff its undying flame'}}
 | hardmode = yes
 }}The '''Resilient Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Adamant Will''' [[buff]] to all players within a 120x86 rectangular area, which boosts the effectiveness of defense by 5%.
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Since a player is 2 tiles wide and just under 3 tiles tall and the candle buffs a 120x86 area, covering a large area with no gaps can be done by placing candles every 243 blocks horizontally and 176 blocks vertically.
 **Covering the entire accessible area of a large map with the candle's buff would require 385 candles, costing {{value|192|50}}.
 ***For medium worlds, it would take 260 candles, costing {{pc|130}}. For small worlds, it would take 119 candles, costing {{value|59|50}}.

@@ -1,6 +1,6 @@
 {{item infobox
 |type = Potion
-|tooltip = Grants 5% increased jump speed, 25 extra blocks of fall damage resistance, and increased jump height
+|tooltip = {{mode|Grants 5% increased jump speed, 25 extra blocks of fall damage resistance, and increased jump height|<br/>5% increased jump speed and 20% increased jump height}}
 |stack = 9999
 |rare = 1
 |use = 17
@@ -17,6 +17,7 @@ The '''Bounding Potion''' is a craftable [[Pre-Hardmode]] [[Buff Potions|buff po
 {{recipes|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The Bounding buff can be considered a consumable version of the [[Frog Leg]], due to its similar but varied stats.
 
 {{Master Template Consumables

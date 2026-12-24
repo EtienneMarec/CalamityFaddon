@@ -4,7 +4,7 @@
 | use = 7
 | fish = 25
 | rare = 3
-| tooltip = Increased fishing power in space.<br/>A silent head and beak lanced down and plucked it out by the head,<br/>and the beak swallowed the little fish while its tail waved frantically.
+| tooltip = {{mode|Increased fishing power in space.<br/>A silent head and beak lanced down and plucked it out by the head,<br/>and the beak swallowed the little fish while its tail waved frantically.|<br/>Increases fishing power by 1.1x when in space<br/>'A silent head and beak lanced down and plucked it out by the head,<br/>and the beak swallowed the little fish while its tail waved frantically.'}}
 | sell = {{value|0|0|80}}
 | proj = Heron Rod (bobber).png
 | projcaption = Bobber

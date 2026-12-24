@@ -1,6 +1,6 @@
 {{item infobox
 | type = Furniture
-| tooltip = When placed down, nearby players have their movement speed and crit chance increased by 10%<br/>Nearby players also suffer a 5% decrease to their damage reduction
+| tooltip = {{mode|When placed down, nearby players have their movement speed and crit chance increased by 10%<br/>Nearby players also suffer a 5% decrease to their damage reduction|<br/>Right Click when placed to gain 10% increased movement speed and critical strike chance<br/>However, this comes at a cost of 10% damage reduction<br/>This cannot be stacked with Crimson Effigy}}
 | sell = {{value|0|1|80|0}}
 | rare = 3
 | color = #EE9169
@@ -20,6 +20,7 @@
 The '''Corruption Effigy''' is a [[Pre-Hardmode]] [[effigy]] item found in the Corruption [[shrine]]. When placed down, all players nearby will receive a 10% movement speed boost as well as a 10% increase to crit chance, but all players nearby will have their DR reduced by 5%, potentially bringing it below 0%
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The Corruption Effigy is the counterpart to the [[Crimson Effigy]], trading a movement speed and crit chance boost with a damage reduction penalty for a damage and defense boost with a health penalty.
 {{-}}
 {{Master Template Tiles

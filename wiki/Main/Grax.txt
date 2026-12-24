@@ -10,7 +10,7 @@
 | knockback = 8
 | hammer = 110
 | axe = 180
-| tooltip = Hitting an enemy will greatly boost your defense, melee damage, and melee crit for a short time<br/>Right click to use without hammering down walls or chopping down trees
+| tooltip = {{mode|Hitting an enemy will greatly boost your defense, melee damage, and melee crit for a short time<br/>Right click to use without hammering down walls or chopping down trees|<br/>Hitting an enemy increases your damage by 15% and defense by 15 for 15 seconds<br/>Press Right Click to use without hammering down walls or chopping down trees}}
 | buff = Grax Boost | bufflink = no
 | duration = 10 seconds
 | bufftip = Your defenses and muscles are strong

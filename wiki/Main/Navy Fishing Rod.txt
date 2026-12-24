@@ -4,7 +4,7 @@
 | use = 7
 | fish = 20
 | rare = 2
-| tooltip = While held, slowly electrifies nearby enemies.<br/>The sea is a city.<br/>Just below are highways, boulevards, streets and roundabouts bustling with submarine traffic.
+| tooltip = {{mode|While held, slowly electrifies nearby enemies.<br/>The sea is a city.<br/>Just below are highways, boulevards, streets and roundabouts bustling with submarine traffic.|<br/>Fires bobbers that inflict Static Discharge on nearby enemies<br/>'The sea is a city. Just below are highways, boulevards,<br/>streets, and roundabouts bustling with submarine traffic.'}}
 | sell = {{value|0|0|40}}
 | proj = Navy Fishing Rod (bobber).png
 | projcaption = Bobber

@@ -11,6 +11,10 @@ The '''Voodoo Demon Voodoo Doll''' is a craftable [[Pre-Hardmode]] [[spawn-block
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Tools
 | show-main = yes

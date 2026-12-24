@@ -1,6 +1,6 @@
 {{item infobox
 |type = Potion
-|tooltip = Increases flight time and horizontal flight speed by 10%<br/>Restores a fraction of your wing flight time after a true melee strike<br/>The amount of flight time restored scales with your melee stats and weapon swing speed
+|tooltip = {{mode|Increases flight time and horizontal flight speed by 10%<br/>Restores a fraction of your wing flight time after a true melee strike<br/>The amount of flight time restored scales with your melee stats and weapon swing speed|<br/>10% increased flight time}}
 |stack = 9999
 |rare = 4
 |use = 17
@@ -17,6 +17,9 @@ The '''Soaring Potion''' is a craftable [[Hardmode]] [[buff potion]]. Upon consu
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Consumables

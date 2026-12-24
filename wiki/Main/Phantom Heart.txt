@@ -1,7 +1,7 @@
 {{item infobox
 | type = Potion
 | use = 30
-| tooltip = Permanently increases maximum mana by 50
+| tooltip = {{mode|Permanently increases maximum mana by 50|<br/>Permanently increases maximum mana by 60<br/>Can only be used once and requires the max amount of Mana Crystals consumed}}
 | stack = 1
 |consumable = yes
 | rare = 13
@@ -12,6 +12,9 @@
 | image2caption = Stars after using the Phantom Heart
 }}
 The '''Phantom Heart''' is a Godseeker Mode [[permanent power-up]] item that can only be consumed once, and upon consumption, increases the player's maximum [[mana]] by 50. In the [[Dungeon]] after [[Polterghast]] has been defeated, Phantom Hearts will rise from below and collide with roofs similar to [[Fallen Star]]s, which can then be collected. The spawnrate of these stars is reduced by 80% after collecting a Phantom Heart. There are 2 other items that function identically to this: the [[Comet Shard]] and the [[Ethereal Core]]. It can only be used once, and after that the player must use one of the remaining items to increase their maximum mana. With all of these, the player's maximum mana is capped at 350.
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == See also ==
 *The four items that increase the player's maximum life, as an extension to [[Life Fruit]]s: the [[Sambucus Fruit]], the [[Miracle Fruit]], the [[Hemagrape]], and the [[Dragonfruit]].

@@ -1,6 +1,6 @@
 {{item infobox
 |type = Potion
-|tooltip = Grants immunity to fall damage
+|tooltip = {{mode|Grants immunity to fall damage|<br/>Grants 50% knockback resistance}}
 |stack = 9999
 |rare = 1
 |use = 17
@@ -17,6 +17,7 @@ The '''Calcium Potion''' is a craftable [[Pre-Hardmode]] [[Buff Potions|buff pot
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The Calcium Potion can be used to negate all fall damage when riding a mount such as the [[Slimy Saddle]].
 *The Calcium Potion will also negate fall damage from the [[Stoned]] debuff.
 

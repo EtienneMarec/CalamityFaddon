@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Mount Summon
 | stack = 1
-| tooltip = Summons a monstrosity
+| tooltip = {{mode|Summons a monstrosity|<br/>Summons a rideable monstrosity}}
 | rare = 11
 | use = 19
 | buff = Bumbledoge (buff) | bufflink = no

@@ -5,7 +5,7 @@
 | use = 7
 | fish = 25
 | rare = 3
-| tooltip = Can fish in lava.<br/>It is the burning lava of the soul that has a furnace within--a very volcano of grief and sorrow.
+| tooltip = {{mode|Can fish in lava.<br/>It is the burning lava of the soul that has a furnace within--a very volcano of grief and sorrow.|<br/>Allows fishing in lava<br/>'It is the burning lava of the soul that has a furnace within--a very volcano of grief and sorrow.'}}
 | sell = {{value|0|0|80}}
 | proj = Slurper Pole (bobber).png
 | projcaption = Bobber

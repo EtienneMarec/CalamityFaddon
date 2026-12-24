@@ -3371,6 +3371,19 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Bloom Stone : marcher sur l'herbe fait pousser des fleurs. Giant Pearl : ralentit les ennemis proches, sauf pendant un boss.
 - [ ] Alluring Bait : pêcher une trentaine de fois en surface donne quelques poissons de potion (Damselfish dans le ciel, Armored Cavefish sous terre).
 
+## 296. Potions, bougies et petits objets de 2022 (Full Fandom)
+
+`/wikigive Resilient Candle, Crimson Effigy, Shadow Potion, Photosynthesis Potion, Astral Injection, Bloodfin`
+`/wikigive Relic of Convergence, Thief's Dime, Bleach Ball, Soaring Potion`
+
+- [ ] Resilient Candle et Crimson Effigy posées : leur effet apparaît autour, sans clic droit, et part quand on s'éloigne.
+- [ ] Shadow Potion : le joueur disparaît quand il n'attaque pas. Avec un boomerang de Spy, une âme part de l'ennemi touché ; avec une bombe, un trou noir.
+- [ ] Photosynthesis Potion : immobile le jour, la vie remonte vite ; la nuit, beaucoup moins.
+- [ ] Astral Injection : perd 5 PV et rend la mana très vite.
+- [ ] Relic of Convergence : maintenir le clic ralentit le joueur, une aura se forme, puis 70 PV sont rendus.
+- [ ] Thief's Dime : s'équipe comme accessoire ; une pièce tourne autour du joueur et fait tomber de l'argent des ennemis.
+- [ ] Bleach Ball : le clic droit ne fait plus rien, il faut la mettre en favori.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

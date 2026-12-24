@@ -1,7 +1,7 @@
 {{item infobox
 | type = Tool
 | stack = 1
-| tooltip = Favorite this item to disable natural Acid Rain spawns
+| tooltip = {{mode|Favorite this item to disable natural Acid Rain spawns|<br/>Toggle this item to prevent Acid Rain from occurring<br/>Press Right Click to toggle<br/>Spawns are currently disabled}}
 | rare = 1
 | sell = {{value|0|0|20}}
 }}
@@ -11,6 +11,10 @@ The '''Broken Water Filter''' is a craftable [[Pre-Hardmode]] [[spawn-blocking]]
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the item has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Tools
 | show-main = yes
