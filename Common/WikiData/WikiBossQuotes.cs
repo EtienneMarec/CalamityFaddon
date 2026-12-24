@@ -6,6 +6,7 @@ using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Debug;
 using CalamityFandom.Common.Taming;
 using CalamityFandom.Content.NPCs.Garon;
+using CalamityFandom.Content.NPCs.Hypnos;
 using CalamityFandom.Content.NPCs.Umbrus;
 using CalamityMod;
 using CalamityMod.Events;
@@ -146,7 +147,7 @@ namespace CalamityFandom.Common.WikiData
                 return;
             age++;
             if (age == 1)
-                WikiBossQuotes.Say(boss, boss.Lines.Where(l => l.On == "spawn"));
+                WikiBossQuotes.Say(boss, boss.Lines.Where(l => l.On == "spawn" || l.On == (npc.ModNPC is XP00Hypnos && HypnosSystem.Downed ? "again" : "first")));
             WikiBossQuotes.Say(boss, boss.Lines.Where(l => l.On == "time" && age == (int)(l.At[0] * 60f)));
 
             float life = npc.life / (float)npc.lifeMax;

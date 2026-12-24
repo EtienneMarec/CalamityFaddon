@@ -1,5 +1,5 @@
 {
- "_doc": "Lines of the Quotes sections of the boss pages that Calamity does not have (Common/WikiData/WikiBossQuotes.cs). on: spawn, time (seconds), life (percent: normal, Expert, Revengeance, Death; 0 = never), enrage, item, death. full: Full Fandom only. Written by hand.",
+ "_doc": "Lines of the Quotes sections of the boss pages that Calamity does not have (Common/WikiData/WikiBossQuotes.cs). on: spawn, first (spawn, boss never defeated), again (spawn, boss already defeated), time (seconds), life (percent: normal, Expert, Revengeance, Death; 0 = never), enrage, item, death. full: Full Fandom only. Written by hand.",
  "bosses": {
   "CalamityMod/Yharon": {
    "full": true,
@@ -332,6 +332,158 @@
     {
      "on": "death",
      "text": "WHAT? HOW CAN THIS BE? BESTED BY THIS... THIS THING? YOU INSIGNIFICANT WORM -- wait a minute... WHATEVER, THIS IS NOT OVER! YOUR MEAT WILL BE MINE!"
+    }
+   ]
+  },
+  "CalamityFandom/XP00Hypnos": {
+   "full": false,
+   "color": "9BFFFF",
+   "lines": [
+    {
+     "on": "first",
+     "text": "Most peculiar. Your alterations to the Codebreaker have led it to signal a foe I did not intend for you to encounter."
+    },
+    {
+     "on": "first",
+     "text": "Your previous battles have piqued my interest, and now your creativity has, too."
+    },
+    {
+     "on": "first",
+     "text": "You will face one of my older creations. Do not underestimate it."
+    },
+    {
+     "on": "first",
+     "text": "You may proceed after concluding your preparations."
+    },
+    {
+     "on": "again",
+     "text": "Proceed when ready."
+    },
+    {
+     "on": "life",
+     "text": "The tethers connecting its attendants to itself are inefficient at best.",
+     "at": [
+      99.99,
+      99.99,
+      99.99,
+      99.99
+     ]
+    },
+    {
+     "on": "life",
+     "text": "A vestige of my inexperience. Do not let this pollute your judgment of my later creations.",
+     "at": [
+      99.99,
+      99.99,
+      99.99,
+      99.99
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Fascinating. Its amygdala appears to be administering adrenaline to its mechanical components.",
+     "at": [
+      0,
+      0,
+      25,
+      25
+     ]
+    },
+    {
+     "on": "life",
+     "text": "I did not account for this in my calculations. Your current situation appears dire indeed.",
+     "at": [
+      0,
+      0,
+      25,
+      25
+     ]
+    },
+    {
+     "on": "death",
+     "text": "I cannot say I did not expect this to happen."
+    },
+    {
+     "on": "death",
+     "text": "Hypnos lacks synergy with my other creations. The free will of its organic components stifles its potential as an efficient war machine."
+    },
+    {
+     "on": "death",
+     "text": "I have ascertained everything necessary about this creation and its capabilities."
+    },
+    {
+     "on": "death",
+     "text": "Salvage what you wish from it. You will need it more than I for what is to come."
+    }
+   ]
+  },
+  "CalamityMod/PrimordialWyrmHead": {
+   "full": true,
+   "color": "00FFFF",
+   "lines": [
+    {
+     "on": "spawn",
+     "text": "You are foolish to think you can invade our lands, mortal."
+    },
+    {
+     "on": "life",
+     "text": "Oh? So you are stronger than I thought... this will be fun. Have you come to take that little artifact we have guarded for all of eternity?",
+     "at": [
+      80,
+      80,
+      80,
+      80
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Soon, you will cease to exist. How naive, to think that you possess even a fraction of my power.",
+     "at": [
+      60,
+      60,
+      60,
+      60
+     ]
+    },
+    {
+     "on": "life",
+     "text": "For millions of years, I have ruled this sea, undefeated. Your pointless existence will not change that.",
+     "at": [
+      40,
+      40,
+      40,
+      40
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Do you think you can POSSIBLY defeat me? I am Jared, the primordial being, the abyssal god, and you think you could ever stand a chance?!",
+     "at": [
+      20,
+      20,
+      20,
+      20
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Your actions are useless! You came here to slaughter us and take our treasures, but we will not let that happen. You will never truly defeat us. Even if you were to kill me, dozens more of the sea's young wyrms will take my place. Do you want this? Do you want this world to erupt into chaos?",
+     "at": [
+      5,
+      5,
+      5,
+      5
+     ]
+    },
+    {
+     "on": "life",
+     "text": "This is just the beginning of the calamity. Your enemies are ascending beyond your control... or was that all your intention?",
+     "at": [
+      1,
+      1,
+      1,
+      1
+     ]
     }
    ]
   }

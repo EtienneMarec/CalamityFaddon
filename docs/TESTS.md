@@ -3660,6 +3660,8 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Olistene et Umbrus (les deux modes) : une phrase à l'arrivée et à chaque changement de phase ; Umbrus en dit trois après sa mort.
 - [ ] Parler plusieurs fois au Bandit avec une Raggedy Plush sur soi : « Hey wait, that stuffed animal, it's mine! » de temps en temps.
 - [ ] Mourir de la Plague : « ... didn't vaccinate. » ou « ...'s flesh was melted by the plague. ».
+- [ ] XP-00 Hypnos (les deux modes) : quatre phrases de Draedon la première fois, « Proceed when ready. » s'il est déjà vaincu ; deux au début de la phase 2, quatre à sa mort.
+- [ ] Adult Eidolon Wyrm (Full Fandom) : une phrase à l'arrivée, puis à 80, 60, 40, 20, 5 et 1 % de vie.
 
 ## Décisions en attente (pas des tests)
 

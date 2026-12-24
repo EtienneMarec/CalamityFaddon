@@ -8493,6 +8493,10 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 ### Répliques des boss (24/12, `WikiData/boss_quotes.json`, `Common/WikiData/WikiBossQuotes.cs`)
 
 - Sections Quotes que le jeu ne disait pas. Olistene, Umbrus, Garon : dans les deux modes. Yharon, Devourer of Gods, fin de Supreme Calamitas : Full Fandom.
+- **[choix]** XP-00 Hypnos (deux modes) : c'est Draedon qui parle. Comme il n'apparaît pas, ses phrases « When Draedon is spawned » sont dites à l'arrivée
+  du boss ; « première fois » = Hypnos jamais vaincu dans ce monde. « In Phase 2 » = premier coup reçu en phase 2 (invulnérable avant). 25 % de vie :
+  Revengeance et Death seulement.
+- **[choix]** Adult Eidolon Wyrm (Full Fandom) : phases du code de Calamity (80, 60, 40, 20 et 5 % de vie), puis 1 % (page).
 - **[choix]** Seuils de vie : ceux de la page de chaque boss, chaque phrase une fois par combat ; un gros coup qui passe plusieurs seuils ne dit que la dernière. Rage : 30 s au moins entre deux phrases.
   Rien pendant la Boss Rush ni quand le boss est apprivoisé. « After the first attack » d'Umbrus : 10 s. Couleurs choisies. Les trois phrases de mort d'Umbrus se suivent à 3 s.
 - Pas fait : voix d'Umbrus (aucun son), phrase de Yharon pour le Yharic Orb, rage du Devourer (Calamity n'a pas cet état), phrases « For the Worthy » de Supreme Calamitas.
