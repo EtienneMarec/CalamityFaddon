@@ -10,10 +10,16 @@ using CalamityFandom.Content.NPCs.Derellect;
 using CalamityFandom.Content.NPCs.Hydrogen;
 using CalamityFandom.Content.NPCs.Polyphemalus;
 using CalamityFandom.Content.NPCs.Snowman;
+using CalamityFandom.Content.NPCs.TheGeneral;
 using CalamityMod;
+using CalamityMod.NPCs.AstrumDeus;
 using CalamityMod.NPCs.ExoMechs;
+using CalamityMod.NPCs.ExoMechs.Apollo;
+using CalamityMod.NPCs.ExoMechs.Ares;
+using CalamityMod.NPCs.ExoMechs.Thanatos;
 using CalamityMod.NPCs.TownNPCs;
 using Terraria;
+using Terraria.GameContent.Events;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -54,7 +60,20 @@ namespace CalamityFandom.Common.WikiData
             ["BrimstoneWitch"] = (_, _) => NameOf(ModContent.NPCType<BrimstoneWitch>()),
             ["DrunkPrincess"] = (_, _) => NameOf(ModContent.NPCType<DrunkPrincess>()),
             ["Draedon"] = (_, _) => NameOf(ModContent.NPCType<Draedon>()),
-            ["Angler"] = (_, _) => NameOf(NPCID.Angler)
+            ["Angler"] = (_, _) => NameOf(NPCID.Angler),
+            ["Cyborg"] = (_, _) => NameOf(NPCID.Cyborg),
+            ["Invasion"] = (_, _) => Main.invasionType > 0 ? "" : null,
+            ["OldOnesArmy"] = (_, _) => DD2Event.Ongoing ? "" : null,
+            ["AstralDeus"] = (_, _) => NameOf(ModContent.NPCType<AstrumDeusHead>()),
+            ["Alcohol"] = (_, player) => player.HasBuff(BuffID.Tipsy) || player.Calamity().alcoholPoisonLevel > 0 ? "" : null,
+            ["SignusDefeated"] = (_, _) => DownedBossSystem.downedSignus ? "" : null,
+            // Draedon stays for a while after the fight
+            ["DraedonAlone"] = (_, _) => DownedBossSystem.downedExoMechs && !NPC.AnyNPCs(ModContent.NPCType<ThanatosHead>()) && !NPC.AnyNPCs(ModContent.NPCType<AresBody>())
+                && !NPC.AnyNPCs(ModContent.NPCType<Apollo>()) ? NameOf(ModContent.NPCType<Draedon>()) : null,
+            // The worlds that start with another NPC than the Guide
+            ["NoGuide"] = (_, _) => (Main.drunkWorld || Main.getGoodWorld || Main.tenthAnniversaryWorld || Main.notTheBeesWorld) && !NPC.AnyNPCs(NPCID.Guide) ? "" : null,
+            ["NotConstant"] = (_, _) => !Main.dontStarveWorld ? "" : null,
+            ["NameAries"] = (_, player) => player.name is "Aries" or "kkpro" ? "" : null
         };
 
         private static string NameOf(int type)
@@ -84,6 +103,9 @@ namespace CalamityFandom.Common.WikiData
                 seaKing.SetDefaults(ModContent.NPCType<SeaKing>());
                 bool says = Ready(seaKing, Main.player[Main.maxPlayers]).Any(t => t.StartsWith("I'm never keen"));
                 Main.bloodMoon = blood;
+                NPC general = new();
+                general.SetDefaults(ModContent.NPCType<TheGeneral>());
+                test.Expect(Ready(general, Main.player[Main.maxPlayers]).Count > 0, "répliques des PNJ de ville : The General");
                 test.Expect(says == FandomMode.IsFull, "répliques des PNJ de ville : Sea King pendant une Blood Moon (Full Fandom)");
             });
         }

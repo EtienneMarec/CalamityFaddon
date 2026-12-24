@@ -8508,3 +8508,6 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - Phrases des sections Quotes que le Bandit, le Sea King, le Sloome et The Big Cheese ne disaient pas. **[choix]** Une discussion sur quatre prend une de ces phrases quand sa condition est remplie.
 - Phrases qui ne parlent que du contenu de Calamity : Full Fandom. Celles qui parlent du contenu du mod (Hydrogen, Raggedy Plush, Spy's Lootbox, The Derellect, Drunk Princess) : les deux modes.
 - Pas fait : remise de la Raggedy Plush au Bandit (Bandits Gift sans page), Disassembly Drone (absent), Metanova (autre mod), humeurs du Sloome, insulte de The Big Cheese.
+- The General (les deux modes) : dix phrases de plus. **[choix]** « Constant world » = graine « The Constant » ; « Guide jamais venu » = mondes
+  qui commencent avec un autre PNJ (Drunk, For the Worthy, Celebrationmk10, Not the Bees) et pas de Guide en vie ; « alcool » = Tipsy ou un alcool de Calamity ;
+  « Draedon encore là » = Exo Mechs déjà vaincus, aucun en vie. Pas fait : phrases de « Nishikiyama » (nom absent de sa liste).

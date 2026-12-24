@@ -77,6 +77,48 @@
     "when": "NameJames",
     "text": "Buy Jraft mac n' cheese."
    }
+  ],
+  "CalamityFandom/TheGeneral": [
+   {
+    "when": "Invasion",
+    "text": "And they call this an army? How laughable. Put me in charge, and I'll whip them into shape!"
+   },
+   {
+    "when": "OldOnesArmy",
+    "text": "Shouldn't you be defending something right now? Get to it! We can't let the enemy breach our defenses!"
+   },
+   {
+    "when": "AstralDeus",
+    "text": "Splitting yourself in fragments just so that you can continue living... That hits a bit close to home. Not that you'd know."
+   },
+   {
+    "when": "Alcohol",
+    "text": "Inebriation on the battlefield is a one-way ticket to the pit. For you, though, I can make an exception."
+   },
+   {
+    "when": "SignusDefeated",
+    "text": "I'm no stranger to assassins. Few were as blatant as that one."
+   },
+   {
+    "when": "DraedonAlone",
+    "text": "Shouldn't that thing be retreating? Aren't they afraid that we'd capture them for information?"
+   },
+   {
+    "when": "Cyborg",
+    "text": "Am I seeing things, or is there a weaponized drone on the loose?"
+   },
+   {
+    "when": "NoGuide",
+    "text": "Surely you haven't been just running amok and somehow thwarting the Tyrant without guidance? That's both terrifying and impressive."
+   },
+   {
+    "when": "NotConstant",
+    "text": "I was starting to plan logistics, but does anyone even need to eat?"
+   },
+   {
+    "when": "NameAries",
+    "text": "I  KILL   YOU !  !!!"
+   }
   ]
  }
 }
