@@ -6931,6 +6931,28 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - Quatre images écartées à tort comme « illustrations » sont reprises : The Enforcer (tous les modes), Cosmic Immaterializer, Dragon's
   Breath et The Maelstrom (Full Fandom) ; et trois qui manquaient en Full Fandom : Aqueous Hunter Drone, Vigorous Candle, Weightless Candle.
 
+### Debuffs des armes : pages contre jeu (24/12)
+
+- **[choix]** En Full Fandom, les armes de Calamity infligent les debuffs de leur page : 453 projectiles et 28 lames, 445 debuffs rendus, 336
+  retirés (`WikiData/debuffs.json`, écrit par `tools/gen_debuffs.py` ; `Common/Legacy/FullFandomDebuffs.cs`). Calamity++ ne change pas.
+- **Règle** : la page d'abord (sa durée si elle n'en donne qu'une et qu'elle reste à moins de cinq fois celle du code), sinon la durée de
+  Calamity 2.0.1.005. Un debuff ajouté depuis par Calamity et inconnu de la page comme du code de 2022 disparaît ; un debuff de 2022 que la page
+  oublie reste. Projectile partagé par plusieurs armes : la page ne tranche que si elles disent toutes la même chose.
+- **[choix]** Remplacements : Hellfire → On Fire!, Frostbite → Frostburn, Frozen → Glacial State, Dragonfire → Daybroken ou Holy Flames, Voidfrost →
+  Moon Burnt, Brain Rot → Cursed Inferno, Static Discharge → Electrified, Hadopelagic Pressure → Crush Depth, Riptide → Wet, Laceration →
+  Bleeding, Miracle Blight → les quatre debuffs Exo. « Bleeding » d'une page = Heavy Bleeding (celui de Terraria ne fait rien aux ennemis).
+- **[choix]** Ancient Astral Blight (page avec un vrai effet) remplace l'Astral Infection pour Regulus Riot, Star Sputter, The Microwave,
+  Astralence, Magnic Circularity et l'Ifflamator. Starfall garde l'Astral Infection : son étoile sert aussi à Alula Australis, dont la page
+  donne l'Astral Infection.
+- **[technique]** Seul l'effet de frappe de l'arme est filtré : les debuffs des accessoires, potions et enchantements passent toujours.
+- Armes du mod corrigées dans les deux modes : Phototerminator (Nightclear, Holy Flames et Evercold 5 s), Prism Destroyer (Moon Burnt en plus),
+  Endentant Bow (Reactive Flames 2 s), Reactor Accelerator (4 s), Chrononimbus (flammes : God Slayer Inferno 2,5 s), Elusive Feather (Exo
+  Annihilate), Elemental Eruption (Elemental Mix), Bolide Launcher (5 s), Clamor Noxus (Moon Burnt 7 s), Bittercold Staff (4 s), Raider's Glory
+  (Midas 5 s), Impact Adjuster et Lithos Pickaxe (5 s).
+- Laissés : Exo Freeze 30 s de l'Exoblade (0,5 s gardée), Venom de la Plantation Staff, orbes de la Doctrine Spear (l'infobox et le texte de la
+  page se contredisent, le texte est suivi).
+- Corrigé : en Full Fandom, dix épées (Mirror Blade, Oathblades, Ultiswords, Excelsus, The Mutilator...) infligeaient Crush Depth par erreur.
+
 ### Armes magiques de 2022 en Full Fandom (24/12)
 
 - **[choix]** 18 armes magiques se comportent de nouveau comme sur leur page (`Common/Legacy/FullFandomMagicWeapons.cs` et `2`, une classe

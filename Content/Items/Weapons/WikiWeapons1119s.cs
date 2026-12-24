@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119s
 {
-    /// <summary>Astralence slash: Ancient Astral Blight (Astral Infection) 4 s.</summary>
+    /// <summary>Astralence slash: Ancient Astral Blight 4 s.</summary>
     public class AstralEdge : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -315,7 +315,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
                     Dust.NewDustPerfect(Projectile.Center + Main.rand.NextVector2Circular(8f, 8f), Main.rand.NextBool() ? DustID.PinkTorch : DustID.BlueTorch, Vector2.Zero, 100, default, 1.4f).noGravity = true;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 240);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.AncientAstralBlight>(), 240);
     }
 
     /// <summary>Magnic Circularity yoyo: pulls enemies (non-boss) within 300 px.</summary>
@@ -348,10 +348,10 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
 
         public override Color? GetAlpha(Color lightColor) => new Color(180, 120, 255, 220);
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 240);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.AncientAstralBlight>(), 240);
     }
 
-    /// <summary>Ifflamator flame: circles the cursor while moving away; vanishes at 10 blocks (Astral Infection 5 s).</summary>
+    /// <summary>Ifflamator flame: circles the cursor while moving away; vanishes at 10 blocks (Ancient Astral Blight 5 s).</summary>
     public class OrbitingFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
                 Dust.NewDustPerfect(Projectile.Center, DustID.YellowTorch, Vector2.Zero, 100, default, 1.4f).noGravity = true;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 300);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.AncientAstralBlight>(), 300);
     }
 
     /// <summary>Technomagica electric arc: zigzags, Electrified 5 s.</summary>

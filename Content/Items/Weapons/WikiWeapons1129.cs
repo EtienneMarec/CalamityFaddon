@@ -691,8 +691,8 @@ namespace CalamityFandom.Content.Items.Weapons.Classless
     /// <summary>
     /// Wiki: Elusive Feather.txt — an aura around the player for half a second: each enemy hit receives almost
     /// every damaging debuff (5 s). [choix] use 20 (missing from the infobox); 120 px aura; debuffs: the damaging
-    /// Calamity ones and the vanilla ones (fire, frost, poisons, Shadowflame...). Exo Annihilate has no
-    /// page and exists nowhere: not inflicted.
+    /// Calamity ones and the vanilla ones (fire, frost, poisons, Shadowflame...). Exo Annihilate
+    /// is the one of the Slimy Wisdom Tooth.
     /// </summary>
     public class ElusiveFeather : ModItem
     {
@@ -717,6 +717,7 @@ namespace CalamityFandom.Content.Items.Weapons.Classless
             foreach (string n in CalamityDebuffs)
                 if (ModContent.TryFind<ModBuff>("CalamityMod", n, out var buff))
                     yield return buff.Type;
+            yield return ModContent.BuffType<global::CalamityFandom.Content.Buffs.ExoAnnihilate>();
         }
 
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

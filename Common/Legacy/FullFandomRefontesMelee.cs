@@ -416,7 +416,7 @@ namespace CalamityFandom.Common.Legacy
             }
             if (item.type == ModContent.ItemType<Basher>())
                 target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.Irradiated>(), 300);
-            else
+            else if (item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>())
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
         }
 

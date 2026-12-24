@@ -128,6 +128,9 @@ def main():
     dups = duplicate_classes()
     if dups:
         sys.exit("Classes en double (le mod ne se chargerait pas) : " + " ; ".join(dups))
+    # Debuffs infligés par chaque arme et chaque ennemi (Common/Debug/DebuffDump.cs), lus par tools/check_debuffs.py
+    if "--debuffs" in sys.argv:
+        os.environ["CALFANDOM_DEBUFFS"] = "1"
     mode = sys.argv[sys.argv.index("--mode") + 1] if "--mode" in sys.argv else "CalamityPlus"
     results = [run(m) for m in (MODES if mode == "all" else [mode])]
     sys.exit(0 if all(results) else 1)

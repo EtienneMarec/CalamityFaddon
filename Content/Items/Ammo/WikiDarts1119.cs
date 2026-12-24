@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             if (Projectile.ai[2] > 0f)
-                target.AddBuff((int)Projectile.ai[2], 120);
+                target.AddBuff((int)Projectile.ai[2], Projectile.ai[2] == ModContent.BuffType<global::CalamityFandom.Content.Buffs.ReactiveFlames>() ? 240 : 120);
         }
     }
 

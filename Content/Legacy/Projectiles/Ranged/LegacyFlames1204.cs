@@ -206,7 +206,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
     /// <summary>
     /// Elemental Eruption (TerraFireGreen2): rainbow flame that pierces one enemy; Plague 2 s, Brimstone Flames 2 s,
-    /// On Fire! 4 s, Frostburn 2 s (the page's "Elemental Mix").
+    /// On Fire! 4 s, Frostburn 2 s (the page's "numerous debuffs") and Elemental Mix 2 s.
     /// </summary>
     public class LegacyTerraFireRainbow : LegacyFlame
     {
@@ -240,6 +240,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
+            target.AddBuff(ModContent.BuffType<ElementalMix>(), 120);
             target.AddBuff(ModContent.BuffType<Plague>(), 120);
             target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 120);
             target.AddBuff(BuffID.OnFire, 240);

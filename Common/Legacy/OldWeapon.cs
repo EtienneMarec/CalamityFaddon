@@ -167,7 +167,7 @@ namespace CalamityFandom.Common.Legacy
         /// Uses the weapon once at a large target 7 blocks away and returns the damage dealt in four seconds. The button is held for two seconds; the
         /// second use is the stealth strike of Spy weapons, the right click of the others.
         /// </summary>
-        private static int FireOnce(Item item, Vector2 start, bool stealth)
+        internal static int FireOnce(Item item, Vector2 start, bool stealth)
         {
             foreach (Projectile projectile in Main.projectile)
                 projectile.active = false;

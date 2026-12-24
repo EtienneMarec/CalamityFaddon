@@ -1,0 +1,4587 @@
+{
+  "projectiles": {
+    "AMRShot": {
+      "pages": [
+        "Anti-materiel Rifle"
+      ],
+      "add": {
+        "MarkedforDeath": 600
+      }
+    },
+    "AbyssalFire": {
+      "pages": [
+        "Voidragon"
+      ],
+      "remove": [
+        "DemonicFlames",
+        "WhisperingDeath"
+      ]
+    },
+    "AcidRocket": {
+      "pages": [
+        "Sulphuric Acid Cannon"
+      ],
+      "remove": [
+        "SulphuricPoisoning"
+      ]
+    },
+    "AcidicSaxBubble": {
+      "pages": [
+        "Animosity",
+        "Belching Saxophone"
+      ],
+      "remove": [
+        "Poisoned"
+      ]
+    },
+    "AcidicSaxMist": {
+      "pages": [
+        "Animosity",
+        "Belching Saxophone"
+      ],
+      "add": {
+        "Venom": 180
+      }
+    },
+    "AnahitasArpeggioNote": {
+      "pages": [
+        "Anahita_s Arpeggio"
+      ],
+      "remove": [
+        "Wet"
+      ]
+    },
+    "Ancient2": {
+      "pages": [
+        "Primordial Ancient"
+      ],
+      "remove": [
+        "ArmorCrunch"
+      ]
+    },
+    "AnimosityBullet": {
+      "pages": [
+        "Animosity"
+      ],
+      "remove": [
+        "BrimstoneFlames",
+        "MarkedforDeath",
+        "ShadowFlame",
+        "VulnerabilityHex"
+      ]
+    },
+    "AortaYoyo": {
+      "pages": [
+        "Aorta"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "ApexShark": {
+      "pages": [
+        "Forgotten Apex Wand"
+      ],
+      "remove": [
+        "ArmorCrunch",
+        "HeavyBleeding"
+      ]
+    },
+    "ApotheosisWorm": {
+      "pages": [
+        "Apotheosis"
+      ],
+      "add": {
+        "GodSlayerInferno": 600,
+        "DemonFlames": 600,
+        "ArmorCrunch": 600,
+        "ExoFreeze": 120
+      }
+    },
+    "AquaBlast": {
+      "pages": [
+        "Leviatitan"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "ArcherfishShot": {
+      "pages": [
+        "Archerfish",
+        "Megalodon",
+        "Seadragon"
+      ],
+      "add": {
+        "Wet": 240
+      },
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "ArcticBearPawProj": {
+      "pages": [
+        "Arctic Bear Paw"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30,
+        "Confused": {
+          "time": 60,
+          "max": 239,
+          "chance": 3
+        }
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "AsteroidMolten": {
+      "pages": [
+        "Vesuvius"
+      ],
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "AstralachneaFang": {
+      "pages": [
+        "Astralachnea Staff"
+      ],
+      "add": {
+        "AstralInfectionDebuff": 180
+      }
+    },
+    "AuralisBullet": {
+      "pages": [
+        "Auralis"
+      ],
+      "add": {
+        "MarkedforDeath": 420,
+        "Ichor": 420,
+        "CursedInferno": 420
+      }
+    },
+    "AuricBullet": {
+      "pages": [
+        "Minigun"
+      ],
+      "remove": [
+        "AuricRebuke"
+      ]
+    },
+    "AuroraFire": {
+      "pages": [
+        "Aurora Blazer"
+      ],
+      "add": {
+        "AstralInfectionDebuff": 300
+      }
+    },
+    "AuroradicalSplitter": {
+      "pages": [
+        "Auroradical Throw"
+      ],
+      "add": {
+        "AstralInfectionDebuff": 240
+      }
+    },
+    "AuroradicalStar": {
+      "pages": [
+        "Auroradical Throw"
+      ],
+      "add": {
+        "AstralInfectionDebuff": 240
+      }
+    },
+    "BalefulHarvesterHoldout": {
+      "pages": [
+        "Baleful Harvester"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "BalefulHarvesterProjectile": {
+      "pages": [
+        "Baleful Harvester"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "BallOFuguProj": {
+      "pages": [
+        "Ball O_ Fugu"
+      ],
+      "add": {
+        "Venom": 180
+      },
+      "remove": [
+        "Poisoned"
+      ]
+    },
+    "BallisticPoisonCloud": {
+      "pages": [
+        "Ballistic Poison Bomb"
+      ],
+      "add": {
+        "Venom": 120
+      }
+    },
+    "BarrelShrapnel": {
+      "pages": [
+        "Blast Barrel"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "BeastScythe": {
+      "pages": [
+        "Recitation of the Beast"
+      ],
+      "add": {
+        "OnFire": 180,
+        "ShadowFlame": 300,
+        "BrimstoneFlames": 120,
+        "Frostburn": 150
+      },
+      "pick": true
+    },
+    "BileExplosion": {
+      "pages": [
+        "Contaminated Bile",
+        "Skyfin Bombers"
+      ],
+      "add": {
+        "Irradiated": 180
+      }
+    },
+    "BlahajBlast": {
+      "pages": [
+        "Seadragon"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "BlazingPhantomBlade": {
+      "pages": [
+        "True Tyrant_s Ultisword",
+        "Tyrant Yharim_s Ultisword"
+      ],
+      "add": {
+        "OnFire": 180,
+        "Venom": 150
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "BlightFlames": {
+      "pages": [
+        "Blight Spewer"
+      ],
+      "add": {
+        "Plague": 240
+      }
+    },
+    "Blood2": {
+      "pages": [
+        "Aorta",
+        "Sausage Maker"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "BloodBall": {
+      "pages": [
+        "Vein Burster"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "BloodBeam": {
+      "pages": [
+        "Blood Bath"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "BloodBlast": {
+      "pages": [
+        "Hematemesis"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "BloodBoilerFire": {
+      "pages": [
+        "Blood Boiler"
+      ],
+      "add": {
+        "BrimstoneFlames": 240,
+        "BurningBlood": 240
+      },
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "BloodBreath": {
+      "pages": [
+        "Dragonblood Disgorger"
+      ],
+      "remove": [
+        "BurningBlood",
+        "Laceration"
+      ]
+    },
+    "BloodClotFriendly": {
+      "pages": [
+        "Eviscerator"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "BloodScythe": {
+      "pages": [
+        "Bladecrest Oathsword"
+      ],
+      "add": {
+        "OnFire": 180
+      }
+    },
+    "BloodfireArrowProj": {
+      "pages": [
+        "Arterial Assault",
+        "Bloodfire Arrow"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      }
+    },
+    "BloodsoakedCrashax": {
+      "pages": [
+        "Bloodsoaked Crasher"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      },
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "BlunderBoosterLightning": {
+      "pages": [
+        "Adamantite Throwing Axe"
+      ],
+      "remove": [
+        "VermillionFlux"
+      ]
+    },
+    "BlushieStaffProj": {
+      "pages": [
+        "Staff of Blushie"
+      ],
+      "add": {
+        "OnFire": 300,
+        "Frostburn": 300,
+        "HolyFlames": 300
+      }
+    },
+    "BonebreakerProjectile": {
+      "pages": [
+        "Bonebreaker"
+      ],
+      "add": {
+        "Venom": 120,
+        "ArmorCrunch": 240
+      },
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "Brimblast": {
+      "pages": [
+        "Brimstone Sword"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "BrimlanceStandingFire": {
+      "pages": [
+        "Brimlance"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "BrimstoneFireFriendly": {
+      "pages": [
+        "Havoc_s Breath"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "BrimstoneLaserSummon": {
+      "pages": [
+        "Entropy_s Vigil"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "BrimstoneSwordExplosion": {
+      "pages": [
+        "Brimstone Sword"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "BrinySpout": {
+      "pages": [
+        "Briny Baron"
+      ],
+      "remove": [
+        "CrushDepth"
+      ]
+    },
+    "BubonicRoundProj": {
+      "pages": [
+        "Acid Round"
+      ],
+      "add": {
+        "Plague": 180
+      }
+    },
+    "BurningMeteor": {
+      "pages": [
+        "The Burning Sky"
+      ],
+      "swap": {
+        "Dragonfire": "Daybreak"
+      }
+    },
+    "BurningRevelationYoyo": {
+      "pages": [
+        "Solar Flare"
+      ],
+      "add": {
+        "HolyFlames": 240
+      }
+    },
+    "ButcherKnife": {
+      "pages": [
+        "Utensil Poker"
+      ],
+      "add": {
+        "HeavyBleeding": 300
+      },
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "CalamarisLamentMinion": {
+      "pages": [
+        "Calamari_s Lament"
+      ],
+      "add": {
+        "CrushDepth": 180
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "CalamarisLamentProjectile": {
+      "pages": [
+        "Calamari_s Lament"
+      ],
+      "add": {
+        "CrushDepth": 180
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "CalamitousDartFriendly": {
+      "pages": [
+        "Lashes of Chaos"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "CalamitousExplosionFriendly": {
+      "pages": [
+        "Lashes of Chaos"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "CalamitousFireballFriendly": {
+      "pages": [
+        "Lashes of Chaos"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "CardClub": {
+      "pages": [
+        "Ace_s High"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "CardClubSplit": {
+      "pages": [
+        "Ace_s High"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "CardDiamond": {
+      "pages": [
+        "Ace_s High"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "CardHeart": {
+      "pages": [
+        "Ace_s High"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "CardSpade": {
+      "pages": [
+        "Ace_s High"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "CarvingFork": {
+      "pages": [
+        "Utensil Poker"
+      ],
+      "add": {
+        "HeavyBleeding": 300
+      }
+    },
+    "CataclysmSummon": {
+      "pages": [
+        "Cinders of Lament"
+      ],
+      "remove": [
+        "VulnerabilityHex"
+      ]
+    },
+    "CatastropheSummon": {
+      "pages": [
+        "Cinders of Lament"
+      ],
+      "remove": [
+        "VulnerabilityHex"
+      ]
+    },
+    "CausticStaffProjectile": {
+      "pages": [
+        "Caustic Staff"
+      ],
+      "add": {
+        "MarkedforDeath": 60,
+        "Ichor": 60,
+        "Venom": 60,
+        "CursedInferno": 60,
+        "OnFire": 60
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "CelestialAxeMinion": {
+      "pages": [
+        "Elemental Axe"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "ChickenExplosion": {
+      "pages": [
+        "Chicken Cannon"
+      ],
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "Cinder": {
+      "pages": [
+        "Cinder Blossom Staff"
+      ],
+      "remove": [
+        "OnFire"
+      ]
+    },
+    "CinderArrowProj": {
+      "pages": [
+        "Napalm Arrow"
+      ],
+      "remove": [
+        "BrimstoneFlames"
+      ]
+    },
+    "ClamorRifleProj": {
+      "pages": [
+        "Clamor Rifle"
+      ],
+      "remove": [
+        "Eutrophication"
+      ]
+    },
+    "ClaretCannonProj": {
+      "pages": [
+        "Claret Cannon"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      },
+      "remove": [
+        "BetsysCurse",
+        "Laceration"
+      ]
+    },
+    "ClimaxBeam": {
+      "pages": [
+        "Void Concentration Staff",
+        "Void Vortex",
+        "Voltaic Climax"
+      ],
+      "remove": [
+        "Electrified"
+      ]
+    },
+    "ContagionArrow": {
+      "pages": [
+        "Contagion"
+      ],
+      "add": {
+        "Plague": 240
+      }
+    },
+    "ContagionBall": {
+      "pages": [
+        "Contagion"
+      ],
+      "add": {
+        "Plague": 120
+      }
+    },
+    "CorpusAvertorClone": {
+      "pages": [
+        "Corpus Avertor"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CorpusAvertorProj": {
+      "pages": [
+        "Corpus Avertor"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CorpusAvertorStealth": {
+      "pages": [
+        "Corpus Avertor"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CorrodedShell": {
+      "pages": [
+        "Corroded Caustibow"
+      ],
+      "add": {
+        "Irradiated": 60,
+        "SulphuricPoisoning": 30
+      }
+    },
+    "CosmicDischargeFlail": {
+      "pages": [
+        "Cosmic Discharge"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 60
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "CosmicIceBurst": {
+      "pages": [
+        "Cosmic Discharge",
+        "Icebreaker"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "Nightwither": 180
+      }
+    },
+    "CosmicKunaiProj": {
+      "pages": [
+        "Cosmic Kunai"
+      ],
+      "remove": [
+        "WhisperingDeath"
+      ]
+    },
+    "CosmicScythe": {
+      "pages": [
+        "Cosmic Kunai"
+      ],
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "CosmicShivBlade": {
+      "pages": [
+        "Cosmic Shiv"
+      ],
+      "add": {
+        "BrimstoneFlames": 60,
+        "Frostburn": 60,
+        "HolyFlames": 60,
+        "GodSlayerInferno": 60
+      }
+    },
+    "CosmicShivProj": {
+      "pages": [
+        "Cosmic Shiv"
+      ],
+      "add": {
+        "BrimstoneFlames": 120,
+        "Frostburn": 120,
+        "HolyFlames": 120,
+        "GodSlayerInferno": 120
+      }
+    },
+    "CosmicShivTrail": {
+      "pages": [
+        "Cosmic Shiv"
+      ],
+      "add": {
+        "BrimstoneFlames": 60,
+        "Frostburn": 60,
+        "HolyFlames": 60,
+        "GodSlayerInferno": 60
+      }
+    },
+    "CraniumSmasherExplosive": {
+      "pages": [
+        "Cranium Smasher"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CraniumSmasherProj": {
+      "pages": [
+        "Cranium Smasher"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CraniumSmasherStealth": {
+      "pages": [
+        "Cranium Smasher"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CrescentMoonFlail": {
+      "pages": [
+        "Crescent Moon"
+      ],
+      "add": {
+        "Nightwither": 240
+      }
+    },
+    "CrescentMoonProj": {
+      "pages": [
+        "Crescent Moon"
+      ],
+      "add": {
+        "Nightwither": 180
+      }
+    },
+    "Crushax": {
+      "pages": [
+        "Crushsaw Crasher"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      },
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CryoBlast": {
+      "pages": [
+        "Cryophobia"
+      ],
+      "add": {
+        "GlacialState": 30,
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frozen",
+        "WindChilled"
+      ]
+    },
+    "CrystalPiercerProjectile": {
+      "pages": [
+        "Crystal Piercer"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "CursedDaggerBlastHitbox": {
+      "pages": [
+        "Cursed Dagger"
+      ],
+      "add": {
+        "CursedInferno": 120
+      }
+    },
+    "CursedDaggerProj": {
+      "pages": [
+        "Cursed Dagger"
+      ],
+      "add": {
+        "CursedInferno": {
+          "time": 120,
+          "stealth": 600
+        }
+      }
+    },
+    "CursorProj": {
+      "pages": [
+        "Aestheticus"
+      ],
+      "add": {
+        "Vaporfied": 120
+      }
+    },
+    "CursorProjSplit": {
+      "pages": [
+        "Aestheticus"
+      ],
+      "add": {
+        "Vaporfied": 60
+      }
+    },
+    "Cyclone": {
+      "pages": [
+        "Wind Blade"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "DaedalusPellet": {
+      "pages": [
+        "Daedalus Golem Staff"
+      ],
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "DankCreeperMinion": {
+      "pages": [
+        "Dank Staff"
+      ],
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "DarkBall": {
+      "pages": [
+        "Perfect Dark"
+      ],
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "DarkBeam": {
+      "pages": [
+        "Darklight Greatsword"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "DarkIceZero": {
+      "pages": [
+        "Absolute Zero"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "DeepSeaDumbbell1": {
+      "pages": [
+        "Deep Sea Dumbbell"
+      ],
+      "add": {
+        "CrushDepth": 120
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "DeepSeaDumbbell2": {
+      "pages": [
+        "Deep Sea Dumbbell"
+      ],
+      "add": {
+        "CrushDepth": 120
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "DeepSeaDumbbell3": {
+      "pages": [
+        "Deep Sea Dumbbell"
+      ],
+      "add": {
+        "CrushDepth": 120
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "DeepSeaDumbbellWeight": {
+      "pages": [
+        "Deep Sea Dumbbell"
+      ],
+      "add": {
+        "CrushDepth": 120
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "DeepWounderProjectile": {
+      "pages": [
+        "Deep Wounder"
+      ],
+      "add": {
+        "ArmorCrunch": 120,
+        "MarkedforDeath": 120,
+        "CrushDepth": {
+          "time": 120,
+          "when": "stealth"
+        }
+      },
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "DepthCrusherSplitProjectile": {
+      "pages": [
+        "Depth Crusher"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "DevilsDevastationHoldout": {
+      "pages": [
+        "Devil_s Devastation"
+      ],
+      "remove": [
+        "DemonicFlames"
+      ]
+    },
+    "DevilsDevastationThrownBlade": {
+      "pages": [
+        "Devil_s Devastation"
+      ],
+      "remove": [
+        "DemonicFlames"
+      ]
+    },
+    "DimensionTearingDiskProjectile": {
+      "pages": [
+        "Eradicator"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "DoGFire": {
+      "pages": [
+        "Excelsus",
+        "Staff of the Mechworm"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "DracoBeam": {
+      "pages": [
+        "Draconic Destruction"
+      ],
+      "add": {
+        "Daybreak": 180
+      },
+      "remove": [
+        "Dragonfire",
+        "Oiled",
+        "Slimed"
+      ]
+    },
+    "DracoBeam2": {
+      "pages": [
+        "Draconic Destruction"
+      ],
+      "add": {
+        "Daybreak": 180
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DraconicSpark": {
+      "pages": [
+        "Dragon Pow"
+      ],
+      "add": {
+        "Daybreak": {
+          "time": 180,
+          "ai0": 0
+        },
+        "HolyFlames": {
+          "time": 180,
+          "ai0": 2
+        }
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DragonPowFlail": {
+      "pages": [
+        "Dragon Pow"
+      ],
+      "add": {
+        "Daybreak": 180,
+        "HolyFlames": 180
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DragonsBreathFlames": {
+      "pages": [
+        "Dragon_s Breath"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DragonsBreathMag": {
+      "pages": [
+        "Dragon_s Breath"
+      ],
+      "add": {
+        "OnFire": 20
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DrataliornusExoArrow": {
+      "pages": [
+        "Drataliornus"
+      ],
+      "add": {
+        "Daybreak": 180,
+        "HolyFlames": 180,
+        "ExoFreeze": 30,
+        "Frostburn": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DrataliornusFlame": {
+      "pages": [
+        "Drataliornus"
+      ],
+      "add": {
+        "Daybreak": 240,
+        "HolyFlames": 240
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "DukesDecapitatorProj": {
+      "pages": [
+        "Duke_s Decapitator"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "EidolicWailSoundwave": {
+      "pages": [
+        "Eidolic Wail"
+      ],
+      "add": {
+        "CrushDepth": 240
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "ElementalGlassStar": {
+      "pages": [
+        "Ark of the Elements"
+      ],
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "ElysianArrowRain": {
+      "pages": [
+        "Elysian Arrow"
+      ],
+      "add": {
+        "HolyFlames": 180
+      }
+    },
+    "EmesisGore": {
+      "pages": [
+        "Fetid Emesis"
+      ],
+      "add": {
+        "SulphuricPoisoning": 60
+      }
+    },
+    "EndoCooperBody": {
+      "pages": [
+        "Endogenesis"
+      ],
+      "add": {
+        "ExoFreeze": 90,
+        "GlacialState": 120,
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frozen",
+        "Voidfrost"
+      ]
+    },
+    "EndoCooperLimbs": {
+      "pages": [
+        "Endogenesis"
+      ],
+      "add": {
+        "ExoFreeze": 90,
+        "GlacialState": 120,
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frozen",
+        "Voidfrost"
+      ]
+    },
+    "EndoFire": {
+      "pages": [
+        "Endogenesis"
+      ],
+      "add": {
+        "ExoFreeze": 90,
+        "GlacialState": 120,
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frozen",
+        "Voidfrost"
+      ]
+    },
+    "EndoIceShard": {
+      "pages": [
+        "Endogenesis"
+      ],
+      "add": {
+        "ExoFreeze": 90,
+        "GlacialState": 120,
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frozen",
+        "Voidfrost"
+      ]
+    },
+    "EssenceFire": {
+      "pages": [
+        "Cleansing Blaze"
+      ],
+      "add": {
+        "GodSlayerInferno": 240
+      }
+    },
+    "EssenceScythe": {
+      "pages": [
+        "Essence Flayer"
+      ],
+      "add": {
+        "GodSlayerInferno": 300
+      }
+    },
+    "EventHorizonBlackhole": {
+      "pages": [
+        "Event Horizon"
+      ],
+      "add": {
+        "Daybreak": 180
+      }
+    },
+    "EventHorizonStar": {
+      "pages": [
+        "Event Horizon"
+      ],
+      "add": {
+        "Daybreak": 120
+      }
+    },
+    "ExaltedOathbladeHoldout": {
+      "pages": [
+        "True Forbidden Oathblade"
+      ],
+      "remove": [
+        "DemonicFlames"
+      ]
+    },
+    "ExaltedOathbladeThrownBlade": {
+      "pages": [
+        "True Forbidden Oathblade"
+      ],
+      "remove": [
+        "DemonicFlames"
+      ]
+    },
+    "ExoVortex": {
+      "pages": [
+        "Subsuming Vortex"
+      ],
+      "add": {
+        "ExoFreeze": 30,
+        "HolyFlames": 120,
+        "Frostburn": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "ExoVortex2": {
+      "pages": [
+        "Subsuming Vortex"
+      ],
+      "add": {
+        "ExoFreeze": 30,
+        "HolyFlames": 120,
+        "Frostburn": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "Exobeam": {
+      "pages": [
+        "Exoblade"
+      ],
+      "add": {
+        "ExoFreeze": 30,
+        "HolyFlames": 120,
+        "Frostburn": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "ExobeamSlash": {
+      "pages": [
+        "Exoblade"
+      ],
+      "add": {
+        "ExoFreeze": 30,
+        "HolyFlames": 120,
+        "Frostburn": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "ExobladeProj": {
+      "pages": [
+        "Exoblade"
+      ],
+      "add": {
+        "ExoFreeze": 60
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "Exoboom": {
+      "pages": [
+        "Exoblade"
+      ],
+      "add": {
+        "ExoFreeze": 30,
+        "HolyFlames": 120,
+        "Frostburn": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "EyeOfNightCell": {
+      "pages": [
+        "Eye of Night"
+      ],
+      "add": {
+        "CursedInferno": 120
+      }
+    },
+    "FallenExplosionSmall": {
+      "pages": [
+        "Fallen Paladin_s Hammer"
+      ],
+      "add": {
+        "OnFire": 180
+      }
+    },
+    "FallenPaladinsHammerEcho": {
+      "pages": [
+        "Fallen Paladin_s Hammer"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "FallenPaladinsHammerProj": {
+      "pages": [
+        "Fallen Paladin_s Hammer"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "FaultLineYoyo": {
+      "pages": [
+        "Fault Line"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "FieryDraconid": {
+      "pages": [
+        "Yharon_s Kindle Staff"
+      ],
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "FlakKrakenProjectile": {
+      "pages": [
+        "Flak Kraken"
+      ],
+      "remove": [
+        "CrushDepth"
+      ]
+    },
+    "FlameBlast": {
+      "pages": [
+        "Energy Staff"
+      ],
+      "remove": [
+        "HolyFlames"
+      ]
+    },
+    "FlareBat": {
+      "pages": [
+        "Flarewing Bow"
+      ],
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "FlareBoltProjectile": {
+      "pages": [
+        "Flare Bolt"
+      ],
+      "add": {
+        "OnFire": 180
+      }
+    },
+    "Flarefrost": {
+      "pages": [
+        "Flarefrost Blade"
+      ],
+      "add": {
+        "OnFire": 120,
+        "Frostburn": 120
+      },
+      "remove": [
+        "Frostburn2",
+        "OnFire3"
+      ]
+    },
+    "Flash": {
+      "pages": [
+        "Flash Round",
+        "Leonid Progenitor",
+        "Star Sputter"
+      ],
+      "add": {
+        "Confused": 300
+      }
+    },
+    "FlashRoundFlash": {
+      "pages": [
+        "Flash Round"
+      ],
+      "add": {
+        "Confused": 300
+      }
+    },
+    "FlowersOfMortalityPetal": {
+      "pages": [
+        "Flowers of Mortality"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "FlurrystormIceChunk": {
+      "pages": [
+        "Flurrystorm Cannon"
+      ],
+      "add": {
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "FlurrystormIceShard": {
+      "pages": [
+        "Flurrystorm Cannon"
+      ],
+      "add": {
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "FlyingOrthoceraStream": {
+      "pages": [
+        "Orthocera Shell"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "ForbiddenOathbladeHoldout": {
+      "pages": [
+        "Forbidden Oathblade"
+      ],
+      "remove": [
+        "DemonicFlames"
+      ]
+    },
+    "ForbiddenOathbladeThrownBlade": {
+      "pages": [
+        "Forbidden Oathblade"
+      ],
+      "remove": [
+        "DemonicFlames"
+      ]
+    },
+    "ForbiddenSunProjectile": {
+      "pages": [
+        "Forbidden Sun"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "ForbiddenSunburst": {
+      "pages": [
+        "Forbidden Sun"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "Fork": {
+      "pages": [
+        "Utensil Poker"
+      ],
+      "add": {
+        "BurningBlood": 180,
+        "HeavyBleeding": 300
+      }
+    },
+    "FriendlyLaserWallBeam": {
+      "pages": [
+        "Deathwind",
+        "Eradicator"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "FrigidflashBoltProjectile": {
+      "pages": [
+        "Frigidflash Bolt"
+      ],
+      "add": {
+        "OnFire": 180,
+        "Frostburn": 90
+      }
+    },
+    "FrogGore1": {
+      "pages": [
+        "Caustic Croaker Staff"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "FrogGore2": {
+      "pages": [
+        "Caustic Croaker Staff"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "FrogGore3": {
+      "pages": [
+        "Caustic Croaker Staff"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "FrogGore4": {
+      "pages": [
+        "Caustic Croaker Staff"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "FrogGore5": {
+      "pages": [
+        "Caustic Croaker Staff"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "FrostyFlareProj": {
+      "pages": [
+        "Frosty Flare"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "FrostyFlareStealth": {
+      "pages": [
+        "Frosty Flare"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "FuckYou": {
+      "pages": [
+        "Blazing Star",
+        "Dragon Rage",
+        "Dragon_s Breath",
+        "Elemental Ray",
+        "Fallen Paladin_s Hammer",
+        "Fault Line",
+        "Holy Fire Bullet",
+        "Mantis Claws",
+        "Mourningstar",
+        "Purge Guzzler",
+        "Subduction Slicer",
+        "Vulcanite Lance"
+      ],
+      "add": {
+        "OnFire": 180
+      }
+    },
+    "GacruxianHome": {
+      "pages": [
+        "Gacruxian Mollusk"
+      ],
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "GalacticaComet": {
+      "pages": [
+        "Galactus Blade",
+        "Starmada"
+      ],
+      "add": {
+        "HolyFlames": 180
+      }
+    },
+    "GalaxySmasherEcho": {
+      "pages": [
+        "Galaxy Smasher"
+      ],
+      "add": {
+        "GodSlayerInferno": 480
+      }
+    },
+    "GalaxySmasherHammer": {
+      "pages": [
+        "Galaxy Smasher"
+      ],
+      "add": {
+        "GodSlayerInferno": 480
+      }
+    },
+    "GalileoGladiusProj": {
+      "pages": [
+        "Galileo Gladius"
+      ],
+      "add": {
+        "Nightwither": 300
+      }
+    },
+    "GalileoGladiusThrown": {
+      "pages": [
+        "Galileo Gladius"
+      ],
+      "add": {
+        "Nightwither": 600
+      },
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "GalileosMoon": {
+      "pages": [
+        "Galileo Gladius"
+      ],
+      "add": {
+        "Nightwither": 180
+      }
+    },
+    "GastricBelcherVomit": {
+      "pages": [
+        "Gastric Belcher Staff"
+      ],
+      "remove": [
+        "Venom"
+      ]
+    },
+    "GelDartProjectile": {
+      "pages": [
+        "Gel Dart"
+      ],
+      "add": {
+        "Slow": {
+          "time": 120,
+          "when": "stealth"
+        }
+      }
+    },
+    "GenericElectricSpark": {
+      "pages": [
+        "Submarine Shocker"
+      ],
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "GildedProboscisProj": {
+      "pages": [
+        "Gilded Proboscis"
+      ],
+      "remove": [
+        "VermillionFlux"
+      ]
+    },
+    "GlacialEmbracePointyThing": {
+      "pages": [
+        "Cold Divinity"
+      ],
+      "add": {
+        "Frostburn": 300
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "GodsParanoiaDart": {
+      "pages": [
+        "God_s Paranoia"
+      ],
+      "add": {
+        "GodSlayerInferno": 300
+      }
+    },
+    "GodsParanoiaProj": {
+      "pages": [
+        "God_s Paranoia"
+      ],
+      "add": {
+        "GodSlayerInferno": 300
+      }
+    },
+    "GreenWater": {
+      "pages": [
+        "Greentide"
+      ],
+      "add": {
+        "Venom": 300,
+        "Poisoned": 300
+      },
+      "remove": [
+        "HeavyBleeding",
+        "RiptideDebuff",
+        "Wet"
+      ]
+    },
+    "HailstormBulletProj": {
+      "pages": [
+        "Icy Bullet"
+      ],
+      "add": {
+        "GlacialState": {
+          "time": 30,
+          "when": "crit"
+        }
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "HalleysComet": {
+      "pages": [
+        "Halley_s Inferno"
+      ],
+      "add": {
+        "Nightwither": 240
+      }
+    },
+    "HalleysStarburst": {
+      "pages": [
+        "Halley_s Inferno"
+      ],
+      "add": {
+        "Nightwither": 240
+      },
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "HiveMissile": {
+      "pages": [
+        "The Hive"
+      ],
+      "add": {
+        "Plague": 180
+      }
+    },
+    "HiveNuke": {
+      "pages": [
+        "The Hive"
+      ],
+      "add": {
+        "Plague": 180
+      }
+    },
+    "Hiveling": {
+      "pages": [
+        "Hive Pod"
+      ],
+      "add": {
+        "AstralInfectionDebuff": 60
+      }
+    },
+    "HolyColliderHoldout": {
+      "pages": [
+        "Holy Collider"
+      ],
+      "remove": [
+        "HolyFlames"
+      ]
+    },
+    "HolyColliderHolyFire": {
+      "pages": [
+        "Holy Collider"
+      ],
+      "remove": [
+        "HolyFlames"
+      ]
+    },
+    "HolyFireBulletProj": {
+      "pages": [
+        "Holy Fire Bullet"
+      ],
+      "add": {
+        "HolyFlames": 300
+      }
+    },
+    "HolyFlame": {
+      "pages": [
+        "Phoenix Flame Barrage"
+      ],
+      "add": {
+        "HolyFlames": 300
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "HolyLaser": {
+      "pages": [
+        "Purge Guzzler"
+      ],
+      "add": {
+        "HolyFlames": 180
+      }
+    },
+    "HydraHeadLaunch": {
+      "pages": [
+        "Hydra"
+      ],
+      "remove": [
+        "GalvanicCorrosion"
+      ]
+    },
+    "HydrasBlood": {
+      "pages": [
+        "Hydra"
+      ],
+      "remove": [
+        "Venom"
+      ]
+    },
+    "HydraulicVoltCrasherProjectile": {
+      "pages": [
+        "Hydraulic Volt Crasher"
+      ],
+      "add": {
+        "Electrified": 180
+      }
+    },
+    "HyperdeathRiftScepterBeam": {
+      "pages": [
+        "Deathhail Staff"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "HypothermiaChunk": {
+      "pages": [
+        "Hypothermia"
+      ],
+      "add": {
+        "Frostburn": 300
+      },
+      "remove": [
+        "Frozen",
+        "Voidfrost"
+      ]
+    },
+    "HypothermiaShard": {
+      "pages": [
+        "Hypothermia"
+      ],
+      "add": {
+        "Frostburn": 120
+      }
+    },
+    "IceBarrageMain": {
+      "pages": [
+        "Blood Rune",
+        "Ice Barrage"
+      ],
+      "add": {
+        "ExoFreeze": 30,
+        "GlacialState": 60
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "IceBombFriendly": {
+      "pages": [
+        "Avalanche"
+      ],
+      "add": {
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "IceClasperSummonProjectile": {
+      "pages": [
+        "Ancient Ice Chunk"
+      ],
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "IceCluster": {
+      "pages": [
+        "Eidolon Staff"
+      ],
+      "add": {
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "IceSentryFrostBolt": {
+      "pages": [
+        "Cryogenic Staff"
+      ],
+      "add": {
+        "Frostburn": 60
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "IcebreakerHammer": {
+      "pages": [
+        "Icebreaker"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "swap": {
+        "Frozen": "GlacialState"
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "IchorSpearProj": {
+      "pages": [
+        "Ichor Spear",
+        "Spear of Destiny"
+      ],
+      "add": {
+        "Ichor": {
+          "time": 120,
+          "stealth": 600
+        }
+      }
+    },
+    "Icicle": {
+      "pages": [
+        "Winter_s Fury"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "IcicleArrowProj": {
+      "pages": [
+        "Eternal Blizzard",
+        "Icicle Arrow"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "IncineratingFireball": {
+      "pages": [
+        "Burning Sea"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "InfernadoFriendly": {
+      "pages": [
+        "The Wand"
+      ],
+      "add": {
+        "Daybreak": 120
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "InfernalBlade": {
+      "pages": [
+        "Infernal Rift"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "InfernalBlade2": {
+      "pages": [
+        "Infernal Rift"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "InsidiousHarpoon": {
+      "pages": [
+        "Insidious Impaler"
+      ],
+      "add": {
+        "SulphuricPoisoning": 360,
+        "Venom": 60
+      }
+    },
+    "IonBlast": {
+      "pages": [
+        "Apoctosis Array",
+        "Ion Blaster"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "IrradiatedAura": {
+      "pages": [
+        "Corroded Caustibow"
+      ],
+      "add": {
+        "Irradiated": 120
+      }
+    },
+    "JawsProjectile": {
+      "pages": [
+        "Jaws of Oblivion"
+      ],
+      "add": {
+        "Venom": 120,
+        "ArmorCrunch": 120,
+        "MarkedforDeath": 120,
+        "CrushDepth": {
+          "time": 120,
+          "when": "stealth"
+        }
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "JawsShockwave": {
+      "pages": [
+        "Jaws of Oblivion"
+      ],
+      "add": {
+        "CrushDepth": 240
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "KarasawaShot": {
+      "pages": [
+        "Karasawa"
+      ],
+      "add": {
+        "OnFire": 180,
+        "Confused": 300,
+        "Irradiated": 180
+      }
+    },
+    "KelvinCatalystBoomerang": {
+      "pages": [
+        "Kelvin Catalyst"
+      ],
+      "add": {
+        "Frostburn": 240
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "KelvinCatalystStar": {
+      "pages": [
+        "Ice Star",
+        "Kelvin Catalyst"
+      ],
+      "add": {
+        "Frostburn": 60
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "Knife": {
+      "pages": [
+        "Utensil Poker"
+      ],
+      "add": {
+        "HeavyBleeding": 300
+      }
+    },
+    "LaceratorYoyo": {
+      "pages": [
+        "Lacerator"
+      ],
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "LanternFlame": {
+      "pages": [
+        "Guidelight of Oblivion"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      }
+    },
+    "LeviathanTooth": {
+      "pages": [
+        "Leviathan Teeth"
+      ],
+      "add": {
+        "Venom": 180
+      },
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "LeviathanToothStealth": {
+      "pages": [
+        "Leviathan Teeth"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "LeviatitanAberration": {
+      "pages": [
+        "Leviatitan"
+      ],
+      "remove": [
+        "ArmorCrunch"
+      ]
+    },
+    "LightBeam": {
+      "pages": [
+        "Darklight Greatsword"
+      ],
+      "add": {
+        "OnFire": 90
+      },
+      "remove": [
+        "ShadowFlame"
+      ]
+    },
+    "LightningArc": {
+      "pages": [
+        "Abyss Shocker"
+      ],
+      "add": {
+        "Electrified": 120
+      },
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "LightspeedDashHitbox": {
+      "pages": [
+        "Elemental Shiv"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "LightspeedM1Hitbox": {
+      "pages": [
+        "Elemental Shiv"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "LiquidBlade": {
+      "pages": [
+        "Ultra Liquidator"
+      ],
+      "add": {
+        "Ichor": 90,
+        "BrimstoneFlames": 180,
+        "CursedInferno": 90
+      }
+    },
+    "LiquidBlade2": {
+      "pages": [
+        "Ultra Liquidator"
+      ],
+      "add": {
+        "Ichor": 60,
+        "BrimstoneFlames": 120,
+        "CursedInferno": 60
+      }
+    },
+    "MadAlchemistsCocktailAlt": {
+      "pages": [
+        "Mad Alchemist_s Cocktail Glove"
+      ],
+      "add": {
+        "CrushDepth": 120,
+        "HolyFlames": 120,
+        "Nightwither": 120,
+        "Poisoned": 120,
+        "OnFire": 120,
+        "CursedInferno": 60,
+        "Frostburn": 120,
+        "Venom": 120,
+        "ShadowFlame": 120
+      },
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "MagicAxe": {
+      "pages": [
+        "Temporal Umbrella"
+      ],
+      "add": {
+        "BrimstoneFlames": 90,
+        "Frostburn": 90,
+        "HolyFlames": 90
+      }
+    },
+    "MagicBulletBig": {
+      "pages": [
+        "Temporal Umbrella"
+      ],
+      "remove": [
+        "MarkedforDeath"
+      ]
+    },
+    "MangroveChakramProjectile": {
+      "pages": [
+        "Mangrove Chakram"
+      ],
+      "add": {
+        "CursedInferno": 120
+      },
+      "remove": [
+        "Venom"
+      ]
+    },
+    "MantisClawSlash": {
+      "pages": [
+        "Mantis Claws"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "MassivePlasmaExplosion": {
+      "pages": [
+        "Dynamic Pursuer",
+        "Plasma Grenade"
+      ],
+      "remove": [
+        "CursedInferno"
+      ]
+    },
+    "MawOfInfinityJaws": {
+      "pages": [
+        "Excelsus"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "MechanicalBarracuda": {
+      "pages": [
+        "Barracuda Gun"
+      ],
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "MegalodonRocket": {
+      "pages": [
+        "Megalodon"
+      ],
+      "remove": [
+        "CrushDepth"
+      ]
+    },
+    "MegalodonShot": {
+      "pages": [
+        "Megalodon"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "MeowFire": {
+      "pages": [
+        "Meowthrower"
+      ],
+      "add": {
+        "Frostburn": 180
+      }
+    },
+    "MeteorFistMeteorite": {
+      "pages": [
+        "Meteor Fist"
+      ],
+      "add": {
+        "OnFire": 120
+      }
+    },
+    "MicrowaveAura": {
+      "pages": [
+        "The Microwave"
+      ],
+      "swap": {
+        "AstralInfectionDebuff": "AncientAstralBlight"
+      }
+    },
+    "MicrowaveYoyo": {
+      "pages": [
+        "The Microwave"
+      ],
+      "swap": {
+        "AstralInfectionDebuff": "AncientAstralBlight"
+      }
+    },
+    "MidnightSunBeam": {
+      "pages": [
+        "Midnight Sun Beacon"
+      ],
+      "add": {
+        "Electrified": 180
+      },
+      "remove": [
+        "AuricRebuke"
+      ]
+    },
+    "MirrorBladeProjectile": {
+      "pages": [
+        "Mirror Blade"
+      ],
+      "remove": [
+        "Nightwither"
+      ]
+    },
+    "MirrorBladeSlash": {
+      "pages": [
+        "Mirror Blade"
+      ],
+      "remove": [
+        "Nightwither"
+      ]
+    },
+    "MistArrow": {
+      "pages": [
+        "Effluvium Bow"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30
+      },
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "MistArrowFrostMist": {
+      "pages": [
+        "Effluvium Bow"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "MortalityBeam": {
+      "pages": [
+        "Flowers of Mortality"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "MourningSkull": {
+      "pages": [
+        "The Last Mourning"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "MutatedTruffleMinion": {
+      "pages": [
+        "Mutated Truffle"
+      ],
+      "remove": [
+        "SulphuricPoisoning"
+      ]
+    },
+    "MutatedTruffleToothballSpike": {
+      "pages": [
+        "Mutated Truffle"
+      ],
+      "remove": [
+        "SulphuricPoisoning"
+      ]
+    },
+    "MutatedTruffleVortex": {
+      "pages": [
+        "Mutated Truffle"
+      ],
+      "remove": [
+        "SulphuricPoisoning"
+      ]
+    },
+    "MythrilKnifeProjectile": {
+      "pages": [
+        "Mythril Knife"
+      ],
+      "add": {
+        "CursedInferno": {
+          "time": 300,
+          "when": "stealth"
+        },
+        "Venom": {
+          "time": 300,
+          "when": "stealth"
+        },
+        "ArmorCrunch": {
+          "time": 300,
+          "when": "stealth"
+        },
+        "Irradiated": {
+          "time": 300,
+          "when": "stealth"
+        },
+        "GodSlayerInferno": {
+          "time": 300,
+          "when": "stealth"
+        },
+        "Poisoned": {
+          "time": 300,
+          "when": "stealth"
+        }
+      }
+    },
+    "NadirSpear": {
+      "pages": [
+        "Nadir"
+      ],
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "NebulaElementalBeam": {
+      "pages": [
+        "Elemental Ray"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "NebulaShot": {
+      "pages": [
+        "Galaxy Smasher",
+        "The Obliterator"
+      ],
+      "add": {
+        "OnFire": 180,
+        "Frostburn": 90
+      }
+    },
+    "NeedlerProj": {
+      "pages": [
+        "Needler",
+        "Spyker"
+      ],
+      "remove": [
+        "Venom"
+      ]
+    },
+    "NeptunesBountyProjectile": {
+      "pages": [
+        "Neptune_s Bounty"
+      ],
+      "add": {
+        "CrushDepth": 300
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "NeptunesBountySplitProjectile": {
+      "pages": [
+        "Neptune_s Bounty"
+      ],
+      "add": {
+        "CrushDepth": 240
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "NuclearFuryProjectile": {
+      "pages": [
+        "Nuclear Fury",
+        "Valediction"
+      ],
+      "add": {
+        "Wet": 600
+      }
+    },
+    "NukeOfBliss": {
+      "pages": [
+        "Blissful Bombardier"
+      ],
+      "add": {
+        "HolyFlames": 120
+      }
+    },
+    "ObliteratorYoyo": {
+      "pages": [
+        "The Obliterator"
+      ],
+      "add": {
+        "OnFire": 180,
+        "Frostburn": 90
+      },
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "OblivionYoyo": {
+      "pages": [
+        "Oblivion"
+      ],
+      "add": {
+        "BrimstoneFlames": 240
+      }
+    },
+    "OldDukeSharkVomit": {
+      "pages": [
+        "Cadaverous Carrion"
+      ],
+      "remove": [
+        "SulphuricPoisoning"
+      ]
+    },
+    "OldLordClaymoreHoldout": {
+      "pages": [
+        "Old Lord Oathsword"
+      ],
+      "add": {
+        "OnFire": 600
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "OpalChargedStrike": {
+      "pages": [
+        "Opal Striker"
+      ],
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "OpalStrike": {
+      "pages": [
+        "Opal Striker"
+      ],
+      "remove": [
+        "OnFire"
+      ]
+    },
+    "OracleYoyo": {
+      "pages": [
+        "The Oracle"
+      ],
+      "remove": [
+        "AuricRebuke"
+      ]
+    },
+    "OrderbringerBeam": {
+      "pages": [
+        "Greatsword of Blah"
+      ],
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "OrderbringerWaveProj": {
+      "pages": [
+        "Greatsword of Blah"
+      ],
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "PandemicYoyo": {
+      "pages": [
+        "Pandemic"
+      ],
+      "add": {
+        "Plague": 240
+      }
+    },
+    "PartisanExplosion": {
+      "pages": [
+        "Profaned Partisan"
+      ],
+      "add": {
+        "HolyFlames": 180
+      }
+    },
+    "PenumbraBomb": {
+      "pages": [
+        "Penumbra"
+      ],
+      "remove": [
+        "Daybreak",
+        "Nightwither"
+      ]
+    },
+    "PhotonRipperProjectile": {
+      "pages": [
+        "Photon Ripper"
+      ],
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "PiercingBullet": {
+      "pages": [
+        "Tyranny_s End"
+      ],
+      "add": {
+        "MarkedforDeath": 600
+      }
+    },
+    "PlagueExplosionFriendly": {
+      "pages": [
+        "Malevolence"
+      ],
+      "add": {
+        "Plague": 600
+      }
+    },
+    "PlagueFang": {
+      "pages": [
+        "Plague Staff"
+      ],
+      "add": {
+        "Plague": 300
+      }
+    },
+    "PlanarRipperBolt": {
+      "pages": [
+        "Prideful Hunter_s Planar Ripper"
+      ],
+      "add": {
+        "Electrified": 120
+      }
+    },
+    "PlasmaCasterShot": {
+      "pages": [
+        "Plasma Caster"
+      ],
+      "add": {
+        "OnFire": 180,
+        "CursedInferno": 90
+      }
+    },
+    "PlasmaGrenadeSmallExplosion": {
+      "pages": [
+        "Dynamic Pursuer",
+        "Plasma Grenade"
+      ],
+      "remove": [
+        "CursedInferno"
+      ]
+    },
+    "PlasmaRay": {
+      "pages": [
+        "Plasma Rod"
+      ],
+      "add": {
+        "ShadowFlame": 600
+      }
+    },
+    "PoseidonTyphoon": {
+      "pages": [
+        "Poseidon"
+      ],
+      "remove": [
+        "Eutrophication"
+      ]
+    },
+    "PressurizedBubbleStream": {
+      "pages": [
+        "Reed Blowgun"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "PrimordialAncientExplosion": {
+      "pages": [
+        "Primordial Ancient"
+      ],
+      "remove": [
+        "ArmorCrunch"
+      ]
+    },
+    "PrimordialAncientProjectile": {
+      "pages": [
+        "Primordial Ancient"
+      ],
+      "remove": [
+        "ArmorCrunch"
+      ]
+    },
+    "PrimordialEarthExplosion": {
+      "pages": [
+        "Primordial Earth"
+      ],
+      "remove": [
+        "ArmorCrunch"
+      ]
+    },
+    "PrismExplosionLarge": {
+      "pages": [
+        "Surge Driver"
+      ],
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "PrismRay": {
+      "pages": [
+        "Spine of Thanatos"
+      ],
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "PrismTooth": {
+      "pages": [
+        "Photon Ripper"
+      ],
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "PrismallineProj": {
+      "pages": [
+        "Prismalline"
+      ],
+      "add": {
+        "Eutrophication": {
+          "time": 15,
+          "when": "stealth"
+        }
+      }
+    },
+    "PrismaticEnergyBlast": {
+      "pages": [
+        "Surge Driver"
+      ],
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "PrismaticRay": {
+      "pages": [
+        "Prismatic Breaker"
+      ],
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "PrismaticWave": {
+      "pages": [
+        "Cosmic Rainbow",
+        "Prismatic Breaker"
+      ],
+      "add": {
+        "Nightwither": 150,
+        "Daybreak": 150
+      }
+    },
+    "PristineSecondary": {
+      "pages": [
+        "Pristine Annihilation"
+      ],
+      "add": {
+        "HolyFlames": 240
+      }
+    },
+    "ProfanedPartisanFlare": {
+      "pages": [
+        "Profaned Partisan"
+      ],
+      "add": {
+        "HolyFlames": 180
+      }
+    },
+    "RSSolarFlare": {
+      "pages": [
+        "Red Sun"
+      ],
+      "add": {
+        "HolyFlames": 240
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "ReboundingRainbowProj": {
+      "pages": [
+        "Elemental Disk"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "ReboundingRainbowSplit": {
+      "pages": [
+        "Elemental Disk"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "RedtideWhirlpool": {
+      "pages": [
+        "Urchin Mace"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "RegulusEnergy": {
+      "pages": [
+        "Regulus Riot"
+      ],
+      "swap": {
+        "AstralInfectionDebuff": "AncientAstralBlight"
+      }
+    },
+    "RegulusRiotProj": {
+      "pages": [
+        "Regulus Riot"
+      ],
+      "swap": {
+        "AstralInfectionDebuff": "AncientAstralBlight"
+      }
+    },
+    "RemsRevengeExplosion": {
+      "pages": [
+        "Rem_s Revenge"
+      ],
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "RocketFire": {
+      "pages": [
+        "Scorched Earth",
+        "Seadragon"
+      ],
+      "add": {
+        "OnFire": 120
+      },
+      "remove": [
+        "Oiled"
+      ]
+    },
+    "RotBallProjectile": {
+      "pages": [
+        "Rot Ball"
+      ],
+      "add": {
+        "CursedInferno": 90
+      },
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "RougeSlashLarge": {
+      "pages": [
+        "Rouge Slash"
+      ],
+      "remove": [
+        "VermillionFlux"
+      ]
+    },
+    "RougeSlashMedium": {
+      "pages": [
+        "Rouge Slash"
+      ],
+      "remove": [
+        "VermillionFlux"
+      ]
+    },
+    "RougeSlashSmall": {
+      "pages": [
+        "Rouge Slash"
+      ],
+      "remove": [
+        "VermillionFlux"
+      ]
+    },
+    "SandFire": {
+      "pages": [
+        "Red Sun"
+      ],
+      "add": {
+        "HolyFlames": 120
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "SanguineFlareProj": {
+      "pages": [
+        "Sanguine Flare"
+      ],
+      "add": {
+        "BrimstoneFlames": 120
+      },
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "SausageMakerSpear": {
+      "pages": [
+        "Sausage Maker"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "ScorpiusConstellation": {
+      "pages": [
+        "Crescent Moon"
+      ],
+      "add": {
+        "Nightwither": 180
+      },
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "ScourgeVenomCloud": {
+      "pages": [
+        "Scourge of the Seas"
+      ],
+      "add": {
+        "SulphuricPoisoning": 120
+      },
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "ScourgeoftheSeasProjectile": {
+      "pages": [
+        "Scourge of the Seas"
+      ],
+      "add": {
+        "SulphuricPoisoning": {
+          "time": 180,
+          "when": "stealth"
+        },
+        "Venom": {
+          "time": 180,
+          "when": "stealth"
+        }
+      },
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "SeasSearingBubble": {
+      "pages": [
+        "Sea_s Searing"
+      ],
+      "add": {
+        "SulphuricPoisoning": 180
+      },
+      "remove": [
+        "Venom"
+      ]
+    },
+    "SeasSearingSecondary": {
+      "pages": [
+        "Sea_s Searing"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "SulphuricPoisoning": 180
+      },
+      "remove": [
+        "Venom"
+      ]
+    },
+    "SeasSearingSpout": {
+      "pages": [
+        "Alluvion",
+        "Monsoon",
+        "Sea_s Searing"
+      ],
+      "add": {
+        "SulphuricPoisoning": 240
+      },
+      "remove": [
+        "Venom"
+      ]
+    },
+    "SeekingScorcherProj": {
+      "pages": [
+        "Seeking Scorcher"
+      ],
+      "add": {
+        "HolyFlames": 360
+      }
+    },
+    "SeethingDischargeBrimstoneBarrage": {
+      "pages": [
+        "Brimblade",
+        "Seething Discharge"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      }
+    },
+    "SeethingDischargeBrimstoneHellblast": {
+      "pages": [
+        "Seething Discharge"
+      ],
+      "remove": [
+        "BrimstoneFlames"
+      ]
+    },
+    "SepticSkewerBacteria": {
+      "pages": [
+        "Septic Skewer"
+      ],
+      "add": {
+        "Venom": 120,
+        "SulphuricPoisoning": 180
+      }
+    },
+    "SepticSkewerHarpoon": {
+      "pages": [
+        "Septic Skewer"
+      ],
+      "add": {
+        "SulphuricPoisoning": 180
+      }
+    },
+    "ShadeFire": {
+      "pages": [
+        "Shadethrower"
+      ],
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "ShadeNimbus": {
+      "pages": [
+        "Shaderain Staff"
+      ],
+      "add": {
+        "ShadowFlame": 60
+      }
+    },
+    "ShadeNimbusCloud": {
+      "pages": [
+        "Shaderain Staff"
+      ],
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "ShadecrystalProjectile": {
+      "pages": [
+        "Shadecrystal Barrage"
+      ],
+      "add": {
+        "Frostburn": 120
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "Shaderain": {
+      "pages": [
+        "Shaderain Staff"
+      ],
+      "add": {
+        "ShadowFlame": 60
+      },
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "ShimmersparkYoyo": {
+      "pages": [
+        "Shimmerspark"
+      ],
+      "add": {
+        "Frostburn": 120
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "ShortCircuitHook": {
+      "pages": [
+        "Taser"
+      ],
+      "add": {
+        "Electrified": 120
+      },
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "ShortCircuitShot": {
+      "pages": [
+        "Taser"
+      ],
+      "add": {
+        "Electrified": 120
+      },
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "Sickness": {
+      "pages": [
+        "Pestilent Defiler"
+      ],
+      "add": {
+        "Plague": 180,
+        "Poisoned": 180,
+        "Venom": 180
+      }
+    },
+    "SicknessRound": {
+      "pages": [
+        "Pestilent Defiler"
+      ],
+      "add": {
+        "Plague": 360,
+        "Poisoned": 360,
+        "Venom": 360
+      }
+    },
+    "SicknessRound2": {
+      "pages": [
+        "Pestilent Defiler"
+      ],
+      "add": {
+        "Plague": 180,
+        "Poisoned": 180,
+        "Venom": 180
+      }
+    },
+    "SiriusBeam": {
+      "pages": [
+        "Sirius"
+      ],
+      "add": {
+        "Nightwither": 180
+      }
+    },
+    "SiriusQuasar": {
+      "pages": [
+        "Sirius"
+      ],
+      "add": {
+        "Nightwither": 180
+      },
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "SkyFlareFriendly": {
+      "pages": [
+        "Drataliornus",
+        "Elysian Arrow"
+      ],
+      "add": {
+        "Daybreak": 300,
+        "HolyFlames": 300
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "SlimePuppet": {
+      "pages": [
+        "Slime Puppet Staff"
+      ],
+      "remove": [
+        "Slimed"
+      ]
+    },
+    "SlimeStream": {
+      "pages": [
+        "Gel Dart",
+        "Goobow",
+        "The God_s Gambit"
+      ],
+      "remove": [
+        "Slimed"
+      ]
+    },
+    "SludgeSplotchProj1": {
+      "pages": [
+        "Sludge Splotch"
+      ],
+      "add": {
+        "Slow": 120
+      },
+      "remove": [
+        "Slimed"
+      ]
+    },
+    "SludgeSplotchProj2": {
+      "pages": [
+        "Sludge Splotch"
+      ],
+      "add": {
+        "Slow": 60
+      },
+      "remove": [
+        "Slimed"
+      ]
+    },
+    "Snowball": {
+      "pages": [
+        "Winter_s Fury"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "Snowflake": {
+      "pages": [
+        "Snowstorm Staff"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "SnowflakeIceStar": {
+      "pages": [
+        "Snowstorm Staff"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "SolarElementalBeam": {
+      "pages": [
+        "Elemental Ray"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "SolarNeedle": {
+      "pages": [
+        "Ark of the Elements"
+      ],
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "SoulPiercerBeam": {
+      "pages": [
+        "Soul Piercer"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "SoulPiercerBolt": {
+      "pages": [
+        "Soul Piercer"
+      ],
+      "remove": [
+        "GodSlayerInferno"
+      ]
+    },
+    "SparkInfernal": {
+      "pages": [
+        "The Wand"
+      ],
+      "add": {
+        "Daybreak": 120,
+        "OnFire": 240
+      },
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "SparkSpreaderFire": {
+      "pages": [
+        "Spark Spreader"
+      ],
+      "add": {
+        "OnFire": {
+          "time": 60,
+          "max": 180
+        }
+      }
+    },
+    "SpatialSpear": {
+      "pages": [
+        "Elemental Lance"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "SpatialSpear2": {
+      "pages": [
+        "Elemental Lance"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "SpatialSpear3": {
+      "pages": [
+        "Elemental Lance"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "SpatialSpear4": {
+      "pages": [
+        "Elemental Lance"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "SpearofDestinyProjectile": {
+      "pages": [
+        "Spear of Destiny"
+      ],
+      "add": {
+        "Ichor": 120
+      }
+    },
+    "SpectralFlare": {
+      "pages": [
+        "Spectralstorm Cannon"
+      ],
+      "remove": [
+        "Nightwither"
+      ]
+    },
+    "SpectralstormCannonHoldout": {
+      "pages": [
+        "Spectralstorm Cannon"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "SpikecragSpike": {
+      "pages": [
+        "Spikecrag Staff"
+      ],
+      "remove": [
+        "HeavyBleeding",
+        "HolyFlames"
+      ]
+    },
+    "SporeKnifeBud": {
+      "pages": [
+        "Spore Knife"
+      ],
+      "remove": [
+        "Poisoned"
+      ]
+    },
+    "SporeKnifeProj": {
+      "pages": [
+        "Spore Knife"
+      ],
+      "remove": [
+        "Poisoned"
+      ]
+    },
+    "SputterComet": {
+      "pages": [
+        "Star Sputter"
+      ],
+      "swap": {
+        "AstralInfectionDebuff": "AncientAstralBlight"
+      }
+    },
+    "SputterCometBig": {
+      "pages": [
+        "Star Sputter"
+      ],
+      "swap": {
+        "AstralInfectionDebuff": "AncientAstralBlight"
+      }
+    },
+    "SpykerProj": {
+      "pages": [
+        "Spyker"
+      ],
+      "remove": [
+        "Venom"
+      ]
+    },
+    "StardustElementalBeam": {
+      "pages": [
+        "Elemental Ray"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "StarnightBeam": {
+      "pages": [
+        "Starnight Lance"
+      ],
+      "add": {
+        "Frostburn": 120
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "StarnightLanceProjectile": {
+      "pages": [
+        "Starnight Lance"
+      ],
+      "add": {
+        "Frostburn": 120
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "StealthRain": {
+      "pages": [
+        "Rot Ball",
+        "Tooth Ball"
+      ],
+      "swap": {
+        "BrainRot": "CursedInferno"
+      }
+    },
+    "StellarContemptEcho": {
+      "pages": [
+        "Stellar Contempt"
+      ],
+      "add": {
+        "Nightwither": {
+          "time": 240,
+          "when": "night"
+        }
+      }
+    },
+    "StellarContemptHammer": {
+      "pages": [
+        "Stellar Contempt"
+      ],
+      "add": {
+        "Nightwither": {
+          "time": 240,
+          "when": "night"
+        }
+      }
+    },
+    "StellarStrikerHoldout": {
+      "pages": [
+        "Stellar Striker"
+      ],
+      "remove": [
+        "Nightwither"
+      ]
+    },
+    "StormBeam": {
+      "pages": [
+        "Storm Saber"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "StormRulerProj": {
+      "pages": [
+        "Storm Ruler"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "StormfrontLightning": {
+      "pages": [
+        "Stormfront Razor"
+      ],
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "StormfrontRazorProjectile": {
+      "pages": [
+        "Stormfront Razor"
+      ],
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "StormjawSpark": {
+      "pages": [
+        "Stormjaw Staff"
+      ],
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "SubductionFlameburst": {
+      "pages": [
+        "Subduction Slicer"
+      ],
+      "add": {
+        "OnFire": 240,
+        "Daybreak": 120
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "SubductionSlicerProj": {
+      "pages": [
+        "Subduction Slicer"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "SulphuricAcidCannonExplosion": {
+      "pages": [
+        "Sulphuric Acid Cannon"
+      ],
+      "remove": [
+        "SulphuricPoisoning"
+      ]
+    },
+    "SulphuricDrop": {
+      "pages": [
+        "Sulphuric Acid Cannon"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "SwordsplosionBlue": {
+      "pages": [
+        "Swordsplosion"
+      ],
+      "add": {
+        "BrimstoneFlames": 90,
+        "Frostburn": 90,
+        "HolyFlames": 90
+      }
+    },
+    "SwordsplosionGreen": {
+      "pages": [
+        "Swordsplosion"
+      ],
+      "add": {
+        "BrimstoneFlames": 90,
+        "Frostburn": 90,
+        "HolyFlames": 90
+      }
+    },
+    "SwordsplosionPurple": {
+      "pages": [
+        "Swordsplosion"
+      ],
+      "add": {
+        "BrimstoneFlames": 90,
+        "Frostburn": 90,
+        "HolyFlames": 90
+      }
+    },
+    "SwordsplosionRed": {
+      "pages": [
+        "Swordsplosion"
+      ],
+      "add": {
+        "BrimstoneFlames": 90,
+        "Frostburn": 90,
+        "HolyFlames": 90
+      }
+    },
+    "TearsofHeavenProjectile": {
+      "pages": [
+        "Tears of Heaven"
+      ],
+      "add": {
+        "HolyFlames": 300
+      },
+      "remove": [
+        "Frostburn2",
+        "OnFire3"
+      ]
+    },
+    "TelluricGlareArrow": {
+      "pages": [
+        "Telluric Glare"
+      ],
+      "add": {
+        "HolyFlames": 120
+      }
+    },
+    "TerratomereHoldoutProj": {
+      "pages": [
+        "Terratomere"
+      ],
+      "add": {
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frozen"
+      ]
+    },
+    "ThanatosBoom": {
+      "pages": [
+        "Spine of Thanatos"
+      ],
+      "remove": [
+        "MiracleBlight"
+      ]
+    },
+    "TheMaelstromExplosion": {
+      "pages": [
+        "The Maelstrom"
+      ],
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "TheStormLightningShot": {
+      "pages": [
+        "The Storm"
+      ],
+      "remove": [
+        "Electrified"
+      ]
+    },
+    "TinyFlare": {
+      "pages": [
+        "Baleful Harvester",
+        "The Last Mourning",
+        "Vulcanite Lance"
+      ],
+      "add": {
+        "OnFire": 90
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "Tornado": {
+      "pages": [
+        "Storm Ruler"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "TotalMeltdown": {
+      "pages": [
+        "Totality Breakers"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "TotalityFire": {
+      "pages": [
+        "Blast Barrel",
+        "Totality Breakers"
+      ],
+      "add": {
+        "OnFire": 120
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "TotalityTar": {
+      "pages": [
+        "Totality Breakers"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "ToxicArrow": {
+      "pages": [
+        "Toxibow"
+      ],
+      "add": {
+        "Irradiated": 480
+      }
+    },
+    "ToxicantTwisterDust": {
+      "pages": [
+        "Toxicant Twister"
+      ],
+      "add": {
+        "SulphuricPoisoning": 120
+      }
+    },
+    "TridentIcicle": {
+      "pages": [
+        "Icicle Trident"
+      ],
+      "add": {
+        "Frostburn": 180,
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frostburn2"
+      ]
+    },
+    "TundraFlameBlossomsOrb": {
+      "pages": [
+        "Tundra Flame Blossoms Staff"
+      ],
+      "add": {
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2",
+        "OnFire3"
+      ]
+    },
+    "TurbulanceWindSlash": {
+      "pages": [
+        "Turbulance"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "UltimaRay": {
+      "pages": [
+        "Ultima"
+      ],
+      "remove": [
+        "ElementalMix"
+      ]
+    },
+    "UltimusCleaverDust": {
+      "pages": [
+        "Gacruxian Mollusk",
+        "Ultimus Cleaver"
+      ],
+      "remove": [
+        "Electrified"
+      ]
+    },
+    "UniversalGenesisStar": {
+      "pages": [
+        "Universal Genesis"
+      ],
+      "add": {
+        "GodSlayerInferno": 180
+      }
+    },
+    "UniversalGenesisStarcaller": {
+      "pages": [
+        "Universal Genesis"
+      ],
+      "add": {
+        "Frostburn": 300
+      }
+    },
+    "UniverseSplitterHugeBeam": {
+      "pages": [
+        "Universe Splitter"
+      ],
+      "add": {
+        "Electrified": 240,
+        "Nightwither": 240
+      }
+    },
+    "UniverseSplitterSmallBeam": {
+      "pages": [
+        "Universe Splitter"
+      ],
+      "add": {
+        "Electrified": 240
+      }
+    },
+    "UrchinIrradiation": {
+      "pages": [
+        "Urchin Stinger"
+      ],
+      "remove": [
+        "Irradiated"
+      ]
+    },
+    "UrchinMaceProj": {
+      "pages": [
+        "Urchin Mace"
+      ],
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "UrchinSpikeFugu": {
+      "pages": [
+        "Ball O_ Fugu",
+        "Lionfish"
+      ],
+      "add": {
+        "Venom": 120
+      },
+      "remove": [
+        "Poisoned"
+      ]
+    },
+    "ValariBoomerang": {
+      "pages": [
+        "Frostcrush Valari"
+      ],
+      "add": {
+        "Frostburn": 120,
+        "CrushDepth": 120,
+        "GlacialState": 30
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "Valaricicle": {
+      "pages": [
+        "Frostcrush Valari"
+      ],
+      "add": {
+        "Frostburn": 120
+      }
+    },
+    "ValedictionBoomerang": {
+      "pages": [
+        "Valediction"
+      ],
+      "add": {
+        "CrushDepth": 180
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "VanishingPointProjectile": {
+      "pages": [
+        "Elemental Lance"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "VegaStar": {
+      "pages": [
+        "Galileo Gladius",
+        "Night_s Gaze"
+      ],
+      "add": {
+        "Nightwither": 120
+      },
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "VehemenceSkull": {
+      "pages": [
+        "Vehemence"
+      ],
+      "add": {
+        "DemonFlames": 120
+      }
+    },
+    "VenusianBolt": {
+      "pages": [
+        "Venusian Trident"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "VenusianExplosion": {
+      "pages": [
+        "Venusian Trident"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "VenusianFlame": {
+      "pages": [
+        "Venusian Trident"
+      ],
+      "add": {
+        "OnFire": 150
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "ViolenceThrownProjectile": {
+      "pages": [
+        "Violence"
+      ],
+      "remove": [
+        "VulnerabilityHex"
+      ]
+    },
+    "VirulentWave": {
+      "pages": [
+        "Virulence"
+      ],
+      "add": {
+        "Plague": 240
+      }
+    },
+    "VisceraBeam": {
+      "pages": [
+        "Viscera"
+      ],
+      "remove": [
+        "Laceration"
+      ]
+    },
+    "VisceraBoom": {
+      "pages": [
+        "Viscera"
+      ],
+      "remove": [
+        "BurningBlood",
+        "Laceration"
+      ]
+    },
+    "VitriolicViperSpit": {
+      "pages": [
+        "Vitriolic Viper"
+      ],
+      "add": {
+        "SulphuricPoisoning": 60
+      }
+    },
+    "VoidBlast": {
+      "pages": [
+        "Voidragon"
+      ],
+      "remove": [
+        "WhisperingDeath"
+      ]
+    },
+    "VoidEssence": {
+      "pages": [
+        "Nadir"
+      ],
+      "remove": [
+        "Voidfrost"
+      ]
+    },
+    "VoidVortexProj": {
+      "pages": [
+        "Void Concentration Staff",
+        "Void Vortex"
+      ],
+      "remove": [
+        "AuricRebuke"
+      ]
+    },
+    "VolatileStarcore": {
+      "pages": [
+        "Helium Flash"
+      ],
+      "add": {
+        "Irradiated": 180
+      }
+    },
+    "VolcanicFireball": {
+      "pages": [
+        "Hellfire Flamberge"
+      ],
+      "add": {
+        "OnFire": 120
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "VolcanicFireballLarge": {
+      "pages": [
+        "Hellfire Flamberge"
+      ],
+      "add": {
+        "OnFire": 180
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "VolterionOrb": {
+      "pages": [
+        "Thunderstorm"
+      ],
+      "remove": [
+        "Electrified"
+      ]
+    },
+    "VolterionShot": {
+      "pages": [
+        "Thunderstorm"
+      ],
+      "remove": [
+        "Electrified"
+      ]
+    },
+    "VortexElementalBeam": {
+      "pages": [
+        "Elemental Ray"
+      ],
+      "add": {
+        "ElementalMix": 120
+      }
+    },
+    "VulcaniteLanceProj": {
+      "pages": [
+        "Vulcanite Lance"
+      ],
+      "add": {
+        "OnFire": 240
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "WaterLeechProj": {
+      "pages": [
+        "Parasitic Scepter"
+      ],
+      "add": {
+        "Irradiated": 240
+      }
+    },
+    "WhitewaterAura": {
+      "pages": [
+        "Brackish Flask"
+      ],
+      "remove": [
+        "RiptideDebuff",
+        "Wet"
+      ]
+    },
+    "WhitewaterSpear": {
+      "pages": [
+        "Brackish Flask"
+      ],
+      "remove": [
+        "Wet"
+      ]
+    },
+    "WrathwingSpear": {
+      "pages": [
+        "Wrathwing"
+      ],
+      "swap": {
+        "Dragonfire": "Daybreak"
+      }
+    },
+    "WyvernFeatherPurple": {
+      "pages": [
+        "Wyvern_s Call"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "WyvernProjectile": {
+      "pages": [
+        "Wyvern_s Call"
+      ],
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "YateveoBloomSpear": {
+      "pages": [
+        "Yateveo Bloom"
+      ],
+      "add": {
+        "Venom": 120
+      }
+    },
+    "YharimsCrystalBeam": {
+      "pages": [
+        "Yharim_s Crystal"
+      ],
+      "remove": [
+        "Dragonfire"
+      ]
+    },
+    "YharonMinionFireball": {
+      "pages": [
+        "Yharon_s Kindle Staff"
+      ],
+      "remove": [
+        "Dragonfire"
+      ]
+    }
+  },
+  "items": {
+    "AbsoluteZero": {
+      "pages": [
+        "Absolute Zero"
+      ],
+      "add": {
+        "Frostburn": 300,
+        "GlacialState": 60
+      },
+      "remove": [
+        "Frostburn2",
+        "Frozen"
+      ]
+    },
+    "AbyssBlade": {
+      "pages": [
+        "Abyss Blade"
+      ],
+      "add": {
+        "CrushDepth": 300
+      }
+    },
+    "Aestheticus": {
+      "pages": [
+        "Aestheticus"
+      ],
+      "add": {
+        "Vaporfied": 120
+      }
+    },
+    "Basher": {
+      "pages": [
+        "Basher"
+      ],
+      "add": {
+        "Irradiated": 300
+      }
+    },
+    "BlightedCleaver": {
+      "pages": [
+        "Tyrant Yharim_s Ultisword"
+      ],
+      "add": {
+        "Venom": 150,
+        "OnFire": 120
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "BrinyBaron": {
+      "pages": [
+        "Briny Baron"
+      ],
+      "remove": [
+        "CrushDepth"
+      ]
+    },
+    "Carnage": {
+      "pages": [
+        "Carnage"
+      ],
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "CrushsawCrasher": {
+      "pages": [
+        "Crushsaw Crasher"
+      ],
+      "add": {
+        "BrimstoneFlames": 180
+      },
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "DefiledGreatsword": {
+      "pages": [
+        "True Tyrant_s Ultisword"
+      ],
+      "add": {
+        "Venom": 150,
+        "OnFire": 180
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "DepthCrusher": {
+      "pages": [
+        "Depth Crusher"
+      ],
+      "add": {
+        "CrushDepth": 180
+      }
+    },
+    "DevilsDevastation": {
+      "pages": [
+        "Devil_s Devastation"
+      ],
+      "add": {
+        "ShadowFlame": {
+          "time": 150,
+          "crit": 450
+        },
+        "OnFire": {
+          "time": 300,
+          "crit": 900
+        }
+      }
+    },
+    "FlarefrostBlade": {
+      "pages": [
+        "Flarefrost Blade"
+      ],
+      "add": {
+        "OnFire": 180,
+        "Frostburn": 180
+      },
+      "remove": [
+        "Frostburn2",
+        "OnFire3"
+      ]
+    },
+    "ForbiddenOathblade": {
+      "pages": [
+        "Forbidden Oathblade"
+      ],
+      "add": {
+        "ShadowFlame": {
+          "time": 120,
+          "crit": 360
+        },
+        "OnFire": {
+          "time": 240,
+          "crit": 720
+        }
+      }
+    },
+    "GalactusBlade": {
+      "pages": [
+        "Galactus Blade"
+      ],
+      "add": {
+        "HolyFlames": 300
+      }
+    },
+    "Hellborn": {
+      "pages": [
+        "Hellborn"
+      ],
+      "add": {
+        "OnFire": 360
+      }
+    },
+    "HellfireFlamberge": {
+      "pages": [
+        "Hellfire Flamberge"
+      ],
+      "add": {
+        "OnFire": 300
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "Hellkite": {
+      "pages": [
+        "Hellkite"
+      ],
+      "add": {
+        "OnFire": 300
+      }
+    },
+    "Helstorm": {
+      "pages": [
+        "Helstorm"
+      ],
+      "add": {
+        "OnFire": 360
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "NeptunesBounty": {
+      "pages": [
+        "Neptune_s Bounty"
+      ],
+      "add": {
+        "CrushDepth": 300
+      }
+    },
+    "PerfectDark": {
+      "pages": [
+        "Perfect Dark"
+      ],
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "RedSun": {
+      "pages": [
+        "Red Sun"
+      ],
+      "add": {
+        "HolyFlames": 300
+      },
+      "remove": [
+        "Daybreak"
+      ]
+    },
+    "SolsticeClaymore": {
+      "pages": [
+        "Solstice Claymore"
+      ],
+      "add": {
+        "Daybreak": {
+          "time": 180,
+          "when": "day"
+        },
+        "Nightwither": {
+          "time": 180,
+          "when": "night"
+        }
+      }
+    },
+    "Swordsplosion": {
+      "pages": [
+        "Swordsplosion"
+      ],
+      "add": {
+        "BrimstoneFlames": 120,
+        "Frostburn": 120,
+        "HolyFlames": 120
+      }
+    },
+    "TacticiansTrumpCard": {
+      "pages": [
+        "Tactician_s Trump Card"
+      ],
+      "add": {
+        "Electrified": 180
+      }
+    },
+    "TheBurningSky": {
+      "pages": [
+        "The Burning Sky"
+      ],
+      "swap": {
+        "Dragonfire": "Daybreak"
+      }
+    },
+    "UltimusCleaver": {
+      "pages": [
+        "Ultimus Cleaver"
+      ],
+      "add": {
+        "OnFire": 360
+      },
+      "remove": [
+        "OnFire3"
+      ]
+    },
+    "VeinBurster": {
+      "pages": [
+        "Vein Burster"
+      ],
+      "remove": [
+        "BurningBlood"
+      ]
+    },
+    "Virulence": {
+      "pages": [
+        "Virulence"
+      ],
+      "add": {
+        "Plague": 240
+      }
+    }
+  }
+}

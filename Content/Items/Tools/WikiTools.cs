@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Items.Tools
         public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damageDone)
         {
             if (ContactDebuff >= 0)
-                target.AddBuff(ContactDebuff, 180);
+                target.AddBuff(ContactDebuff, 300);
         }
     }
 

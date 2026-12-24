@@ -431,6 +431,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
+            target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.ReactiveFlames>(), 120);
             if (Projectile.owner != Main.myPlayer || Projectile.ai[0] >= 4f)
                 return;
             Vector2 behind = target.Center + Projectile.velocity.SafeNormalize(Vector2.UnitX) * 300f;
@@ -524,7 +525,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
+            target.AddBuff(ModContent.BuffType<Nightwither>(), 420);
             Stick();
         }
 
@@ -570,7 +571,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
                     Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.PurpleTorch, 0f, 0f, 100, default, 1.6f).velocity *= 2f;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 420);
     }
 
     /// <summary>Noxling: falls, rushes at the nearest enemy, explodes into 4 Exo bolts (50%) and a 2 s black hole that pulls.</summary>

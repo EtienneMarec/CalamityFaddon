@@ -52,6 +52,9 @@ python tools/gen_plus_tooltips.py               # infobulle de Calamity++ ajout�
 python tools/gen_tooltips.py                    # infobulles du wiki reprises en Full Fandom quand seul le texte diffère (liste PAGES) -> WikiData/tooltips.json
 python tools/check_infoboxes.py                 # infobox de wiki/ / vraies valeurs du jeu (exportées par l'auto-test) -> reports/infoboxes.md
 python tools/check_drops.py                     # butin des pages d'objets / butin du jeu, par mode (après selftest.py --mode all) -> reports/drops.md
+python tools/selftest.py --mode M --debuffs     # tire avec chaque arme et note les debuffs infligés -> data/ingame_debuffs_<mode>.json
+python tools/check_debuffs.py                   # debuffs des pages / debuffs relevés en jeu, par mode -> reports/debuffs.md
+python tools/gen_debuffs.py                     # debuffs des armes de Calamity en Full Fandom (page, puis 2.0.1.005) -> WikiData/debuffs.json (-v : détail)
 python tools/check_sources.py                   # objets impossibles à obtenir en jeu (après selftest.py --mode all) -> reports/sources.md
 python tools/check_asset_paths.py               # chemins d'images et de sons du code qui ne mènent à aucun fichier
 python tools/showcase/record.py --scenes f.json # le jeu se lance et se filme seul (vidéos, GIF, revue visuelle) ; tools/showcase/README.md

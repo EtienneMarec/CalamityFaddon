@@ -3513,6 +3513,16 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Ultra Liquidator : cinq lames, puis d'autres venues des côtés ; Recitation of the Beast : six faux en cercle.
 - [ ] Vesuvius : pluie d'astéroïdes, clic droit = éventail depuis le bâton ; buff Molten en touchant ; Vehemence : Demon Flames 30 s.
 
+## 304. Debuffs des armes (Full Fandom)
+
+`/wikigive Winter's Fury, Hydraulic Volt Crasher, Wrathwing, Absolute Zero, Regulus Riot, Mirror Blade`
+`/wikigive Phototerminator, Prism Destroyer, Endentant Bow, Elemental Eruption`
+
+- [ ] Winter's Fury et Absolute Zero : Frostburn et Glacial State (ennemi figé un instant), plus de Frostbite.
+- [ ] Hydraulic Volt Crasher : Electrified ; Wrathwing : Daybroken ; Regulus Riot : Ancient Astral Blight (particules jaunes et violettes).
+- [ ] Mirror Blade : plus de Crush Depth.
+- [ ] Phototerminator, Prism Destroyer, Endentant Bow, Elemental Eruption : pas d'erreur, les ennemis brûlent (deux modes).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

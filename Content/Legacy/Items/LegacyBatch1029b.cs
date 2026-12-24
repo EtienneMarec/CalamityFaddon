@@ -62,14 +62,14 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
         public override void OnHitNPC(Projectile projectile, NPC target, NPC.HitInfo hit, int damageDone)
         {
             if (Midas)
-                target.AddBuff(BuffID.Midas, 600);
+                target.AddBuff(BuffID.Midas, 300);
         }
     }
 }
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Bittercold Staff.txt — spray of 2 to 5 homing ice spikes (Frostburn 3 s).</summary>
+    /// <summary>Wiki: Bittercold Staff.txt — spray of 2 to 5 homing ice spikes (Frostburn 4 s).</summary>
     public class BittercoldStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Bittercold Staff ice spike: seeks nearby enemies, Frostburn 3 s, shatters on contact.</summary>
+    /// <summary>Bittercold Staff ice spike: seeks nearby enemies, Frostburn 4 s, shatters on contact.</summary>
     public class IceSpike : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/IceRain";
@@ -144,6 +144,6 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, DustID.IceTorch);
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Frostburn, 180);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Frostburn, 240);
     }
 }

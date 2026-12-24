@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         }
     }
 
-    /// <summary>Phototerminator beam: goes through 5 blocks, pierces enemies, Holy Flames 5 s.</summary>
+    /// <summary>Phototerminator beam: goes through 5 blocks, pierces enemies; Nightclear, Holy Flames and Evercold 5 s.</summary>
     public class PhotoBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -292,10 +292,17 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
                 Dust.NewDustPerfect(Projectile.Center, DustID.WhiteTorch, Projectile.velocity * 0.1f, 100, new Color(255, 250, 220), 1.6f).noGravity = true;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.Nightclear>(), 300);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Inflict(target);
+
+        internal static void Inflict(NPC target)
+        {
+            target.AddBuff(ModContent.BuffType<Buffs.Nightclear>(), 300);
+            target.AddBuff(ModContent.BuffType<HolyFlames>(), 300);
+            target.AddBuff(ModContent.BuffType<Buffs.Evercold>(), 300);
+        }
     }
 
-    /// <summary>Phototerminator spark: homing.</summary>
+    /// <summary>Phototerminator spark: homing, same debuffs as the beam.</summary>
     public class PhotoSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -316,6 +323,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
             if (!Main.dedServ)
                 Dust.NewDustPerfect(Projectile.Center, DustID.YellowTorch, Vector2.Zero, 100, default, 1.1f).noGravity = true;
         }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => PhotoBeam.Inflict(target);
     }
 
     /// <summary>Sandstorm sand shot: bursts in 50 px (50%), Slow 2 s; does not place sand.</summary>
@@ -488,10 +497,14 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
 
         public override Color? GetAlpha(Color lightColor) => Main.DiscoColor with { A = 200 };
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Daybroken>(), 150);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<Daybroken>(), 150);
+            target.AddBuff(ModContent.BuffType<Nightwither>(), 150);
+        }
     }
 
-    /// <summary>Thrown sword: returns; Daybroken 5 s; stealthy: 20 arrows rush at the enemy hit (200%).</summary>
+    /// <summary>Thrown sword: returns; Daybroken and Moon Burnt 5 s; stealthy: 20 arrows rush at the enemy hit (200%).</summary>
     public class ThrownPrismSword : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/PrismDestroyer";
@@ -523,6 +536,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             target.AddBuff(ModContent.BuffType<Daybroken>(), 300);
+            target.AddBuff(ModContent.BuffType<Nightwither>(), 300);
             if (!Projectile.Calamity().stealthStrike || Projectile.owner != Main.myPlayer || Projectile.localAI[0] == 1f)
                 return;
             Projectile.localAI[0] = 1f;

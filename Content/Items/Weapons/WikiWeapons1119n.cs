@@ -391,7 +391,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override Color? GetAlpha(Color lightColor) => new Color(90, 50, 120);
     }
 
-    /// <summary>Prominence shot: ai[0] = 0 nebula laser (straight), 1 homing divine spear; Embers of Duality 1 s.</summary>
+    /// <summary>Prominence shot: ai[0] = 0 nebula laser (straight), 1 homing divine spear; Embers of Duality 1 s. ai[1] = 1: Chrononimbus flame, God Slayer Inferno 2.5 s instead.</summary>
     public class CelestialStormShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -415,7 +415,13 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
                 Dust.NewDustPerfect(Projectile.Center, Projectile.ai[0] == 1f ? DustID.GoldFlame : DustID.PinkTorch, Vector2.Zero, 100, default, 1.3f).noGravity = true;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 60);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (Projectile.ai[1] == 1f)
+                target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 150);
+            else
+                target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 60);
+        }
     }
 
     /// <summary>Chrononimbus celestial blade: Astral Infection 5 s, Embers of Duality; a hit calls 2 flames from off-screen (30%).</summary>
@@ -448,7 +454,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
             {
                 Vector2 from = target.Center + Main.rand.NextVector2CircularEdge(1f, 1f) * 800f;
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), from, (target.Center - from).SafeNormalize(Vector2.UnitY) * 16f, ModContent.ProjectileType<CelestialStormShot>(),
-                    (int)(Projectile.damage * 0.3f), 0f, Projectile.owner, 1f);
+                    (int)(Projectile.damage * 0.3f), 0f, Projectile.owner, 1f, 1f);
             }
         }
     }
@@ -575,7 +581,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 120);
     }
 
-    /// <summary>Galactica Comet: God Slayer Inferno 3 s.</summary>
+    /// <summary>Galactica Comet: God Slayer Inferno 5 s.</summary>
     public class GalacticaComet : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/GalacticaComet";
@@ -592,6 +598,6 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
 
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() - MathHelper.PiOver2;
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 180);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 300);
     }
 }
