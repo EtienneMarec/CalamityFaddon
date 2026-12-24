@@ -29,6 +29,9 @@ The '''Viruling''' is a [[Hardmode]] [[enemy]] that spawns in the [[Jungle]] sur
 == Tips ==
 *The Viruling cannot fire any projectiles, so any non-melee attacks are useful for killing it.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Acid Venom|Venom]].
+
 == Trivia ==
 *It appears to be a [[Derpling]] afflicted with the plague, although its behavior has changed as a result.
 **The Plague also seems to have made it much more machine-like.

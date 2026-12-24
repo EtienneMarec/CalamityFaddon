@@ -3630,6 +3630,15 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Exo Box (deux modes) : Shift gauche double la vitesse du fauteuil, Shift droit la divise par deux.
 - [ ] Full Fandom, Hadal Stew : 120 PV, 150 mana, Well Fed 60 minutes, 50 s de Potion Sickness.
 
+## 316. Immunités, réduction de dégâts et autres champs des fiches
+
+`/wikigive Bloodworm, War Arrow, Zerg Potion, Riptide, Reactive Pickaxe`
+
+- [ ] Full Fandom : Zerg Potion 10 min, Riptide qui revient après ~4 s et va moins loin. Calamity++ : 7 min, valeurs de Calamity.
+- [ ] Deux modes : War Arrow jamais consommée ; Reactive Pickaxe mine 10 blocs plus loin.
+- [ ] Full Fandom : un Aero Slime ne s'empoisonne pas (Poisoned) ; un Giant Clam encaisse 30 % de dégâts en moins.
+- [ ] Deux modes : armes du mod à attaque automatique (Hemorr-Rang, Infernum Kris, Snowgrave) : bouton maintenu = elles continuent.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

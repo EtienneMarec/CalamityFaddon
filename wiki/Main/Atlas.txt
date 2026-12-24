@@ -46,6 +46,7 @@
 If the [[Lunatic Cultist]] is defeated but [[Astral Deus]] has not yet been defeated in the current world, Atlases will spawn three times as often.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *Using a [[Cobalt Shield]] and its upgrades completely nullifies the uppercut's knockback.
 *There is a 1 in 1000 chance that the uppercut attack will knock the player about 3 times farther away.
 

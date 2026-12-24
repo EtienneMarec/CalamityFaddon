@@ -3,7 +3,7 @@
 | type2 = Crafting material
 | damagetype = Melee
 | damage = {{mode|107|222}}
-| reach = 35
+| reach = {{mode|35|40}}
 | attduration = {{infinity}}
 | knockback = 7
 | use = 20

@@ -131,6 +131,7 @@ If Astrum Aureus is alive when it becomes daytime, it will enrage, drastically i
 *[[Astral Crate]]s will contain [[Aureus Cell]]s, [[Astral Injection]]s, [[Gravity Normalizer Potion]]s, and several items dropped by Astral Infection enemies.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]] and it has 10% damage reduction.
 *Be careful straying too far from it (such as flying too high altitudes), as Astrum Aureus will despawn if it cannot teleport to the player.
 
 == Tips ==

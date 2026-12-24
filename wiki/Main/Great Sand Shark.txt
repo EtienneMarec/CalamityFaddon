@@ -86,6 +86,7 @@ Upon defeat, it will dive down once more and then leap into the air at the playe
 |}
 
 ==Notes==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *All Sand Shark [[tgc:Sand Sharks|alternate variants]] will also count towards spawning the Great Sand Shark, including [[Fusion Feeder]]s.
 
 ==Trivia==

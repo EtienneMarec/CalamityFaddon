@@ -35,6 +35,10 @@
 The '''Acid Eel''' is a [[Pre-Hardmode]] [[enemy]] that spawns during the [[Acid Rain]] [[event]]. They patrol the sea’s shallow waters and charge horizontally into the player in high speeds, however they are stationary on land.
 
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 {{Master Template Characters
 | show-main = yes
 | show-event = yes

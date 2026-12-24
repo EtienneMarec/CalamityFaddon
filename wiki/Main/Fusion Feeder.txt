@@ -33,6 +33,7 @@
 The '''Fusion Feeder''' is a [[Hardmode]] [[enemy]] which spawns in the [[Desert]] [[Astral Infection]] [[biome]]. It is the Astral variant of [[Sand Shark]], although unlike Sand Sharks it is unable to swim freely through blocks nor lunge at the player through them. Instead, it crawls along the tops of blocks or submerges shallowly, about 1 block deep, to approach the player. It is able to swim and lunge at the player if it is within a body of [[water]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *Killing Fusion Feeders will count toward spawning the [[Great Sand Shark]] after [[Plantera]] has been defeated.
 {{-}}
 {{Master Template Characters

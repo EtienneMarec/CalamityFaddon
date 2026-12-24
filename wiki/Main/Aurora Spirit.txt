@@ -35,6 +35,10 @@
 The '''Aurora Spirit''' is a [[Hardmode]] [[enemy]] that spawns in the [[Snow biome]]. They charge around at high speeds and attempt to ram the player for high damage, and once they leave a small area around the player, they turn to charge back again.
 
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Exo Freeze]] or [[Glacial State]].
+
 {{Master Template Characters
 | show-main = yes
 | show-hardmode = yes

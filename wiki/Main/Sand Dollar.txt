@@ -8,7 +8,7 @@
 | use = 14
 | tooltip = {{mode|Stacks up to 2<br/>Stealth strikes throw 2 long ranged sand dollars that explode into coral shards on enemy hits|<br/>Throws up to 2 returning sand dollars<br/>Stealth strikes throw 2 long ranged sand dollars that explode into coral shards on enemy hits}}
 | rare = 2
-| stack = 2
+| stack = {{mode|2|1}}
 | buy = {{value|0|1}}
 | sell = {{value|0|0|20}}
 | proj = Small Coral.png

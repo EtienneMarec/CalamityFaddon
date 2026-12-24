@@ -21,6 +21,10 @@
 
 '''Sea Floaties''' are [[Pre-Hardmode]] [[Enemies]] that spawn in the [[Sunken Sea]] [[biome]] that crawl along the seafloor and never chase the player. Upon being hit, they will swim through blocks and escape.
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Eutrophication]].
+
 {{Master Template Characters
 | show-main = yes
 | show-common = yes

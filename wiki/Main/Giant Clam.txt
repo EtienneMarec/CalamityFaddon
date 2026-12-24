@@ -65,6 +65,9 @@ It can be detected with the [[Lifeform Analyzer]].
 | align = center |{{item|mode=table|Clam}}
 |}
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Slow|Slow]] and it has no damage reduction.
+
 == Trivia ==
 *The  debuff, '''Clamity'''<nowiki/>'s name is a portmanteau of the word "clam" and the mod's title, "Calamity."
 *The Giant Clam has a [[Draedon's Logs#Sunken Sea|Draedon's Log]] entry dedicated to it that can be found in the [[Sunken Sea Bio-center Lab]].

@@ -191,6 +191,7 @@ The Aquatic Scourge enrages outside the [[Ocean]] and Sulphurous Sea, greatly in
 ***In addition, the pierce on the explosion is updated to 2 once it hits a segment.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
 *The player is allowed to use a [[Magic Mirror]] or [[Recall Potion]] if Aquatic Scourge is passive.
 *Aquatic Scourge, like [[Desert Scourge]] and [[The Leviathan]], can drop fishing items rewarded by the [[Angler]] for completing his quests.
 *All of the Aquatic Scourge's loot will spawn at the nearest segment with the exception of the [[Sulphurous Sand]] and [[Heart]]s, which will always spawn at the head.

@@ -6,7 +6,7 @@
 |use = 17
 |consumable = yes
 |buff = Astral Injection (buff) | bufflink = no
-|duration = 5 seconds
+|duration = {{mode|5 seconds|6 seconds}}
 |bufftip = Extreme mana recovery
 |debuff = Mana Sickness
 |debuffduration = 3 seconds

@@ -41,6 +41,9 @@ The '''Ice Clasper''' is an uncommon [[Hardmode]] [[enemy]] that spawns in the [
 
 It can be detected with the [[Lifeform Analyzer]].
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Exo Freeze]] or [[Glacial State]].
+
 == Trivia ==
 *It appears to be an ice version of the [[Corruptor]] in both appearance and attacks, though Ice Claspers are faster and have the ability to travel through tiles.
 {{-}}

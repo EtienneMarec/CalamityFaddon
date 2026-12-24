@@ -244,6 +244,7 @@ It becomes enraged if the player leaves the Desert [[biome]] or the underground,
 {{ajax|List of resisted grenades|head=Resisted grenades|width=30%}}
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
 *Desert Scourge, along with [[The Leviathan]] and the [[Aquatic Scourge]], can drop items rewarded by the Angler for completing his quests.
 *All of the Desert Scourge's loot will spawn at the nearest segment, with the exception of the [[Sand Block]]s and [[Heart]]s, which will always spawn at the head.
 

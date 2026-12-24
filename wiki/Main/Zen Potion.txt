@@ -7,7 +7,7 @@
 | consumable = yes
 | rare = 4
 | buff = Zen | bufflink = no
-| duration = 15 minutes
+| duration = {{mode|15 minutes|12 minutes}}
 | bufftip = Spawn rates are reduced
 | sell = {{value|0|0|40}}
 }}

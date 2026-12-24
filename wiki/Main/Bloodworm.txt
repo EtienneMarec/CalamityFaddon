@@ -2,14 +2,14 @@
 |{{item infobox
 | type = Bait
 | type2 = Summoning
-| bait = 2200
+| bait = {{mode|2200|50}}
 | rare = 13
 | use = 14
 | auto = yes
 | consumable = yes
 | buy = {{value|2}}
 | sell = No value
-| stack = 20
+| stack = {{mode|20|9999}}
 }}
 |{{npc infobox | boxwidth=21em
 | type = Critter

@@ -8,8 +8,8 @@
 | sell = {{value|0|16}}
 | stack = 1
 | auto = yes
-| reach = 26.25
-| attduration = 7 seconds
+| reach = {{mode|26.25|30}}
+| attduration = {{mode|7 seconds|Infinite}}
 | tooltip = {{mode|Explodes on enemy hits<br/>A very agile yoyo|<br/>Reach: 30 tiles<br/>Speed: 40<br/>Infinite throw duration<br/>Explodes on enemy hits}}
 | debuff=On Fire!
 | debufftip = Slowly losing life

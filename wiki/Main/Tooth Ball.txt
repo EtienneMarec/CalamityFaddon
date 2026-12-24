@@ -12,7 +12,7 @@
 | knockback = 2.5
 | velocity = 16
 | auto = yes
-| stack = 9999
+| stack = {{mode|9999|1}}
 | proj = Crimson Nimbus Cloud.gif
 | projcaption = Crimson Nimbus Cloud
 | proj2 = Crimson Nimbus.gif

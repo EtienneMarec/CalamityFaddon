@@ -203,6 +203,7 @@ The Hive Mind enrages in the Crimson biome, which greatly reduces its burrowing 
 It was initially unrated due to a hacked verification before being verified and formerly published by Satcho (Trollfacedash in-game). The level has now been moved to Exenity's account after DaMeister verified an official update. Its level ID is 25610878, and it has literally nothing to do with this.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
 *During phase 1, The Hive Mind won't die while burrowing until it fully emerges.
 *During phase 2, The Hive Mind won't deal contact damage while it is teleporting and not fully opaque, but it can still die.
 *During the non-existent phase 3, The Hive Mind won't die.

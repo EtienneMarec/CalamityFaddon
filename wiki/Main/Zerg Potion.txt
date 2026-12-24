@@ -7,7 +7,7 @@
 | consumable = yes
 | rare = 4
 | buff = Zerg | bufflink = no
-| duration = 10 minutes
+| duration = {{mode|10 minutes|7 minutes}}
 | bufftip = Spawn rates are boosted
 | sell = {{value|0|0|40}}
 }}

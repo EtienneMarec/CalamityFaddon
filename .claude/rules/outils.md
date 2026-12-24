@@ -51,6 +51,8 @@ python tools/check_tooltips.py                  # infobulles de wiki/ / infobull
 python tools/gen_plus_tooltips.py               # infobulle de Calamity++ ajoutée aux pages qui ne donnent que celle de Full Fandom (--write) ; après selftest --mode all
 python tools/gen_tooltips.py                    # infobulles du wiki reprises en Full Fandom quand seul le texte diffère (liste PAGES) -> WikiData/tooltips.json
 python tools/check_infoboxes.py                 # infobox de wiki/ / vraies valeurs du jeu (exportées par l'auto-test) -> reports/infoboxes.md
+python tools/check_fields.py                    # autres champs des infobox (auto, pile, durée, yoyos, pioche, immunités, DR) / jeu -> reports/fields.md
+python tools/gen_fields.py                      # ces champs -> WikiData/fields.json (WikiFields.cs ; après selftest.py)
 python tools/check_drops.py                     # butin des pages d'objets / butin du jeu, par mode (après selftest.py --mode all) -> reports/drops.md
 python tools/selftest.py --mode M --debuffs     # tire avec chaque arme et note les debuffs infligés -> data/ingame_debuffs_<mode>.json
 python tools/check_debuffs.py                   # debuffs des pages / debuffs relevés en jeu, par mode -> reports/debuffs.md

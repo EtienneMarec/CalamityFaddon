@@ -8,7 +8,7 @@
 | auto = yes
 | tooltip = Stealth strikes last longer and summon petals on enemy hits
 | hardmode = yes
-| stack = 9999
+| stack = {{mode|9999|1}}
 | rare = 4
 | sell = {{value|0|0|2|40}}
 | consumable = true

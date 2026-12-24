@@ -8,7 +8,7 @@
 | knockback = 1
 | tooltip = {{mode|Throws a burning dagger that starts spinning after travelling a short distance, inflicting additional damage while spinning<br/>Stealth strikes cause the dagger to be engulfed in flames, exploding on contact with walls and enemies|<br/>Rapidly throws burning daggers<br/>Stealth strikes engulf the dagger in flames, exploding when hitting walls and enemies}}
 | velocity = 15
-| stack = 9999
+| stack = {{mode|9999|1}}
 | rare = 3
 | sell = {{value|0|0|1}}
 | debuff = On Fire!

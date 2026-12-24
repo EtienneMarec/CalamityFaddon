@@ -6,8 +6,8 @@
 | auto = yes
 | knockback = 1
 | stack = 1
-| reach = 13.75
-| attduration = 3.75 seconds
+| reach = {{mode|13.75|18}}
+| attduration = {{mode|3.75 seconds|18 seconds}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | tooltip = {{mode|Sprays a spiral of aqua streams in random directions<br/>A very agile yoyo|<br/>Reach: 18 tiles<br/>Speed: 25<br/>Duration: 18 seconds<br/>Sprays a spiral of aqua streams}}

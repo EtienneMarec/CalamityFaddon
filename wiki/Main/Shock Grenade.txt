@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Weapon
 | type2 = Crafting material
-| stack = 9999
+| stack = {{mode|9999|1}}
 | auto = yes
 | damagetype = Spy
 | damage = {{mode|90|240}}

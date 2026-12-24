@@ -43,6 +43,7 @@ The '''Plaguebringer''' (Japanese: 疫病をもたらす者 ''Ekibyō o motarasu
 If a Plaguebringer fights while in honey for 5 seconds in a row, it will become “neutralized” and stop attacking. It will hover near the player while invulnerable for a few seconds, then fly away after dropping its loot.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Acid Venom|Venom]] and it has no damage reduction.
 *It can often take unsuspecting players by surprise, due to its ability to fly through walls.
 *The Plaguebringer can be forewarned by its generic Boss Roar effect and a [[Boss Health Bar|Boss health bar]] appearing.
 *Fighting a Plaguebringer or even the Plaguebringer Goliath in a Bee Hive will make the fights immensely easier.

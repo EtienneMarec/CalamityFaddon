@@ -8,7 +8,7 @@
 | use = 10
 | knockback = 2
 | velocity = 25
-| stack = 9999
+| stack = {{mode|9999|1}}
 | rare = 3
 | sell = {{value|0|0|0|60}}
 | proj = Sticky Feather.png

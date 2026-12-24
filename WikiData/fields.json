@@ -1,0 +1,1741 @@
+{
+ "items": {
+  "CalamityFandom/AdrenalineoftheGods": {
+   "stack": 1
+  },
+  "CalamityFandom/AergianTechnistaff": {
+   "auto": true
+  },
+  "CalamityFandom/ApocalypticOre": {
+   "minPick": 100
+  },
+  "CalamityFandom/ArchitectWhirlhammer": {
+   "stack": 9999
+  },
+  "CalamityFandom/AspectoftheEnd": {
+   "auto": false
+  },
+  "CalamityFandom/AstralAxe": {
+   "tileBoost": 3
+  },
+  "CalamityFandom/BadApple": {
+   "auto": true
+  },
+  "CalamityFandom/BagelNuts": {
+   "stack": 1
+  },
+  "CalamityFandom/BouncySpikyBall": {
+   "auto": true
+  },
+  "CalamityFandom/Breakthrough": {
+   "auto": false
+  },
+  "CalamityFandom/Chemicircle": {
+   "reach": 32.0
+  },
+  "CalamityFandom/Chez": {
+   "stack": 1
+  },
+  "CalamityFandom/CirnogenicStaff": {
+   "auto": true
+  },
+  "CalamityFandom/Cirrhotipede": {
+   "auto": true
+  },
+  "CalamityFandom/ConsequencesofPower": {
+   "auto": true
+  },
+  "CalamityFandom/CookieBunny": {
+   "stack": 1
+  },
+  "CalamityFandom/CosmiliteSlag": {
+   "minPick": 225
+  },
+  "CalamityFandom/DarkEnergyStaff": {
+   "auto": true
+  },
+  "CalamityFandom/DemonPotion": {
+   "stack": 1
+  },
+  "CalamityFandom/DustBunny": {
+   "stack": 1
+  },
+  "CalamityFandom/EarthenClicker": {
+   "auto": true
+  },
+  "CalamityFandom/EverInk": {
+   "stack": 1
+  },
+  "CalamityFandom/ExpiredMedication": {
+   "stack": 1
+  },
+  "CalamityFandom/EyeOfArchitectory": {
+   "stack": 9999
+  },
+  "CalamityFandom/EyeofLight": {
+   "auto": true
+  },
+  "CalamityFandom/FakenadoStaff": {
+   "auto": true
+  },
+  "CalamityFandom/FlahiumSlag": {
+   "minPick": 250
+  },
+  "CalamityFandom/FractureStaff": {
+   "auto": true
+  },
+  "CalamityFandom/FrigidBar": {
+   "stack": 999
+  },
+  "CalamityFandom/GammaRayBurst": {
+   "reach": 35.0
+  },
+  "CalamityFandom/GemofExodygen": {
+   "heal": 50,
+   "healMana": 50
+  },
+  "CalamityFandom/GlitteringAstralEye": {
+   "stack": 9999
+  },
+  "CalamityFandom/GuardiansWrath": {
+   "auto": false
+  },
+  "CalamityFandom/Gusthammer": {
+   "tileBoost": 1
+  },
+  "CalamityFandom/HamPie": {
+   "stack": 1
+  },
+  "CalamityFandom/HemorrRang": {
+   "auto": true
+  },
+  "CalamityFandom/HiScanCamera": {
+   "auto": true
+  },
+  "CalamityFandom/HolyMackerelStaff": {
+   "auto": true
+  },
+  "CalamityFandom/HoneyCoolingCell": {
+   "stack": 1
+  },
+  "CalamityFandom/IllucenicEye": {
+   "stack": 9999
+  },
+  "CalamityFandom/ImpactAdjuster": {
+   "tileBoost": 2
+  },
+  "CalamityFandom/InfernumKris": {
+   "auto": true
+  },
+  "CalamityFandom/JOOZ": {
+   "stack": 1
+  },
+  "CalamityFandom/JetEngine": {
+   "auto": true
+  },
+  "CalamityFandom/Juzie": {
+   "stack": 1
+  },
+  "CalamityFandom/KEX": {
+   "stack": 1
+  },
+  "CalamityFandom/LithosPickaxe": {
+   "tileBoost": 2
+  },
+  "CalamityFandom/MagmaBooster": {
+   "stack": 1
+  },
+  "CalamityFandom/MagnicCircularity": {
+   "reach": 44.0
+  },
+  "CalamityFandom/MediocreMatter": {
+   "research": 1
+  },
+  "CalamityFandom/NatrisodicCluster": {
+   "minPick": 350
+  },
+  "CalamityFandom/NeuralWhipperSnapper": {
+   "auto": true
+  },
+  "CalamityFandom/NocturnalOdyssey": {
+   "auto": true
+  },
+  "CalamityFandom/OvergrownGravel": {
+   "minPick": 300
+  },
+  "CalamityFandom/PotatoCat": {
+   "stack": 1
+  },
+  "CalamityFandom/PrismDestroyer": {
+   "auto": true
+  },
+  "CalamityFandom/ProfanedWhiplash": {
+   "auto": true
+  },
+  "CalamityFandom/QuadlensStaff": {
+   "auto": true
+  },
+  "CalamityFandom/RageoftheCosmos": {
+   "stack": 1
+  },
+  "CalamityFandom/RampartofDeicide": {
+   "stack": 11
+  },
+  "CalamityFandom/ReactivePickaxe": {
+   "tileBoost": 10
+  },
+  "CalamityFandom/Romulus": {
+   "fish": 20
+  },
+  "CalamityFandom/SAUS": {
+   "stack": 1
+  },
+  "CalamityFandom/SmoothSkylacStone": {
+   "minPick": 250
+  },
+  "CalamityFandom/Snowgrave": {
+   "auto": true
+  },
+  "CalamityFandom/StaminaoftheVengeful": {
+   "stack": 1
+  },
+  "CalamityFandom/StickySpikyBall": {
+   "auto": true
+  },
+  "CalamityFandom/StiriaticOre": {
+   "minPick": 325
+  },
+  "CalamityFandom/Sunwitch": {
+   "stack": 1
+  },
+  "CalamityFandom/SupremeOnyxDrill": {
+   "tileBoost": 20
+  },
+  "CalamityFandom/Tenebris": {
+   "minPick": 200
+  },
+  "CalamityFandom/TerreyeStaff": {
+   "auto": true
+  },
+  "CalamityFandom/TheDreamingGhost": {
+   "auto": true
+  },
+  "CalamityFandom/TheInsacredTexts": {
+   "auto": true
+  },
+  "CalamityFandom/TheOtherside": {
+   "auto": false
+  },
+  "CalamityFandom/TwistedNetheriteScythe": {
+   "auto": false
+  },
+  "CalamityFandom/ViridVangar": {
+   "auto": true
+  },
+  "CalamityFandom/Vitreomance": {
+   "auto": true
+  },
+  "CalamityFandom/WarArrow": {
+   "stack": 1,
+   "consumable": false
+  },
+  "CalamityFandom/Windslasher": {
+   "tileBoost": 1
+  },
+  "CalamityFandom/WrathoftheCosmos": {
+   "auto": true
+  },
+  "CalamityFandom/WrathoftheDragons": {
+   "auto": true
+  },
+  "CalamityFandom/WrathoftheEldritch": {
+   "auto": true
+  },
+  "CalamityFandom/YashBrowns": {
+   "stack": 1
+  },
+  "CalamityMod/AirSpinner": {
+   "reach": 18.75,
+   "spin": 4.0
+  },
+  "CalamityMod/Aorta": {
+   "reach": 16.25,
+   "spin": 5.5
+  },
+  "CalamityMod/AshenSlab": {
+   "minPick": 180
+  },
+  "CalamityMod/AstralBeaconItem": {
+   "minPick": 200
+  },
+  "CalamityMod/AtlasMunitionsBeacon": {
+   "auto": false
+  },
+  "CalamityMod/AureusCell": {
+   "healMana": 200,
+   "buffTime": 21600
+  },
+  "CalamityMod/BloodwormItem": {
+   "bait": 2200,
+   "stack": 20
+  },
+  "CalamityMod/BoundingPotion": {
+   "buffTime": 18000
+  },
+  "CalamityMod/CalciumPotion": {
+   "buffTime": 54000
+  },
+  "CalamityMod/CeaselessHungerPotion": {
+   "buffTime": 600
+  },
+  "CalamityMod/DeliciousMeat": {
+   "stack": 999
+  },
+  "CalamityMod/FaultLine": {
+   "reach": 26.25,
+   "spin": 7.0
+  },
+  "CalamityMod/FlakToxicannon": {
+   "auto": true
+  },
+  "CalamityMod/FlowersOfMortality": {
+   "auto": true
+  },
+  "CalamityMod/MartianDistressRemote": {
+   "stack": 1
+  },
+  "CalamityMod/NightmareFuel": {
+   "stack": 999
+  },
+  "CalamityMod/Ozzathoth": {
+   "reach": 43.75
+  },
+  "CalamityMod/PerennialOre": {
+   "minPick": 180
+  },
+  "CalamityMod/ProfanedCrystal": {
+   "minPick": 225
+  },
+  "CalamityMod/Quagmire": {
+   "reach": 25.0,
+   "spin": 12.0
+  },
+  "CalamityMod/Riptide": {
+   "reach": 13.75,
+   "spin": 3.75
+  },
+  "CalamityMod/Rock": {
+   "stack": 1
+  },
+  "CalamityMod/Shimmerspark": {
+   "reach": 21.875,
+   "spin": 8.0
+  },
+  "CalamityMod/SoaringPotion": {
+   "buffTime": 21600
+  },
+  "CalamityMod/StormRuler": {
+   "auto": false
+  },
+  "CalamityMod/SulphurousGrabber": {
+   "reach": 21.875
+  },
+  "CalamityMod/SulphurskinPotion": {
+   "buffTime": 7200
+  },
+  "CalamityMod/TheGodsGambit": {
+   "reach": 20.0
+  },
+  "CalamityMod/TheMicrowave": {
+   "reach": 28.25
+  },
+  "CalamityMod/WitherBlossomsStaff": {
+   "auto": true
+  },
+  "CalamityMod/WulfrumDiggingTurtle": {
+   "research": 1
+  },
+  "CalamityMod/YinYo": {
+   "reach": 21.875,
+   "spin": 7.0
+  },
+  "CalamityMod/ZenPotion": {
+   "buffTime": 54000
+  },
+  "CalamityMod/ZergPotion": {
+   "buffTime": 36000
+  }
+ },
+ "npcs": {
+  "CalamityFandom/AquaticParasite": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ArsenousSlime": {
+   "immune": [
+    "Plague",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/Asura": {
+   "dr": 0.1,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/AuricSlime": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/BananaClown": {
+   "immune": [
+    "Abyssal Flames",
+    "Brimstone Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Barocrab": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Barocraw": {
+   "immune": [
+    "Crush Depth"
+   ]
+  },
+  "CalamityFandom/BlightedEye": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Blockhound": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/BoarCat": {
+   "immune": [
+    "Confused",
+    "Cursed Inferno",
+    "Kami Flu",
+    "Poisoned",
+    "Venom"
+   ]
+  },
+  "CalamityFandom/CharmGar": {
+   "dr": 0.25,
+   "immune": [
+    "Brimstone Flames",
+    "Burning Blood",
+    "Confused",
+    "Crush Depth"
+   ]
+  },
+  "CalamityFandom/ChasmBeast": {
+   "immune": [
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Cinderlamitas": {
+   "dr": 0.15,
+   "immune": [
+    "Confused",
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/ClockworkBat": {
+   "immune": [
+    "Brimstone Flames",
+    "Kami Flu",
+    "On Fire"
+   ]
+  },
+  "CalamityFandom/CosmiliteSlime": {
+   "immune": [
+    "God Slayer Inferno",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/CrimsonKaiju": {
+   "immune": [
+    "Confused",
+    "Eutrophication",
+    "Exo Freeze",
+    "Galvanic Corrosion",
+    "Pearl Aura",
+    "Temporal Sadness",
+    "Time Distortion"
+   ]
+  },
+  "CalamityFandom/CuboidCurse": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/CyberDraedon": {
+   "dr": 0.1
+  },
+  "CalamityFandom/DeathSlime": {
+   "immune": [
+    "Kami Flu",
+    "Moon Burnt",
+    "Whispering Death"
+   ]
+  },
+  "CalamityFandom/DepressedCephalopod": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/DestroyerofSanity": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityFandom/DivinerValkyrie": {
+   "dr": 0.1
+  },
+  "CalamityFandom/EnchantedJellyfish": {
+   "immune": [
+    "Evercold",
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityFandom/Everquartz": {
+   "dr": 0.05,
+   "immune": [
+    "Confused",
+    "Holy Flames",
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityFandom/EvilAnimatronic": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoArmada": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoCube": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoLandmaster": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoMine": {
+   "immune": [
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoObelisk": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoSentry": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ExoSphere": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Exoquartz": {
+   "dr": 0.15,
+   "immune": [
+    "Confused",
+    "Holy Flames",
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityFandom/FamineSlime": {
+   "immune": [
+    "Irradiated",
+    "Kami Flu",
+    "Plague",
+    "Poisoned",
+    "Sulphuric Poisoning",
+    "Venom"
+   ]
+  },
+  "CalamityFandom/FloatingBiomass": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Frigidemon": {
+   "immune": [
+    "Frostburn",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/FrostHog": {
+   "immune": [
+    "Confused",
+    "Exo Freeze",
+    "Frostburn",
+    "Glacial State",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/FrostImp": {
+   "immune": [
+    "Frostburn",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/GildedSpirit": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/GlacialSlime": {
+   "dr": 0.1,
+   "immune": [
+    "Confused",
+    "Frostburn",
+    "Frozen",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Glitch": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/Glowflies": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/GrandThunderCnidrion": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/HeavenlyOgsculite": {
+   "dr": 0.3,
+   "immune": [
+    "Confused",
+    "Kami Flu",
+    "Vulnerability Hex"
+   ]
+  },
+  "CalamityFandom/Hyperfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/IlluminalCrystalfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/KingOfConstellationsTenryu": {
+   "immune": [
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityFandom/LavaSquid": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/LifeSlime": {
+   "immune": [
+    "Frostburn",
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/Lizard": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/MagnetostormShuttle": {
+   "dr": 0.15,
+   "immune": [
+    "Confused",
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/MushroomElemental": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/MysteriousManager": {
+   "dr": 0.06,
+   "immune": [
+    "Confused",
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityFandom/OnyxKinsman": {
+   "dr": 0.9,
+   "immune": [
+    "Armor Crunch",
+    "Confused",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/Parasea": {
+   "immune": [
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/PrimalAspid": {
+   "dr": 0.15,
+   "immune": [
+    "Brimstone Flames",
+    "Confused",
+    "Kami Flu",
+    "Vulnerability Hex"
+   ]
+  },
+  "CalamityFandom/PrimordialRainbowSlime": {
+   "dr": 0.22
+  },
+  "CalamityFandom/Profusion": {
+   "immune": [
+    "Venom"
+   ]
+  },
+  "CalamityFandom/ProvincePilferer": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/RodentTmod": {
+   "immune": [
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/SandTortoise": {
+   "dr": 0.25,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/ShadowspecSlime": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/SideMollusk": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/SilicicSlime": {
+   "immune": [
+    "Acid Venom",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/SkyLacian": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/SkylacDustfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/StiriaticWalkie": {
+   "immune": [
+    "Kami Flu",
+    "Nightclear",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/Stratosoul": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/SunBat": {
+   "immune": [
+    "Holy Flames",
+    "Kami Flu",
+    "On Fire"
+   ]
+  },
+  "CalamityFandom/TallMan": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/TheDerellect": {
+   "immune": [
+    "Celled",
+    "Penetrated",
+    "Temporal Sadness"
+   ]
+  },
+  "CalamityFandom/TheWallofBronze": {
+   "immune": [
+    "Frostbite",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityFandom/WarSlime": {
+   "immune": [
+    "Abyssal Flames",
+    "Brimstone Flames",
+    "Kami Flu",
+    "Vulnerability Hex"
+   ]
+  },
+  "CalamityFandom/Weaverbug": {
+   "immune": [
+    "Evercold",
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityFandom/WulfrumMine": {
+   "immune": [
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityFandom/WulfrumSlime": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityFandom/YharimWormBody": {
+   "immune": [
+    "Confused"
+   ]
+  },
+  "CalamityFandom/YharimWormTail": {
+   "immune": [
+    "Confused"
+   ]
+  },
+  "CalamityMod/AcidEel": {
+   "immune": [
+    "Kami Flu"
+   ],
+   "drAfter": [
+    {
+     "after": "Polterghast",
+     "dr": 0.05
+    }
+   ]
+  },
+  "CalamityMod/AeroSlime": {
+   "immune": [
+    "Confused",
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/AnthozoanCrab": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AquaticAberration": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AquaticScourgeBody": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AquaticScourgeBodyAlt": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AquaticScourgeHead": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AquaticScourgeTail": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AquaticUrchin": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Aries": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AstralProbe": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AstralSlime": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AstralachneaGround": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AstralachneaWall": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AstrumAureus": {
+   "dr": 0.5,
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AstrumDeusBody": {
+   "immune": [
+    "Ancient Astral Blight",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AstrumDeusHead": {
+   "immune": [
+    "Ancient Astral Blight",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AstrumDeusTail": {
+   "immune": [
+    "Ancient Astral Blight",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/Atlas": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/AureusSpawn": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/AuroraSpirit": {
+   "immune": [
+    "Exo Freeze",
+    "Glacial State"
+   ]
+  },
+  "CalamityMod/BelchingCoral": {
+   "immune": [
+    "Kami Flu",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/BlindedAngler": {
+   "dr": 0.2,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Bloatfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/BloomSlime": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/BobbitWormHead": {
+   "dr": 0.25,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/BobbitWormSegment": {
+   "dr": 0.25,
+   "immune": [
+    "Crush Depth",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Bohldohr": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/BoxJellyfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Brimling": {
+   "immune": [
+    "Abyssal Flames",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/BrimstoneElemental": {
+   "immune": [
+    "Abyssal Flames",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/CalamitasClone": {
+   "dr": 0.15,
+   "immune": [
+    "Abyssal Flames",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/CalamityEye": {
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/CannonballJellyfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ChaoticPuffer": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Clam": {
+   "dr": 0.25,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/CloudElemental": {
+   "dr": 0.05,
+   "immune": [
+    "Frostburn",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/Cnidrion": {
+   "dr": 0.05,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ColossalSquid": {
+   "dr": 0.05
+  },
+  "CalamityMod/Crabulon": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/CragmawMire": {
+   "immune": [
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/CryoSlime": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/Cryogen": {
+   "immune": [
+    "Exo Freeze",
+    "Glacial State",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/Cryon": {
+   "dr": 0.1,
+   "immune": [
+    "Exo Freeze",
+    "Glacial State",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Cuttlefish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/DesertNuisanceBody": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/DesertNuisanceHead": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/DesertNuisanceTail": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/DesertScourgeBody": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/DesertScourgeHead": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/DesertScourgeTail": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/DespairStone": {
+   "dr": 0.35,
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/DevilFish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/DevilFishAlt": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/DraconicSwarmer": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Dragonfolly": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/EarthElemental": {
+   "dr": 0.1,
+   "immune": [
+    "Armor Crunch",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/EutrophicRay": {
+   "dr": 0.05,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/FearlessGoldfishWarrior": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/FlakCrab": {
+   "immune": [
+    "Kami Flu"
+   ],
+   "drAfter": [
+    {
+     "after": "Polterghast",
+     "dr": 0.2
+    }
+   ]
+  },
+  "CalamityMod/Frogfish": {
+   "immune": [
+    "Crush Depth",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/FusionFeeder": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GammaSlime": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GhostBell": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GiantClam": {
+   "dr": 0.3,
+   "immune": [
+    "Slow"
+   ]
+  },
+  "CalamityMod/GiantSquid": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Gnasher": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GreatSandShark": {
+   "dr": 0.22
+  },
+  "CalamityMod/GulperEelBody": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GulperEelBodyAlt": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GulperEelHead": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/GulperEelTail": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Hadarian": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/HeatSpirit": {
+   "immune": [
+    "Abyssal Flames",
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/HiveMind": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/HiveTumor": {
+   "immune": [
+    "Kami Flu",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/IceClasper": {
+   "immune": [
+    "Exo Freeze",
+    "Glacial State",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ImpiousImmolator": {
+   "immune": [
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityMod/InfernalCongealment": {
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/IrradiatedSlime": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Laserfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/LeviathanStart": {
+   "immune": [
+    "Kami Flu",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/LuminousCorvina": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Mantis": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/MantisShrimp": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Mauler": {
+   "dr": 0.05
+  },
+  "CalamityMod/Melter": {
+   "immune": [
+    "Kami Flu",
+    "Venom"
+   ]
+  },
+  "CalamityMod/MirageJelly": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/MorayEel": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Nova": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/NuclearTerror": {
+   "dr": 0.3
+  },
+  "CalamityMod/NuclearToad": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/OarfishBody": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/OarfishHead": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/OarfishTail": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/OldDuke": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/Orthocera": {
+   "immune": [
+    "Kami Flu"
+   ],
+   "drAfter": [
+    {
+     "after": "AquaticScourge",
+     "dr": 0.075
+    },
+    {
+     "after": "Polterghast",
+     "dr": 0.15
+    }
+   ]
+  },
+  "CalamityMod/OverloadedSoldier": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/PerennialSlime": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/PerforatorCyst": {
+   "immune": [
+    "Kami Flu",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/PestilentSlime": {
+   "immune": [
+    "Kami Flu",
+    "Venom"
+   ]
+  },
+  "CalamityMod/PhantomSpirit": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/PhantomSpiritL": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/PhantomSpiritM": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/PhantomSpiritS": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/PlagueCharger": {
+   "immune": [
+    "Kami Flu",
+    "Venom"
+   ]
+  },
+  "CalamityMod/PlagueChargerLarge": {
+   "immune": [
+    "Kami Flu",
+    "Venom"
+   ]
+  },
+  "CalamityMod/PlaguebringerGoliath": {
+   "immune": [
+    "Pearl Aura",
+    "Venom"
+   ]
+  },
+  "CalamityMod/PlaguebringerMiniboss": {
+   "dr": 0.2,
+   "immune": [
+    "Venom"
+   ]
+  },
+  "CalamityMod/Plagueshell": {
+   "immune": [
+    "Kami Flu",
+    "Venom"
+   ]
+  },
+  "CalamityMod/Polterghast": {
+   "dr": 0.15,
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/PrismBack": {
+   "dr": 0.25,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ProfanedEnergyBody": {
+   "dr": 0.1,
+   "immune": [
+    "Kami Flu",
+    "Moon Burnt",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/ProfanedEnergyLantern": {
+   "dr": 0.1,
+   "immune": [
+    "Holy Flames",
+    "Kami Flu",
+    "Moon Burnt",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/Providence": {
+   "immune": [
+    "Embers of Duality",
+    "Moon Burnt",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/Radiator": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/RenegadeWarlock": {
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Rimehound": {
+   "immune": [
+    "Exo Freeze",
+    "Glacial State",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Rotdog": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ScornEater": {
+   "dr": 0.05,
+   "immune": [
+    "Kami Flu",
+    "Moon Burnt"
+   ]
+  },
+  "CalamityMod/Scryllar": {
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ScryllarRage": {
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SeaFloaty": {
+   "immune": [
+    "Eutrophication",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SeaSerpent1": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SeaSerpent2": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SeaSerpent3": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SeaSerpent4": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SeaSerpent5": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/ShockstormShuttle": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/SightseerCollider": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SightseerSpitter": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Signus": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/Skyfin": {
+   "immune": [
+    "Kami Flu"
+   ],
+   "drAfter": [
+    {
+     "after": "AquaticScourge",
+     "dr": 0.05
+    }
+   ]
+  },
+  "CalamityMod/SlimeGodCore": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/SoulSlurper": {
+   "dr": 0.15,
+   "immune": [
+    "Abyssal Flames",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/StellarCulex": {
+   "dr": 0.15,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Stormlion": {
+   "immune": [
+    "Electrified",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Sulflounder": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SulphurousSkater": {
+   "immune": [
+    "Kami Flu"
+   ],
+   "drAfter": [
+    {
+     "after": "Polterghast",
+     "dr": 0.15
+    }
+   ]
+  },
+  "CalamityMod/Sunskater": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/SupremeCalamitas": {
+   "immune": [
+    "Abyssal Flames",
+    "Pearl Aura"
+   ]
+  },
+  "CalamityMod/ToxicMinnow": {
+   "immune": [
+    "Kami Flu",
+    "Poisoned"
+   ]
+  },
+  "CalamityMod/Trasher": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Trilobite": {
+   "dr": 0.25,
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Viperfish": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Viruling": {
+   "immune": [
+    "Kami Flu",
+    "Venom"
+   ]
+  },
+  "CalamityMod/WildBumblebirb": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/WulfrumAmplifier": {
+   "immune": [
+    "Kami Flu",
+    "Pearl Aura",
+    "Slow"
+   ]
+  },
+  "CalamityMod/WulfrumDrone": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/WulfrumGyrator": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/WulfrumHovercraft": {
+   "immune": [
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/WulfrumRover": {
+   "immune": [
+    "Confused",
+    "Kami Flu"
+   ]
+  },
+  "CalamityMod/Yharon": {
+   "immune": [
+    "Pearl Aura"
+   ]
+  }
+ }
+}

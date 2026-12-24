@@ -26,6 +26,10 @@ The '''Toxic Minnow''' is an [[enemy]] that spawns in the 1st, 2nd and 3rd layer
 
 Once killed, it bursts into roughly 10 toxic green skull clouds, which deals damage and inflicts the [[Poisoned]] [[debuff]] onto anything they touch, including enemies. These clouds linger for 10 seconds before vanishing.
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Poisoned|Poisoned]].
+
 {{Master Template Characters
 | show-main = yes
 | show-common = yes

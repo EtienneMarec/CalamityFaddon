@@ -5,7 +5,7 @@
 |damagetype = Spy
 |use = 18
 |knockback = 8
-|stack = 9999
+|stack = {{mode|9999|1}}
 |auto = yes
 |hardmode = yes
 | rare = 9

@@ -39,6 +39,7 @@ Disguised state=[[File:Flak Crab (disguised).png]]
 The '''Flak Crab''' is a [[Hardmode]] enemy that spawns during tiers 2 and 3 of the [[Acid Rain]] [[event]]. They disguise themselves as a geyser and will move around after taking damage. When disguised, it will shoot Flak Shots, which will inflict the [[Irradiated]] [[Debuffs|debuff]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 
 * The enemy itself does not have any contact damage, only the Flak Shot damages the player.
 

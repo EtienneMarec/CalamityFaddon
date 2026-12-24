@@ -8,7 +8,7 @@
 | knockback = 3
 | velocity = {{mode|10|14}}
 | auto = yes
-| stack = 9999
+| stack = {{mode|9999|1}}
 | consumable = True
 | use = 20
 | tooltip = {{mode|Fires a honeycomb that shatters into fragments<br/>Grants the honey buff to the player it touches<br/>Stealth strikes can bounce off walls and enemies|<br/>Fires a honeycomb that shatters into fragments<br/>Stealth strikes grant the [[Honey]] buff on hit and spawn bees}}

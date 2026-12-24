@@ -10,7 +10,7 @@
 | use = 14
 | tooltip = {{mode|Stacks up to 3<br/>Stealth strikes are super fast and pierce infinitely|<br/>Tosses a ricocheting glaive<br/>Stealth strikes shred the first enemy they hit and provide a ring of high-knockback orbiting glaives}}
 | rare = 3
-| stack = 3
+| stack = {{mode|3|1}}
 | buy = {{gc|3}}
 | sell = {{value|0|0|28}}
 | element1 = Slash

@@ -8,7 +8,7 @@
 | use = 14
 | tooltip = {{mode|Stacks up to 4<br/>Stealth strikes release all stars at once with infinite piercing|<br/>Tosses a red-hot ricocheting glaive<br/>After bouncing off of tiles, the glaive can re-hit the same enemy<br/>Stealth strikes shred the first enemy they hit and provide rings of high-knockback orbiting glaives}}
 | rare = 4
-| stack = 4
+| stack = {{mode|4|1}}
 | sell = {{value|0|0|80}}
 | hardmode = yes
 | element1 = Fire

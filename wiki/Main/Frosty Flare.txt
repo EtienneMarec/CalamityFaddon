@@ -10,7 +10,7 @@
 |hardmode = yes
 |tooltip = {{mode|Do not insert in flare gun<br/>Sticks to enemies<br/>Generates a localized hailstorm<br/>Stealth strikes trail snowflakes and summon phantom copies instead of ice shards|<br/>Throw a flare that sticks to enemies and rains a hailstorm on them<br/>Stealth strikes summon phantom copies instead of ice shards<br/>'Do not insert in flare gun'}}
 |rare = 6
-|stack = 9999
+|stack = {{mode|9999|1}}
 |buy = {{value|0|0|8}}
 |sell = {{value|0|0|1|60}}
 | debuff = Glacial State

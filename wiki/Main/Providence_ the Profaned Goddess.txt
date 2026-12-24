@@ -325,6 +325,7 @@ If the player exits the Hallow or the Underworld for more than 5 seconds while f
 * The [[Starborn Princess]] [[NPC]] can now move into empty houses, and will sell several useful weapons along with [[Divine Bar]]s.
 
 ==Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Embers of Duality]], [[Moon Burnt]] or [[Pearl Aura]].
 *As the Healer Guardian restores her health, her attacks reduce in aggressiveness. 
 **If she is brought back above 75% health, the giant crystal will disappear shortly after and she will no longer enter her Holy Ray Phase until she is brought back below 75% health.
 * While Providence is alive, the world is tinted an orange color. This will only happen if the Lighting option in the Settings Menu is set to "Color" or "White". 

@@ -29,6 +29,9 @@
 
 The '''Trilobite''' is a [[Hardmode]] [[enemy]] that spawns during tiers 2 and 3 of the [[Acid Rain]] [[event]]. They are a shelled creature, rolling itself while submerged and flops on the surface. When hit by a projectile, they release a spike that deals damage.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 == Trivia ==
 *Trilobites are based off real-world [[wikipedia:Trilobite|Trilobites]].
 {{-}}

@@ -8440,3 +8440,15 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - 21 pages donnent maintenant, en Calamity++, les chances et quantités du jeu (Ashen Stalactite, oathswords, jellies, Ink Bomb, Shock Grenade, Giant Clam...). Le jeu ne change pas,
   sauf une chose : en Calamity++, le Martian Engineer lâche la Shock Grenade à 1 % comme les autres Martiens (avant : 20-25 % d'une ancienne page). **[choix]**
 - Pour une arme de boss tirée dans un groupe, la page affiche 25 % / 33,33 %, comme les autres pages d'armes de Calamity, et non la chance réelle du tirage groupé.
+
+### Autres champs des infobox (24/12, `tools/gen_fields.py` → `WikiData/fields.json`, `Common/WikiData/WikiFields.cs`)
+
+- Champs jamais comparés jusqu'ici : attaque automatique, pile, portée des outils, durée des potions, soins, appât, canne, recherche, portée et durée des yoyos, pioche
+  requise, immunités et DR des PNJ. `tools/check_fields.py` → `reports/fields.md` les compare au jeu.
+- Contenu du mod : tous les modes. Contenu de Calamity : Full Fandom seulement (**[choix]** : ce sont presque toujours les valeurs de 2.0.1.005). Exception : l'immunité à
+  Kami Flu, notre debuff, vaut dans tous les modes.
+- DR à paliers de l'Acid Rain (Tier 2 = après l'Aquatic Scourge, Tier 3 = après le Polterghast). Laissées à Calamity : Cryogen, Brimstone Elemental, Yharon (leur IA change la DR
+  à chaque phase) et les « Dynamic ».
+- War Arrow : pile de 1, non consommée (page) : flèche infinie. Bloodworm : appât à 2200 % en Full Fandom.
+- Pas faits : piles des armes du mod (Architect Whirlhammer, Kos Fragment 15,53...), immunités à Rancor Burn, On Acid et Fluorescent (aucun debuff de ce nom).
+- Reste : 21 minerais et barres du mod « placeable » sur leur page, sans bloc en jeu.

@@ -1,14 +1,14 @@
 {{item infobox
 | type = Potion
 | type2 = Crafting material
-| stack = 999
+| stack = {{mode|999|9999}}
 | tooltip = {{mode|Medium improvements to all stats<br/>'So very delicious'<br/>Increases life regeneration|<br/>Medium improvements to all stats<br/>Not consumable, but takes 15 minutes to regenerate<br/>'A blessed strip of pork that never seems to be entirely consumed...'}}
 | consumable = Yes
 | rare = 5
 | use = 17
 | buff = Plenty Satisfied
 | bufftip = Medium improvements to all stats<br/>{{expert|Medium improvements to all stats and increased life regeneration}}
-| duration = 2 hours
+| duration = {{mode|2 hours|15 minutes}}
 | buy = {{gc|20}}
 | sell = {{value|0|4|0}}
 | hardmode = yes

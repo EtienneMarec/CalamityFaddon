@@ -4,7 +4,7 @@
 | use = {{mode|17|15}}
 | tooltip = {{mode|Gives a powerful buff, with drawbacks included!<br/>'I'm pretty sure this isn't a good idea'|<br/>Throws a high velocity syringe that increases damage as it travels<br/>Shatters into glass and cinders on impact<br/>Stealth strikes also shatter into [[Plague]] bees<br/>'I'm pretty sure this isn't healthy'}}
 | rare = 8
-| stack = 9999
+| stack = {{mode|9999|1}}
 | sell = {{value|0|4|1|0}}
 | hardmode = yes
 | buff = Plagued Wrath | bufflink = no

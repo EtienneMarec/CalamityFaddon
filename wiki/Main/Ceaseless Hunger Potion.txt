@@ -6,7 +6,7 @@
 |use = 17
 |consumable = yes
 |buff = Ceaseless Hunger | bufflink = no
-|duration = 10 seconds
+|duration = {{mode|10 seconds|20 seconds}}
 |bufftip = You are sucking up all the items
 |hardmode = yes
 |postml = yes

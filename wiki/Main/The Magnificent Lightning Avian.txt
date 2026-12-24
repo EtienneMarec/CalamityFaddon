@@ -81,6 +81,9 @@ Upon spawning, the Magnificent Lightning Avian will rain lightning sparks onto t
 *Circling the Swarmers is an effective way to avoid being hit, as they reduce in speed when changing direction. Make sure to dodge the spars, however, as they can easily swarm the player.
 *Although its summoning item can be crafted after [[Astral Deus]] or the Solar Pillar is defeated, it is highly recommended that the player waits to fight this boss until after the Moon Lord is defeated, as its extremely high speed and damage can be entirely overwhelming if unprepared.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
+
 == Trivia ==
 *The Magnificent Lightning Avian's [[Music|theme]] is [https://www.youtube.com/watch?v=KU7VZRgjYaE '''Murderswarm'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].
 **This theme contains a motif from the Jungle Dragon, Yharon's first phase theme.

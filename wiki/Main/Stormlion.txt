@@ -27,6 +27,7 @@ The '''Stormlion''' is a [[Pre-Hardmode]] [[enemy]] that spawns in the [[Undergr
 It can drop a [[Stormlion Mandible]], which is necessary to craft the [[Desert Medallion]], as well as the [[Storm Surge]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Electrified|Electrified]].
 *Despite having improved stats compared to [[Antlion Charger]]s, it moves noticeably slower, lacking the chargers' potentially devastating acceleration.
 
 == Trivia ==

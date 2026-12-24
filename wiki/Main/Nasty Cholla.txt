@@ -8,7 +8,7 @@
 | tooltip = Throws a spiky ball that sticks to everything<br/>Explodes into cactus spikes after roughly 3 seconds<br/>Can hurt town NPCs<br/>Stealth strikes throw five at once
 | sell = {{value|0|0|0|10}}
 | velocity = 8
-| stack = 9999
+| stack = {{mode|9999|1}}
 | consumable = yes
 | proj = Cactus Needle.png
 | projcaption = Cactus Needle

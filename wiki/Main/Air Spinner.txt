@@ -2,8 +2,8 @@
 | type = Weapon
 | damagetype = Melee
 | damage = 20
-| reach = 18.75
-| attduration = 4 seconds
+| reach = {{mode|18.75|20.625}}
+| attduration = {{mode|4 seconds|60 seconds}}
 | knockback = 4
 | use = 22
 | stack = 1

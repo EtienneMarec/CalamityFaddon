@@ -32,6 +32,7 @@ If the [[Giant Clam]] is hostile, the spawn rate of Clams is drastically increas
 Once the world enters [[Hardmode]], Clams receive a boost to their stats.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *Clams do not deal contact damage while they are passive.
 *[[Minions]] will not target passive Clams unless they have been hit by another weapon.
 *Damage taken from [[debuffs]] does not count as damage taken towards making them hostile.

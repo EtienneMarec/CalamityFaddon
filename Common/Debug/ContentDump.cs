@@ -7,6 +7,7 @@ using System.Text.Json;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.NPCs;
 using CalamityFandom.Common.WikiData;
+using CalamityMod;
 using CalamityMod.World;
 using Terraria;
 using Terraria.DataStructures;
@@ -38,7 +39,10 @@ namespace CalamityFandom.Common.Debug
                     mod = mod.Mod.Name, cls = mod.Name, name = i.Name, i.damage, use = i.useAnimation, i.useTime, i.reuseDelay, knockback = i.knockBack,
                     crit = Crit(i), velocity = i.shootSpeed, i.mana, i.defense, rare = WikiRarity(i.rare), i.value, stack = i.maxStack,
                     i.pick, axe = i.axe * 5, i.hammer, i.consumable, i.accessory, hidden = Modes.FullFandomHiding.HiddenItems.Contains(i.type), type = i.DamageType?.Name,
-                    tooltip = Tooltip(i)
+                    tooltip = Tooltip(i),
+                    auto = i.autoReuse, i.channel, buff = i.buffType > 0 ? Lang.GetBuffName(i.buffType) : null, i.buffTime, i.tileBoost, i.bait, fish = i.fishingPole, heal = i.healLife, i.healMana,
+                    place = i.createTile >= 0 || i.createWall >= 0, minPick = TileLoader.GetTile(i.createTile)?.MinPick ?? 0, research = i.ResearchUnlockCount,
+                    reach = i.shoot > 0 ? ProjectileID.Sets.YoyosMaximumRange[i.shoot] / 16 : 0, spin = i.shoot > 0 ? ProjectileID.Sets.YoyosLifeTimeMultiplier[i.shoot] : 0
                 });
             }
 
@@ -70,7 +74,8 @@ namespace CalamityFandom.Common.Debug
                     npcs.Add(new
                     {
                         mod = mod.Mod.Name, cls = mod.Name, name = npc.TypeName, life, damage, npc.defense, value = npc.value,
-                        kbResist = npc.knockBackResist, npc.boss
+                        kbResist = npc.knockBackResist, npc.boss, dr = npc.Calamity().DR,
+                        immune = Enumerable.Range(1, BuffLoader.BuffCount - 1).Where(b => npc.buffImmune[b]).Select(Lang.GetBuffName).ToArray()
                     });
                 }
             }

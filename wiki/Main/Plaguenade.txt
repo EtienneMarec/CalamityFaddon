@@ -13,7 +13,7 @@
 | debuffchance = 100%
 | debuffduration = 3 seconds (Plague bees)<br/>4 seconds (Plaguenade)
 | debufftip = Rotting from the inside
-| stack = 9999
+| stack = {{mode|9999|1}}
 | velocity = 12
 | rare = 8
 | sell = {{value|0|0|20}}

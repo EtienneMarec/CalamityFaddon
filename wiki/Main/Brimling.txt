@@ -38,6 +38,7 @@ Brimlings are summoned whenever the Brimstone Elemental teleports during her 1st
 When the Brimstone Elemental goes into her rose phase, her Brimlings will do so as well, increasing their damage reduction but stopping them from attacking. They also enter this phase when below 20% life, with differences being that they have decreased movement speed and can still shoot hellfireballs at the player.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]] or [[Pearl Aura]].
 *Brimlings will increase their damage reduction regardless of Brimstone Elemental's phase while below 10% of its health.
 *During the [[Boss Rush]], Brimlings will have 100,000 max health regardless of difficulty.
 

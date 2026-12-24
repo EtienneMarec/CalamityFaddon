@@ -6,7 +6,7 @@
 |use = 17
 |consumable = yes
 |buff = Calcium | bufflink = no
-|duration = 15 minutes
+|duration = {{mode|15 minutes|20 minutes}}
 |bufftip = You are immune to fall damage
 |sell = {{value|0|0|40|0}}
 }}

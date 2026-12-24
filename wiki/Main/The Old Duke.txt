@@ -165,6 +165,9 @@ Its attack cycle during Phase 3 was the same as Phase 2, though its charges and 
 **If the Old Duke is off-screen, listen for the distinct "huffing" sounds it makes while it is exhausted.
 *Dashing after the Old Duke's charges can help significantly with dodging them.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
+
 == Trivia ==
 *The [[Music|theme]] that played during the Old Duke's battle was [https://www.youtube.com/watch?v=vY38TtlEPns '''Toxic Wisdom'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].
 **If the Calamity Music add-on mod was disabled, '''Boss 1''' played instead.

@@ -9,7 +9,7 @@
 | sell = {{value|0|12}}
 | stack = 1
 | auto = yes
-| reach = 25
+| reach = {{mode|25|32}}
 | attduration = {{infinity}}
 | tooltip = {{mode|Fires brimstone lasers when enemies are near<br/>A very agile yoyo|<br/>Reach: 32 tiles<br/>Speed: 36<br/>Duration: 15 seconds<br/>A hightly unstable yoyo that slowly releases homing brimstone hellblasts<br/>Enemy hits with the yoyo charge its power, greatly increasing the fire rate of the hellblasts<br/>At maximum charge, the yoyo bursts into brimstone darts and resets its flight duration<br/>Striking an enemy at maximum charge will overload the yoyo, causing it to release all stored up power and shatter<br/>Shattering the yoyo deals immense damage but leaves it unable to be used for several seconds}}
 | debuff = Brimstone Flames

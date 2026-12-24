@@ -8,7 +8,7 @@
 | tooltip = {{mode|Throws a web-covered ball that covers enemies in cobwebs to slow them down<br/>Stealth strikes slow enemies down longer|<br/>Throws a web-covered ball that gets enemies [[Webbed]] and slows them down<br/>Stealth strikes slow enemies down longer}}
 | sell = {{value|0|0|0|6}}
 | velocity = 6.5
-| stack = 9999
+| stack = {{mode|9999|1}}
 | consumable = yes
 | debuff = Webbed
 | debuffchance = 100%

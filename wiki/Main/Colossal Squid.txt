@@ -55,6 +55,7 @@ The '''Colossal Squid''' (Japanese: 巨大なイカ ''Kyodaina ika'') is a [[Min
 It can be detected with the [[Lifeform Analyzer]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *While being eaten by the Colossal Squid, the player's [[Aggro]] stat will be reduced by 750, essentially meaning that enemies will not target the player when that is occurring.
 **However, creatures in the Abyss have their own unique detection radius system which is unaffected by the player's Aggro stat.
 *If the Colossal Squid has latched on to the player, attempting to teleport out of the Abyss through any means will pull the Colossal Squid with them.

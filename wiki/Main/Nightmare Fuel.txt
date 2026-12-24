@@ -1,7 +1,7 @@
 {{item infobox
 | image = Nightmare Fuel.gif
 | type = Crafting material
-| stack = 999
+| stack = {{mode|999|9999}}
 | rare = 14
 | buy = {{gc|12}}
 | sell = {{value|0|2}}

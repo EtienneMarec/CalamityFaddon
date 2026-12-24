@@ -6,7 +6,7 @@
 |use = 17
 |consumable = yes
 |buff = Sulphurskin| bufflink = no
-|duration = 2 minutes
+|duration = {{mode|2 minutes|4 minutes}}
 |bufftip = The sulphuric waters have a lesser effect on you
 |sell = {{value|0|0|40|0}}
 }}

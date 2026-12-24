@@ -33,6 +33,9 @@ The '''Pestilent Slime''' is a [[Hardmode]] [[slime]] that spawns in the [[Jungl
 
 The Pestilent Slime is one of the required slimes to summon [[Astrum Aureus]].
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Acid Venom|Venom]].
+
 == Trivia ==
 * The Pestilent Slime can be considered a [[Spiked Jungle Slime]] that was infected by the [[Plague]].
 {{-}}

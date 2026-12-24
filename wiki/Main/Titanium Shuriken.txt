@@ -9,7 +9,7 @@
 | velocity = 16
 | critical = 14%
 | tooltip = Stealth strikes act like a boomerang that spawns clones on enemy hits
-| stack = 9999
+| stack = {{mode|9999|1}}
 | rare = 4
 | sell = {{value|0|0|4}}
 | hardmode = yes

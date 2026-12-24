@@ -202,6 +202,7 @@ If Astral Deus is alive when it becomes daytime, it will enrage, greatly increas
 **75% damage from [[Resurrection Butterfly]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Ancient Astral Blight]] or [[Pearl Aura]].
 *All of Astral Deus' loot will spawn at the nearest segment with the exception of 5-15 of the [[Stardust]] and the [[Heart]]s, which will always spawn at the head.
 *Astral Deus takes 99% less damage from all sources for the first 10 seconds after it spawns, and for the first 5 seconds after it enters Phase 2.
 *If Astral Deus is killed before splitting into two, it will drop 5-15 stardust, some hearts and mana, but no weapons, accessories or Treasure Bag. It will not split after this, and the boss will need to be re-summoned. The player will not be able to mine Astral Ore.

@@ -38,6 +38,9 @@ In [[Death Mode]], Calamity Eyes are capable of becoming intangible and passing 
 
 After [[Providence, the Profaned Goddess]] is defeated, their stats receive a significant boost and they begin dropping [[Bloodstone]].
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]].
+
 == Trivia ==
 *In previous versions, Calamity Eyes would spawn on the [[Surface]] after [[Plantera]] had been defeated.
 {{-}}

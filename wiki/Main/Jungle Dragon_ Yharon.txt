@@ -174,6 +174,7 @@ Once Yharon is defeated, the following things happen:
 *[[Sky Crate]]s begin dropping [[Dragonfruit]] if a [[Wyvern]] is alive while opened.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
 *Yharon's enrage works differently from other bosses, as it is pre-determined from where the player stands when using the Jungle Dragon Egg. That number is 660 blocks in height in Normal and Expert mode and 555 blocks high in Revengeance and Death Mode.
 *If Yharon is enraged and not on screen in his second phase, he will despawn in exactly 2.5 seconds.
 *Flarenadoes and Infernadoes will not deal damage for a short period after spawning, to prevent cheap hits on the player.

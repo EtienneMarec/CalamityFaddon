@@ -14,7 +14,7 @@
 |debuffchance = 100%
 |debufftip = It's either really hot or really cold. Either way it REALLY hurts
 |debuffduration = 3 seconds
-|stack = 9999
+|stack = {{mode|9999|1}}
 | rare = 5
 | sell = {{value|0|0|5}}
 | proj = Crystal Piercer Shard.png

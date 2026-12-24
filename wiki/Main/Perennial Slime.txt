@@ -24,6 +24,10 @@
 
 The '''Perennial Slime''' is a [[Hardmode]] [[slime]] which spawns naturally in the [[Cavern]] layer after [[Plantera]] has been defeated. They exist as an infinite supply of [[Perennial Ore]] in case the ones generated upon Plantera's defeat have been completely mined.
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Poisoned|Poisoned]].
+
 {{Master Template Characters
 | show-main = yes
 | show-hardmode = yes

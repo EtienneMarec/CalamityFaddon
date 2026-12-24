@@ -54,6 +54,9 @@ If the player is below it, it will teleport to the same layer as the player, eve
 
 Upon death, the Nuclear Terror will explode into a number of large nuclear bullets and acid mist in all directions.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 == Trivia ==
 *The Nuclear Terror's design was inspired by the [https://nuclear-throne.fandom.com/wiki/Horror Horror] character from the game ''[[wikipedia:Nuclear Throne|Nuclear Throne]]''.
 *The Nuclear Terror’s previous health of 360,420 prior to the Draedon Update was a reference to the memes '360 NoScope' and '420 Blaze it'.

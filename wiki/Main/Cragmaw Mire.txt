@@ -74,6 +74,7 @@ The Cragmaw Mire is gravity-affected and completely stationary enemy. It randoml
 |}
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]] or [[tgc:Slow|Slow]].
 *The Cragmaw Mire has 50% DR in its first phase, 30% if the player is submerged. In its second phase, its DR is dropped to 0% / {{revengeance|12.5%}}.
 *Once the bubble fully materializes after 1.67 seconds, the damage dealt drops to {{dv|40|80}} in all tiers. This damage value is also inherited to the crosses and its explosions.
 

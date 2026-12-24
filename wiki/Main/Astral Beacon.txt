@@ -1,7 +1,7 @@
 {{item infobox
 | type = Furniture
 | tooltip = Summons Astral Deus in exchange for specific offerings
-| pickreq = 200
+| pickreq = {{mode|200|}}
 | placeable = yes
 | stack = 9999
 | auto = yes

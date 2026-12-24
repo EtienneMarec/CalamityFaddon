@@ -358,6 +358,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 *In subsequent rematches, she will appear unhooded and will use a different set of dialogue lines.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]] or [[Pearl Aura]].
 *Each Bullet Hell segment lasts for an exact 15 seconds.
 *During Bullet Hell segments, brothers phase, or when at 1% health, Supreme Calamitas cannot deal contact damage to the player.
 *[[Heart]]s (such as from [[Heart Statue]]s) have halved healing amounts while Supreme Calamitas is alive, making it harder to recover health.

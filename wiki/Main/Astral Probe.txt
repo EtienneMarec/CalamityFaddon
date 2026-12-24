@@ -33,6 +33,9 @@
 }}
 The '''Astral Probe''' is a [[Hardmode]] [[enemy]] which spawns in the [[Astral Infection]] [[biome]]. They move freely through the air and fire lasers at the player, similarly to the [[Probe]]s spawned by [[The Destroyer]].
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 == Trivia ==
 *There used to be [[Astrum Deus Probe|variants of the astral probe]] spawned by [[Astrum Deus]] during its fight.
 {{-}}

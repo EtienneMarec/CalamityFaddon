@@ -10,7 +10,7 @@
 |hardmode = yes
 | rare = 4
 | sell = {{value|0|0|1|80}}
-|stack = 9999
+|stack = {{mode|9999|1}}
 | tooltip = Stealth strikes fire three homing cobalt energy bolts
 | element1 = Stab
 | element2 = Water

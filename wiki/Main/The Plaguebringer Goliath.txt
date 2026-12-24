@@ -227,6 +227,7 @@ The Plaguebringer Goliath behaves quickly and erratically, using a large and dea
 }}
 
 ==Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]] or [[tgc:Acid Venom|Venom]].
 * If the player gets too far away from The Plaguebringer Goliath, she will instantly teleport to them.
 *The entire screen is tinted green for the duration of the fight.
 *If the player leaves the Underground Jungle for a prolonged amount of time she will despawn.

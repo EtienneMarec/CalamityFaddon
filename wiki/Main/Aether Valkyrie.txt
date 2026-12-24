@@ -38,6 +38,9 @@
 
 The '''Aether Valkyrie''' is a [[Pre-Hardmode]] [[mini boss]] that can be summoned using the [[Torrential Tear]] starting at around the height [[Floating Island]]s are found. She moves freely albeit slowly through the air and through tiles, advancing towards the player while occasionally stopping to attack. When attacking, she casts three tornadoes near the player, similarly to the [[Sand Elemental]], which linger for around six seconds.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Frostburn|Frostburn]] or [[tgc:Poisoned|Poisoned]] and it has no damage reduction.
+
 == Trivia ==
 *She resembles a [[wikipedia:Valkyrie|valkyrie]] due to her armor with wing motifs, as well as being a female warrior relating to the sky.
 *She is referred to in the mod's files as "ThiccWaifu."

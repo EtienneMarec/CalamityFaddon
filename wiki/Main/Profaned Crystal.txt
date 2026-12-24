@@ -4,7 +4,7 @@
 | type2 = Crafting material
 | auto = yes
 | stack = 9999
-| pickreq = 225
+| pickreq = {{mode|225|}}
 | rare = 0
 | color = #B588B1
 | placeable = yes

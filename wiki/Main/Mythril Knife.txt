@@ -9,7 +9,7 @@
 |auto = yes
 | tooltip = {{mode|Stealth strikes inflict a wide assortment of debuffs|<br/>Stealth strikes are coated in deadly toxins, inflicting [[Irradiated]], [[Poisoned]], and [[Venom]]}}
 |hardmode = yes
-|stack = 9999
+|stack = {{mode|9999|1}}
 |velocity = 12
 |consumable = true
 | debuff = Cursed Inferno

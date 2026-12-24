@@ -325,6 +325,7 @@ If the player travels to the [[Surface]], Polterghast will enrage, gaining a spe
 **30% damage from [[Cosmilamp]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]] and it has 20% damage reduction.
 *Polterghast moves faster if it is currently inside tiles.
 *Polterghast checks for arena size by constantly scanning a 40x40 rectangular area around itself (1600 blocks total). If there are less than 800 active tiles in that area, it will move faster proportional to the lack of blocks.
 **The duration of its projectiles will also increase along with the speed boost. The Phase 3 clone will speed up as well.

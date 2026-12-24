@@ -33,6 +33,9 @@
 
 The '''Aries''' is a [[Hardmode]] [[enemy]] which spawns on the [[Surface]] [[Astral Infection]] [[biome]]. It leaps quickly towards the player with both small and larger strides.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 == Trivia ==
 *Aries is named after the [[wikipedia:Zodiac|Zodiac]] [[wikipedia:astrological sign|astrological sign]] [[wikipedia:Aries (astrology)|of the same name]].
 {{-}}

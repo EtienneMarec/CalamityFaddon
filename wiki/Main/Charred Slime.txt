@@ -33,6 +33,10 @@ The '''Charred Slime''' is a [[Hardmode]] [[slime]] which spawns naturally in th
 
 Its stats receive a significant boost and starts dropping [[Bloodstone]] after [[Providence, the Profaned Goddess]] is defeated.
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]] or [[tgc:Poisoned|Poisoned]].
+
 {{Master Template Characters
 | show-main = yes
 | show-hardmode = yes

@@ -25,6 +25,10 @@
 
 The '''Bloom Slime''' is a Godseeker Mode [[slime]] which spawns naturally in the [[Tarragon Remains]],. They exist to drop [[Tarragon Ore]], as an alternative to chopping down Petrified Trees.
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Poisoned|Poisoned]].
+
 {{Master Template Characters
 | show-main = yes
 | show-postMoon = yes

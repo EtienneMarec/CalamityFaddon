@@ -27,6 +27,7 @@ The '''Prism-Back''' is a [[Pre-Hardmode]] [[enemy]] that spawns in the [[Sunken
 Prism-Backs receive a boost to their stats when the world enters [[Hardmode]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *Players should avoid getting in the path of Prism-Backs, as they deal high contact damage at the point in the game they are encountered and will not try to run away from the player.
 *If a Prism-Back ends up out of water, it will be unable to move.
 

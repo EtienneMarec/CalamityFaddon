@@ -2,8 +2,8 @@
 | type = Potion
 | tooltip = {{mode|Reduces the duration of most debuffs<br/>Reduces defense by 6% and life regen by 1|<br/>Halves duration of harmful debuffs you receive<br/>Reduces damage of debuffs you inflict by 50%<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
-| hheal = 200
-| mheal = 200
+| hheal = {{mode|200|}}
+| mheal = {{mode|200|}}
 | rare = 7
 | use = 17
 | sell = {{value|0|1|60}}

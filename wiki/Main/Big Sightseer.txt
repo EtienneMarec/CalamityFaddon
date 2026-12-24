@@ -35,6 +35,9 @@
 The '''Big Sightseer''' is a [[Hardmode]] [[enemy]] which spawns in the [[Astral Infection]] [[biome]]. It slowly pursues the player in an attempt to ram them, occasionally firing a projectile with a double-helix trail. It will emit dust from its mouth shortly before firing, telegraphing the attack. The projectile harmlessly bursts upon contact with tiles or any [[weapon]].
 {{-}}
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 == Trivia ==
 * The hurt sound for this enemy is very similar, if not the same, as the hurt sound of [https://metroid.fandom.com/wiki/Alcoonn Alcoons] from SNES game [https://metroid.fandom.com/wiki/Super_Metroid Super Metroid].
 

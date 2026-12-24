@@ -1,6 +1,6 @@
 {{item infobox
 | type = Summoning
-| stack = 1
+| stack = {{mode|1|9999}}
 | tooltip = {{mode|Summons the Martian Madness<br/>Not consumable|<br/>Summons the Martian Madness}}
 | rare = 8
 | use = 20

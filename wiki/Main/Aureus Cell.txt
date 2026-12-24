@@ -5,13 +5,13 @@
 | type2 = Crafting material
 | stack = 9999
 | tooltip = {{mode|Grants increased mana regeneration and magic power|<br/>Grants the Magic Power and Mana Regeneration buffs}}
-| mheal = 200
+| mheal = {{mode|200|}}
 | consumable = yes
 | rare = 7
 | hardmode = yes
 | sell = {{value|0|0|90}}
 | buff = Mana Regeneration
-| duration = 6 minutes
+| duration = {{mode|6 minutes|8 minutes}}
 | bufftip = Increased mana regeneration
 | buff2 = Magic Power
 | duration2 = 6 minutes

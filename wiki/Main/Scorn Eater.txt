@@ -33,6 +33,7 @@ The '''Scorn Eater''' is a Godseeker Mode [[enemy]] that spawns in the [[Hallow]
 It is additionally spawned by the main [[Profaned Guardians|Proflamed Guardian]] once it reaches 50% health. These Scorn Eaters jump twice as often and drop nothing. 
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Moon Burnt]] and it has no damage reduction.
 *The Scorn Eater is incapable of moving significant vertical distances; to make up for this, it can pass through blocks while dashing.
 
 {{-}}

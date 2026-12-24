@@ -192,6 +192,7 @@ Leaving the Snow biome will cause Cryogen to enrage, almost doubling its speed a
 *The [[Angry Dog]] enemy's stats are increased and will start dropping [[Essence of Eleum]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Exo Freeze]], [[Glacial State]] or [[Pearl Aura]].
 *While Cryogen is alive, the sky above the player is filled with a waving rainbow aurora effect. Unlike most screen effects from other bosses, it cannot be toggled off by lighting options in the Settings Menu.
 *Cryogen's projectiles are colored deep blue during the day and white at night.
 *All Ice Shards/Blasts are fired in fixed patterns throughout the fight.

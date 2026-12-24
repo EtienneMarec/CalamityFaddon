@@ -4,8 +4,8 @@
 | damage = 41
 | knockback = 3.5
 | rare = 5
-| reach = 21.875
-| attduration = 8 seconds
+| reach = {{mode|21.875|28}}
+| attduration = {{mode|8 seconds|Infinite}}
 | sell = {{value|0|7|20}}
 | stack = 1
 | auto = yes

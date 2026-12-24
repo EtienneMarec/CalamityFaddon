@@ -26,6 +26,10 @@ The Perforator Cyst can be detected by the [[Lifeform Analyzer]] and its upgrade
 *[[Hive Cyst]]
 
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]] or [[tgc:Slow|Slow]].
+
 {{Master Template Characters
 |show-main=yes
 |show-common=yes

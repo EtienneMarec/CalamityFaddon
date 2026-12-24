@@ -30,6 +30,9 @@ The '''Overloaded Soldier''' is a [[Hardmode]] [[enemy]] which can be found in t
 
 After the [[Moon Lord]] is defeated, its stats are buffed and it begins dropping [[Phantoplasm]], a versatile [[crafting material]].
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 == Trivia ==
 *It is one of two enemies which can drop Phantoplasm that spawn in the Cavern layer, the other being [[Phantom Debris]]. This is unlike the other [[Phantom Spirit|phantoplasmic creatures]] which are only found in the Dungeon.
 {{-}}

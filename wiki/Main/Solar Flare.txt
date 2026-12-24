@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Weapon
 | damage = {{mode|71|300}}
-| reach = 35
+| reach = {{mode|35|42.5}}
 | attduration = {{infinity}}
 | damagetype = melee
 | knockback = 7.5

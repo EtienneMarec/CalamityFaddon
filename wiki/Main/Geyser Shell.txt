@@ -4,7 +4,7 @@
 | tooltip = {{mode|Shoots out little flak hermits which propel themselves towards enemies<br/>'Little acid buggy'|<br/>Summons a little flak hermit}}
 | damage = 19
 | damagetype = ranged
-| stack = 9999
+| stack = {{mode|9999|1}}
 | consumable = yes
 | knockback = 2.1
 | sell = {{value|0|0|1}}

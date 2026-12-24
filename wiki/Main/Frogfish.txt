@@ -26,6 +26,9 @@
 
 The '''Frogfish''' is a [[Pre-Hardmode]] [[enemy]] that spawns in the [[Ocean]]. It stays invisible on the sand, waiting for the player to come near or hit it to attack them.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Crush Depth]].
+
 == Trivia ==
 *Just like their [[wikipedia:Frogfish|real-life counterparts]], Frogfish camouflage into the ocean floor and wait for prey until they lunge and attack.
 {{-}}

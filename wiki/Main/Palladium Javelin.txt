@@ -10,7 +10,7 @@
 |velocity = {{mode|16|12}}
 | rare = 4
 | sell = {{value|0|0|2|40}}
-|stack = 9999
+|stack = {{mode|9999|1}}
 |consumable = true
 |element1 = Stab
 }}

@@ -26,6 +26,9 @@
 
 The '''Melter''' is a [[Hardmode]] [[enemy]] that spawns in the surface of the [[Jungle]] [[biome]] after [[Golem]] has been defeated.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Acid Venom|Venom]].
+
 == Trivia ==
 *It appears to be a [[Giant Flying Fox]] afflicted with the Plague.
 {{-}}

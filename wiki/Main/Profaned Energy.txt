@@ -68,6 +68,7 @@
 |}
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Moon Burnt]], [[Pearl Aura]] or [[tgc:Slow|Slow]] and it has no damage reduction.
 *Only one Profaned Energy can exist at a time.
 *The Holy Bomb emits roughly three Holy Flares before dissipating.
 

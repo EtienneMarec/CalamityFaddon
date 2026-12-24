@@ -51,6 +51,7 @@ If it is out of the water for too long, it will start repeatedly using its charg
 
 It can be detected with the [[Lifeform Analyzer]].
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *[[Shark Fin]]s dropped by the Mauler will be brown in color, much like the Shark Fins dropped by [[Sand Shark]]s.
 
 == Trivia ==

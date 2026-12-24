@@ -2,7 +2,7 @@
 |type = Weapon
 |type2 = Crafting material
 |consumable = true
-|stack = 9999
+|stack = {{mode|9999|1}}
 |damage = {{mode|45|35}}
 |damagetype = Spy
 |knockback = 2.5

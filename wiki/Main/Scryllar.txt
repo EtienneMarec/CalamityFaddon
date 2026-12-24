@@ -53,6 +53,9 @@ Its stats receive a significant boost and starts dropping [[Bloodstone]] after [
 }}
 |}
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]].
+
 == Trivia ==
 *Three Scryllars are depicted in the Underworld's [[Draedon's Logs#Gallery|Draedon's Log]].
 *Scryllar is derived from the word "[[wikipedia:Scylla|Scylla]]", which is the name of a legendary aquatic monster in Greek mythology.

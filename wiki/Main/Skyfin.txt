@@ -31,6 +31,10 @@
 The '''Skyfin''' is a [[Pre-Hardmode]] [[enemy]] that spawns during the [[Acid Rain]] [[event]]. They commonly form schools when underwater, and can leap out of the water to attack the player, flopping around when on land. After being on land for long enough or having leaped out of the water enough times, they will also begin flying to attack the player, passing through tiles.
 
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 {{Master Template Characters
 | show-main = yes
 | show-event = yes

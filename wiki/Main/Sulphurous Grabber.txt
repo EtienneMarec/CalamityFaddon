@@ -12,7 +12,7 @@
 | stack = 1
 | tooltip = {{mode|Occasionally releases a ring of colored bubbles<br/>The yoyo powers up after touching a green bubble<br/>A very agile yoyo|<br/>Reach: 25 tiles<br/>Speed: 32<br/>Infinite throw duration<br/>Occasionally releases a ring of colored bubbles<br/>The yoyo powers up after touching a green bubble}}
 | hardmode = yes
-| reach = 21.875
+| reach = {{mode|21.875|25}}
 | debuff = Irradiated
 | debuffchance = 100%
 | debuffduration = 2 seconds (Yoyo)

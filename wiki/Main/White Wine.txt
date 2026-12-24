@@ -2,7 +2,7 @@
 | type = Potion
 | tooltip = {{mode|Boosts magic damage by 10%<br/>Reduces defense by 6% and life regen by 1|<br/>You regain flight time the closer you are to an enemy<br/>50% reduced flight time<br/>Drinking more than 3 different alcohols might not end well with your liver}}
 | stack = 9999
-| mheal = 400
+| mheal = {{mode|400|}}
 | rare = 6
 | use = 17
 | sell = {{value|0|0|80}}

@@ -17,7 +17,7 @@
 |debuffduration2 = 2 seconds (stealth strike)
 |auto = yes
 | rare = 4
-| stack = 9999
+| stack = {{mode|9999|1}}
 | buy = {{value|0|0|2|50}}
 | sell = {{value|0|0|0|50}}
 | element1 = Stab

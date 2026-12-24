@@ -1,7 +1,7 @@
 {{item infobox
 | type = Potion
 | tooltip = {{mode|Increases the amount of times projectiles pierce by 1<br/>Reduces life regen by 5|<br/>Can be used to rapidly and royally screw over foes<br/>Striking an enemy sometimes gives you a wulfrum screw that you can throw with Right Click<br/>Hit a thrown screw with the screwdriver to launch it forward at high speed<br/>'Who makes flatheads this large?? The hell am I supposed to use it for?!<br/>This thing could take an eye out!'<br/>'...Ah.'}}
-| stack = 9999
+| stack = {{mode|9999|1}}
 | rare = 6
 | use = {{mode|17|24}}
 | sell = {{value|0|0|80}}

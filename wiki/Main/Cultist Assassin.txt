@@ -28,6 +28,10 @@
 
 The '''Cultist Assassin''' is a [[Hardmode]] [[enemy]] which spawns in the [[Dungeon]] and [[Brimstone Crag]]. They normally act like a regular Fighter AI enemy but after about 5 seconds they teleport closer to the player. After [[Providence]] is defeated, the Cultist Assassin will gain a large buff in stats, and is able to drop [[Bloodstone]].
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]].
+
 {{Master Template Characters
 |show-main = yes
 |show-hardmode = yes

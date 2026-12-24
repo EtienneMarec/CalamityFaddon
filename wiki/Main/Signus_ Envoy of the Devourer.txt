@@ -200,6 +200,9 @@ Throughout the fight, it summons Cosmic Lantern [[enemies]] that chase the playe
 *It is possible to lure Sigmus out of The Underworld and on to the [[Surface]]. This can give the player much more vertical space to fight in, and will not change its behavior.
 *While Sigmus can be fought before any other post-Moon Lord boss, it is not recommended to fight until [[Providence]] is defeated, its high speed, damage, and unpredictable nature make the fight very challenging.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
+
 == Trivia ==
 *Sigmus' [[Music|theme]] is a segment from [https://www.youtube.com/watch?v=dt30jWRMjLk '''Servants of the Scourge'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].
 **This theme contains a motif from [[The Devourer of Gods]]' theme.

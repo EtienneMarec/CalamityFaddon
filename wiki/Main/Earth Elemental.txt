@@ -41,6 +41,7 @@ The '''Earth Elemental <ins>(Japanese: アースエレメンタル <nowiki>''</n
 Due to its intimidating size, ability to phase through blocks, and immunity to all forms of knockback, it can be a dangerous encounter for unaware players.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Armor Crunch]] or [[tgc:Poisoned|Poisoned]] and it has no damage reduction.
 *The player should take great caution while mining in very early Hardmode, as they might spawn and catch the player unaware. Carrying a [[Lifeform Analyzer]], or any of its upgrades, in their inventory can help warn the player in advance.
 **As it's initially stationary, the player can stay in one spot and wait for it to despawn (i.e., for the health bar to disappear or for the Lifeform Analyzer to stop indicating its presence) if they are not ready to face it yet.
 *Due to the high power of the weapons it drops relative to other early Hardmode weapons, it can be recommended to seek them out, especially for ranged and melee players.

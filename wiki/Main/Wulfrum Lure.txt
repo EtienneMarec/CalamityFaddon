@@ -1,9 +1,9 @@
 {{infobox wrapper
 |{{item infobox
 | type = Tool
-| stack = 1
+| stack = {{mode|1|9999}}
 | use = 7
-| fish = 30
+| fish = {{mode|30|0}}
 | rare = 3
 | tooltip = {{mode|Shouldn't electricity deter fish?|<br/>Consumes Energy Cores to emit a wulfrum signal that lures Wulfrum automatons out<br/>The signal lasts for 30 seconds}}
 | sell = {{value|0|0|78}}

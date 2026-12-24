@@ -36,6 +36,7 @@ The '''Bobbit Worm''' is an [[enemy]] that spawns in the lowest layer of the [[A
 Upon hitting the player, they inflict [[Crush Depth]] for 5 seconds. 
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *While it is referred to as a worm, it does not act like a typical [[Worm AI]] enemy.
 
 == Trivia ==

@@ -180,7 +180,10 @@ Leaving the Brimstone Crag or [[The Underworld]] layer will cause the Brimstone 
 **The player should be aware of their proximity to her during this phase, as the further they are from her, the faster her projectiles go.
 **If the player is too close however, her projectiles will have no time to spread out, so dodging them may be harder.
 *If the player has the Early Hardmode Progression Rework enabled in the configuration options, she can only be fought once two mechanical bosses are defeated, as crafting her summon requires a Hardmode Forge. 
-**However, if the rework is turned off, she can be fought at the start of Hardmode.  
+**However, if the rework is turned off, she can be fought at the start of Hardmode.
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]] or [[Pearl Aura]].
 
 == Trivia ==
 *The Brimstone Elemental's [[Music|theme]] is [https://www.youtube.com/watch?v=kU7TqxXR0Aw '''Left Alone'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].

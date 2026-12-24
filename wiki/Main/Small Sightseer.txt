@@ -28,6 +28,10 @@
 
 The '''Small Sightseer''' is a [[Hardmode]] [[enemy]] which spawns in the [[Astral Infection]] [[biome]]. They pursue the player and attempt to charge at them. Unlike the Big Sightseers, they do not have any projectiles and can only damage the player through contact damage.
 {{-}}
+
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
+
 {{Master Template Characters
 | show-main = yes
 | show-hardmode = yes

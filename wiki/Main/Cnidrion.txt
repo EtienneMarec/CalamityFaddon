@@ -31,6 +31,7 @@
 '''Cnidrion''' is a [[Pre-Hardmode]] [[enemy]] that can spawn in the [[Surface]] [[Desert]] [[biome]]. It will attempt to follow the player while firing a burst of four water blasts every ten seconds. Its firing rate doubles while below {{dv|33%|||60%}} health, and triples while below 10% health. Cnidrion drops the [[Desert Medallion]], a [[summoning item]] used to summon the [[Desert Scourge]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *Cnidrion is one of the few enemies that can be detected by the [[Lifeform Analyzer]].
 *While passing through bodies of water, its projectiles are almost invisible.
 *It can be a dangerous enemy for Pre-Hardmode players exploring the [[Desert]], due to its large hitbox.

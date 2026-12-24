@@ -23,6 +23,7 @@
 '''???''' (Japanese: ??? ''???'') is a [[Pre-Hardmode]] stationary [[enemy]] that spawns in the [[Ocean]]. When it is killed, it summons [[Anahita]]. It can drop the powerful [[Aquatic Heart]] [[covering]] at any point in the game. It can also be detected by the [[Lifeform Analyzer]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]] or [[tgc:Slow|Slow]].
 *Due to its ability to spawn in [[Pre-Hardmode]], it is possible to kill it and summon the powerful boss(es) by accident. However, this is not recommended as this boss can easily one-hit the player in Pre-Hardmode with its massive damage.
 *It spawns 4x as often in Hardmode.
 **After defeating [[Calamitas]] or [[Plantera]], its spawn rate is additionally boosted by 4x, totaling 16x.

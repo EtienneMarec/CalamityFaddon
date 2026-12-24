@@ -6,7 +6,7 @@
 |use = 17
 |consumable = yes
 |buff = Bounding | bufflink = no
-|duration = 5 minutes
+|duration = {{mode|5 minutes|8 minutes}}
 |bufftip = Increased jump height, jump speed, and fall damage resistance
 |sell = {{value|0|0|40|0}}
 }}

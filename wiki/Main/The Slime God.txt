@@ -206,6 +206,7 @@ The Slime God encounter is made up of three individual bosses: Crimulan Slime Go
 *[[Unpurified Gel]] can be shrimp'd into [[Purified Gel]].
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
 *The Slime God component defeated last will be the one to drop the loot.
 **180 to 250 [[Gel]] will always be dropped directly by the final Slime God component regardless of mode.
 *Purified Jam can only be obtained once per character and world, making farming for it possible yet tedious.

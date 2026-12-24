@@ -31,6 +31,9 @@ The '''Wulfrum Rover''' is a [[Pre-Hardmode]] [[enemy]] found on the [[Surface]]
 
 It can be supercharged by the [[Wulfrum Pylon]] enemy, causing its lights to turn from green to blue and gaining a temporary energy shield which increases its defense.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Confused|Confused]].
+
 == Trivia ==
 *The name of the enemy, as well as the covering it drops, are partially in reference to mod developer and wiki editor [[User:RoverdriveX|RoverdriveX]].
 {{-}}

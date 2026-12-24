@@ -32,6 +32,9 @@
 The '''Cryo Slime''' is a [[Hardmode]] [[slime]] which spawns in the [[Cavern]] layer after the player has defeated [[Cryogen]] and two [[Mechanical Bosses|mechanical bosses]]. They exist as an alternative way to obtain [[Cryonic Ore]] aside from mining it.
 {{-}}
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Poisoned|Poisoned]].
+
 ==Trivia ==
 *Cryo Slime's [[Music|theme]] is [https://youtu.be/NwqBqIV_aMk| '''Antarctic Reinsertion'''], which was composed by the artist [https://www.youtube.com/@Jteoh Jteoh].
 

@@ -10,7 +10,7 @@
 | auto = yes
 | critical = 12%
 | tooltip = Stealth strikes spawn rain clouds on enemy hits
-| stack = 9999
+| stack = {{mode|9999|1}}
 | consumable = True
 | use = 12
 | proj = Shade Nimbus Cloud.gif

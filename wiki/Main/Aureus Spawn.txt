@@ -33,6 +33,7 @@ The '''Aureus Spawn''' is a  [[Hardmode]] [[Enemies#Boss Servants|boss servant]]
 Once its health drops below 50%, it becomes invincible and starts accelerating towards the player, acting much like a projectile. Once in this state, it will explode upon contact with tiles or the player, killing itself and potentially dealing damage in the process.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Pearl Aura]].
 *If spawned during the day, it will immediately act as if its health is below 1000 and start accelerating towards the player.
 *During the [[Boss Rush]], Aureus Spawns will have 3,000 max health regardless of difficulty.
 

@@ -8,7 +8,7 @@
 | auto = yes
 | tooltip = {{mode|Stealth strikes summon lighting bolts on enemy hits|<br/>Stealth strikes ignore gravity and rain down lightning on enemy hits}}
 | hardmode = yes
-| stack = 9999
+| stack = {{mode|9999|1}}
 | rare = 4
 | sell = {{value|0|0|3|20}}
 | velocity = 12

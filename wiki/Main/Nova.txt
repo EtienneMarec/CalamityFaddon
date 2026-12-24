@@ -38,6 +38,7 @@
 The '''Nova''' is a [[Hardmode]] [[enemy]] which spawns on the [[Surface]] [[Astral Infection]] [[biome]]. Initially, it loosely hovers near the player. If it maintains a line of sight on the player for long enough, it starts pulsating and stops in place, then begins to accelerate in a straight line until it collides with the player or any surface, exploding on contact.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it has no damage reduction.
 *This enemy will not drop any loot if it dies by charging into a block.
 **Comet Shards are an exception to this, and can only drop when charging into [[Astral Ore]].
 

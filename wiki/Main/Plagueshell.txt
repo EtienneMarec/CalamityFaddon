@@ -32,6 +32,7 @@
 The '''Plagueshell''' is a [[Hardmode]] [[enemy]] that spawns in the [[Jungle]] after [[Golem]] has been defeated. It attacks by going into its shell and hurling itself at players, dealing large amounts of damage on contact.
 
 == Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[tgc:Acid Venom|Venom]].
 *Damaging the Plagueshell causes it to stop its attack animation.
 **This does not occur in [[Revengeance Mode]] if the Plagueshell is under 25% health.
 

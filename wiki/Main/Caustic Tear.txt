@@ -2,7 +2,7 @@
 | type = Summoning	
 | rare = 2
 | use = 45
-| stack = 1
+| stack = {{mode|1|9999}}
 | consumable = true
 | tooltip = {{mode|Causes an acidic downpour in the Sulphurous Sea<br/>Not consumable|<br/>Causes an acidic downpour in the Sulphurous Sea}}
 | sell = No value

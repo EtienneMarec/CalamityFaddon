@@ -211,6 +211,9 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 *CaIamitas’ brothers can quickly overwhelm you especially on [[Revengeance Mode|Revengeance]] or [[Death Mode]], make sure to deal with them as quickly as possible; [[Adrenaline]] can be very helpful.
 *Use a [[Rod of Discord]] to avoid the brothers when they spawn to avoid any unnecessary contact damage.
 
+== Notes ==
+* In Calamity++, as in the Calamity Mod, it is not immune to [[Abyssal Flames]] or [[Pearl Aura]] and it has no damage reduction.
+
 == Trivia ==
 
 * During a previous version, she would shoot lasers instead of brimstone that would split into 2 more lasers.

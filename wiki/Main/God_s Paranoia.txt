@@ -6,7 +6,7 @@
 | use = 14
 | tooltip = {{mode|Shoots a speedy homing spiky ball. Stacks up to 10.<br/>Attaches to enemies and summons a localized storm of god slayer kunai<br/>Stealth strikes home in faster and summon kunai at a faster rate<br/>Right click to delete all existing spiky balls|<br/>Hurls homing spiky balls which attach to enemies<br/>Attached spiky balls summon a localized storm of god slayer kunai on each hit<br/>Stealth strikes home in faster and hit at a faster rate}}
 | auto = yes
-| stack = 10
+| stack = {{mode|10|1}}
 | velocity = {{mode|5|10}}
 | rare = 14
 | debuff = God Slayer Inferno
