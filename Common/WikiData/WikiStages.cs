@@ -143,10 +143,10 @@ namespace CalamityFandom.Common.WikiData
                     life = stage.Life ?? life;
                     damage = stage.Damage ?? damage;
                     defense = stage.Defense ?? defense;
-                    // Death has the life of Revengeance; the health setting of Calamity only changes bosses above Normal
+                    // Death has the life of Revengeance when the page gives no other
                     bool ok = defense == null || npcs[0].defense == defense;
                     for (int level = 0; level < 4; level++)
-                        ok &= (life == null || Math.Abs(npcs[level].lifeMax - life[Math.Min(level, 2)]) <= 1)
+                        ok &= (life == null || Math.Abs(npcs[level].lifeMax - life[Math.Min(level, life.Length - 1)]) <= 1)
                             && (damage == null || npcs[level].damage == damage[level]);
                     test.Expect(ok, $"{name}, {(stage.After == "" ? "first stage" : "after " + stage.After)}: "
                         + $"{Show(life)} life, {Show(damage)} contact damage, {defense} defense "

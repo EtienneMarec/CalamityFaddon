@@ -114,6 +114,11 @@ def dv_levels(raw):
     return out
 
 
+def life_levels(v):
+    """Vie : trois valeurs, ou quatre si la page en donne une autre en Death Mode (d'habitude celle de Revengeance)."""
+    return v[:3] if v[3] == v[2] else v
+
+
 def rows(raw):
     """Lignes d'un champ : [(valeur brute, etiquette)]. L'etiquette suit la valeur, ou la precede en gras (« '''Contact:''' »)."""
     v = re.sub(r"\{\{\s*(?:element|defense damage)[^{}]*\}\}", " ", clean(raw), flags=re.I)
@@ -172,7 +177,7 @@ def read_boxes(classes, npcs, full_npcs, full_life, full_damage, full_damage2):
                 if "life" not in skip and "life" in fields:
                     row = next((r for r in rows(fields["life"]) if not label or label != "Split" or "Split" in r[1]), None)
                     if row:
-                        full_life[cls] = dv_levels(row[0])[:3]
+                        full_life[cls] = life_levels(dv_levels(row[0]))
                 if "defense" not in skip and "defense" in fields:
                     raw = re.sub(r"\{\{\s*expert\s*\|\s*(\d+)([^{}]*)\}\}", r"\1\2", fields["defense"])
                     defense = pick_row(raw, label, False)
@@ -223,7 +228,7 @@ def read_stages(classes):
                     if key in skip or not fields.get(key):
                         continue
                     for name, values in stage_values(fields[key], key == "damage").items():
-                        value = values[0] if key == "defense" else values[:3] if key == "life" else values
+                        value = values[0] if key == "defense" else life_levels(values) if key == "life" else values
                         if value != [0, 0, 0, 0]:
                             stages.setdefault(name, {}).setdefault(key, value)
     return {cls: [{"after": name, **stages[name]} for name in order if name in stages] for cls, stages in result.items()}

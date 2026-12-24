@@ -49,7 +49,7 @@ namespace CalamityFandom.Common.WikiData
             /// <summary>Extreme gaps (> x5), applied only in Full Fandom mode.</summary>
             public Dictionary<string, ItemStats> FullItems { get; set; } = new();
             public Dictionary<string, NPCStats> FullNpcs { get; set; } = new();
-            /// <summary>Life in Normal, Expert and Revengeance, for the pages that give it: applied only in Full Fandom mode.</summary>
+            /// <summary>Life in Normal, Expert and Revengeance (and Death when it differs), for the pages that give it: applied only in Full Fandom mode.</summary>
             public Dictionary<string, int[]> FullLife { get; set; } = new();
             /// <summary>Contact damage in Normal, Expert, Revengeance and Death: applied only in Full Fandom mode.</summary>
             public Dictionary<string, int[]> FullDamage { get; set; } = new();
@@ -249,7 +249,7 @@ namespace CalamityFandom.Common.WikiData
             if (!Main.expertMode || BossRushEvent.BossRushActive)
                 return;
             int[] life = WikiStages.Life(npc.ModNPC.Name);
-            double value = CalamityMod.World.CalamityWorld.revenge ? life[2] : life[1];
+            double value = CalamityMod.World.CalamityWorld.death ? life[^1] : CalamityMod.World.CalamityWorld.revenge ? life[2] : life[1];
             if (Main.masterMode)
                 value *= 1.5;
             // Calamity's own rule: only bosses and their parts follow the number of players and its health setting
