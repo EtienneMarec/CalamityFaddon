@@ -606,7 +606,7 @@ CATEGORY_FIXED = {
     "Epilogue-only items": ("Items that can only be obtained in the Epilogue.", ""),
     "Epilogue only NPCs": ("NPCs that only appear in the Epilogue.", ""),
     "Elemental debuffs": ("[[Debuffs]] tied to an [[Elements|element]].", "Elements"),
-    "Calamity++ content": ("Content that only exists in the [[Modes|Calamity++]] mode of Calamity Faddon.", ""),
+    "Calamity++ content": ("Content that only exists in the [[Fandom Accuracy|Calamity++]] mode of Calamity Faddon.", ""),
 }
 # catégories de suivi de MediaWiki et des extensions : cachées
 CATEGORY_TRACKING = re.compile(r"^Pages (using|transcluding|with) |^Recipes table with ")
