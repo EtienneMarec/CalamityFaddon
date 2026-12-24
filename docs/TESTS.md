@@ -3639,6 +3639,12 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Full Fandom : un Aero Slime ne s'empoisonne pas (Poisoned) ; un Giant Clam encaisse 30 % de dégâts en moins.
 - [ ] Deux modes : armes du mod à attaque automatique (Hemorr-Rang, Infernum Kris, Snowgrave) : bouton maintenu = elles continuent.
 
+## 317. Minerais et barres qui se posent
+
+`/wikigive Aegisalt Ore, Antlion Ore, Alloy Bar, Haunted Bar, Refined Violium, Strange Matter`
+
+- [ ] Deux modes : chacun se pose et se reprend ; les minerais font des blocs, le reste une barre posée. L'Antlion Ore ne se casse pas avec une pioche de moins de 210 %.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

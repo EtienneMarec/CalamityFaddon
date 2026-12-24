@@ -69,6 +69,12 @@ namespace CalamityFandom.Common.WikiData
             var file = JsonSerializer.Deserialize<FieldsFile>(Mod.GetFileBytes("WikiData/fields.json"), new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
             Items = file.Items.Where(p => Applies(p.Key)).ToDictionary(p => p.Key, p => p.Value);
             Npcs = file.Npcs;
+            SelfTest.ExtraChecks.Add(test =>
+            {
+                foreach (string name in new[] { "AegisaltOre", "AntlionOre", "AlloyBar", "HauntedBar", "YharimBar", "RefinedViolium", "StrangeMatter", "EssenceOfRend" })
+                    test.Expect(Mod.TryFind<ModItem>(name, out var item) && Mod.TryFind<ModTile>(name + "Tile", out var tile) && item.Item.createTile == tile.Type,
+                        $"{name} can be placed");
+            });
             SelfTest.ExtraChecks.Add(Check);
         }
 

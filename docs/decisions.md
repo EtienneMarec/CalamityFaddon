@@ -895,7 +895,7 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Flahium, Omnicidal Sludge, Verdantium). Texture = bloc du milieu de cette image ; les barres sont des tuiles 1 × 1
   posées comme les barres de métal du jeu (brillantes). Minerais (« Ore », « Slag », « Cluster ») visibles au
   Spelunker et au détecteur de métaux ; pas de pioche minimale (rien n'est généré dans le monde). Les 22 autres
-  « Block » (Alloy Bar, Yharim Bar...) n'ont pas d'image posée sur le wiki : ils restent des matériaux.
+  « Block » (Alloy Bar, Yharim Bar...) n'ont pas d'image posée sur le wiki : ils restent des matériaux (faits le 24/12, voir « Matériaux « placeable » »).
 - **[choix]** (04/12) **Bordures des blocs posés** (`tools/gen_items.py`, `build_tile`) : la planche de chaque bloc est
   recomposée depuis l'image 3 × 3 du wiki, qui montre les vrais coins et bords : chaque case de la planche standard de
   Terraria est faite de quatre quarts de 8 px, pris au bloc de l'image qui a les mêmes côtés exposés (coin, bord ou
@@ -8451,4 +8451,10 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
   à chaque phase) et les « Dynamic ».
 - War Arrow : pile de 1, non consommée (page) : flèche infinie. Bloodworm : appât à 2200 % en Full Fandom.
 - Pas faits : piles des armes du mod (Architect Whirlhammer, Kos Fragment 15,53...), immunités à Rancor Burn, On Acid et Fluorescent (aucun debuff de ce nom).
-- Reste : 21 minerais et barres du mod « placeable » sur leur page, sans bloc en jeu.
+
+### Matériaux « placeable » sans image posée (24/12, `tools/gen_items.py`)
+
+- 18 matériaux dont la fiche dit `placeable = yes` se posent dans tous les modes : 4 minerais, 7 barres, les 3 Refined, Strange Matter, Essence of Rend et of Surt (image du
+  wiki), Lightly Weathered Waxed Copper Brick. **[choix]** Texture provisoire tirée de l'icône : barre = icône réduite, minerai = pierre avec des éclats, brique = rangs.
+- Pioche des pages : 200 (Aegisalt, Ferozium, Violium), 210 (Antlion). Toujours pas générés dans le monde (aucune page ne le dit).
+- **[choix]** Cheese reste une nourriture (un objet mangé ne se pose pas) ; Greedy Chest garde son usage (posé sur un coffre) ; Q.C.S.T.T. se lance depuis l'inventaire.

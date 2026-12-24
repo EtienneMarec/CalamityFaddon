@@ -107,7 +107,13 @@
    "ticksPerFrame": 5,
    "rare": 8,
    "maxStack": 9999,
-   "value": 50000
+   "value": 50000,
+   "tile": "block",
+   "mapColor": [
+    47,
+    53,
+    43
+   ]
   },
   {
    "name": "Aeroplate",
@@ -173,7 +179,13 @@
    "ticksPerFrame": 5,
    "rare": 3,
    "maxStack": 9999,
-   "value": 2500000
+   "value": 2500000,
+   "tile": "bar",
+   "mapColor": [
+    129,
+    91,
+    195
+   ]
   },
   {
    "name": "AnahitasSoul",
@@ -227,7 +239,13 @@
    "ticksPerFrame": 5,
    "rare": 1,
    "maxStack": 9999,
-   "value": 2500
+   "value": 2500,
+   "tile": "bar",
+   "mapColor": [
+    183,
+    118,
+    54
+   ]
   },
   {
    "name": "AntlionOre",
@@ -239,7 +257,13 @@
    "ticksPerFrame": 5,
    "rare": 1,
    "maxStack": 9999,
-   "value": 1000
+   "value": 1000,
+   "tile": "block",
+   "mapColor": [
+    105,
+    66,
+    41
+   ]
   },
   {
    "name": "ApocalypticBar",
@@ -251,7 +275,13 @@
    "ticksPerFrame": 5,
    "rare": 7,
    "maxStack": 9999,
-   "value": 100000
+   "value": 100000,
+   "tile": "bar",
+   "mapColor": [
+    35,
+    82,
+    45
+   ]
   },
   {
    "name": "ApocalypticOre",
@@ -1253,7 +1283,13 @@
    "ticksPerFrame": 5,
    "rare": 11,
    "maxStack": 9999,
-   "value": 500000
+   "value": 500000,
+   "tile": "bar",
+   "mapColor": [
+    95,
+    87,
+    123
+   ]
   },
   {
    "name": "ElementalBrick",
@@ -1463,7 +1499,13 @@
    "ticksPerFrame": 5,
    "rare": 5,
    "maxStack": 9999,
-   "value": 20000
+   "value": 20000,
+   "tile": "block",
+   "mapColor": [
+    230,
+    153,
+    228
+   ]
   },
   {
    "name": "EssenceOfSurt",
@@ -1475,7 +1517,13 @@
    "ticksPerFrame": 5,
    "rare": 0,
    "maxStack": 9999,
-   "value": 20000
+   "value": 20000,
+   "tile": "block",
+   "mapColor": [
+    238,
+    193,
+    140
+   ]
   },
   {
    "name": "EssenceOfZot",
@@ -1655,7 +1703,13 @@
    "ticksPerFrame": 5,
    "rare": 8,
    "maxStack": 9999,
-   "value": 50000
+   "value": 50000,
+   "tile": "block",
+   "mapColor": [
+    50,
+    58,
+    59
+   ]
   },
   {
    "name": "FetidEssence",
@@ -2003,7 +2057,13 @@
    "ticksPerFrame": 3,
    "rare": 13,
    "maxStack": 9999,
-   "value": 760000
+   "value": 760000,
+   "tile": "bar",
+   "mapColor": [
+    173,
+    115,
+    115
+   ]
   },
   {
    "name": "HauntedBrick",
@@ -2207,7 +2267,13 @@
    "ticksPerFrame": 5,
    "rare": 0,
    "maxStack": 9999,
-   "value": 0
+   "value": 0,
+   "tile": "block",
+   "mapColor": [
+    123,
+    119,
+    74
+   ]
   },
   {
    "name": "LivingDewDroplet",
@@ -3020,7 +3086,13 @@
    "ticksPerFrame": 5,
    "rare": 8,
    "maxStack": 9999,
-   "value": 125000
+   "value": 125000,
+   "tile": "bar",
+   "mapColor": [
+    129,
+    146,
+    47
+   ]
   },
   {
    "name": "RefinedFerozium",
@@ -3032,7 +3104,13 @@
    "ticksPerFrame": 5,
    "rare": 8,
    "maxStack": 9999,
-   "value": 125000
+   "value": 125000,
+   "tile": "bar",
+   "mapColor": [
+    72,
+    118,
+    121
+   ]
   },
   {
    "name": "RefinedViolium",
@@ -3044,7 +3122,13 @@
    "ticksPerFrame": 5,
    "rare": 8,
    "maxStack": 9999,
-   "value": 125000
+   "value": 125000,
+   "tile": "bar",
+   "mapColor": [
+    103,
+    25,
+    155
+   ]
   },
   {
    "name": "ReinforcedAcidplate",
@@ -3254,7 +3338,13 @@
    "ticksPerFrame": 5,
    "rare": 1,
    "maxStack": 9999,
-   "value": 1500
+   "value": 1500,
+   "tile": "bar",
+   "mapColor": [
+    42,
+    56,
+    101
+   ]
   },
   {
    "name": "SeedBag",
@@ -3629,7 +3719,13 @@
    "ticksPerFrame": 6,
    "rare": 13,
    "maxStack": 9999,
-   "value": 100000
+   "value": 100000,
+   "tile": "bar",
+   "mapColor": [
+    161,
+    106,
+    127
+   ]
   },
   {
    "name": "Stratostone",
@@ -3986,7 +4082,13 @@
    "ticksPerFrame": 5,
    "rare": 8,
    "maxStack": 9999,
-   "value": 50000
+   "value": 50000,
+   "tile": "block",
+   "mapColor": [
+    45,
+    43,
+    46
+   ]
   },
   {
    "name": "VoidFlahBrick",
@@ -4104,6 +4206,12 @@
    "rare": 14,
    "maxStack": 9999,
    "value": 49950000,
+   "tile": "bar",
+   "mapColor": [
+    85,
+    82,
+    86
+   ],
    "worldScale": 16,
    "worldTexture": true
   },

@@ -10,8 +10,10 @@ par leur nom comme n'importe quel objet.
 Usage : python tools/gen_items.py   (après wiki_index.py)
 """
 import json
+import math
 import shutil
 import os
+import random
 import re
 import sys
 
@@ -188,6 +190,49 @@ def build_tile(src, dest, bar):
     return [sum(p[i] for p in pixels) // len(pixels) for i in range(3)]
 
 
+def provisional_blocks(icon, frame_height, kind, dest):
+    """Image « (placed) » provisoire d'un objet « placeable » que le wiki ne montre pas posé, tirée de son icône :
+    barre = icône réduite à 16 × 16, posée en bas ; brique = rangs de briques ; minerai = pierre aux couleurs de l'icône."""
+    img = Image.open(icon).convert("RGBA")
+    img = img.crop((0, 0, img.width, frame_height))
+    img = img.crop(img.getbbox())
+    out = Image.new("RGBA", (48, 48), (0, 0, 0, 0))
+    if kind == "bar":
+        scale = min(16 / img.width, 16 / img.height, 1)
+        small = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.NEAREST)
+        cell = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+        cell.paste(small, ((16 - small.width) // 2, 16 - small.height))
+        for x in range(3):
+            for y in range(3):
+                out.paste(cell, (x * 16, y * 16))
+    elif kind == "brick":
+        # Rangs de briques de 16 × 8 px décalés, aux couleurs de l'icône
+        palette = sorted((p[:3] for p in img.getdata() if p[3] > 128), key=sum)
+        shade = lambda q: palette[int(q * (len(palette) - 1))]  # noqa: E731
+        for x in range(24):
+            for y in range(24):
+                bx, by = (x + 4 * (y // 4 % 2)) % 8, y % 4
+                color = shade(0.12) if bx == 7 or by == 3 or x in (0, 23) or y in (0, 23) else shade(0.9 if by == 0 else 0.6)
+                out.paste((*color, 255), (2 * x, 2 * y, 2 * x + 2, 2 * y + 2))
+    else:
+        palette = sorted((p[:3] for p in img.getdata() if p[3] > 128), key=sum)
+        shade = lambda q: palette[min(len(palette) - 1, int(q * len(palette)))]  # noqa: E731
+        rock = [tuple((c + 2 * g) // 3 for c in shade(0.3)) for g in (52, 60, 70)]
+        rng = random.Random(os.path.basename(dest))
+        # Un ou deux éclats par bloc : le bloc du milieu sert à l'intérieur des filons
+        spots = [(8 * bx + rng.uniform(1.5, 6.5), 8 * by + rng.uniform(1.5, 6.5), rng.choice((2, 2.4, 2.8)))
+                 for bx in range(3) for by in range(3) for _ in range(rng.choice((1, 2)))]
+        for x in range(24):
+            for y in range(24):
+                near = min(math.hypot(x - sx, y - sy) / r for sx, sy, r in spots)
+                color = shade(0.95 - 0.5 * near + rng.uniform(-0.08, 0.04)) if near < 1 else rng.choice(rock)
+                if x in (0, 23) or y in (0, 23):
+                    color = tuple(c // 2 for c in color)
+                out.paste((*color, 255), (2 * x, 2 * y, 2 * x + 2, 2 * y + 2))
+    out.save(dest, "PNG")
+    return dest
+
+
 def framed_wall(img, n, exposure):
     """Case 32 × 32 d'un mur aux côtés exposés donnés. L'image du wiki montre n × n murs posés (16 px chacun) entourés de
     leur débord de 8 px : chaque quart de 16 px de la case (8 px de débord + 8 px de mur) vient du mur de l'image qui a le
@@ -242,6 +287,10 @@ def convert_world(src, dest, size):
     img.resize(size, Image.LANCZOS).save(dest, "PNG")
 
 
+# Matériaux qui ont leur propre classe (TheBigCheese.cs, CaelusRules.cs)
+OWN_CLASS = {"Gouda Job", "Bygone Chassis"}
+
+
 def group_pages(index):
     """Pages à plusieurs infobox d'objets (Flah Bricks, Compressed Stone Blocks, 20/11) : une fausse page par infobox,
     pour les objets qui n'ont pas leur propre page (leurs titres redirigent vers la page de groupe)."""
@@ -286,6 +335,8 @@ def main():
         dropped |= {d["item"].lower() for d in loot.get("generic", [])}
     items, loc = [], {}
     for page in sorted(list(index.values()) + group_pages(index), key=lambda p: p["title"]):
+        if page["title"] in OWN_CLASS:
+            continue
         if page.get("status") != "new" or page.get("kind") != "content" or not page.get("infobox", "").startswith("item") \
                 or page["title"] in HANDWRITTEN:
             continue
@@ -342,9 +393,13 @@ def main():
         })
         # Bloc ou barre qui se pose (« Block » sur le wiki) : tuile générée si le wiki montre le bloc posé
         types = f"{kind} {(f.get('type2') or '').lower()}"
-        placed = placed_sprite(title) if "block" in types else None
+        placeable = (f.get("placeable") or "").strip().lower() == "yes" and not food and not wall
+        placed = placed_sprite(title) if "block" in types or placeable else None
+        bar = "bar" in types or title.lower().endswith(" bar") or title.startswith("Refined ") or title == "Strange Matter"
+        if placeable and not placed:
+            look = "bar" if bar else "brick" if title.endswith(" Brick") else "ore"
+            placed = provisional_blocks(os.path.join(ASSETS, name + ".png"), h, look, os.path.join(TILES, name + ".png"))
         if placed:
-            bar = "bar" in types or title.lower().endswith(" bar")
             items[-1]["tile"] = "bar" if bar else "block"
             items[-1]["mapColor"] = build_tile(placed, os.path.join(TILES, name + ".png"), bar)
         if wall:
