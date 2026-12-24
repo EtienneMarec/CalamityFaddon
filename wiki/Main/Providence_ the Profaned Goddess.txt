@@ -12,7 +12,7 @@ Night Form=[[File:Providence, the Profaned Goddess (night).png|300px]]
 | ai = Providence AI
 | environment = The Underworld
 | environment2 = The Hallow
-| damage = 0 (Contact)<br/>{{dv|120|192|220|236}} (Holy Fire)<br/>{{dv|130|208|228|240}} (Holy Blast)<br/>{{dv|110|168|196|208}} (Molten Blast)<br/>{{dv|110|168|196|208}} (Molten Glob)<br/>{{dv|120|192|220|236}} (Holy Bomb)<br/>{{dv|100|150|180|200}} (Day Cocoon Star)<br/>{{dv|-35|-50||}} (Cocoon Healing Star)<br/>{{dv|130|208|228|240}} (Holy Spear)<br/>{{dv|140|228|252|264}} (Crystal Shard)<br/>{{dv|200|boost=0.1}} (Holy Ray)<br/>All damage ×2 (Projectiles at Night)<br/>300 (Night Cocoon Star)
+| damage = 0 (Contact)<br/>{{mode|{{dv|120|192|220|236}}|{{dv|72|144}}}} (Holy Fire)<br/>{{mode|{{dv|130|208|228|240}}|{{dv|120|240}}}} (Holy Blast)<br/>{{mode|{{dv|110|168|196|208}}|{{dv|108|216}}}} (Molten Blast)<br/>{{mode|{{dv|110|168|196|208}}|{{dv|72|144}}}} (Molten Glob)<br/>{{mode|{{dv|120|192|220|236}}|{{dv|108|216}}}} (Holy Bomb)<br/>{{mode|{{dv|100|150|180|200}}|{{dv|108|216}}}} (Day Cocoon Star)<br/>{{dv|-35|-50||}} (Cocoon Healing Star)<br/>{{mode|{{dv|130|208|228|240}}|{{dv|84|168}}}} (Holy Spear)<br/>{{mode|{{dv|140|228|252|264}}|{{dv|96|192}}}} (Crystal Shard)<br/>{{mode|{{dv|200|boost=0.1}}|{{dv|200|400}}}} (Holy Ray)<br/>All damage ×2 (Projectiles at Night)<br/>300 (Night Cocoon Star)
 | defense = 50
 | dr = 30
 | knockback = 100

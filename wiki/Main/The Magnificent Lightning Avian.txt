@@ -4,7 +4,7 @@
 | environment = Jungle
 | ai = The Magnificent Lightning Avian AI
 | life = {{mode|{{dv|158,500|253,600|304,000}}|{{dv|158,500|253,600|380,412}}}}
-| damage = {{mode|{{dv|160|256|288|304}}|{{dv|80|160}}}} (Contact)<br/>{{dv|120|200|220|232}} (Spark)<br/>{{mode|{{dv|200|300|332|356}}|{{dv|120|240}}}} (Charge)
+| damage = {{mode|{{dv|160|256|288|304}}|{{dv|80|160}}}} (Contact)<br/>{{mode|{{dv|120|200|220|232}}|{{dv|72|144}}}} (Spark)<br/>{{mode|{{dv|200|300|332|356}}|{{dv|120|240}}}} (Charge)
 | knockback = 100
 | defense = 40
 | dr = 10

@@ -128,6 +128,9 @@ def rows(raw):
         if m:
             title = m.group(1)
             continue
+        m = re.match(r"'''\s*(.*?)\s*:?\s*'''\s*(?=\{\{|\d)", line)
+        if m:  # titre et valeur sur la meme ligne
+            title, line = m.group(1), line[m.end():]
         m = re.match(r"(\{\{\s*dv\s*\|[^{}]*\}\}|\d[\d,]*)\s*(.*)$", line, re.I | re.S)
         if m:
             out.append((m.group(1), (title + " " + m.group(2)).strip()))
@@ -224,6 +227,30 @@ def read_stages(classes):
                         if value != [0, 0, 0, 0]:
                             stages.setdefault(name, {}).setdefault(key, value)
     return {cls: [{"after": name, **stages[name]} for name in order if name in stages] for cls, stages in result.items()}
+
+
+def read_projectiles(classes):
+    """« Classe.Attaque » (champ statique <Attaque>Damage de Calamity) -> {palier: degats infliges par difficulte}."""
+    result = {}
+    for title, boxes in json.load(open(BOXES, encoding="utf-8"))["_projectiles"].items():
+        with open(page_path(title), encoding="utf-8") as fh:
+            found = npc_boxes(fh.read())
+        for index, attacks in boxes.items():
+            raw = pick_mode(found[int(index)]["damage"], "fandom")
+            for attack, fields in attacks.items():
+                values = {}
+                for value, label in rows(raw):
+                    label = re.sub(r"[()\[\]]", "", label)
+                    if not re.search(attack, label, re.I) or attack[0] != "^" and "^" + attack in attacks:
+                        continue
+                    rest = re.sub(attack, "", label, flags=re.I).strip(" :")
+                    stage = next((name for pattern, name in STAGES if name and "pre-" not in rest and re.search(pattern, rest, re.I)), "")
+                    values.setdefault(stage, dv_levels(value))
+                assert "" in values, f"npc_boxes.json : attaque introuvable {attack} ({title})"
+                for field in fields:
+                    assert field.split(".")[0] in classes and field not in result, field
+                    result[field] = [{"after": name, "damage": v} for name, v in values.items()]
+    return result
 
 
 def page_path(title):
@@ -520,7 +547,7 @@ def main():
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump({"_generated_by": "tools/gen_stats.py", "items": items, "npcs": npcs,
                    "fullItems": full_items, "fullNpcs": full_npcs, "fullLife": full_life,
-                   "fullDamage": full_damage, "fullDamagePhase2": full_damage2, "fullStages": stages}, fh, indent=1, ensure_ascii=False)
+                   "fullDamage": full_damage, "fullDamagePhase2": full_damage2, "fullStages": stages, "fullProjectiles": read_projectiles(classes)}, fh, indent=1, ensure_ascii=False)
 
     def fmt(v):
         return "-" if v is None else f"{v:g}"

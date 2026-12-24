@@ -39,7 +39,7 @@ The Profaned Guardians will not spawn on their own and must be summoned by using
 | environment = The Hallow
 | environment2 = The Underworld
 | life = {{mode|{{dv|20,000|40,000|50,000}}|{{dv|80,000|128,000|192,000}}}}
-| damage = {{mode|{{dv|140|240|268|280}}|{{dv|120|240}}}} (Contact)<br/>{{dv|120|200|boost=0.1}} (Profaned Spear)<br/>{{dv|140|220|244|256}} (Flare Dust)
+| damage = {{mode|{{dv|140|240|268|280}}|{{dv|120|240}}}} (Contact)<br/>{{mode|{{dv|120|200|boost=0.1}}|{{dv|84|168}}}} (Profaned Spear)<br/>{{mode|{{dv|140|220|244|256}}|{{dv|72|144}}}} (Flare Dust)
 | defense = 40
 | dr = 30%
 | vulnerable1 = Magic

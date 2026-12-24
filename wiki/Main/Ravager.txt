@@ -229,7 +229,7 @@ During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than h
 | environment = Surface
 | name = Gaster Blaster
 | image = Flame Pillar.png
-| damage = {{dv|100|160|192|200}} (Contact pre-[[Providence]])<br/>{{dv|150|240|288|300}} (Contact post-Providence)<br/>{{dv|90|144|172|188}} (Blue Flame pre-Providence)<br/>{{dv|150|264|292|308}} (Blue Flame post-Providence)
+| damage = {{dv|100|160|192|200}} (Contact pre-[[Providence]])<br/>{{dv|150|240|288|300}} (Contact post-Providence)<br/>{{mode|{{dv|90|144|172|188}}|{{dv|60|120}}}} (Blue Flame pre-Providence)<br/>{{mode|{{dv|150|264|292|308}}|{{dv|100|200}}}} (Blue Flame post-Providence)
 | hardmode = yes
 | immune1 = Pearl Aura
 | immune2 = Confused

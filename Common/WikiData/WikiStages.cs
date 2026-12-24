@@ -49,14 +49,25 @@ namespace CalamityFandom.Common.WikiData
         public static int? Defense(string name) => Current(name, s => s.Defense);
 
         /// <summary>Value of the last stage reached; a page that says nothing about a stage keeps the value of the previous one.</summary>
-        private static T Current<T>(string name, Func<Stage, T> value)
+        private static T Current<T>(string name, Func<Stage, T> value) =>
+            Stages.TryGetValue(name, out Stage[] stages) ? Current(stages, value) : default;
+
+        internal static T Current<T>(Stage[] stages, Func<Stage, T> value)
         {
             T found = default;
-            if (Stages.TryGetValue(name, out Stage[] stages))
-                foreach (Stage stage in stages)
-                    if ((stage.After == "" || Conditions[stage.After].Reached()) && value(stage) is T given)
-                        found = given;
+            foreach (Stage stage in stages)
+                if ((stage.After == "" || Conditions[stage.After].Reached()) && value(stage) is T given)
+                    found = given;
             return found;
+        }
+
+        /// <summary>One bit for each condition reached: changes when a stage does.</summary>
+        internal static int Reached()
+        {
+            int bits = 0;
+            foreach (var condition in Conditions.Values)
+                bits = bits << 1 | (condition.Reached() ? 1 : 0);
+            return bits;
         }
 
         /// <summary>

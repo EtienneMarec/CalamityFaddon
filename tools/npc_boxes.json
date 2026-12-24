@@ -1,5 +1,5 @@
 {
- "_comment": "Infobox de PNJ lues par gen_stats.py en plus de la premiere (page -> numero de l'infobox -> classes de Calamity). Full Fandom seulement. 'Classe' : contact, vie et defense ; '-life' / '-defense' : sans cette valeur ; '+phase2' : contact de la seconde phase (Common/NPCs/WikiContactDamage.cs) ; '@Texte' : ligne qui porte cette etiquette. '_stages' : fiches a paliers (pre-/post-boss, Hardmode, Tiers de l'Acid Rain).",
+ "_comment": "Infobox de PNJ lues par gen_stats.py en plus de la premiere (page -> numero de l'infobox -> classes de Calamity). Full Fandom seulement. 'Classe' : contact, vie et defense ; '-life' / '-defense' : sans cette valeur ; '+phase2' : contact de la seconde phase (Common/NPCs/WikiContactDamage.cs) ; '@Texte' : ligne qui porte cette etiquette. '_stages' : fiches a paliers (pre-/post-boss, Hardmode, Tiers de l'Acid Rain). '_projectiles' : attaque de la page -> champs « <Classe>.<X>Damage » de Calamity.",
  "Aquatic Scourge": {"1": ["AquaticScourgeHead-life"], "2": ["AquaticScourgeBody-life", "AquaticScourgeBodyAlt-life"], "3": ["AquaticScourgeTail-life"]},
  "Astral Deus": {"1": ["AstrumDeusHead"], "2": ["AstrumDeusBody"], "3": ["AstrumDeusTail"]},
  "Ceaseless Void": {"0": ["CeaselessVoid"], "1": ["DarkEnergy"]},
@@ -24,6 +24,7 @@
  "The Old Duke": {"0": ["OldDuke-defense"], "1": ["SulphurousSharkron"], "2": ["OldDukeToothBall"]},
  "The Perforators": {"1": ["PerforatorHive"], "2": ["PerforatorHeadSmall@Head", "PerforatorBodySmall@Body", "PerforatorTailSmall@Tail"], "3": ["PerforatorHeadMedium-life@Head", "PerforatorBodyMedium-life@Body", "PerforatorTailMedium-life@Tail"], "4": ["PerforatorHeadLarge@Head", "PerforatorBodyLarge@Body", "PerforatorTailLarge@Tail"]},
  "The Plaguebringer Goliath": {"0": ["PlaguebringerGoliath-defense"], "1": ["PlagueHomingMissile"], "2": ["PlagueMine"]},
+ "Ravager": {"3": ["RockPillar-life-defense@pre"]},
  "The Slime God": {"1": ["CrimulanPaladin", "SplitCrimulanPaladin@Split"], "2": ["EbonianPaladin", "SplitEbonianPaladin@Split"], "3": ["SlimeGodCore-life"]},
  "Great Sand Shark": {"0": ["GreatSandShark"]},
  "Nuclear Terror": {"0": ["NuclearTerror-life"]},
@@ -60,5 +61,33 @@
   "Soul Slurper": {"0": ["SoulSlurper"]},
   "Stellar Culex": {"0": ["StellarCulex"]},
   "Trilobite": {"0": ["Trilobite-damage"]}
+ },
+ "_projectiles": {
+  "Aquatic Scourge": {"1": {"Sulphur Cloud": ["AquaticScourgeHead.Cloud"]}, "2": {"Tooth": ["AquaticScourgeBody.Tooth"]}},
+  "Astral Deus": {"2": {"Astral Laser": ["AstrumDeusBody.Laser"], "Astral Mine": ["AstrumDeusBody.Mine"]}},
+  "Astrum Aureus": {"0": {"Laser": ["AstrumAureus.Laser"], "Crystal": ["AstrumAureus.Crystal"]}},
+  "Brimstone Elemental": {"1": {"Brimstone Ray": ["BrimstoneElemental.Ray"]}, "2": {"Brimstone Dart": ["BrimstoneElemental.Dart"], "Brimstone Hellfireball": ["BrimstoneElemental.Hellfireball"]}, "3": {"Brimstone Hellblast": ["BrimstoneElemental.Hellblast"]}},
+  "Calamitas": {"0": {"Brimstone Hellblast": ["CalamitasClone.Hellblast"], "Brimstone Hellfireball": ["CalamitasClone.Hellfireball"]}, "1": {"Brimstone Fireball": ["Catastrophe.Ball"]}, "2": {"Brimstone Flamethrower": ["Cataclysm.Flamethrower"]}},
+  "Ceaseless Void": {"0": {"Laser Portal": ["CeaselessVoid.BeamPortal", "CeaselessVoid.DarkEnergyProjectile"]}},
+  "Crabulon": {"0": {"Mushroom": ["Crabulon.MushroomShot"]}},
+  "Cryogen": {"0": {"Ice Blast": ["Cryogen.IceBlast"], "Ice Shard": ["Cryogen.IceRain"], "Ice Bomb": ["Cryogen.IceBomb"]}},
+  "Desert Scourge": {"2": {"Sand Blast": ["DesertScourgeHead.Spit"]}},
+  "Jungle Dragon, Yharon": {"0": {"Flare Bomb": ["Yharon.Flare"], "Flarenado": ["Yharon.Tornado"], "Splitting Fireball": ["Yharon.Fireball"]}},
+  "Leviathan and Anahita": {"1": {"Meteor": ["Leviathan.Boulder"]}, "2": {"Ice mist": ["Anahita.Mist", "Anahita.Spear", "Anahita.Song"]}},
+  "Polterghast": {"0": {"Blue Phantom Shot": ["Polterghast.BlueShot"], "Blue Phantom Blast": ["Polterghast.BlueBlast"]}, "1": {"Red Phantom Shot": ["Polterghast.RedShot"], "Red Phantom Blast": ["Polterghast.RedBlast"]}, "3": {"Phantom Shot": ["PolterghastHook.Shot"]}, "5": {"Phantom Mine": ["PhantomFuckYou.Mine"]}},
+  "Profaned Guardians": {"1": {"Profaned Spear": ["ProfanedGuardianCommander.Spear"], "Flare Dust": ["ProfanedGuardianCommander.Fire"]}, "4": {"Fire Orb": ["ProfanedGuardianHealer.Star"]}},
+  "Providence, the Profaned Goddess": {"0": {"Holy Fire": ["Providence.Fire"], "Holy Blast": ["Providence.HolyBlast"], "Molten Blast": ["Providence.MoltenBlast"], "Molten Glob": ["Providence.Blob"], "Holy Bomb": ["Providence.FireSentry"], "Day Cocoon Star": ["Providence.Star"], "Holy Spear": ["Providence.Spear"], "Crystal Shard": ["Providence.Crystal"], "Holy Ray": ["Providence.Ray"]}},
+  "Ravager": {"4": {"Blue Flame": ["FlamePillar.Flame"]}},
+  "Signus, Envoy of the Devourer": {"2": {"Essence Dust": ["Signus.Dust"], "Homing Scythe": ["Signus.Scythe"]}},
+  "Storm Weaver": {"2": {"Lightning": ["StormWeaverHead.Lightning", "StormWeaverTail.LightningOrb"]}},
+  "Supreme Calamitas": {"1": {"Brimstone Dart": ["SupremeCalamitas.Dart"], "Brimstone Fireblast": ["SupremeCalamitas.Fireblast"], "Hellblast": ["SupremeCalamitas.Hellblast", "SupremeCalamitas.Gigablast", "SupremeCalamitas.Skull"]}, "2": {"Slash": ["SupremeCatastrophe.Slash"]}, "3": {"Fist": ["SupremeCataclysm.Fist"]}},
+  "The Devourer of Gods": {"5": {"Laser Wall": ["DevourerofGodsHead.LaserWall", "DevourerofGodsHead.LaserWallMiddleBeam"], "God Slayer Fireball": ["DevourerofGodsHead.Fireball"]}},
+  "The Fabricational Quartet": {"1": {"Exo Overload Beam": ["AresBody.Blender"]}, "2": {"Gauss Nuke": ["AresGaussNuke.Nuke"], "Gauss Spark": ["AresGaussNuke.Spark"]}, "3": {"Exothermal Laser": ["AresLaserCannon.Beam"], "Red Exo Pulse Laser": ["AresLaserCannon.Laser"]}, "4": {"Volatile Plasma Blast": ["AresPlasmaFlamethrower.Fireball"], "Exoplasma Bolt": ["AresPlasmaFlamethrower.Bolt"]}, "5": {"Tesla Sphere": ["AresTeslaCannon.Orb"]}, "6": {"Orange Exo Pulse Laser": ["Artemis.Laser"]}, "7": {"Large Volatile Plasma Blast": ["Apollo.Fireball"], "Exoplasma Bolt": ["Apollo.Bolt"], "High Explosive Plasma Rocket": ["Apollo.Rocket"]}, "8": {"Orange Exothermal Beam": ["Artemis.Beam"]}, "10": {"Gamma Disintegration Beam": ["ThanatosHead.Beam"]}, "11": {"Red Exo Pulse Laser": ["ThanatosHead.Laser"]}},
+  "The Hive Mind": {"1": {"Shaderain": ["HiveMind.Shaderain"]}, "2": {"Vile Clot": ["HiveBlob.VileClot"]}},
+  "The Magnificent Lightning Avian": {"0": {"Spark": ["Dragonfolly.Feather"]}},
+  "The Old Duke": {"0": {"Gore vomit": ["OldDuke.Gore"], "Vortex": ["OldDuke.Vortex"]}, "2": {"Homing tooth": ["OldDukeToothBall.Tooth"], "Sulphur cloud": ["OldDukeToothBall.Cloud"]}},
+  "The Perforators": {"1": {"Blood Geyser": ["PerforatorHive.BloodGeyser"], "Ichor Shot": ["PerforatorHive.IchorShot"]}},
+  "The Plaguebringer Goliath": {"0": {"Plague Stinger": ["PlaguebringerGoliath.Stinger"], "Plague Nuke Barrage": ["PlaguebringerGoliath.Nuke"]}},
+  "The Slime God": {"1": {"^Abyss Ball": ["CrimulanPaladin.Glob"], "Split Abyss Ball": ["SplitCrimulanPaladin.Glob"]}, "2": {"^Abyss Ball": ["EbonianPaladin.Glob"], "Split Abyss Ball": ["SplitEbonianPaladin.Glob"]}, "3": {"Corrupt Abyss Ball": ["SlimeGodCore.Glob"]}}
  }
 }

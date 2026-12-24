@@ -78,7 +78,7 @@ The Desert Scourge does not spawn on its own, and requires the player to summon 
 | environment = Desert
 | life = {{dv|260,000|416,000|480,000}}
 | knockback = 100
-| damage = {{mode|{{dv|160|320|400|440}}|{{dv|16|32}}}} (Contact)<br/>{{dv|||60|68}} (Sand Blast)
+| damage = {{mode|{{dv|160|320|400|440}}|{{dv|16|32}}}} (Contact)<br/>{{mode|{{dv|||60|68}}|{{dv|20|40}}}} (Sand Blast)
 | defense = {{mode|8|6}}
 | dr = 5%
 | debuff = Bleeding

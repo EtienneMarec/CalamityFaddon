@@ -4,7 +4,7 @@
 | imagealt = [[File:Astrum Aureus.png|320px]]
 | environment = Astral Infection
 | ai = Astrum Aureus AI
-| damage = '''Contact:'''<br/>{{mode|{{dv|80|176|198|209}}|{{dv|80|160}}}}<br/>'''Laser:'''<br/>{{dv|74|128|148|160}} (pre-[[Moon Lord]])<br/>{{dv|148|256|296|320}} (Godseeker Mode)<br/>'''Crystal:'''<br/>{{dv|80|140|160|172}} (pre-[[Moon Lord]])<br/>{{dv|160|280|320|344}} (Godseeker Mode)
+| damage = '''Contact:'''<br/>{{mode|{{dv|80|176|198|209}}|{{dv|80|160}}}}<br/>'''Laser:'''<br/>{{mode|{{dv|74|128|148|160}}|{{dv|50|100}}}} (pre-[[Moon Lord]])<br/>{{mode|{{dv|148|256|296|320}}|{{dv|50|100}}}} (Godseeker Mode)<br/>'''Crystal:'''<br/>{{mode|{{dv|80|140|160|172}}|{{dv|60|120}}}} (pre-[[Moon Lord]])<br/>{{mode|{{dv|160|280|320|344}}|{{dv|60|120}}}} (Godseeker Mode)
 | life = {{mode|{{dv|89,200|142,720|171,200}}|{{dv|75,000|120,000|192,000}}}} (pre-[[Moon Lord]])<br/>{{mode|{{dv|243,750|390,000|468,000}}|{{dv|75,000|120,000|192,000}}}} (Godseeker Mode)
 | defense = 40
 | dr = 50

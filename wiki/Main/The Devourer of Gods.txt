@@ -220,7 +220,7 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 | namesub = Final Phase
 | image = The Devourer of Gods Final Phase Head.png
 | life = {{mode|533,250 / 888,750<br/>{{expert|853,200 / 1,422,000}}<br/>{{revengeance|1,023,840 / 1,706,400}}|450,000 / 750,000<br/>{{expert|720,000 / 1,200,000}}<br/>{{revengeance|864,000 / 1,440,000}}}}
-| damage = {{mode|{{dv|350|700|750}} / {{death|780}}|{{dv|235|470}}}} (Contact)<br/>{{dv|160|276|304|320}} (Laser Wall)<br/>{{dv|180|300|332|348}} (God Slayer Fireball)
+| damage = {{mode|{{dv|350|700|750}} / {{death|780}}|{{dv|235|470}}}} (Contact)<br/>{{mode|{{dv|160|276|304|320}}|{{dv|150|300}}}} (Laser Wall)<br/>{{mode|{{dv|180|300|332|348}}|{{dv|110|220}}}} (God Slayer Fireball)
 | defense = 50
 | resistant1 = Magic
 | resistant2 = Poison

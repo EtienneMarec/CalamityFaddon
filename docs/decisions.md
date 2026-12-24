@@ -8030,3 +8030,16 @@ Full Fandom seulement. Une trentaine de pages donnent d'autres valeurs (vie, con
   dès qu'on le touche), le Ravager (valeurs de blague), les dégâts des projectiles, le recul.
 - **Segments de ver** (tous les modes) : le ratio d'un segment tient compte de l'écart avec sa tête dans le code. Le corps du Desert Scourge avait 367 500 PV en
   Calamity++ pour 350 000 à la tête.
+
+### Dégâts des projectiles de boss (`npc_boxes.json` → `_projectiles`, `Common/NPCs/WikiProjectileDamage.cs`, 24/12)
+
+Full Fandom seulement. Les infobox donnent une valeur par attaque et par difficulté ; Calamity n'a plus qu'un champ par attaque, que Terraria multiplie par deux en
+Normal et par quatre en Expert. Le mod réécrit ces champs (91) quand la difficulté ou l'avancement du monde change, et les remet au déchargement.
+- **[technique]** L'écart avec la page est de 2 points au plus (division par deux ou quatre). Master : 1,5 fois la difficulté en cours.
+- **[choix]** Une attaque que la page ne nomme pas garde la valeur de Calamity.
+- **[choix]** Attaques dont le nom a changé : Sand Blast du corps du Desert Scourge → crachat de la tête ; Spark du Dragonfolly → plumes ; Meteor du Leviathan → rocher ;
+  Laser Portal et Dark Energy Ball → les deux projectiles du Ceaseless Void ; Laser Wall du Devourer of Gods → aussi le rayon du milieu.
+- **[choix]** Yharon : Calamity a un seul champ pour les tornades. La page donne 200 au Flarenado et 300 à l'Infernado ; valeur du Flarenado partout.
+- **[choix]** Une attaque absente en Normal sur la page (Ice Bomb, Sand Blast, Brimstone Ray) : la moitié de la première valeur donnée.
+- Ravager : les têtes gardent les dégâts de Calamity (la page dit 9999, blague) ; le pilier de pierre et les flammes prennent les valeurs de la page.
+- Fire Orb du Guardian Healer : 32 dans toutes les difficultés, comme la page.

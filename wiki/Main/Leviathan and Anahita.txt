@@ -50,7 +50,7 @@ To begin the boss fight, the player has to kill any [[Ocean]] enemy with a [[Wak
 | imagealt = [[File:Leviathan.png|356px]]
 | ai = The Leviathan AI
 | life = {{mode|{{dv|60,560|96,800|116,096}}|{{dv|50,000|80,000|108,000}}}}
-| damage = {{mode|{{dv|90|216|240|252}}|{{dv|100|200}}}} (Contact)<br/>{{dv|88|140|160|172}} (Meteor)
+| damage = {{mode|{{dv|90|216|240|252}}|{{dv|100|200}}}} (Contact)<br/>{{mode|{{dv|88|140|160|172}}|{{dv|80|160}}}} (Meteor)
 | defense = 40<br/>80 (when enraged)<br/>
 | dr = 35%
 | knockback = 100
@@ -92,7 +92,7 @@ To begin the boss fight, the player has to kill any [[Ocean]] enemy with a [[Wak
 | environment = Ocean
 | ai = Anahita AI
 | life = {{mode|{{dv|34,700|55,520|66,560}}|{{dv|25,000|40,000|67,200}}}}
-| damage = {{mode|{{dv|70|112|136|144}}|{{dv|50|100}}}} (Contact)<br/>{{mode|{{dv|105|168|204|216}}|{{dv|75|150}}}} (Charging contact)<br/>{{dv|72|116|136|144}} (Ice mist, Water spears & Treble clefs)
+| damage = {{mode|{{dv|70|112|136|144}}|{{dv|50|100}}}} (Contact)<br/>{{mode|{{dv|105|168|204|216}}|{{dv|75|150}}}} (Charging contact)<br/>{{mode|{{dv|72|116|136|144}}|{{dv|48|96}} / {{dv|54|108}} / {{dv|60|120}}}} (Ice mist, Water spears & Treble clefs)
 | defense = {{mode|25|20}}<br/>37 (when enraged above half health)<br/>50 (when enraged below half health)<br/>
 | dr = 20%
 | knockback = 100

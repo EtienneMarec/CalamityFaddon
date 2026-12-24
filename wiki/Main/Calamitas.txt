@@ -13,7 +13,7 @@
 | immune2 = Pearl Aura
 | immune3 = Abyssal Flames
 | immune4 = Brimstone Flames
-| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|70|112|128|136}}|{{dv|70|140}}}} (pre-[[Providence]])<br/>{{mode|{{dv|240|336|384|408}}|{{dv|70|140}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellblast:'''<br/>{{dv|70|112|128|140}} (pre-Providence)<br/>{{dv|130|232|290|333}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellfireball:'''<br/>{{dv|84|136|170|195}} (pre-Providence)<br/>{{dv|144|256|320|368}} (post-Providence)
+| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|70|112|128|136}}|{{dv|70|140}}}} (pre-[[Providence]])<br/>{{mode|{{dv|240|336|384|408}}|{{dv|70|140}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellblast:'''<br/>{{mode|{{dv|70|112|128|140}}|{{dv|50|100}}}} (pre-Providence)<br/>{{mode|{{dv|130|232|290|333}}|{{dv|50|100}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Hellfireball:'''<br/>{{mode|{{dv|84|136|170|195}}|{{dv|50|100}}}} (pre-Providence)<br/>{{mode|{{dv|144|256|320|368}}|{{dv|50|100}}}} (post-Providence)
 | defense = 25 (pre-Providence)<br/>{{mode|75|25}} (post-Providence)<br/>
 | dr = 15%
 | money = {{value|0|15}}
@@ -123,7 +123,7 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 | immune2 = Pearl Aura
 | immune3 = Abyssal Flames
 | immune4 = Brimstone Flames
-| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|65|130|150|162}}|{{dv|54|108}}}} (pre-[[Providence]])<br/>{{mode|{{dv|195|boost=0.15}}|{{dv|54|108}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Fireball:'''<br/>{{dv|72|116|136|144}} (pre-Providence)<br/> {{dv|132|236|295|339}} (post-Providence)
+| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|65|130|150|162}}|{{dv|54|108}}}} (pre-[[Providence]])<br/>{{mode|{{dv|195|boost=0.15}}|{{dv|54|108}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Fireball:'''<br/>{{mode|{{dv|72|116|136|144}}|{{dv|44|88}}}} (pre-Providence)<br/> {{mode|{{dv|132|236|295|339}}|{{dv|44|88}}}} (post-Providence)
 | defense = 10 (pre-Providence)<br/>{{mode|30|10}} (post-Providence)<br/>
 | dr = 15%
 | Crushsaw Crasher|1|{{dv|8.33%|10%}} | Catastrophe Trophy|1|10%
@@ -161,7 +161,7 @@ CaIamitas will behave primarily like Retinazer firing projectiles and chasing th
 | immune2 = Pearl Aura
 | immune3 = Abyssal Flames
 | immune4 = Brimstone Flames
-| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|60|120|138|148}}|{{dv|54|108}}}} (pre-[[Providence]])<br/>{{mode|{{dv|170|boost=0.15}}|{{dv|54|108}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Flamethrower:'''<br/>{{dv|76|120|140|152}} (pre-Providence)<br/>{{dv|136|240|300|345}} (post-Providence)
+| damage = '''{{element|Dark}} Contact:'''<br/>{{mode|{{dv|60|120|138|148}}|{{dv|54|108}}}} (pre-[[Providence]])<br/>{{mode|{{dv|170|boost=0.15}}|{{dv|54|108}}}} (post-Providence)<br/>'''{{element|Fire}} Brimstone Flamethrower:'''<br/>{{mode|{{dv|76|120|140|152}}|{{dv|60|120}}}} (pre-Providence)<br/>{{mode|{{dv|136|240|300|345}}|{{dv|60|120}}}} (post-Providence)
 | defense = 10 (pre-[[Providence]])<br/>{{mode|80|10}} (post-Providence)<br/>
 | dr = 15%
 | Havoc's Breath|1|{{dv|8.33%|10%}}

@@ -62,7 +62,7 @@ The Aquatic Scourge can be summoned by tossing a minimum of 20 [[Chum Bucket]]s 
 | environment = Sulphurous Sea
 | life = {{dv|73,000|116,800|136,000}}
 | name = Aquatic Scourge Head
-| damage = 0 (Passive)<br/>{{mode|{{dv|80|176|187|198}}|{{dv|85|170}}}} (Contact)<br/>{{dv|60|100|125|143}} (Tooth)<br/>{{dv|56|92|116|128}} (Sand Blast)<br/>{{dv|66|112|128|140}} (Sulphur Cloud)
+| damage = 0 (Passive)<br/>{{mode|{{dv|80|176|187|198}}|{{dv|85|170}}}} (Contact)<br/>{{dv|60|100|125|143}} (Tooth)<br/>{{dv|56|92|116|128}} (Sand Blast)<br/>{{mode|{{dv|66|112|128|140}}|{{dv|52|104}}}} (Sulphur Cloud)
 | defense = {{mode|20|10}}
 | dr = 5%
 | ai = Aquatic Scourge AI
@@ -86,7 +86,7 @@ The Aquatic Scourge can be summoned by tossing a minimum of 20 [[Chum Bucket]]s 
 | environment = Sulphurous Sea
 | life = {{dv|73,000|116,800|136,000}}
 | name = Aquatic Scourge Body
-| damage = 0 (Passive)<br/>{{mode|{{dv|65|104|128|136}}|{{dv|52|104}}}} (Contact)<br/>{{dv|60|100|120|132}} (Tooth)
+| damage = 0 (Passive)<br/>{{mode|{{dv|65|104|128|136}}|{{dv|52|104}}}} (Contact)<br/>{{mode|{{dv|60|100|120|132}}|{{dv|50|100}}}} (Tooth)
 | defense = {{mode|35|20}}
 | dr = 10%
 | knockback = 100

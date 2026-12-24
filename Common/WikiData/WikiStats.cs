@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Text.Json;
 using CalamityFandom.Common.Config;
+using CalamityFandom.Common.NPCs;
 using CalamityMod.Events;
 using CalamityMod.Systems.Collections;
 using CalamityMod.Rarities;
@@ -56,6 +57,8 @@ namespace CalamityFandom.Common.WikiData
             public Dictionary<string, int[]> FullDamagePhase2 { get; set; } = new();
             /// <summary>Values that change with the progress of the world (WikiStages): applied only in Full Fandom mode.</summary>
             public Dictionary<string, WikiStages.Stage[]> FullStages { get; set; } = new();
+            /// <summary>Damage of the projectiles of Calamity's bosses, by "Class.Attack": applied only in Full Fandom mode.</summary>
+            public Dictionary<string, WikiStages.Stage[]> FullProjectiles { get; set; } = new();
         }
 
         public static Dictionary<string, ItemStats> Items { get; private set; } = new();
@@ -85,6 +88,7 @@ namespace CalamityFandom.Common.WikiData
                 Overlay(balance.Items, balance.Npcs);
             }
             WikiStages.Pages = file.FullStages;
+            WikiProjectileDamage.Pages = file.FullProjectiles;
             WikiStages.Stages = FandomMode.IsFull ? file.FullStages : new();
             foreach (var (name, stages) in WikiStages.Stages)
             {
@@ -143,6 +147,7 @@ namespace CalamityFandom.Common.WikiData
             DamagePhase2 = new();
             WikiStages.Stages = new();
             WikiStages.Pages = new();
+            WikiProjectileDamage.Pages = new();
         }
 
         /// <summary>Wiki rarity (Terraria numbering extended by Calamity) to the in-game identifier.</summary>

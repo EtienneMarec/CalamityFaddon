@@ -76,7 +76,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | image = Signus, Envoy of the Devourer (Phase 2).png
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
-| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)<br/>{{dv|120|192|212|224}} (Homing Scythe)
+| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)<br/>{{mode|{{dv|110|220|242|256}}|{{dv|120|240}}}} (Essence Dust)<br/>{{mode|{{dv|120|192|212|224}}|{{dv|120|240}}}} (Homing Scythe)
 | life ={{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
@@ -95,7 +95,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | image = Signus, Envoy of the Devourer (Phase 3).png
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
-| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)
+| damage = {{mode|{{dv|175|315|351|369}}|{{dv|160|320}}}} (Contact)<br/>{{mode|{{dv|110|220|242|256}}|{{dv|120|240}}}} (Essence Dust)
 | life = {{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100

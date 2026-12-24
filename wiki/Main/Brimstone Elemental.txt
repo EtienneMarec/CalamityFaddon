@@ -74,7 +74,7 @@ The Brimstone Elemental does not spawn on her own and requires the player to sum
 | image = Brimstone Elemental.png
 | type = Boss
 | ai = Brimstone Elemental AI
-| damage = '''Contact:'''<br/>{{mode|{{dv|60|96|120|136}}|{{dv|56|112}}}} (pre-[[Providence]])<br/>{{mode|{{dv|180|288|360|414}}|{{dv|56|112}}}} (post-[[Providence]])<br/>'''Brimstone Ray:''' {{dv|||184|200}}
+| damage = '''Contact:'''<br/>{{mode|{{dv|60|96|120|136}}|{{dv|56|112}}}} (pre-[[Providence]])<br/>{{mode|{{dv|180|288|360|414}}|{{dv|56|112}}}} (post-[[Providence]])<br/>'''Brimstone Ray:''' {{mode|{{dv|||184|200}}|{{dv|70|140}}}}
 | defense = 15 (pre-[[Providence]])<br/>30 (pre-[[Providence]] Ray Phase)<br/>{{mode|60|15}} (post-[[Providence]])<br/>180 (post-[[Providence]] Ray Phase)
 | dr = 15
 | knockback = 100
@@ -85,7 +85,7 @@ The Brimstone Elemental does not spawn on her own and requires the player to sum
 | image = Brimstone Elemental (Phase 2).png
 | type = Boss
 | ai = Brimstone Elemental AI
-| damage = '''Contact:'''<br/>{{mode|{{dv|60|96|120|136}}|{{dv|56|112}}}} (pre-[[Providence]])<br/>{{mode|{{dv|180|288|360|414}}|{{dv|56|112}}}} (post-[[Providence]])<br/>'''Brimstone Dart:'''<br/>{{dv|60|100|108|116}} (pre-[[Providence]])<br/>{{dv|120|220|275|316}} (post-[[Providence]])<br/>'''Brimstone Hellfireball:'''<br/>{{dv|70|112|128|140}} (pre-[[Providence]])<br/>{{dv|130|232|290|333}} (post-[[Providence]])
+| damage = '''Contact:'''<br/>{{mode|{{dv|60|96|120|136}}|{{dv|56|112}}}} (pre-[[Providence]])<br/>{{mode|{{dv|180|288|360|414}}|{{dv|56|112}}}} (post-[[Providence]])<br/>'''Brimstone Dart:'''<br/>{{mode|{{dv|60|100|108|116}}|{{dv|38|76}}}} (pre-[[Providence]])<br/>{{mode|{{dv|120|220|275|316}}|{{dv|38|76}}}} (post-[[Providence]])<br/>'''Brimstone Hellfireball:'''<br/>{{mode|{{dv|70|112|128|140}}|{{dv|48|96}}}} (pre-[[Providence]])<br/>{{mode|{{dv|130|232|290|333}}|{{dv|48|96}}}} (post-[[Providence]])
 | defense = 15 (pre-[[Providence]])<br/>{{mode|60|15}} (post-[[Providence]])
 | dr = 15
 | knockback = 100
@@ -96,7 +96,7 @@ The Brimstone Elemental does not spawn on her own and requires the player to sum
 | image = Brimstone Elemental (Phase 3).png
 | type = Boss
 | ai = Brimstone Elemental AI
-| damage = '''Contact:'''<br/>{{mode|{{dv|60|96|120|136}}|{{dv|56|112}}}} (pre-[[Providence]])<br/>{{mode|{{dv|180|288|360|414}}|{{dv|56|112}}}} (post-[[Providence]])<br/>'''Brimstone Dart:'''<br/>{{dv|60|100|108|116}} (pre-[[Providence]])<br/>{{dv|120|220|275|316}} (post-[[Providence]])<br/>'''Brimstone Hellblast:'''<br/>{{dv|60|100|108|116}} (pre-[[Providence]])<br/>{{dv|120|220|275|316}} (post-[[Providence]])
+| damage = '''Contact:'''<br/>{{mode|{{dv|60|96|120|136}}|{{dv|56|112}}}} (pre-[[Providence]])<br/>{{mode|{{dv|180|288|360|414}}|{{dv|56|112}}}} (post-[[Providence]])<br/>'''Brimstone Dart:'''<br/>{{dv|60|100|108|116}} (pre-[[Providence]])<br/>{{dv|120|220|275|316}} (post-[[Providence]])<br/>'''Brimstone Hellblast:'''<br/>{{mode|{{dv|60|100|108|116}}|{{dv|48|96}}}} (pre-[[Providence]])<br/>{{mode|{{dv|120|220|275|316}}|{{dv|48|96}}}} (post-[[Providence]])
 | defense = {{mode|60|15}}
 | dr = 15
 | knockback = 100

@@ -49,7 +49,7 @@ The Slime God does not spawn on its own unless edged, or, alternatively, require
 | vulnerable3 = Stab
 | ai = Crimulan Slime God AI
 | life = {{mode|{{dv|4,750|7,600|9,120}}|{{dv|7,500|12,000|14,400}}}}<br/>{{mode|{{dv||1,608|1,928}}|{{dv|1,875|3,000|3,600}}}} (Split)
-| damage = {{mode|{{dv|50|100|120|130}}|{{dv|42|84}}}} (Contact)<br/>{{dv|38|60|76|84}} (Abyss Ball)<br/>{{dv||88|108|116}} (Abyss Mine)<br/>{{mode|{{dv||90|108|118}}|{{dv|36|72}}}} (Split Contact)<br/>{{dv||52|68|74}} (Split Abyss Ball)<br/>{{dv||80|100|108}} (Split Abyss Mine)
+| damage = {{mode|{{dv|50|100|120|130}}|{{dv|42|84}}}} (Contact)<br/>{{mode|{{dv|38|60|76|84}}|{{dv|30|60}}}} (Abyss Ball)<br/>{{dv||88|108|116}} (Abyss Mine)<br/>{{mode|{{dv||90|108|118}}|{{dv|36|72}}}} (Split Contact)<br/>{{mode|{{dv||52|68|74}}|{{dv|30|60}}}} (Split Abyss Ball)<br/>{{dv||80|100|108}} (Split Abyss Mine)
 | defense = 12<br/>{{expert|10 (Split)}}
 | knockback = 100
 | debuff = Darkness
@@ -78,7 +78,7 @@ The Slime God does not spawn on its own unless edged, or, alternatively, require
 | vulnerable2 = Water
 | vulnerable3 = Stab
 | life = {{mode|{{dv|5,350|8,560|10,240}}|{{dv|8,000|12,800|15,360}}}}<br/>{{mode|{{dv||2,400|2,880}}|{{dv|2,000|3,200|3,840}}}} (Split)
-| damage = {{mode|{{dv|45|90|108|118}}|{{dv|40|80}}}} (Contact)<br/>{{dv|42|68|84|92}} (Abyss Ball)<br/>{{dv||96|116|128}} (Abyss Mine)<br/>{{mode|{{dv||80|96|104}}|{{dv|36|72}}}} (Split Contact)<br/>{{dv||60|76|84}} (Split Abyss Ball)<br/>{{dv||88|104|112}} (Split Abyss Mine)
+| damage = {{mode|{{dv|45|90|108|118}}|{{dv|40|80}}}} (Contact)<br/>{{mode|{{dv|42|68|84|92}}|{{dv|30|60}}}} (Abyss Ball)<br/>{{dv||96|116|128}} (Abyss Mine)<br/>{{mode|{{dv||80|96|104}}|{{dv|36|72}}}} (Split Contact)<br/>{{mode|{{dv||60|76|84}}|{{dv|30|60}}}} (Split Abyss Ball)<br/>{{dv||88|104|112}} (Split Abyss Mine)
 | defense = 10<br/>{{expert|8 (Split)}}
 | knockback = 100
 | debuff = Weak
@@ -108,7 +108,7 @@ The Slime God does not spawn on its own unless edged, or, alternatively, require
 | vulnerable2 = Water
 | vulnerable3 = Stab
 | life = {{dv|2,100|3,360|4,000}}
-| damage = {{mode|{{dv|40|80|96|104}}|0}} (Contact)<br/>{{dv|42|68|84|92}} (Corrupt Abyss Ball)<br/>{{dv|38|60|76|84}} (Crimson Abyss Ball)<br/>{{dv||96|116|128}} (Corrupt Abyss Mine)<br/>{{dv||88|108|116}} (Crimson Abyss Mine)
+| damage = {{mode|{{dv|40|80|96|104}}|0}} (Contact)<br/>{{mode|{{dv|42|68|84|92}}|{{dv|30|60}}}} (Corrupt Abyss Ball)<br/>{{dv|38|60|76|84}} (Crimson Abyss Ball)<br/>{{dv||96|116|128}} (Corrupt Abyss Mine)<br/>{{dv||88|108|116}} (Crimson Abyss Mine)
 | defense = 6
 | knockback = 100
 | debuff = Distorted

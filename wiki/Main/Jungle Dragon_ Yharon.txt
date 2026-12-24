@@ -4,7 +4,7 @@
 | type = Boss
 | environment = Jungle
 | ai = Duke Fishron AI
-| damage = {{mode|{{dv|330|528|660|759}}|{{dv|210|420}}}} (Contact)<br/>{{dv|180|300|332|348}} (Flare Bomb)<br/>{{dv|200|340|376|396}} (Flarenado)<br/>{{dv|300|520|548|564}} (Infernado)<br/>{{dv|180|300|332|348}} (Phase 1 Flare Dust)<br/>{{dv|250|440|464|476}} (Phase 2 Flare Dust)<br/>{{dv|250|440|464|476}} (Splitting Fireball)<br/>{{dv|300|500|550|632}} (Death Flare Bomb Ring)
+| damage = {{mode|{{dv|330|528|660|759}}|{{dv|210|420}}}} (Contact)<br/>{{mode|{{dv|180|300|332|348}}|{{dv|132|264}}}} (Flare Bomb)<br/>{{mode|{{dv|200|340|376|396}}|{{dv|170|340}}}} (Flarenado)<br/>{{dv|300|520|548|564}} (Infernado)<br/>{{dv|180|300|332|348}} (Phase 1 Flare Dust)<br/>{{dv|250|440|464|476}} (Phase 2 Flare Dust)<br/>{{mode|{{dv|250|440|464|476}}|{{dv|132|264}}}} (Splitting Fireball)<br/>{{dv|300|500|550|632}} (Death Flare Bomb Ring)
 | life = {{mode|{{dv|1,085,000|1,736,000|2,080,000}}|{{dv|1,085,000|1,736,000|2,708,160}}}}
 | defense = 90
 | dr = 22

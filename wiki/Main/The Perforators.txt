@@ -48,7 +48,7 @@ The Perforators do not spawn on their own, and require the player to summon them
 | ai = The Perforator Hive AI
 | environment = The Crimson
 | life = {{mode|{{dv|4,500|7,200|8,640}}|{{dv|4,000|6,400|9,200}}}}
-| damage = {{mode|{{dv|30|54|63|72}}|{{dv|30|48}}}} (Contact)<br/>{{dv|36|56|68|76}} (Blood Geyser)<br/>{{dv|36|56|68|76}} (Ichor Shot)
+| damage = {{mode|{{dv|30|54|63|72}}|{{dv|30|48}}}} (Contact)<br/>{{mode|{{dv|36|56|68|76}}|{{dv|24|48}}}} (Blood Geyser)<br/>{{mode|{{dv|36|56|68|76}}|{{dv|24|48}}}} (Ichor Shot)
 | defense = {{mode|0|4}}
 | vulnerable1 = Holy
 | vulnerable2 = Fire

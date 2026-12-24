@@ -15,7 +15,7 @@ Green=[[File:Polterghast (green).png]]
 | type = Boss
 | ai = Polterghast AI
 | environment = Dungeon
-| damage = {{mode|{{dv|150|240|264|280}}|{{dv|120|240}}}} (Contact)<br/>{{dv|120|192|212|224}} (Blue Phantom Shot)<br/>{{dv|140|240|264|280}} (Blue Phantom Blast)
+| damage = {{mode|{{dv|150|240|264|280}}|{{dv|120|240}}}} (Contact)<br/>{{mode|{{dv|120|192|212|224}}|{{dv|120|240}}}} (Blue Phantom Shot)<br/>{{mode|{{dv|140|240|264|280}}|{{dv|130|260}}}} (Blue Phantom Blast)
 | life = {{mode|{{dv|350,000|560,000|672,000|break=yes}}|{{dv|280,000|448,000|672,000}}}}
 | defense = 90
 | dr = 15
@@ -64,7 +64,7 @@ Green=[[File:Necroghast (green).png]]
 </Tabber> 
 | ai = Polterghast AI
 | environment = Dungeon
-| damage = {{mode|{{dv|180|288|316|336}}|{{dv|150|300}}}} (Contact)<br/>{{dv|130|212|236|248}} (Red Phantom Shot)<br/>{{dv|150|260|288|304}} (Red Phantom Blast)
+| damage = {{mode|{{dv|180|288|316|336}}|{{dv|150|300}}}} (Contact)<br/>{{mode|{{dv|130|212|236|248}}|{{dv|130|260}}}} (Red Phantom Shot)<br/>{{mode|{{dv|150|260|288|304}}|{{dv|140|280}}}} (Red Phantom Blast)
 | life = 175,000 / 350,000<br/>{{expert|364,000 / 560,000}}<br/>{{revengeance|537,600 / 672,000}}<br/>{{death|604,800 / 672,000}}
 | defense = 72
 | dr = 20
@@ -222,7 +222,7 @@ If the player travels to the [[Surface]], Polterghast will enrage, gaining a spe
 | image = Polterghast Hook.png
 | ai = Polterghast Hook AI
 | environment = Dungeon
-| damage = 0 (Contact)<br/>{{dv|120|192|212|224}} (Phantom Shot)
+| damage = 0 (Contact)<br/>{{mode|{{dv|120|192|212|224}}|{{dv|110|220}}}} (Phantom Shot)
 | life = {{mode|{{dv|50,000||60,000}}|50,000}}
 | defense = {{mode|50|0}}
 | knockback = 0% / {{expert|10}}
@@ -279,7 +279,7 @@ If the player travels to the [[Surface]], Polterghast will enrage, gaining a spe
 | image = Phantom.png
 | ai = Phantom AI
 | environment = Dungeon
-| damage = 0 (Contact)<br/>{{dv|150|260|288|304}} (Phantom Mine)
+| damage = 0 (Contact)<br/>{{mode|{{dv|150|260|288|304}}|{{dv|140|280}}}} (Phantom Mine)
 | life = {{dv|8,750|11,250|18,750|22,500}}
 | defense = 45
 | dr = 10

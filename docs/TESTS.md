@@ -3337,6 +3337,12 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Full Fandom, `/wikispawn Atlas` après le Lunatic Cultist : 2400 PV en Normal (1600 avant, 1200 avant Astrum Aureus).
 - [ ] Calamity++, `/wikispawn Desert Scourge` : la barre de vie reste à 350 000 en Normal, sans saut au début du combat.
 
+## 293. Dégâts des projectiles de boss (Full Fandom)
+
+- [ ] Full Fandom, Expert, `/wikispawn Supreme Calamitas` : une fléchette fait environ 528 avant la défense (320 en Calamity++).
+- [ ] Full Fandom, Expert, `/wikispawn Calamitas` : ses projectiles font bien plus mal une fois Providence vaincue (112 puis 232 pour un Hellblast).
+- [ ] Repasser en Calamity++ sans quitter le jeu : les mêmes attaques retrouvent les dégâts de Calamity.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

@@ -13,7 +13,7 @@ Unhooded=[[File:Supreme_Calamitas.png]]
 </Tabber>
 | ai = Supreme Calamitas AI
 | life = {{mode|{{dv|900,000|1,600,000|1,840,000}}|{{dv|900,000|1,440,000|2,208,000}}}}
-| damage = {{mode|{{dv|350|560|592|608}}|{{dv|210|420}}}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Gigablast, Hellblast)<br/>{{dv|500|750|790|810}} (Bullet Hell 1)
+| damage = {{mode|{{dv|350|560|592|608}}|{{dv|210|420}}}} (Contact)<br/>{{mode|{{dv|350|528|556|572}}|{{dv|160|320}}}} (Brimstone Dart)<br/>{{mode|{{dv|450|676|712|732}}|{{dv|190|380}}}} (Brimstone Fireblast)<br/>{{mode|{{dv|400|600|632|648}}|{{dv|210|420}} / {{dv|190|380}}}} (Brimstone Gigablast, Hellblast)<br/>{{dv|500|750|790|810}} (Bullet Hell 1)
 | defense = 100
 | dr = 25
 | knockback = 100
@@ -57,7 +57,7 @@ Unhooded=[[File:Supreme Calamitas (Phase 2).png]]
 </Tabber>
 | ai = Supreme Calamitas AI
 | life = 400,000 / 1,000,000<br/>{{expert|640,000 / 1,600,000}}<br/>{{revengeance|736,000 / 1,840,000}}
-| damage = {{mode|{{dv|350|560|592|608}}|{{dv|210|420}}}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Flame Skull, Gigablast, Hellblast)<br/>{{dv|500|752|788|808}} (Brimstone Monster)
+| damage = {{mode|{{dv|350|560|592|608}}|{{dv|210|420}}}} (Contact)<br/>{{mode|{{dv|350|528|556|572}}|{{dv|160|320}}}} (Brimstone Dart)<br/>{{mode|{{dv|450|676|712|732}}|{{dv|190|380}}}} (Brimstone Fireblast)<br/>{{mode|{{dv|400|600|632|648}}|{{dv|170|340}} / {{dv|210|420}} / {{dv|190|380}}}} (Brimstone Flame Skull, Gigablast, Hellblast)<br/>{{dv|500|752|788|808}} (Brimstone Monster)
 | defense = 100
 | dr = 25
 | knockback = 100
@@ -259,7 +259,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 | debuffchance2 = 100%
 | duration2 = 2 seconds (Brimstone Hellblast)
 | debufftip2 = You are weak
-| damage = 0 (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|400|600|632|648}} (Slash)
+| damage = 0 (Contact)<br/>{{mode|{{dv|350|528|556|572}}|{{dv|160|320}}}} (Brimstone Dart)<br/>{{mode|{{dv|400|600|632|648}}|{{dv|200|400}}}} (Slash)
 | defense = 80
 | knockback = 100
 | Supreme Catastrophe Trophy|1|10%
@@ -301,7 +301,7 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 | debuffchance2 = 100%
 | duration2 = 2 seconds (Brimstone Flame Skull)
 | debufftip2 = You are weak
-| damage = 0 (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|400|600|632|648}} (Fist)
+| damage = 0 (Contact)<br/>{{mode|{{dv|350|528|556|572}}|{{dv|160|320}}}} (Brimstone Dart)<br/>{{mode|{{dv|400|600|632|648}}|{{dv|200|400}}}} (Fist)
 | defense = 80
 | knockback = 100
 | Supreme Cataclysm Trophy|1|10%

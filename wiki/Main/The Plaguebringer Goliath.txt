@@ -11,7 +11,7 @@ Mucormycotic =[[File:The Plaguebringer Goliath (Mucormycotic).png|300px]] {{fant
 </Tabber> 
 | environment = Jungle
 | ai = The Plaguebringer Goliath AI
-| damage = {{mode|{{dv|100|180|226|234}}|{{dv|75|150}}}} (Contact)<br/>{{dv|80|136|160|180}} (Plague Stinger)<br/>{{dv|100|180|216|234}} (Plague Missile)<br/>{{dv|120|192|220|240}} (Plague Nuke Barrage)
+| damage = {{mode|{{dv|100|180|226|234}}|{{dv|75|150}}}} (Contact)<br/>{{mode|{{dv|80|136|160|180}}|{{dv|50|100}}}} (Plague Stinger)<br/>{{dv|100|180|216|234}} (Plague Missile)<br/>{{mode|{{dv|120|192|220|240}}|{{dv|60|120}}}} (Plague Nuke Barrage)
 | life = {{mode|{{dv|88,750|142,000|170,400}}|{{dv|70,000|112,000|168,000}}}}
 | defense = {{dv|40|40-60}}
 | dr = 30

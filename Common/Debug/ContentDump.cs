@@ -5,6 +5,7 @@ using System.Linq;
 using System.Reflection;
 using System.Text.Json;
 using CalamityFandom.Common.Config;
+using CalamityFandom.Common.NPCs;
 using CalamityFandom.Common.WikiData;
 using CalamityMod.World;
 using Terraria;
@@ -80,7 +81,7 @@ namespace CalamityFandom.Common.Debug
                 CalamityWorld.death = death;
             }
             Directory.CreateDirectory(folder);
-            File.WriteAllText(Path.Combine(folder, $"ingame_{FandomMode.Current}.json"), JsonSerializer.Serialize(new { items, npcs, stages = WikiStages.Export() }));
+            File.WriteAllText(Path.Combine(folder, $"ingame_{FandomMode.Current}.json"), JsonSerializer.Serialize(new { items, npcs, stages = WikiStages.Export(), projectiles = WikiProjectileDamage.Export() }));
             File.WriteAllText(Path.Combine(folder, $"ingame_sources_{FandomMode.Current}.json"), JsonSerializer.Serialize(Sources()));
         }
 

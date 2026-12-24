@@ -83,7 +83,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | namesub = Armored
 | ai = Storm Weaver AI
 | life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
-| damage = {{mode|{{dv|140|boost=0.1}}|{{dv|180|360}}}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
+| damage = {{mode|{{dv|140|boost=0.1}}|{{dv|180|360}}}} (Contact)<br/>{{mode|{{dv|150|264|288|300}}|{{dv|128|256}}}} (Lightning)
 | defense = 0
 | dr = 99.99%
 | knockback = 100
@@ -133,7 +133,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | ai = Storm Weaver AI
 | life = 742,500 / 825,500<br/>
 {{expert|1,188,720 / 1,320,800}}
-| damage = {{mode|{{dv|180|360|396|418}}|{{dv|180|360}}}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
+| damage = {{mode|{{dv|180|360|396|418}}|{{dv|180|360}}}} (Contact)<br/>{{mode|{{dv|150|264|288|300}}|{{dv|128|256}}}} (Lightning)
 | defense = 0
 | knockback = 100
 | type = Boss

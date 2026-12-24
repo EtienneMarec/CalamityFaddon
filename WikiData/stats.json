@@ -11511,6 +11511,12 @@
    240,
    260
   ],
+  "RockPillar": [
+   120,
+   192,
+   224,
+   232
+  ],
   "CrimulanPaladin": [
    50,
    100,
@@ -12736,6 +12742,1110 @@
      8250
     ],
     "defense": 30
+   }
+  ]
+ },
+ "fullProjectiles": {
+  "AquaticScourgeHead.Cloud": [
+   {
+    "after": "",
+    "damage": [
+     66,
+     112,
+     128,
+     140
+    ]
+   }
+  ],
+  "AquaticScourgeBody.Tooth": [
+   {
+    "after": "",
+    "damage": [
+     60,
+     100,
+     120,
+     132
+    ]
+   }
+  ],
+  "AstrumDeusBody.Laser": [
+   {
+    "after": "",
+    "damage": [
+     90,
+     152,
+     176,
+     188
+    ]
+   }
+  ],
+  "AstrumDeusBody.Mine": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     180,
+     208,
+     224
+    ]
+   }
+  ],
+  "AstrumAureus.Laser": [
+   {
+    "after": "",
+    "damage": [
+     74,
+     128,
+     148,
+     160
+    ]
+   },
+   {
+    "after": "MoonLord",
+    "damage": [
+     148,
+     256,
+     296,
+     320
+    ]
+   }
+  ],
+  "AstrumAureus.Crystal": [
+   {
+    "after": "",
+    "damage": [
+     80,
+     140,
+     160,
+     172
+    ]
+   },
+   {
+    "after": "MoonLord",
+    "damage": [
+     160,
+     280,
+     320,
+     344
+    ]
+   }
+  ],
+  "BrimstoneElemental.Ray": [
+   {
+    "after": "",
+    "damage": [
+     92,
+     184,
+     184,
+     200
+    ]
+   }
+  ],
+  "BrimstoneElemental.Dart": [
+   {
+    "after": "",
+    "damage": [
+     60,
+     100,
+     108,
+     116
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     120,
+     220,
+     275,
+     316
+    ]
+   }
+  ],
+  "BrimstoneElemental.Hellfireball": [
+   {
+    "after": "",
+    "damage": [
+     70,
+     112,
+     128,
+     140
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     130,
+     232,
+     290,
+     333
+    ]
+   }
+  ],
+  "BrimstoneElemental.Hellblast": [
+   {
+    "after": "",
+    "damage": [
+     60,
+     100,
+     108,
+     116
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     120,
+     220,
+     275,
+     316
+    ]
+   }
+  ],
+  "CalamitasClone.Hellblast": [
+   {
+    "after": "",
+    "damage": [
+     70,
+     112,
+     128,
+     140
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     130,
+     232,
+     290,
+     333
+    ]
+   }
+  ],
+  "CalamitasClone.Hellfireball": [
+   {
+    "after": "",
+    "damage": [
+     84,
+     136,
+     170,
+     195
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     144,
+     256,
+     320,
+     368
+    ]
+   }
+  ],
+  "Catastrophe.Ball": [
+   {
+    "after": "",
+    "damage": [
+     72,
+     116,
+     136,
+     144
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     132,
+     236,
+     295,
+     339
+    ]
+   }
+  ],
+  "Cataclysm.Flamethrower": [
+   {
+    "after": "",
+    "damage": [
+     76,
+     120,
+     140,
+     152
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     136,
+     240,
+     300,
+     345
+    ]
+   }
+  ],
+  "CeaselessVoid.BeamPortal": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     200,
+     232,
+     248
+    ]
+   }
+  ],
+  "CeaselessVoid.DarkEnergyProjectile": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     200,
+     232,
+     248
+    ]
+   }
+  ],
+  "Crabulon.MushroomShot": [
+   {
+    "after": "",
+    "damage": [
+     32,
+     48,
+     60,
+     68
+    ]
+   }
+  ],
+  "Cryogen.IceBlast": [
+   {
+    "after": "",
+    "damage": [
+     46,
+     80,
+     96,
+     108
+    ]
+   }
+  ],
+  "Cryogen.IceRain": [
+   {
+    "after": "",
+    "damage": [
+     52,
+     92,
+     112,
+     124
+    ]
+   }
+  ],
+  "Cryogen.IceBomb": [
+   {
+    "after": "",
+    "damage": [
+     50,
+     100,
+     120,
+     132
+    ]
+   }
+  ],
+  "DesertScourgeHead.Spit": [
+   {
+    "after": "",
+    "damage": [
+     30,
+     60,
+     60,
+     68
+    ]
+   }
+  ],
+  "Yharon.Flare": [
+   {
+    "after": "",
+    "damage": [
+     180,
+     300,
+     332,
+     348
+    ]
+   }
+  ],
+  "Yharon.Tornado": [
+   {
+    "after": "",
+    "damage": [
+     200,
+     340,
+     376,
+     396
+    ]
+   }
+  ],
+  "Yharon.Fireball": [
+   {
+    "after": "",
+    "damage": [
+     250,
+     440,
+     464,
+     476
+    ]
+   }
+  ],
+  "Leviathan.Boulder": [
+   {
+    "after": "",
+    "damage": [
+     88,
+     140,
+     160,
+     172
+    ]
+   }
+  ],
+  "Anahita.Mist": [
+   {
+    "after": "",
+    "damage": [
+     72,
+     116,
+     136,
+     144
+    ]
+   }
+  ],
+  "Anahita.Spear": [
+   {
+    "after": "",
+    "damage": [
+     72,
+     116,
+     136,
+     144
+    ]
+   }
+  ],
+  "Anahita.Song": [
+   {
+    "after": "",
+    "damage": [
+     72,
+     116,
+     136,
+     144
+    ]
+   }
+  ],
+  "Polterghast.BlueShot": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     192,
+     212,
+     224
+    ]
+   }
+  ],
+  "Polterghast.BlueBlast": [
+   {
+    "after": "",
+    "damage": [
+     140,
+     240,
+     264,
+     280
+    ]
+   }
+  ],
+  "Polterghast.RedShot": [
+   {
+    "after": "",
+    "damage": [
+     130,
+     212,
+     236,
+     248
+    ]
+   }
+  ],
+  "Polterghast.RedBlast": [
+   {
+    "after": "",
+    "damage": [
+     150,
+     260,
+     288,
+     304
+    ]
+   }
+  ],
+  "PolterghastHook.Shot": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     192,
+     212,
+     224
+    ]
+   }
+  ],
+  "PhantomFuckYou.Mine": [
+   {
+    "after": "",
+    "damage": [
+     150,
+     260,
+     288,
+     304
+    ]
+   }
+  ],
+  "ProfanedGuardianCommander.Spear": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     200,
+     220,
+     232
+    ]
+   }
+  ],
+  "ProfanedGuardianCommander.Fire": [
+   {
+    "after": "",
+    "damage": [
+     140,
+     220,
+     244,
+     256
+    ]
+   }
+  ],
+  "ProfanedGuardianHealer.Star": [
+   {
+    "after": "",
+    "damage": [
+     32,
+     32,
+     32,
+     32
+    ]
+   }
+  ],
+  "Providence.Fire": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     192,
+     220,
+     236
+    ]
+   }
+  ],
+  "Providence.HolyBlast": [
+   {
+    "after": "",
+    "damage": [
+     130,
+     208,
+     228,
+     240
+    ]
+   }
+  ],
+  "Providence.MoltenBlast": [
+   {
+    "after": "",
+    "damage": [
+     110,
+     168,
+     196,
+     208
+    ]
+   }
+  ],
+  "Providence.Blob": [
+   {
+    "after": "",
+    "damage": [
+     110,
+     168,
+     196,
+     208
+    ]
+   }
+  ],
+  "Providence.FireSentry": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     192,
+     220,
+     236
+    ]
+   }
+  ],
+  "Providence.Star": [
+   {
+    "after": "",
+    "damage": [
+     100,
+     150,
+     180,
+     200
+    ]
+   }
+  ],
+  "Providence.Spear": [
+   {
+    "after": "",
+    "damage": [
+     130,
+     208,
+     228,
+     240
+    ]
+   }
+  ],
+  "Providence.Crystal": [
+   {
+    "after": "",
+    "damage": [
+     140,
+     228,
+     252,
+     264
+    ]
+   }
+  ],
+  "Providence.Ray": [
+   {
+    "after": "",
+    "damage": [
+     200,
+     400,
+     440,
+     464
+    ]
+   }
+  ],
+  "FlamePillar.Flame": [
+   {
+    "after": "",
+    "damage": [
+     90,
+     144,
+     172,
+     188
+    ]
+   },
+   {
+    "after": "Providence",
+    "damage": [
+     150,
+     264,
+     292,
+     308
+    ]
+   }
+  ],
+  "Signus.Dust": [
+   {
+    "after": "",
+    "damage": [
+     110,
+     220,
+     242,
+     256
+    ]
+   }
+  ],
+  "Signus.Scythe": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     192,
+     212,
+     224
+    ]
+   }
+  ],
+  "StormWeaverHead.Lightning": [
+   {
+    "after": "",
+    "damage": [
+     150,
+     264,
+     288,
+     300
+    ]
+   }
+  ],
+  "StormWeaverTail.LightningOrb": [
+   {
+    "after": "",
+    "damage": [
+     150,
+     264,
+     288,
+     300
+    ]
+   }
+  ],
+  "SupremeCalamitas.Dart": [
+   {
+    "after": "",
+    "damage": [
+     350,
+     528,
+     556,
+     572
+    ]
+   }
+  ],
+  "SupremeCalamitas.Fireblast": [
+   {
+    "after": "",
+    "damage": [
+     450,
+     676,
+     712,
+     732
+    ]
+   }
+  ],
+  "SupremeCalamitas.Hellblast": [
+   {
+    "after": "",
+    "damage": [
+     400,
+     600,
+     632,
+     648
+    ]
+   }
+  ],
+  "SupremeCalamitas.Gigablast": [
+   {
+    "after": "",
+    "damage": [
+     400,
+     600,
+     632,
+     648
+    ]
+   }
+  ],
+  "SupremeCalamitas.Skull": [
+   {
+    "after": "",
+    "damage": [
+     400,
+     600,
+     632,
+     648
+    ]
+   }
+  ],
+  "SupremeCatastrophe.Slash": [
+   {
+    "after": "",
+    "damage": [
+     400,
+     600,
+     632,
+     648
+    ]
+   }
+  ],
+  "SupremeCataclysm.Fist": [
+   {
+    "after": "",
+    "damage": [
+     400,
+     600,
+     632,
+     648
+    ]
+   }
+  ],
+  "DevourerofGodsHead.LaserWall": [
+   {
+    "after": "",
+    "damage": [
+     160,
+     276,
+     304,
+     320
+    ]
+   }
+  ],
+  "DevourerofGodsHead.LaserWallMiddleBeam": [
+   {
+    "after": "",
+    "damage": [
+     160,
+     276,
+     304,
+     320
+    ]
+   }
+  ],
+  "DevourerofGodsHead.Fireball": [
+   {
+    "after": "",
+    "damage": [
+     180,
+     300,
+     332,
+     348
+    ]
+   }
+  ],
+  "AresBody.Blender": [
+   {
+    "after": "",
+    "damage": [
+     300,
+     508,
+     528,
+     544
+    ]
+   }
+  ],
+  "AresGaussNuke.Nuke": [
+   {
+    "after": "",
+    "damage": [
+     400,
+     608,
+     640,
+     658
+    ]
+   }
+  ],
+  "AresGaussNuke.Spark": [
+   {
+    "after": "",
+    "damage": [
+     200,
+     304,
+     320,
+     329
+    ]
+   }
+  ],
+  "AresLaserCannon.Beam": [
+   {
+    "after": "",
+    "damage": [
+     300,
+     508,
+     528,
+     544
+    ]
+   }
+  ],
+  "AresLaserCannon.Laser": [
+   {
+    "after": "",
+    "damage": [
+     240,
+     408,
+     432,
+     456
+    ]
+   }
+  ],
+  "AresPlasmaFlamethrower.Fireball": [
+   {
+    "after": "",
+    "damage": [
+     240,
+     408,
+     432,
+     456
+    ]
+   }
+  ],
+  "AresPlasmaFlamethrower.Bolt": [
+   {
+    "after": "",
+    "damage": [
+     192,
+     324,
+     346,
+     365
+    ]
+   }
+  ],
+  "AresTeslaCannon.Orb": [
+   {
+    "after": "",
+    "damage": [
+     240,
+     408,
+     432,
+     456
+    ]
+   }
+  ],
+  "Artemis.Laser": [
+   {
+    "after": "",
+    "damage": [
+     240,
+     408,
+     432,
+     456
+    ]
+   }
+  ],
+  "Apollo.Fireball": [
+   {
+    "after": "",
+    "damage": [
+     240,
+     408,
+     432,
+     456
+    ]
+   }
+  ],
+  "Apollo.Bolt": [
+   {
+    "after": "",
+    "damage": [
+     192,
+     324,
+     346,
+     365
+    ]
+   }
+  ],
+  "Apollo.Rocket": [
+   {
+    "after": "",
+    "damage": [
+     280,
+     476,
+     484,
+     500
+    ]
+   }
+  ],
+  "Artemis.Beam": [
+   {
+    "after": "",
+    "damage": [
+     300,
+     508,
+     528,
+     544
+    ]
+   }
+  ],
+  "ThanatosHead.Beam": [
+   {
+    "after": "",
+    "damage": [
+     350,
+     592,
+     624,
+     656
+    ]
+   }
+  ],
+  "ThanatosHead.Laser": [
+   {
+    "after": "",
+    "damage": [
+     240,
+     408,
+     432,
+     456
+    ]
+   }
+  ],
+  "HiveMind.Shaderain": [
+   {
+    "after": "",
+    "damage": [
+     36,
+     56,
+     68,
+     76
+    ]
+   }
+  ],
+  "HiveBlob.VileClot": [
+   {
+    "after": "",
+    "damage": [
+     30,
+     48,
+     60,
+     68
+    ]
+   }
+  ],
+  "Dragonfolly.Feather": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     200,
+     220,
+     232
+    ]
+   }
+  ],
+  "OldDuke.Gore": [
+   {
+    "after": "",
+    "damage": [
+     150,
+     240,
+     264,
+     276
+    ]
+   }
+  ],
+  "OldDuke.Vortex": [
+   {
+    "after": "",
+    "damage": [
+     280,
+     400,
+     440,
+     464
+    ]
+   }
+  ],
+  "OldDukeToothBall.Tooth": [
+   {
+    "after": "",
+    "damage": [
+     150,
+     240,
+     264,
+     276
+    ]
+   }
+  ],
+  "OldDukeToothBall.Cloud": [
+   {
+    "after": "",
+    "damage": [
+     180,
+     288,
+     316,
+     332
+    ]
+   }
+  ],
+  "PerforatorHive.BloodGeyser": [
+   {
+    "after": "",
+    "damage": [
+     36,
+     56,
+     68,
+     76
+    ]
+   }
+  ],
+  "PerforatorHive.IchorShot": [
+   {
+    "after": "",
+    "damage": [
+     36,
+     56,
+     68,
+     76
+    ]
+   }
+  ],
+  "PlaguebringerGoliath.Stinger": [
+   {
+    "after": "",
+    "damage": [
+     80,
+     136,
+     160,
+     180
+    ]
+   }
+  ],
+  "PlaguebringerGoliath.Nuke": [
+   {
+    "after": "",
+    "damage": [
+     120,
+     192,
+     220,
+     240
+    ]
+   }
+  ],
+  "CrimulanPaladin.Glob": [
+   {
+    "after": "",
+    "damage": [
+     38,
+     60,
+     76,
+     84
+    ]
+   }
+  ],
+  "SplitCrimulanPaladin.Glob": [
+   {
+    "after": "",
+    "damage": [
+     26,
+     52,
+     68,
+     74
+    ]
+   }
+  ],
+  "EbonianPaladin.Glob": [
+   {
+    "after": "",
+    "damage": [
+     42,
+     68,
+     84,
+     92
+    ]
+   }
+  ],
+  "SplitEbonianPaladin.Glob": [
+   {
+    "after": "",
+    "damage": [
+     30,
+     60,
+     76,
+     84
+    ]
+   }
+  ],
+  "SlimeGodCore.Glob": [
+   {
+    "after": "",
+    "damage": [
+     42,
+     68,
+     84,
+     92
+    ]
    }
   ]
  }

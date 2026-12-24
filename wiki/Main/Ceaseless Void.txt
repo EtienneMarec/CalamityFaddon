@@ -4,7 +4,7 @@
 | type = Boss
 | environment = Dungeon
 | ai = Ceaseless Void AI
-| damage = {{mode|{{dv|150|300|330|348}}|{{dv|180|360}}}} (Contact)<br/>{{dv|120|200|232|248}} (Laser Portal, Dark Energy Ball)
+| damage = {{mode|{{dv|150|300|330|348}}|{{dv|180|360}}}} (Contact)<br/>{{mode|{{dv|120|200|232|248}}|{{dv|120|240}}}} (Laser Portal, Dark Energy Ball)
 | life = {{mode|{{dv|64,400|103,040|123,648}}|{{dv|50,000|80,000|124,800}}}}
 | defense = 0
 | dr = 50

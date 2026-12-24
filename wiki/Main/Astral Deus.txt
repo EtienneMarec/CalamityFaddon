@@ -95,7 +95,7 @@ Astral Deus does not spawn on its own and can be summoned by using the [[Astral 
 | type = Boss
 | type2 = Burrowing Enemy
 | ai = Astral Deus AI
-| damage = {{mode|{{dv|100|160|192|200}}|{{dv|70|140}}}} (Contact)<br/>{{dv|90|152|176|188}} (Astral Laser)<br/>{{dv|120|180|208|224}} (Astral Mine)
+| damage = {{mode|{{dv|100|160|192|200}}|{{dv|70|140}}}} (Contact)<br/>{{mode|{{dv|90|152|176|188}}|{{dv|60|120}}}} (Astral Laser)<br/>{{mode|{{dv|120|180|208|224}}|{{dv|80|160}}}} (Astral Mine)
 | life = {{dv|200,000|320,000|384,000|break=yes}}
 | defense = {{mode|20|35}}
 | dr = 10
