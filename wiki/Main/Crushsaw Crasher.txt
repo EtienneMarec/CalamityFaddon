@@ -23,7 +23,7 @@
 | element2 = Slash
 }}
 |{{item drops infobox
-| [[Catastrophe]]|1|{{dv|8.33%|10%}}
+| [[Catastrophe]]|1|{{mode|{{dv|8.33%|10%}}|100%}}
 }}
 }}
 

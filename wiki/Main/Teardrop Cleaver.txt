@@ -18,7 +18,7 @@
 | element2 = Slash
 }}
 |{{item drops infobox
-| [[Eye of Cthulhu]]| 1 | 10%
+| [[Eye of Cthulhu]]| 1 | {{mode|10%|{{dv|25%|33.33%}}}}
 }}
 }}
 [[File:Teardrop Cleaver (demo).gif|frame|Teardrop Cleaver being used to knock back [[The Hive Mind]].]]

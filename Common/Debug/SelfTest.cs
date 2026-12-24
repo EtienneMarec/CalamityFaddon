@@ -1457,6 +1457,21 @@ namespace CalamityFandom.Common.Debug
             var staff = RatesOf(ModContent.NPCType<CalamityMod.NPCs.Abyss.EidolonWyrmHead>()).Where(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Weapons.Magic.EidolonStaff>()).ToList();
             Expect(staff.Count == 1 && Math.Abs(staff[0].dropRate - (FandomMode.IsFull ? 0.1f : 1 / 3f)) < 0.001f && WikiLoot.Rerated.Count > 0 == FandomMode.IsFull,
                 $"butin : chance de la page en Full Fandom seulement (Eidolon Staff {staff.FirstOrDefault().dropRate:P1}, {WikiLoot.Rerated.Count} butins)");
+            // Same for a boss and its bag; the pieces of an armor set still drop together
+            List<DropRateInfo> Give(IEnumerable<IItemDropRule> rules, int item)
+            {
+                var found = new List<DropRateInfo>();
+                foreach (IItemDropRule rule in rules)
+                    rule.ReportDroprates(found, new DropRateInfoChainFeed(1f));
+                return found.Where(r => r.itemId == item).ToList();
+            }
+            int nether = ModContent.ItemType<CalamityMod.Items.Materials.TwistingNether>(), signusBag = ModContent.ItemType<CalamityMod.Items.TreasureBags.SignusBag>();
+            var fromSignus = Give(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.Signus.Signus>(), false), nether);
+            var fromBag = Give(Main.ItemDropsDB.GetRulesForItemID(signusBag), nether);
+            var helm = Give(Main.ItemDropsDB.GetRulesForItemID(signusBag), ModContent.ItemType<CalamityMod.Items.Armor.Vanity.AncientGodSlayerChestplate>());
+            Expect(fromSignus.Any(r => r.stackMin == (FandomMode.IsFull ? 2 : 10)) && fromBag.Count == 1 && fromBag[0].stackMax == (FandomMode.IsFull ? 4 : 16)
+                && helm.Count == 1 && Math.Abs(helm[0].dropRate - 0.05f) < 0.001f,
+                $"butin des boss : quantités de la page en Full Fandom (Twisting Nether {fromSignus.FirstOrDefault().stackMin}, sac {fromBag.FirstOrDefault().stackMax}, plastron {helm.FirstOrDefault().dropRate:P1})");
             // Draedon's Remote (Astrum Aureus): dropped by the ported Armored Digger; Mayhem mode loot kept in Full Fandom
             int remote = WikiRecipes.ResolveItem("Draedon's Remote");
             Expect(remote == ModContent.ItemType<Content.Legacy.Items.SummonItems.DraedonsRemote>(), "Draedon's Remote porté");

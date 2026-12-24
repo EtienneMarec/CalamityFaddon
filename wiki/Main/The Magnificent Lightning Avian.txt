@@ -21,7 +21,7 @@
 | resistant2 = Fire
 | resistant3 = Electricity
 | money = {{gc|30}}
-| Effulgent Feather|{{dv|11-17|15-21}}|100%
+| Effulgent Feather|{{mode|{{dv|11-17|15-21}}|{{dv|25-30|30-35}}}}|100%
 | group|One of the following 3 items will always be dropped:|3
 | Rouge Slash|1|{{dv|25%|33.33%}}
 | Gilded Proboscis|1|{{dv|25%|33.33%}}

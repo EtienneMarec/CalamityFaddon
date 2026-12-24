@@ -11,7 +11,7 @@
 }}
 |{{item drops infobox
 | [[Profaned Energy]]<br/>[[Impious Immolator]]<br/>[[Scorn Eater]]| 2-4 |100%
-| [[Providence, the Profaned Goddess]]| {{dv|20-30|25-35}} | 100%
+| [[Providence, the Profaned Goddess]]| {{mode|{{dv|20-30|25-35}}|{{dv|30-40|40-50}}}} | 100%
 | [[The Starborn Moth]]{{dei}}| {{dv|25-40|40-60}} | 100%
 }}
 }}

@@ -9,7 +9,7 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Jungle Dragon, Yharon]]| 15-22 / {{expert|22-28}} | 100%
+| [[Jungle Dragon, Yharon]]| {{mode|15-22 / {{expert|22-28}}|{{dv|35-40|40-50}}}} | 100%
 }}
 }}
 

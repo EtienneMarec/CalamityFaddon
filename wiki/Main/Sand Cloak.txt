@@ -15,7 +15,7 @@
 | boxwidth = 24em
 }}
 |{{item drops infobox
-| [[Desert Scourge]]|1|{{dv|10%|11.11%}}
+| [[Desert Scourge]]|1|{{mode|{{dv|10%|11.11%}}|{{dv|25%|33.33%}}}}
 }}
 }}
 

@@ -21,7 +21,7 @@
 | Shifting Sands|1|{{dv|25%|33.33%}}
 | Tumbleweed|1|{{dv|25%|33.33%}}
 | Sand Shark Tooth Necklace|1|{{dv|25%|33.33%}}
-| Forbidden Fragment|{{dv|1-3|3-5}}|100%
+| Forbidden Fragment|{{mode|{{dv|1-3|3-5}}|1}}|100%
 | hardmode = yes
 | boxwidth = 26em
 | banner = no

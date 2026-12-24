@@ -8,9 +8,9 @@
 | immune1 = Pearl Aura
 | immune2 = Confused
 | Blood Sample|{{dv|25-30|30-40}}|100%
-| Vertebrae|{{dv|3-9|10-20}}|100%
-| Crimson Seeds|2-4| 100%
-| Crimtane Bar|{{dv|2-5|9-14}}|100%
+| Vertebrae|{{mode|{{dv|3-9|10-20}}|{{dv|10-15|15-20}}}}|100%
+| Crimson Seeds|{{mode|2-4|10-15}}| 100%
+| Crimtane Bar|{{mode|{{dv|2-5|9-14}}|{{dv|10-15|15-20}}}}|100%
 | custom| {{item|Ichor|note=(In [[Hardmode]])|wrap=y}} ({{dv|10-20|15-30}})|100%
 |group|At least one of the following 8 weapons will always drop:|8
 | Aorta|1|{{dv|25%|33.33%}}

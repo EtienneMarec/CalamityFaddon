@@ -12,7 +12,7 @@
 | bufftip = Increased offensive and defensive stats<br/>Healing potions grant more health
 }}
 |{{item drops infobox
-| [[Ravager]]|1|{{dv|33.33%|50%}}
+| [[Ravager]]|1|{{mode|{{dv|33.33%|50%}}|{{dv|33.33%|100%}}}}
 }}
 }}
 

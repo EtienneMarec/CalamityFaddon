@@ -7,7 +7,7 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-| [[Plantera]] | 6-9 / {{expert|8-11}} | 100%
+| [[Plantera]] | {{mode|6-9 / {{expert|8-11}}|{{dv|30-40|40-50}}}} | 100%
 }}
 }}
 

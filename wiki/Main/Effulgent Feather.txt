@@ -11,7 +11,7 @@
 }}
 |{{item drops infobox
 | [[Tempest Toddler]]| 2-4 | 100%
-| [[The Dragonfolly]]| {{dv|11-17|15-21}} | 100%
+| [[The Dragonfolly]]| {{mode|{{dv|11-17|15-21}}|{{dv|25-30|30-35}}}} | 100%
 }}
 }}
 

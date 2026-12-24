@@ -11,8 +11,8 @@
 | [[Despair Stone]]<br/>[[Scryllar]]<br/>[[Soul Slurper]]<br/>[[Calamity Eye]]<br/>[[Cultist Assassin]]| 1 | 33.33% in [[Hardmode]]
 | [[Heat Spirit]]<br/>[[Charred Slime]]| 1 | 25%
 | [[Red Devil]]| 1 | {{mode|{{dv|50%|100%}}|50%}}
-| [[Calamitas]]| {{dv|4-8|5-9}} | 100%
-| [[Brimstone Elemental]]| {{dv|4-8|5-9}} | 100%
+| [[Calamitas]]| {{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}} | 100%
+| [[Brimstone Elemental]]| {{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}} | 100%
 | [[Primal Aspid]] {{fantag|Catalyst}}| {{dv|2-3|3-4}} | 100%
 }}
 }}

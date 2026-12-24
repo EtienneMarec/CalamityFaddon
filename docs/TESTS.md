@@ -3577,6 +3577,11 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] Nebulous Core : à la mort, réveil avec 100 PV, puis 90 s d'attente ; étoiles autour du joueur.
 - [ ] The Transformer : étincelles quand on est touché, balles ennemies renvoyées.
 
+## 309. Butin des boss (Full Fandom)
+
+- [ ] Tuer Signus en mode normal : 2 ou 3 Twisting Nether (Calamity++ : 10 à 12). Ouvrir son sac : 3 ou 4 (Calamity++ : 12 à 16).
+- [ ] Ouvrir quelques sacs de Plantera : 8 à 11 Living Shard par sac (Calamity++ : 40 à 50).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

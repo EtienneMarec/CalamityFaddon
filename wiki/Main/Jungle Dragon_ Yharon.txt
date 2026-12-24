@@ -22,7 +22,7 @@
 | resistant1 = Holy
 | resistant2 = Fire
 | money = {{value|0|0|0|0|1}}
-| Yharon Soul Fragment|{{dv|15-22|22-28}}|100%
+| Yharon Soul Fragment|{{mode|{{dv|15-22|22-28}}|{{dv|35-40|40-50}}}}|100%
 |group|One of the following 8 weapons will always drop:|8
 | Yharon's Kindle Staff|1|{{dv|25%|33.33%}}
 | The Final Dawn|1|{{dv|25%|33.33%}}

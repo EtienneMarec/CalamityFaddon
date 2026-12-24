@@ -18,8 +18,8 @@
 | dr = 15%
 | money = {{value|0|15}}
 | Ashes of Annihilation|{{dv|9-14|14-18}}| 100%
-| Essence of Chaos|{{dv|4-8|5-9}}| 100%
-| Blighted Lens|{{dv|5-12|10-16}}| 100%
+| Essence of Chaos|{{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}}| 100%
+| Blighted Lens|{{mode|{{dv|5-12|10-16}}|{{dv|5-12|1-3}}}}| 100%
 | Broken Hero Sword|1|100%
 | custom| {{item|Bloodstone|note=(Once Providence is defeated)|wrap=y}} ({{dv|30-40|35-45}})|100%
 |group|At least one of the following 4 weapons will always drop:|4
@@ -28,8 +28,8 @@
 | Oblivion|1|{{dv|25%|33.33%}}
 | Entropy's Vigil|1|{{dv|25%|33.33%}}
 | Void of Calamity|1|100%
-| Chaos Stone|1| 20%
-| Regenator|1|10%
+| Chaos Stone|1|{{mode|20%|{{dv|25%|33.33%}}}}
+| Regenator|1|{{mode|10%|{{dv|25%|33.33%}}}}
 | Blood Element|1|{{revengeance|10%}}
 | Greater Healing Potion|5-15|100%
 | Calamitas Mask|1| 14.29%

@@ -8,7 +8,7 @@
 }}
 |-
 |{{item drops infobox
-| [[The Plaguebringer Goliath]] | {{dv|13-17|16-20}} | 100%
+| [[The Plaguebringer Goliath]] | {{mode|{{dv|13-17|16-20}}|{{dv|30-40|40-50}}}} | 100%
 | [[Plague Emperor]]| 20-36 / {{expert|36-45}} {{fantag|Calamity: Community Remix}} | 100%
 }}
 |}

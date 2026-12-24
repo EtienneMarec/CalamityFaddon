@@ -956,7 +956,13 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   comme pour les boss (avant : ennemis au mode normal seulement). Deux modes.
 - **[choix]** (24/12) **Chances de la page** : en Full Fandom, un objet que Calamity donne déjà prend la chance et la quantité de la page (65 butins,
   liste dans `reports/drops.md`) ; une condition du jeu (après Plantera...) reste. Pas touchés : ennemis du mod, objets cités deux fois,
-  pages de variantes (Phantom Spirit, Plague Charger), boss, tirages groupés de Calamity (Slag Magnum et Earthen Pike : 53 % au lieu de 25 %).
+  pages de variantes (Phantom Spirit, Plague Charger), tirages groupés de Calamity (Slag Magnum et Earthen Pike : 53 % au lieu de 25 %).
+- **[choix]** (24/12) **Boss et sacs** : même règle en Full Fandom (`UsePageRatesOfBoss`, 60 lignes environ). Les matériaux reviennent aux quantités de
+  2022, celles des recettes du wiki : 2-3 Twisting Nether au lieu de 10-12, 6-9 Living Shard au lieu de 30-40. Calamity++ garde celles de Calamity.
+  La page « Treasure Bag » s'applique d'abord au sac, puis la page du boss, qui a le dernier mot. Pièces d'un ensemble (Ancient God
+  Slayer) et armes tirées ensemble : inchangées. Pages de boss, d'objets et Treasure Bag : `{{mode|page|jeu en Calamity++}}`.
+- **[technique]** Pas suivis : Rose Stone (tirage groupé) et les armes que la page donne par 30-50 (Hardened Honeycomb, Tooth Ball, Rot Ball) : un seul
+  exemplaire en jeu, elles ne se consomment plus.
 - **[choix]** (24/12) « At least one of the following N weapons will always drop » : chaque arme a sa chance, et une au moins tombe (règle de Calamity).
   Avant : une seule, toujours. Si une seule arme du groupe existe dans le mod (Goozma, Olistene), elle tombe à chaque fois.
 - **[choix]** (24/12) « The following three items will always drop together » : un seul tirage pour tout l'ensemble (Ceasing Void, Sigmund, Calamitas,

@@ -9,7 +9,7 @@
 |{{item drops infobox
 |All [[Astral Infection]] enemies| [[Stardust#Drop Chance List|Varies]] | Varies
 |[[Astrum Aureus]] | 20-30 / {{expert|30-40}} | 100%
-|[[Astral Deus]] | 55-95 / {{expert|65-105}} | 100%
+|[[Astral Deus]] | {{mode|55-95 / {{expert|65-105}}|{{dv|50-80|60-90}}}} | 100%
 }}
 }}
 {{distinguish|Stardust Fragment|a vanilla [[crafting material]]}}

@@ -10,7 +10,7 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Supreme Calamitas]]| {{dv|20-30|30-40}} | 100%
+| [[Supreme Calamitas]]| {{mode|{{dv|20-30|30-40}}|{{dv|25-30|30-40}}}} | 100%
 | [[XC-39 Oizys]]| {{dv|15-20}} | 100%
 }}
 }}

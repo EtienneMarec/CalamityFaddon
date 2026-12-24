@@ -454,6 +454,53 @@ namespace CalamityFandom.Common.WikiData
             return true;
         }
 
+        /// <summary>
+        /// Full Fandom: chance and quantity of the page for an item that a boss (in normal mode) or its bag already gives. Only the part of
+        /// the game's rule that gives this item is replaced; the grouped rolls of Calamity (weapons, "at least one") stay.
+        /// </summary>
+        private static bool UsePageRatesOfBoss(string source, IReadOnlyList<IItemDropRule> all, int item, int min, int max, double chance, Action<IItemDropRule, IItemDropRule> replaceRoot)
+        {
+            if (!FandomMode.IsFull)
+                return false;
+            var rules = all.Where(r => !Keep.Contains(r) && !Added.Any(a => a.rule == r) && !AddedToBags.Any(a => a.rule == r)
+                && Rates(new[] { r }).Any(d => d.itemId == item && d.conditions?.Any(c => c is Conditions.IsExpert) != true)).ToList();
+            if (rules.Count != 1)
+                return false;
+            var spots = new List<(CommonDrop rule, Action<IItemDropRule> replace)>();
+            void Visit(IItemDropRule rule, Action<IItemDropRule> replace)
+            {
+                if (replace != null && rule is CommonDrop drop && drop.itemId == item && rule.ChainedRules.Count == 0)
+                    spots.Add((drop, replace));
+                for (int i = 0; i < rule.ChainedRules.Count; i++)
+                {
+                    int index = i;
+                    Visit(rule.ChainedRules[i].RuleToChain, rule.ChainedRules[i] is Chains.TryIfSucceeded
+                        ? page => rule.ChainedRules[index] = new Chains.TryIfSucceeded(page) : null);
+                }
+            }
+            Visit(rules[0], page => replaceRoot(rules[0], page));
+            if (spots.Count != 1 || Rates(rules).Count(d => d.itemId == item) != 1)
+                return false;
+            CommonDrop old = spots[0].rule;
+            double before = (double)old.chanceNumerator / old.chanceDenominator;
+            // Piece of a set that drops with another item (Ancient God Slayer armor): the chance belongs to the first piece
+            if (Math.Abs(Rates(rules).First(d => d.itemId == item).dropRate - before) > 0.005)
+                return false;
+            if (Math.Abs(before - chance) < 0.005 && old.amountDroppedMinimum == min && old.amountDroppedMaximum == max)
+                return false;
+            IItemDropRule rated = Drop(item, min, max, chance);
+            spots[0].replace(old is ItemDropWithConditionRule conditional ? When(conditional.condition, rated) : rated);
+            Rerated.Add($"{source} : {Describe(item, min, max, chance)} (jeu : {old.amountDroppedMinimum}-{old.amountDroppedMaximum} à {before:P1})");
+            return true;
+        }
+
+        private static void RerateBag(int bag, int item, int min, int max, double chance) =>
+            UsePageRatesOfBoss(Lang.GetItemNameValue(bag), Main.ItemDropsDB.GetRulesForItemID(bag), item, min, max, chance, (rule, page) =>
+            {
+                Main.ItemDropsDB.RemoveFromItem(bag, rule);
+                Main.ItemDropsDB.RegisterToItem(bag, page);
+            });
+
         private static IItemDropRule When(IItemDropRuleCondition condition, IItemDropRule rule)
         {
             var leading = new LeadingConditionRule(condition);
@@ -556,7 +603,22 @@ namespace CalamityFandom.Common.WikiData
                     return;
                 }
                 if (avail.TryGetValue(item, out var a) && a.normal)
+                {
                     AlreadyDropped++;
+                    ModItem modItem = ItemLoader.GetItem(item);
+                    if (condition == null && NPCLoader.GetNPC(npc)?.Mod is not CalamityFandom && (modItem ?? (ModType)NPCLoader.GetNPC(npc))?.Mod is CalamityMod.CalamityMod
+                        && npcData.Drops.Count(d => FandomMode.Applies(d.Modes) && Resolve(d) == item) == 1)
+                    {
+                        UsePageRatesOfBoss(Lang.GetNPCNameValue(npc), Main.ItemDropsDB.GetRulesForNPCID(npc, false), item, drop.Min, drop.Max, drop.Chance, (rule, page) =>
+                        {
+                            Main.ItemDropsDB.RemoveFromNPC(npc, rule);
+                            Main.ItemDropsDB.RegisterToNPC(npc, page);
+                        });
+                        // Its bag, after the values of the "Treasure Bag" page (see ApplyBags): the page of the boss has the last word
+                        if (bagAvail.ContainsKey(item))
+                            RerateBag(bag, item, drop.MinExpert ?? drop.Min, drop.MaxExpert ?? drop.Max, drop.ChanceExpert ?? drop.Chance);
+                    }
+                }
                 else
                     RegisterNPC(npc, When(new Conditions.NotExpert(), If(NormalDrop(item, drop))), what + " (mode normal)");
 
@@ -727,6 +789,8 @@ namespace CalamityFandom.Common.WikiData
                     if (avail.ContainsKey(item))
                     {
                         AlreadyDropped++;
+                        if (drop.With == null && string.IsNullOrEmpty(drop.Note) && drops.Count(e => e.item == item) == 1)
+                            RerateBag(bag, item, drop.Min, drop.Max, drop.Chance);
                         continue;
                     }
                     RegisterBag(bag, NormalDrop(item, drop), Describe(item, drop.Min, drop.Max, drop.Chance) + " (page Treasure Bag)");

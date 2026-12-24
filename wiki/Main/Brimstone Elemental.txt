@@ -16,7 +16,7 @@
 | debuffchance = 100%
 | duration = 2 seconds(Dart, Hellblast)<br/>3 seconds (Contact, Hellfireball)<br/>5 seconds (Brimstone Ray)
 | money = {{gc|10}} (pre-[[Providence]])<br/>{{pc|1}} (post-[[Providence]])
-| Essence of Chaos|{{dv|4-8|5-9}}| 100%
+| Essence of Chaos|{{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}}| 100%
 | custom| {{item|Bloodstone|note=(Once [[Providence, the Profaned Goddess|Providence]] is defeated)|wrap=y}} ({{dv|20-30|25-35}})|100%
 | group|One of the following three items will always be dropped:|3
 | Brimlance|1| {{dv|25%|33.33%}}
@@ -27,7 +27,7 @@
 | Abaddon|1| {{dv|50%|100%}}
 | Rose Stone|1|20%
 | Hellborn|1|10%
-| Flame-Licked Shell|1|10%
+| Flame-Licked Shell|1|{{mode|10%|{{dv|10%|100%}}}}
 | Greater Healing Potion|5-15|100%
 | Brimstone Elemental Mask|1|14.29%
 | Brimstone Elemental Trophy|1|10%

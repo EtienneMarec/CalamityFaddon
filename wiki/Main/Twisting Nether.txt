@@ -8,7 +8,7 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Signus, Envoy of the Devourer]]| {{dv|2-3|3-4}} | 100%
+| [[Signus, Envoy of the Devourer]]| {{mode|{{dv|2-3|3-4}}|{{dv|10-12|12-16}}}} | 100%
 }}
 }}
 

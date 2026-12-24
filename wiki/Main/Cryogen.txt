@@ -17,7 +17,7 @@ Modicum=[[File:Scramodogen.png]]
 | knockback = 100
 | money = {{gc|10}}
 | Frozen Key|1|20%
-| Essence of Eleum|{{dv|4-8|5-9}}| 100%
+| Essence of Eleum|{{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}}| 100%
 |group|At least one of the following 5 weapons will always drop:|5
 | Effluvium Bow|1|{{dv|25%|33.33%}}
 | Glacial Crusher|1|{{dv|25%|33.33%}}
@@ -25,8 +25,8 @@ Modicum=[[File:Scramodogen.png]]
 | Avalanche|1|{{dv|25%|33.33%}}
 | Snowstorm Staff|1|{{dv|25%|33.33%}}
 | Soul of Cryogen|1|100%
-| Cryo Stone|1|20%
-| Frost Flare|1|20%
+| Cryo Stone|1|{{mode|20%|{{dv|25%|33.33%}}}}
+| Frost Flare|1|{{mode|20%|{{dv|25%|33.33%}}}}
 | Cold Divinity|1|10%
 | Greater Healing Potion|5-15|100%
 | Cryogen Mask|1|14.29%

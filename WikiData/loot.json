@@ -786,8 +786,11 @@
      "item": "Corrosive Spine",
      "min": 1,
      "max": 1,
-     "chance": 0.1111,
-     "chanceExpert": 0.125
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Sea's Searing",
@@ -840,6 +843,16 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Corrosive Spine",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1111,
+     "chanceExpert": 0.125,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -1025,11 +1038,14 @@
    "drops": [
     {
      "item": "Stardust",
-     "min": 55,
-     "max": 95,
+     "min": 50,
+     "max": 80,
      "chance": 1.0,
-     "minExpert": 65,
-     "maxExpert": 105
+     "minExpert": 60,
+     "maxExpert": 90,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Fallen Star",
@@ -1178,6 +1194,17 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Stardust",
+     "min": 55,
+     "max": 95,
+     "chance": 1.0,
+     "minExpert": 65,
+     "maxExpert": 105,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Astral Bulwark",
@@ -1890,11 +1917,14 @@
    "drops": [
     {
      "item": "Essence of Chaos",
-     "min": 4,
-     "max": 8,
+     "min": 8,
+     "max": 10,
      "chance": 1.0,
-     "minExpert": 5,
-     "maxExpert": 9
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Bloodstone",
@@ -1980,7 +2010,11 @@
      "item": "Flame-Licked Shell",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.1,
+     "chanceExpert": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Greater Healing Potion",
@@ -2027,6 +2061,26 @@
      "listed": true
     },
     {
+     "item": "Essence of Chaos",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0,
+     "minExpert": 5,
+     "maxExpert": 9,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Flame-Licked Shell",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
      "item": "Charred Relic",
      "min": 1,
      "max": 1,
@@ -2071,19 +2125,25 @@
     },
     {
      "item": "Essence of Chaos",
-     "min": 4,
-     "max": 8,
+     "min": 8,
+     "max": 10,
      "chance": 1.0,
-     "minExpert": 5,
-     "maxExpert": 9
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Blighted Lens",
      "min": 5,
      "max": 12,
      "chance": 1.0,
-     "minExpert": 10,
-     "maxExpert": 16
+     "minExpert": 1,
+     "maxExpert": 3,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Broken Hero Sword",
@@ -2156,13 +2216,21 @@
      "item": "Chaos Stone",
      "min": 1,
      "max": 1,
-     "chance": 0.2
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Regenator",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Greater Healing Potion",
@@ -2207,6 +2275,46 @@
     {
      "item": "Treasure Bag (Calamitas)",
      "listed": true
+    },
+    {
+     "item": "Essence of Chaos",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0,
+     "minExpert": 5,
+     "maxExpert": 9,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Blighted Lens",
+     "min": 5,
+     "max": 12,
+     "chance": 1.0,
+     "minExpert": 10,
+     "maxExpert": 16,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Chaos Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Regenator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Calamity Spawner",
@@ -2352,11 +2460,14 @@
    "drops": [
     {
      "item": "Dark Plasma",
-     "min": 2,
-     "max": 3,
+     "min": 10,
+     "max": 12,
      "chance": 1.0,
-     "minExpert": 4,
-     "maxExpert": 6
+     "minExpert": 12,
+     "maxExpert": 16,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Mirror Blade",
@@ -2432,6 +2543,17 @@
     {
      "item": "Treasure Bag (Ceaseless Void)",
      "listed": true
+    },
+    {
+     "item": "Dark Plasma",
+     "min": 2,
+     "max": 3,
+     "chance": 1.0,
+     "minExpert": 4,
+     "maxExpert": 6,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Arcanum of the Void",
@@ -3195,11 +3317,14 @@
     },
     {
      "item": "Essence of Eleum",
-     "min": 4,
-     "max": 8,
+     "min": 8,
+     "max": 10,
      "chance": 1.0,
-     "minExpert": 5,
-     "maxExpert": 9
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Effluvium Bow",
@@ -3261,13 +3386,21 @@
      "item": "Cryo Stone",
      "min": 1,
      "max": 1,
-     "chance": 0.2
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Frost Flare",
      "min": 1,
      "max": 1,
-     "chance": 0.2
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Cold Divinity",
@@ -3303,6 +3436,35 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 4,
+     "max": 8,
+     "chance": 1.0,
+     "minExpert": 5,
+     "maxExpert": 9,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Cryo Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Frost Flare",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Bittercold Staff",
@@ -3792,27 +3954,36 @@
     },
     {
      "item": "Coral",
-     "min": 5,
-     "max": 9,
+     "min": 25,
+     "max": 30,
      "chance": 1.0,
-     "minExpert": 7,
-     "maxExpert": 11
+     "minExpert": 30,
+     "maxExpert": 40,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Seashell",
-     "min": 5,
-     "max": 9,
+     "min": 25,
+     "max": 30,
      "chance": 1.0,
-     "minExpert": 7,
-     "maxExpert": 11
+     "minExpert": 30,
+     "maxExpert": 40,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Starfish",
-     "min": 5,
-     "max": 9,
+     "min": 25,
+     "max": 30,
      "chance": 1.0,
-     "minExpert": 7,
-     "maxExpert": 11
+     "minExpert": 30,
+     "maxExpert": 40,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Abyss Bar",
@@ -3840,9 +4011,14 @@
     },
     {
      "item": "Conquest Fragment",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
+     "min": 25,
+     "max": 30,
+     "chance": 1.0,
+     "minExpert": 30,
+     "maxExpert": 40,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Seabound Staff",
@@ -3910,8 +4086,11 @@
      "item": "Sand Cloak",
      "min": 1,
      "max": 1,
-     "chance": 0.1,
-     "chanceExpert": 0.1111
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Lesser Healing Potion",
@@ -3943,6 +4122,39 @@
      "conditionText": "Always on first kill"
     },
     {
+     "item": "Coral",
+     "min": 5,
+     "max": 9,
+     "chance": 1.0,
+     "minExpert": 7,
+     "maxExpert": 11,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Seashell",
+     "min": 5,
+     "max": 9,
+     "chance": 1.0,
+     "minExpert": 7,
+     "maxExpert": 11,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Starfish",
+     "min": 5,
+     "max": 9,
+     "chance": 1.0,
+     "minExpert": 7,
+     "maxExpert": 11,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
      "item": "Abyss Bar",
      "min": 3,
      "max": 8,
@@ -3950,6 +4162,25 @@
      "minExpert": 10,
      "maxExpert": 17,
      "hiddenNote": "(Post-Golem)",
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Conquest Fragment",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Sand Cloak",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "chanceExpert": 0.1111,
      "modes": [
       "fandom"
      ]
@@ -6287,10 +6518,22 @@
     {
      "item": "Forbidden Fragment",
      "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Forbidden Fragment",
+     "min": 1,
      "max": 3,
      "chance": 1.0,
      "minExpert": 3,
-     "maxExpert": 5
+     "maxExpert": 5,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -6814,11 +7057,14 @@
    "drops": [
     {
      "item": "Yharon Soul Fragment",
-     "min": 15,
-     "max": 22,
+     "min": 35,
+     "max": 40,
      "chance": 1.0,
-     "minExpert": 22,
-     "maxExpert": 28
+     "minExpert": 40,
+     "maxExpert": 50,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Yharon's Kindle Staff",
@@ -6967,6 +7213,17 @@
     {
      "item": "Treasure Bag (Jungle Dragon, Yharon)",
      "listed": true
+    },
+    {
+     "item": "Yharon Soul Fragment",
+     "min": 15,
+     "max": 22,
+     "chance": 1.0,
+     "minExpert": 22,
+     "maxExpert": 28,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Fox Drive",
@@ -9086,13 +9343,20 @@
      "item": "Profaned Core",
      "min": 1,
      "max": 1,
-     "chance": 0.9
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Warbanner of the Sun",
      "min": 1,
      "max": 1,
-     "chance": 0.02
+     "chance": 0.02,
+     "chanceExpert": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Super Healing Potion",
@@ -9122,6 +9386,24 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Profaned Core",
+     "min": 1,
+     "max": 1,
+     "chance": 0.9,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Warbanner of the Sun",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Relic of Convergence",
@@ -9219,11 +9501,14 @@
     },
     {
      "item": "Unholy Essence",
-     "min": 20,
-     "max": 30,
+     "min": 30,
+     "max": 40,
      "chance": 1.0,
-     "minExpert": 25,
-     "maxExpert": 35
+     "minExpert": 40,
+     "maxExpert": 50,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Blissful Bombardier",
@@ -9388,6 +9673,17 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Unholy Essence",
+     "min": 20,
+     "max": 30,
+     "chance": 1.0,
+     "minExpert": 25,
+     "maxExpert": 35,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Holy Purge",
@@ -10328,11 +10624,14 @@
    "drops": [
     {
      "item": "Twisting Nether",
-     "min": 2,
-     "max": 3,
+     "min": 10,
+     "max": 12,
      "chance": 1.0,
-     "minExpert": 3,
-     "maxExpert": 4
+     "minExpert": 12,
+     "maxExpert": 16,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Cosmic Kunai",
@@ -10402,6 +10701,17 @@
     {
      "item": "Treasure Bag (Signus)",
      "listed": true
+    },
+    {
+     "item": "Twisting Nether",
+     "min": 2,
+     "max": 3,
+     "chance": 1.0,
+     "minExpert": 3,
+     "maxExpert": 4,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Ever Ink",
@@ -11438,11 +11748,14 @@
    "drops": [
     {
      "item": "Effulgent Feather",
-     "min": 11,
-     "max": 17,
+     "min": 25,
+     "max": 30,
      "chance": 1.0,
-     "minExpert": 15,
-     "maxExpert": 21
+     "minExpert": 30,
+     "maxExpert": 35,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Rouge Slash",
@@ -11522,6 +11835,17 @@
     {
      "item": "Treasure Bag (The Magnificent Lightning Avian)",
      "listed": true
+    },
+    {
+     "item": "Effulgent Feather",
+     "min": 11,
+     "max": 17,
+     "chance": 1.0,
+     "minExpert": 15,
+     "maxExpert": 21,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Desert Feather",
@@ -11679,25 +12003,34 @@
     },
     {
      "item": "Vertebrae",
-     "min": 3,
-     "max": 9,
+     "min": 10,
+     "max": 15,
      "chance": 1.0,
-     "minExpert": 10,
-     "maxExpert": 20
+     "minExpert": 15,
+     "maxExpert": 20,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Crimson Seeds",
-     "min": 2,
-     "max": 4,
-     "chance": 1.0
+     "min": 10,
+     "max": 15,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Crimtane Bar",
-     "min": 2,
-     "max": 5,
+     "min": 10,
+     "max": 15,
      "chance": 1.0,
-     "minExpert": 9,
-     "maxExpert": 14
+     "minExpert": 15,
+     "maxExpert": 20,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Ichor",
@@ -11843,6 +12176,37 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Vertebrae",
+     "min": 3,
+     "max": 9,
+     "chance": 1.0,
+     "minExpert": 10,
+     "maxExpert": 20,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Crimson Seeds",
+     "min": 2,
+     "max": 4,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Crimtane Bar",
+     "min": 2,
+     "max": 5,
+     "chance": 1.0,
+     "minExpert": 9,
+     "maxExpert": 14,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -11852,19 +12216,25 @@
    "drops": [
     {
      "item": "Infected Armor Plating",
-     "min": 13,
-     "max": 17,
+     "min": 30,
+     "max": 40,
      "chance": 1.0,
-     "minExpert": 16,
-     "maxExpert": 20
+     "minExpert": 40,
+     "maxExpert": 50,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Plague Cell Canister",
-     "min": 10,
-     "max": 14,
+     "min": 15,
+     "max": 20,
      "chance": 1.0,
-     "minExpert": 13,
-     "maxExpert": 17
+     "minExpert": 25,
+     "maxExpert": 30,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Stinger",
@@ -12279,6 +12649,28 @@
       "firstKill": true
      },
      "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Infected Armor Plating",
+     "min": 13,
+     "max": 17,
+     "chance": 1.0,
+     "minExpert": 16,
+     "maxExpert": 20,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Plague Cell Canister",
+     "min": 10,
+     "max": 14,
+     "chance": 1.0,
+     "minExpert": 13,
+     "maxExpert": 17,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Oil Bottle",
@@ -13880,12 +14272,27 @@
     },
     {
      "item": "Essence of Sunlight",
+     "min": 8,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Essence of Sunlight.txt",
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Sunlight",
      "min": 5,
      "max": 10,
      "chance": 1.0,
      "itemPage": "Essence of Sunlight.txt",
      "minExpert": 8,
-     "maxExpert": 13
+     "maxExpert": 13,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Lead Wizard",
@@ -14127,12 +14534,27 @@
     },
     {
      "item": "Armored Shell",
+     "min": 10,
+     "max": 12,
+     "chance": 1.0,
+     "itemPage": "Armored Shell.txt",
+     "minExpert": 12,
+     "maxExpert": 16,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Armored Shell",
      "min": 5,
      "max": 8,
      "chance": 1.0,
      "itemPage": "Armored Shell.txt",
      "minExpert": 7,
-     "maxExpert": 10
+     "maxExpert": 10,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Little Light",
@@ -14535,12 +14957,27 @@
     },
     {
      "item": "Ashes of Annihilation",
+     "min": 25,
+     "max": 30,
+     "chance": 1.0,
+     "itemPage": "Ashes of Annihilation.txt",
+     "minExpert": 30,
+     "maxExpert": 40,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Ashes of Annihilation",
      "min": 20,
      "max": 30,
      "chance": 1.0,
      "itemPage": "Ashes of Annihilation.txt",
      "minExpert": 30,
-     "maxExpert": 40
+     "maxExpert": 40,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Ashes of Calamity",
@@ -14972,7 +15409,21 @@
      "max": 1,
      "chance": 0.3333,
      "itemPage": "Blood Pact.txt",
-     "chanceExpert": 0.5
+     "chanceExpert": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Blood Pact",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Blood Pact.txt",
+     "chanceExpert": 0.5,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Bloodflare Core",
@@ -15139,8 +15590,22 @@
      "item": "Bloom Stone",
      "min": 1,
      "max": 1,
+     "chance": 0.1,
+     "itemPage": "Bloom Stone.txt",
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Bloom Stone",
+     "min": 1,
+     "max": 1,
      "chance": 0.2,
-     "itemPage": "Bloom Stone.txt"
+     "itemPage": "Bloom Stone.txt",
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Blossom Flux",
@@ -15160,12 +15625,27 @@
     },
     {
      "item": "Living Shard",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0,
+     "itemPage": "Living Shard.txt",
+     "minExpert": 40,
+     "maxExpert": 50,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Living Shard",
      "min": 6,
      "max": 9,
      "chance": 1.0,
      "itemPage": "Living Shard.txt",
      "minExpert": 8,
-     "maxExpert": 11
+     "maxExpert": 11,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Venus Flytrap",
@@ -15411,9 +15891,22 @@
      "item": "Crushsaw Crasher",
      "min": 1,
      "max": 1,
+     "chance": 1.0,
+     "itemPage": "Crushsaw Crasher.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Crushsaw Crasher",
+     "min": 1,
+     "max": 1,
      "chance": 0.0833,
      "itemPage": "Crushsaw Crasher.txt",
-     "chanceExpert": 0.1
+     "chanceExpert": 0.1,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -15687,12 +16180,27 @@
     },
     {
      "item": "Cosmilite Brick",
+     "min": 150,
+     "max": 250,
+     "chance": 1.0,
+     "itemPage": "Cosmilite Brick.txt",
+     "minExpert": 200,
+     "maxExpert": 320,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Cosmilite Brick",
      "min": 155,
      "max": 265,
      "chance": 1.0,
      "itemPage": "Cosmilite Brick.txt",
      "minExpert": 205,
-     "maxExpert": 335
+     "maxExpert": 335,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Deathhail Staff",
@@ -15840,8 +16348,22 @@
      "item": "Crown Jewel",
      "min": 1,
      "max": 1,
+     "chance": 0.25,
+     "itemPage": "Crown Jewel.txt",
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Crown Jewel",
+     "min": 1,
+     "max": 1,
      "chance": 0.1,
-     "itemPage": "Crown Jewel.txt"
+     "itemPage": "Crown Jewel.txt",
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "The King's Gambit",
@@ -16000,8 +16522,22 @@
      "item": "Teardrop Cleaver",
      "min": 1,
      "max": 1,
+     "chance": 0.25,
+     "itemPage": "Teardrop Cleaver.txt",
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Teardrop Cleaver",
+     "min": 1,
+     "max": 1,
      "chance": 0.1,
-     "itemPage": "Teardrop Cleaver.txt"
+     "itemPage": "Teardrop Cleaver.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -17317,8 +17853,22 @@
      "item": "The Bee",
      "min": 1,
      "max": 1,
+     "chance": 0.25,
+     "itemPage": "The Bee.txt",
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "The Bee",
+     "min": 1,
+     "max": 1,
      "chance": 0.1,
-     "itemPage": "The Bee.txt"
+     "itemPage": "The Bee.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18294,9 +18844,12 @@
     },
     {
      "item": "Wulfrum Bar",
-     "min": 20,
+     "min": 16,
      "max": 26,
-     "chance": 1.0
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Energy Core",
@@ -18309,705 +18862,104 @@
      "min": 1,
      "max": 1,
      "chance": 1.0
+    },
+    {
+     "item": "Wulfrum Bar",
+     "min": 20,
+     "max": 26,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
-  "Desert Scourge": {
-   "bag": "Treasure Bag (Desert Scourge)",
+  "Polterghast": {
+   "bag": "Treasure Bag (Polterghast)",
    "drops": [
     {
-     "item": "Ocean Crest",
+     "item": "Ectoheart",
      "min": 1,
      "max": 1,
      "chance": 1.0
     },
     {
-     "item": "Desert Scourge Mask",
+     "item": "Affliction",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Polterghast Mask",
      "min": 1,
      "max": 1,
      "chance": 0.1429
     },
     {
-     "item": "Seabound Staff",
+     "item": "Banshee Hook",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Aquatic Discharge",
+     "item": "Daemon's Flame",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Barinade",
+     "item": "Ethereal Subjugator",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Storm Spray",
+     "item": "Fate's Reveal",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Scourge of the Desert",
+     "item": "Ghastly Visage",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Aero Stone",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2
-    },
-    {
-     "item": "Sand Cloak",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1111
-    },
-    {
-     "item": "Victory Shard",
-     "min": 10,
-     "max": 16,
-     "chance": 1.0
-    },
-    {
-     "item": "Coral",
-     "min": 7,
-     "max": 11,
-     "chance": 1.0
-    },
-    {
-     "item": "Seashell",
-     "min": 7,
-     "max": 11,
-     "chance": 1.0
-    },
-    {
-     "item": "Starfish",
-     "min": 7,
-     "max": 11,
-     "chance": 1.0
-    },
-    {
-     "item": "Sandy Angling Kit",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Crabulon": {
-   "bag": "Treasure Bag (Crabulon)",
-   "drops": [
-    {
-     "item": "Mushroom Plasma Root",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Fungal Clump",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Crabulon Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Hyphae Rod",
+     "item": "Ghoulish Gouger",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Mycelial Claws",
+     "item": "Terror Blade",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Fungicide",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Shroomerang",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Mycoroot",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Glowing Mushroom",
+     "item": "Ruinous Soul",
      "min": 25,
-     "max": 35,
-     "chance": 1.0
+     "max": 30,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
-     "item": "Mushroom Grass Seeds",
-     "min": 5,
-     "max": 10,
-     "chance": 1.0
-    }
-   ]
-  },
-  "The Hive Mind": {
-   "bag": "Treasure Bag (The Hive Mind)",
-   "drops": [
-    {
-     "item": "Rotten Brain",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Rotting Eyeball",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Hive Mind Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Shadowdrop Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Shaderain Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Perfect Dark",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Shadethrower",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Rot Ball",
-     "min": 50,
-     "max": 75,
-     "chance": 0.3333
-    },
-    {
-     "item": "Dank Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Filthy Glove",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Rotten Chunk",
-     "min": 10,
-     "max": 20,
-     "chance": 1.0
-    },
-    {
-     "item": "Demonite Bar",
-     "min": 9,
-     "max": 14,
-     "chance": 1.0
-    },
-    {
-     "item": "Rotten Matter",
-     "min": 30,
-     "max": 40,
-     "chance": 1.0
-    }
-   ]
-  },
-  "The Perforators": {
-   "bag": "Treasure Bag (The Perforators)",
-   "drops": [
-    {
-     "item": "Bloody Worm Tooth",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Bloody Vein",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Perforator Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Blood Bath",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Aorta",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Bloody Rupture",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Sausage Maker",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Vein Burster",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Eviscerator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Tooth Ball",
-     "min": 50,
-     "max": 75,
-     "chance": 0.3333
-    },
-    {
-     "item": "Blood Clot Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Bloodstained Glove",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Vertebrae",
-     "min": 10,
-     "max": 20,
-     "chance": 1.0
-    },
-    {
-     "item": "Crimtane Bar",
-     "min": 9,
-     "max": 14,
-     "chance": 1.0
-    },
-    {
-     "item": "Blood Sample",
-     "min": 30,
-     "max": 40,
-     "chance": 1.0
-    }
-   ]
-  },
-  "The Slime God": {
-   "bag": "Treasure Bag (The Slime God)",
-   "drops": [
-    {
-     "item": "Electrolyte Gel Pack",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Mana Polarizer",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Slime God Mask (Corruption)",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0714
-    },
-    {
-     "item": "Slime God Mask (Crimson)",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0714
-    },
-    {
-     "item": "Overloaded Blaster",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Abyssal Tome",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Eldritch Tome",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Crimslime Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Corroslime Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Slime Puppet Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Purified Gel",
+     "item": "Phantoplasm",
      "min": 40,
-     "max": 52,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Cryogen": {
-   "bag": "Treasure Bag (Cryogen)",
-   "drops": [
-    {
-     "item": "Soul of Cryogen",
-     "min": 1,
-     "max": 1,
+     "max": 50,
      "chance": 1.0
     },
     {
-     "item": "Frost Flare",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2
-    },
-    {
-     "item": "Cryo Stone",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2
-    },
-    {
-     "item": "Cold Divinity",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Cryogen Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Glacial Crusher",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Effluvium Bow",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Avalanche",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Icebreaker",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Snowstorm Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Frozen Key",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2
-    },
-    {
-     "item": "Essence of Eleum",
-     "min": 5,
-     "max": 9,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Aquatic Scourge": {
-   "bag": "Treasure Bag (Aquatic Scourge)",
-   "drops": [
-    {
-     "item": "Aquatic Emblem",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Corrosive Spine",
-     "min": 1,
-     "max": 1,
-     "chance": 0.125
-    },
-    {
-     "item": "Sea's Searing",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Aquatic Scourge Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Submarine Shocker",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Barinautical",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Downpour",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Deepsea Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Scourge of the Seas",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Bleached Angling Kit",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Brimstone Elemental": {
-   "bag": "Treasure Bag (Brimstone Elemental)",
-   "drops": [
-    {
-     "item": "Charred Relic",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Gehenna",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Rose Stone",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2
-    },
-    {
-     "item": "Flame-Licked Shell",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Hellborn",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Brimstone Elemental Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Brimlance",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Dormant Brimseeker",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Seething Discharge",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Abaddon",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Essence of Chaos",
-     "min": 5,
-     "max": 9,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Calamitas": {
-   "bag": "Treasure Bag (Calamitas)",
-   "drops": [
-    {
-     "item": "Void of Calamity",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Chaos Stone",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2
-    },
-    {
-     "item": "Regenator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Hood of Calamity",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Robes of Calamity",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Calamitas Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Animosity",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Lashes of Chaos",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Oblivion",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Entropy's Vigil",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Ashes of Calamity",
-     "min": 14,
-     "max": 18,
-     "chance": 1.0
-    },
-    {
-     "item": "Essence of Chaos",
-     "min": 5,
-     "max": 9,
-     "chance": 1.0
-    },
-    {
-     "item": "Blighted Lens",
-     "min": 1,
-     "max": 3,
-     "chance": 1.0
+     "item": "Ruinous Soul",
+     "min": 10,
+     "max": 20,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -19112,6 +19064,576 @@
     }
    ]
   },
+  "The Hive Mind": {
+   "bag": "Treasure Bag (The Hive Mind)",
+   "drops": [
+    {
+     "item": "Rotten Brain",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Rotting Eyeball",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Hive Mind Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Shadowdrop Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Shaderain Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Perfect Dark",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Shadethrower",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Rot Ball",
+     "min": 50,
+     "max": 75,
+     "chance": 0.3333
+    },
+    {
+     "item": "Dank Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Filthy Glove",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Rotten Chunk",
+     "min": 15,
+     "max": 20,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Demonite Bar",
+     "min": 15,
+     "max": 20,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Rotten Matter",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0
+    },
+    {
+     "item": "Rotten Chunk",
+     "min": 10,
+     "max": 20,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Demonite Bar",
+     "min": 9,
+     "max": 14,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Desert Scourge": {
+   "bag": "Treasure Bag (Desert Scourge)",
+   "drops": [
+    {
+     "item": "Ocean Crest",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Desert Scourge Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Seabound Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Aquatic Discharge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Barinade",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Storm Spray",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Scourge of the Desert",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Aero Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "Sand Cloak",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Victory Shard",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Coral",
+     "min": 7,
+     "max": 11,
+     "chance": 1.0
+    },
+    {
+     "item": "Seashell",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Starfish",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Sandy Angling Kit",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Sand Cloak",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1111,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Victory Shard",
+     "min": 10,
+     "max": 16,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Seashell",
+     "min": 7,
+     "max": 11,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Starfish",
+     "min": 7,
+     "max": 11,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Supreme Calamitas": {
+   "bag": "Treasure Coffer",
+   "drops": [
+    {
+     "item": "Brimstone Jewel",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Calamity",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Ashen Horns",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Calamitous Hood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Calamitous Robes",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Calamitous Boots",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Violence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Condemnation",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Heresy",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Vehemence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Perdition",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Vigilance",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Sacrifice",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Ashes of Annihilation",
+     "min": 25,
+     "max": 35,
+     "chance": 1.0
+    }
+   ]
+  },
+  "Astrum Deus": {
+   "bag": "Treasure Bag (Astrum Deus)",
+   "drops": [
+    {
+     "item": "Hide of Astrum Deus",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Chromatic Orb",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "Astrum Deus Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "The Microwave",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Star Sputter",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Godspawn Helix Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Starfall",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Regulus Riot",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Stardust",
+     "min": 60,
+     "max": 90,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Fallen Star",
+     "min": 30,
+     "max": 50,
+     "chance": 1.0
+    },
+    {
+     "item": "Stardust",
+     "min": 65,
+     "max": 105,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Ceaseless Void": {
+   "bag": "Treasure Bag (Ceaseless Void)",
+   "drops": [
+    {
+     "item": "The Evolution",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Arcanum of the Void",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Ancient God Slayer Helm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ancient God Slayer Chestplate",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ancient God Slayer Leggings",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ceaseless Void Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Mirror Blade",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Void Concentration Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Dark Plasma",
+     "min": 12,
+     "max": 16,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Dark Plasma",
+     "min": 4,
+     "max": 6,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "The Devourer of Gods": {
+   "bag": "Treasure Bag (The Devourer of Gods)",
+   "drops": [
+    {
+     "item": "Nebulous Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Cosmic Discharge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Norfleet",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Devourer of Gods Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Deathhail Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Eradicator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Excelsus",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "The Obliterator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Deathwind",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Staff of the Mechworm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Cosmic Worm",
+     "min": 30,
+     "max": 39,
+     "chance": 1.0
+    },
+    {
+     "item": "Cosmilite Brick",
+     "min": 200,
+     "max": 320,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Cosmilite Brick",
+     "min": 205,
+     "max": 335,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
   "Astrum Aureus": {
    "bag": "Treasure Bag (Astrum Aureus)",
    "drops": [
@@ -19192,6 +19714,1080 @@
      "min": 20,
      "max": 30,
      "chance": 1.0
+    }
+   ]
+  },
+  "Storm Weaver": {
+   "bag": "Treasure Bag (Storm Weaver)",
+   "drops": [
+    {
+     "item": "Little Light",
+     "min": 1,
+     "max": 1,
+     "chance": 0.125
+    },
+    {
+     "item": "Thunderstorm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Ancient God Slayer Helm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ancient God Slayer Chestplate",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ancient God Slayer Leggings",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Storm Weaver Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "The Storm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Storm Dragoon",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Armored Shell",
+     "min": 12,
+     "max": 16,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Armored Shell",
+     "min": 7,
+     "max": 10,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Aquatic Scourge": {
+   "bag": "Treasure Bag (Aquatic Scourge)",
+   "drops": [
+    {
+     "item": "Aquatic Emblem",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Corrosive Spine",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Sea's Searing",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Aquatic Scourge Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Submarine Shocker",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Barinautical",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Downpour",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Deepsea Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Scourge of the Seas",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Bleached Angling Kit",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Corrosive Spine",
+     "min": 1,
+     "max": 1,
+     "chance": 0.125,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "The Dragonfolly": {
+   "bag": "Treasure Bag (The Dragonfolly)",
+   "drops": [
+    {
+     "item": "Red Lightning Container",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Dynamo Stem Cells",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Folly Feed",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Swordsplosion",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Dragonfolly Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Rouge Slash",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Gilded Proboscis",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Golden Eagle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Effulgent Feather",
+     "min": 30,
+     "max": 35,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Effulgent Feather",
+     "min": 15,
+     "max": 21,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "The Slime God": {
+   "bag": "Treasure Bag (The Slime God)",
+   "drops": [
+    {
+     "item": "Electrolyte Gel Pack",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Mana Polarizer",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Slime God Mask (Corruption)",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0714
+    },
+    {
+     "item": "Slime God Mask (Crimson)",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0714
+    },
+    {
+     "item": "Overloaded Blaster",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Abyssal Tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Eldritch Tome",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Crimslime Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Corroslime Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Slime Puppet Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Purified Gel",
+     "min": 40,
+     "max": 52,
+     "chance": 1.0
+    }
+   ]
+  },
+  "Providence, the Profaned Goddess": {
+   "bag": "Treasure Bag (Providence)",
+   "drops": [
+    {
+     "item": "Blazing Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Pristine Annihilation",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Providence Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Blissful Bombardier",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Dazzling Stabber Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Holy Collider",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Molten Amputator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Solar Flare",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Purge Guzzler",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Telluric Glare",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Divine Bar",
+     "min": 60,
+     "max": 70,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Unholy Essence",
+     "min": 40,
+     "max": 50,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Divine Bar",
+     "min": 20,
+     "max": 30,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Unholy Essence",
+     "min": 25,
+     "max": 35,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "The Fabricational Quartet": {
+   "bag": "Treasure Bag (The Fabricational Quartet)",
+   "drops": [
+    {
+     "item": "Draedon's Heart",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Exo Box",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Photon Ripper",
+     "min": 1,
+     "max": 1,
+     "chance": 0.6667
+    },
+    {
+     "item": "The Jailor",
+     "min": 1,
+     "max": 1,
+     "chance": 0.6667
+    },
+    {
+     "item": "Ares Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2857
+    },
+    {
+     "item": "Spine of Thanatos",
+     "min": 1,
+     "max": 1,
+     "chance": 0.6667
+    },
+    {
+     "item": "Refraction Rotor",
+     "min": 1,
+     "max": 1,
+     "chance": 0.6667
+    },
+    {
+     "item": "Thanatos Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2857
+    },
+    {
+     "item": "Surge Driver",
+     "min": 1,
+     "max": 1,
+     "chance": 0.6667
+    },
+    {
+     "item": "The Atom Splitter",
+     "min": 1,
+     "max": 1,
+     "chance": 0.6667
+    },
+    {
+     "item": "Artemis Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2857
+    },
+    {
+     "item": "Apollo Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2857
+    },
+    {
+     "item": "Exo Prism",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0
+    }
+   ]
+  },
+  "Cryogen": {
+   "bag": "Treasure Bag (Cryogen)",
+   "drops": [
+    {
+     "item": "Soul of Cryogen",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Frost Flare",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Cryo Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Cold Divinity",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Cryogen Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Glacial Crusher",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Effluvium Bow",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Avalanche",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Icebreaker",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Snowstorm Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Frozen Key",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 10,
+     "max": 12,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Frost Flare",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Cryo Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 5,
+     "max": 9,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Jungle Dragon, Yharon": {
+   "bag": "Treasure Bag (Jungle Dragon, Yharon)",
+   "drops": [
+    {
+     "item": "Fox Drive",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Yharim's Gift",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Forgotten Dragon Egg",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "McNuggets",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Yharim's Crystal",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Yharon Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Yharon's Kindle Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "The Final Dawn",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Dragon's Breath",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Phoenix Flame Barrage",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Dragon Rage",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Chicken Cannon",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Wrathwing",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "The Burning Sky",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Yharon Soul Fragment",
+     "min": 40,
+     "max": 50,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Yharon Soul Fragment",
+     "min": 22,
+     "max": 28,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Crabulon": {
+   "bag": "Treasure Bag (Crabulon)",
+   "drops": [
+    {
+     "item": "Mushroom Plasma Root",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Fungal Clump",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Crabulon Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Hyphae Rod",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Mycelial Claws",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Fungicide",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Shroomerang",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Mycoroot",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Glowing Mushroom",
+     "min": 25,
+     "max": 35,
+     "chance": 1.0
+    },
+    {
+     "item": "Mushroom Grass Seeds",
+     "min": 5,
+     "max": 10,
+     "chance": 1.0
+    }
+   ]
+  },
+  "Calamitas": {
+   "bag": "Treasure Bag (Calamitas)",
+   "drops": [
+    {
+     "item": "Void of Calamity",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Chaos Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Regenator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Hood of Calamity",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Robes of Calamity",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Calamitas Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Animosity",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Lashes of Chaos",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Oblivion",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Entropy's Vigil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Ashes of Calamity",
+     "min": 30,
+     "max": 35,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Chaos",
+     "min": 10,
+     "max": 12,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Blighted Lens",
+     "min": 1,
+     "max": 3,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Chaos Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Regenator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Ashes of Calamity",
+     "min": 14,
+     "max": 18,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Essence of Chaos",
+     "min": 5,
+     "max": 9,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Blighted Lens",
+     "min": 10,
+     "max": 16,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "The Perforators": {
+   "bag": "Treasure Bag (The Perforators)",
+   "drops": [
+    {
+     "item": "Bloody Worm Tooth",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Bloody Vein",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Perforator Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Blood Bath",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Aorta",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Bloody Rupture",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Sausage Maker",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Vein Burster",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Eviscerator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Tooth Ball",
+     "min": 50,
+     "max": 75,
+     "chance": 0.3333
+    },
+    {
+     "item": "Blood Clot Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Bloodstained Glove",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Vertebrae",
+     "min": 10,
+     "max": 20,
+     "chance": 1.0
+    },
+    {
+     "item": "Crimtane Bar",
+     "min": 15,
+     "max": 20,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Blood Sample",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0
+    },
+    {
+     "item": "Crimtane Bar",
+     "min": 9,
+     "max": 14,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    }
+   ]
+  },
+  "Signus, Envoy of the Devourer": {
+   "bag": "Treasure Bag (Signus)",
+   "drops": [
+    {
+     "item": "Spectral Veil",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Ancient God Slayer Helm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ancient God Slayer Chestplate",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Ancient God Slayer Leggings",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05
+    },
+    {
+     "item": "Signus Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429
+    },
+    {
+     "item": "Cosmic Kunai",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Cosmilamp",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333
+    },
+    {
+     "item": "Twisting Nether",
+     "min": 12,
+     "max": 16,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Twisting Nether",
+     "min": 3,
+     "max": 4,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -19380,9 +20976,12 @@
     },
     {
      "item": "Plague Cell Canister",
-     "min": 13,
-     "max": 17,
-     "chance": 1.0
+     "min": 25,
+     "max": 30,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Infected Armor Plating",
@@ -19407,6 +21006,15 @@
      "min": 1,
      "max": 1,
      "chance": 0.02
+    },
+    {
+     "item": "Plague Cell Canister",
+     "min": 13,
+     "max": 17,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -19471,806 +21079,108 @@
      "item": "Blood Pact",
      "min": 1,
      "max": 1,
-     "chance": 0.5
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Flesh Totem",
      "min": 1,
      "max": 1,
      "chance": 0.5
+    },
+    {
+     "item": "Blood Pact",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
-  "Astrum Deus": {
-   "bag": "Treasure Bag (Astrum Deus)",
+  "Brimstone Elemental": {
+   "bag": "Treasure Bag (Brimstone Elemental)",
    "drops": [
     {
-     "item": "Hide of Astrum Deus",
+     "item": "Charred Relic",
      "min": 1,
      "max": 1,
      "chance": 1.0
     },
     {
-     "item": "Chromatic Orb",
+     "item": "Gehenna",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0
+    },
+    {
+     "item": "Rose Stone",
      "min": 1,
      "max": 1,
      "chance": 0.2
     },
     {
-     "item": "Astrum Deus Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "The Microwave",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Star Sputter",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Godspawn Helix Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Starfall",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Regulus Riot",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Stardust",
-     "min": 60,
-     "max": 90,
-     "chance": 1.0
-    },
-    {
-     "item": "Fallen Star",
-     "min": 30,
-     "max": 50,
-     "chance": 1.0
-    }
-   ]
-  },
-  "The Dragonfolly": {
-   "bag": "Treasure Bag (The Dragonfolly)",
-   "drops": [
-    {
-     "item": "Red Lightning Container",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Dynamo Stem Cells",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Folly Feed",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Swordsplosion",
+     "item": "Flame-Licked Shell",
      "min": 1,
      "max": 1,
      "chance": 0.1
     },
     {
-     "item": "Dragonfolly Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Rouge Slash",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Gilded Proboscis",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Golden Eagle",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Effulgent Feather",
-     "min": 15,
-     "max": 21,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Providence, the Profaned Goddess": {
-   "bag": "Treasure Bag (Providence)",
-   "drops": [
-    {
-     "item": "Blazing Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Pristine Annihilation",
+     "item": "Hellborn",
      "min": 1,
      "max": 1,
      "chance": 0.1
     },
     {
-     "item": "Providence Mask",
+     "item": "Brimstone Elemental Mask",
      "min": 1,
      "max": 1,
      "chance": 0.1429
     },
     {
-     "item": "Blissful Bombardier",
+     "item": "Brimlance",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Dazzling Stabber Staff",
+     "item": "Dormant Brimseeker",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Holy Collider",
+     "item": "Seething Discharge",
      "min": 1,
      "max": 1,
      "chance": 0.3333
     },
     {
-     "item": "Molten Amputator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Solar Flare",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Purge Guzzler",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Telluric Glare",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Divine Bar",
-     "min": 20,
-     "max": 30,
-     "chance": 1.0
-    },
-    {
-     "item": "Unholy Essence",
-     "min": 25,
-     "max": 35,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Ceaseless Void": {
-   "bag": "Treasure Bag (Ceaseless Void)",
-   "drops": [
-    {
-     "item": "The Evolution",
+     "item": "Abaddon",
      "min": 1,
      "max": 1,
      "chance": 1.0
     },
     {
-     "item": "Arcanum of the Void",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Ancient God Slayer Helm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ancient God Slayer Chestplate",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ancient God Slayer Leggings",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ceaseless Void Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Mirror Blade",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Void Concentration Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Dark Plasma",
-     "min": 4,
-     "max": 6,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Storm Weaver": {
-   "bag": "Treasure Bag (Storm Weaver)",
-   "drops": [
-    {
-     "item": "Little Light",
-     "min": 1,
-     "max": 1,
-     "chance": 0.125
-    },
-    {
-     "item": "Thunderstorm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Ancient God Slayer Helm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ancient God Slayer Chestplate",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ancient God Slayer Leggings",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Storm Weaver Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "The Storm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Storm Dragoon",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Armored Shell",
-     "min": 7,
-     "max": 10,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Signus, Envoy of the Devourer": {
-   "bag": "Treasure Bag (Signus)",
-   "drops": [
-    {
-     "item": "Spectral Veil",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Ancient God Slayer Helm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ancient God Slayer Chestplate",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Ancient God Slayer Leggings",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05
-    },
-    {
-     "item": "Signus Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Cosmic Kunai",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Cosmilamp",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Twisting Nether",
-     "min": 3,
-     "max": 4,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Polterghast": {
-   "bag": "Treasure Bag (Polterghast)",
-   "drops": [
-    {
-     "item": "Ectoheart",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Affliction",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Polterghast Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Banshee Hook",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Daemon's Flame",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Ethereal Subjugator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Fate's Reveal",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Ghastly Visage",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Ghoulish Gouger",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Terror Blade",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Ruinous Soul",
+     "item": "Essence of Chaos",
      "min": 10,
-     "max": 20,
-     "chance": 1.0
+     "max": 12,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
-     "item": "Phantoplasm",
-     "min": 40,
-     "max": 50,
-     "chance": 1.0
-    }
-   ]
-  },
-  "The Devourer of Gods": {
-   "bag": "Treasure Bag (The Devourer of Gods)",
-   "drops": [
-    {
-     "item": "Nebulous Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Cosmic Discharge",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Norfleet",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Devourer of Gods Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Deathhail Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Eradicator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Excelsus",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "The Obliterator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Deathwind",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Staff of the Mechworm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Cosmic Worm",
-     "min": 30,
-     "max": 39,
-     "chance": 1.0
-    },
-    {
-     "item": "Cosmilite Brick",
-     "min": 200,
-     "max": 320,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Jungle Dragon, Yharon": {
-   "bag": "Treasure Bag (Jungle Dragon, Yharon)",
-   "drops": [
-    {
-     "item": "Fox Drive",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Yharim's Gift",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Forgotten Dragon Egg",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "McNuggets",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Yharim's Crystal",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1
-    },
-    {
-     "item": "Yharon Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Yharon's Kindle Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "The Final Dawn",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Dragon's Breath",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Phoenix Flame Barrage",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Dragon Rage",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Chicken Cannon",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Wrathwing",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "The Burning Sky",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Yharon Soul Fragment",
-     "min": 22,
-     "max": 28,
-     "chance": 1.0
-    }
-   ]
-  },
-  "The Fabricational Quartet": {
-   "bag": "Treasure Bag (The Fabricational Quartet)",
-   "drops": [
-    {
-     "item": "Draedon's Heart",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Exo Box",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Photon Ripper",
-     "min": 1,
-     "max": 1,
-     "chance": 0.6667
-    },
-    {
-     "item": "The Jailor",
-     "min": 1,
-     "max": 1,
-     "chance": 0.6667
-    },
-    {
-     "item": "Ares Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2857
-    },
-    {
-     "item": "Spine of Thanatos",
-     "min": 1,
-     "max": 1,
-     "chance": 0.6667
-    },
-    {
-     "item": "Refraction Rotor",
-     "min": 1,
-     "max": 1,
-     "chance": 0.6667
-    },
-    {
-     "item": "Thanatos Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2857
-    },
-    {
-     "item": "Surge Driver",
-     "min": 1,
-     "max": 1,
-     "chance": 0.6667
-    },
-    {
-     "item": "The Atom Splitter",
-     "min": 1,
-     "max": 1,
-     "chance": 0.6667
-    },
-    {
-     "item": "Artemis Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2857
-    },
-    {
-     "item": "Apollo Mask",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2857
-    },
-    {
-     "item": "Exo Prism",
-     "min": 30,
-     "max": 40,
-     "chance": 1.0
-    }
-   ]
-  },
-  "Supreme Calamitas": {
-   "bag": "Treasure Coffer",
-   "drops": [
-    {
-     "item": "Brimstone Jewel",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Calamity",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0
-    },
-    {
-     "item": "Ashen Horns",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Calamitous Hood",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Calamitous Robes",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Calamitous Boots",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429
-    },
-    {
-     "item": "Violence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Condemnation",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Heresy",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Vehemence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Perdition",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Vigilance",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Sacrifice",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333
-    },
-    {
-     "item": "Ashes of Annihilation",
-     "min": 25,
-     "max": 35,
-     "chance": 1.0
+     "item": "Essence of Chaos",
+     "min": 5,
+     "max": 9,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   }

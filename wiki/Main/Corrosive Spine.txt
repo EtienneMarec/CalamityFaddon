@@ -21,7 +21,7 @@
 | element2 = Radioactive
 }}
 |{{item drops infobox
-| [[Aquatic Scourge]] |1|{{dv|10%|11.11%}}
+| [[Aquatic Scourge]] |1|{{mode|{{dv|11.11%|12.5%}}|{{dv|25%|33.33%}}}}
 }}
 }}
 

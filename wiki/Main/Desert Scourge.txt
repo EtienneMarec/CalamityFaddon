@@ -14,12 +14,12 @@
 | Sandy Angling Kit|1|100%
 | Parched Scale|{{dv|7-14|10-16}}|100%
 | Profaned Shard|1|100%
-| Coral|{{dv|5-9|7-11}}|100%
-| Seashell|{{dv|5-9|7-11}}|100%
-| Starfish|{{dv|5-9|7-11}}|100%
+| Coral|{{mode|{{dv|5-9|7-11}}|{{dv|25-30|30-40}}}}|100%
+| Seashell|{{mode|{{dv|5-9|7-11}}|{{dv|25-30|30-40}}}}|100%
+| Starfish|{{mode|{{dv|5-9|7-11}}|{{dv|25-30|30-40}}}}|100%
 | {{mode|Abyss Bar|custom}}|{{mode|note=(Post-Golem)|{{item|Abyss Bar|note=(After defeating Golem)}} ({{dv|3-8|10-17|14-23}})}}|{{mode|{{dv|3-8|10-17|14-23}}|100%}}|{{mode|100%|}}
 | Sand Block|261-820|100%
-| Conquest Fragment |1|100%
+| Conquest Fragment |{{mode|1|{{dv|25-30|30-40}}}}|100%
 |group|At least one of the following 5 weapons will always drop:|5
 | Seabound Staff|1|{{dv|25%|33.33%}}
 | Barinade|1|{{dv|25%|33.33%}}
@@ -28,7 +28,7 @@
 | Scourge of the Desert|1|{{dv|25%|33.33%}}
 | Ocean Crest|1|100%
 | Delicious Meat|4|20%
-| Sand Cloak|1|{{dv|10%|11.11%}}
+| Sand Cloak|1|{{mode|{{dv|10%|11.11%}}|{{dv|25%|33.33%}}}}
 | Lesser Healing Potion|8-14|100%
 | Desert Scourge Mask|1|14.29%
 | Desert Scourge Trophy|1|10%

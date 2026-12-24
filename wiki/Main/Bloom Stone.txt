@@ -8,7 +8,7 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-|[[Plantera]]| 1|20%
+|[[Plantera]]| 1|{{mode|20%|{{dv|10%|33.33%}}}}
 }}
 }}
 

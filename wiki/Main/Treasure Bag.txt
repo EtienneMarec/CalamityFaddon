@@ -74,7 +74,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Wulfrum Shock Cutter}}||33.33%||1
 |-
-|{{item|Wulfrum Bar}} ||100%||20-26
+|{{item|Wulfrum Bar}} ||100%||{{mode|20-26|16-26}}
 |-
 |{{item|Energy Core}}||100%||1-2
 |-
@@ -105,16 +105,16 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Aero Stone}}||20%||1
 |- class="bottomline"
 |
-{{item|Sand Cloak}}||11.11%||1
+{{item|Sand Cloak}}||{{mode|11.11%|33.33%}}||1
 |-
-|{{item|Victory Shard}}||100%||10-16
+|{{item|Victory Shard}}||100%||{{mode|10-16|30-40}}
 |-
 | {{item|Coral}}||100%
 |7-11
 |-
-|{{item|Seashell}}||100%||7-11
+|{{item|Seashell}}||100%||{{mode|7-11|30-40}}
 |- class="bottomline"
-|{{item|Starfish}}||100%||7-11
+|{{item|Starfish}}||100%||{{mode|7-11|30-40}}
 |-
 |{{item|Sandy Angling Kit}}||100%||1
 |}
@@ -203,9 +203,9 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Filthy Glove}}||33.33%||1
 |-
-|{{item|Rotten Chunk}}||100%||10-20
+|{{item|Rotten Chunk}}||100%||{{mode|10-20|15-20}}
 |-
-|{{item|Demonite Bar}}||100%||9-14
+|{{item|Demonite Bar}}||100%||{{mode|9-14|15-20}}
 |-
 |{{item|Rotten Matter}}||100%||30-40
 |-
@@ -244,7 +244,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Vertebrae}}||100%
 |10-20
 |-
-|{{item|Crimtane Bar}}||100%||9-14
+|{{item|Crimtane Bar}}||100%||{{mode|9-14|15-20}}
 |-
 |{{item|Blood Sample}}||100%||30-40
 |-
@@ -292,9 +292,9 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Soul of Cryogen}}||100%||1
 |- class="bottomline"
-|{{item|Frost Flare}}||20%||1
+|{{item|Frost Flare}}||{{mode|20%|33.33%}}||1
 |- class="bottomline"
-|{{item|Cryo Stone}}||20%||1
+|{{item|Cryo Stone}}||{{mode|20%|33.33%}}||1
 |- class="bottomline"
 |{{item|Cold Divinity}}||10%||1
 |- class="bottomline"
@@ -312,7 +312,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Frozen Key}}||20%||1
 |-
-|{{item|Essence of Eleum}}||100%||5-9
+|{{item|Essence of Eleum}}||100%||{{mode|5-9|10-12}}
 |}
 |
 {| class="terraria" id="Aquatic Scourge"
@@ -322,7 +322,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Aquatic Emblem}}||100%||1
 |- class="bottomline"
-|{{item|Corrosive Spine}}||12.5%||1
+|{{item|Corrosive Spine}}||{{mode|12.5%|33.33%}}||1
 |- class="bottomline"
 |{{item|Sea's Searing}}||10%||1
 |- class="bottomline"
@@ -375,7 +375,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Abaddon}}
 |100%||1
 |-
-|{{item|Essence of Chaos}}||100%||5-9
+|{{item|Essence of Chaos}}||100%||{{mode|5-9|10-12}}
 |-
 |
 {{item|Bloodstone}}||100% <small>(Post-[[File:Providence, the Profaned Goddess.png|30px|link=Providence]])</small>||25-35
@@ -398,9 +398,9 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Void of Calamity}}||100%||1
 |-
-|{{item|Chaos Stone}}||20%||1
+|{{item|Chaos Stone}}||{{mode|20%|33.33%}}||1
 |-
-|{{item|Regenator}}||10%||1
+|{{item|Regenator}}||{{mode|10%|33.33%}}||1
 |-
 |{{item|Hood of Calamity}}||10%||1
 |-
@@ -416,11 +416,11 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Entropy's Vigil}}||33.33%||1
 |-
-|{{item|Ashes of Calamity}}||100%||14-18
+|{{item|Ashes of Calamity}}||100%||{{mode|14-18|30-35}}
 |-
-|{{item|Essence of Chaos}}||100%||5-9
+|{{item|Essence of Chaos}}||100%||{{mode|5-9|10-12}}
 |-
-|{{item|Blighted Lens}}||100%||1-3
+|{{item|Blighted Lens}}||100%||{{mode|10-16|1-3}}
 |-
 |{{item|Bloodstone}}||100% <small>(Post-[[File:Providence, the Profaned Goddess.png|30px|link=Providence]])</small>||35-45
 |-
@@ -576,7 +576,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Stinger}}||100%||4-8
 |-
-|{{item|Plague Cell Canister}}||100%||13-17
+|{{item|Plague Cell Canister}}||100%||{{mode|13-17|25-30}}
 |-
 |{{item|Infected Armor Plating}}
 |100%||16-20
@@ -618,7 +618,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |
 {{item|Cranium Smasher}}||33.33%||1
 |-
-|{{item|Blood Pact}}||50%||1
+|{{item|Blood Pact}}||{{mode|50%|100%}}||1
 |- class="bottomline"
 |{{item|Flesh Totem}}||50%||1
 |-
@@ -652,7 +652,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |
 {{item|Regulus Riot}}||33.33%||1
 |-
-|{{item|Stardust}}||100%||60-90
+|{{item|Stardust}}||100%||{{mode|65-105|60-90}}
 |-
 |{{item|Fallen Star}}||100%||30-50
 |}
@@ -685,7 +685,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Golden Eagle}}||33.33%||1
 |-
-|{{item|Effulgent Feather}}||100%||15-21
+|{{item|Effulgent Feather}}||100%||{{mode|15-21|30-35}}
 |}
 |
 {| class="terraria" id="Providence, the Profaned Goddess"
@@ -722,9 +722,9 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Telluric Glare}}||33.33%||1
 |-
-|{{item|Divine Bar}}||100%||20-30
+|{{item|Divine Bar}}||100%||{{mode|20-30|60-70}}
 |-
-|{{item|Unholy Essence}}||100%||25-35
+|{{item|Unholy Essence}}||100%||{{mode|25-35|40-50}}
 |}
 |
 {| class="terraria" id="Ceaseless Void"
@@ -746,7 +746,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Void Concentration Staff}}||33.33%||1
 |-
-|{{item|Dark Plasma}}||100%||4-6
+|{{item|Dark Plasma}}||100%||{{mode|4-6|12-16}}
 |}
 |
 |}
@@ -774,7 +774,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Storm Dragoon}}
 |33.33%||1
 |-
-|{{item|Armored Shell}}||100%||7-10
+|{{item|Armored Shell}}||100%||{{mode|7-10|12-16}}
 |}
 |
 {| class="terraria" id="Signus, Envoy of the Devourer"
@@ -797,7 +797,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Cosmilamp}}||33.33%||1
 |-
-|{{item|Twisting Nether}}||100%||3-4
+|{{item|Twisting Nether}}||100%||{{mode|3-4|12-16}}
 |}
 |
 {| class="terraria" id="Polterghast"
@@ -831,7 +831,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |{{item|Terror Blade}}||33.33%||1
 |-
 |
-{{item|Ruinous Soul}}||100%||10-20
+{{item|Ruinous Soul}}||100%||{{mode|10-20|25-30}}
 |-
 |{{item|Phantoplasm}}||100%||40-50
 |- class="bottomline"
@@ -873,7 +873,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Cosmic Worm}}||100%||30-39
 |-
-|{{item|Cosmilite Brick}}||100%||200-320
+|{{item|Cosmilite Brick}}||100%||{{mode|205-335|200-320}}
 |}
 |
 {| class="terraria" id="Jungle Dragon, Yharon"
@@ -910,7 +910,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|The Burning Sky}}||33.33%||1
 |-
-|{{item|Yharon Soul Fragment}}||100%||22-28
+|{{item|Yharon Soul Fragment}}||100%||{{mode|22-28|40-50}}
 |}
 |}
 {|

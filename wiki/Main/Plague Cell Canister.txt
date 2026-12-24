@@ -11,7 +11,7 @@
 | [[Plague Charger]] (Large)|2-3|100%
 | [[Plagueshell]]|3-4|100%
 | [[Plaguebringer]]|8-12|100%
-| [[The Plaguebringer Goliath]]| 10-14 / {{expert|13-17}}| 100%
+| [[The Plaguebringer Goliath]]| {{mode|10-14 / {{expert|13-17}}|{{dv|15-20|25-30}}}}| 100%
 | [[Plague Emperor]]| 56-230 / {{expert|89-270}} {{fantag|Calamity: Community Remix}} | 100%
 }}
 }}

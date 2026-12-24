@@ -8,7 +8,7 @@ __NOTOC__
 | sell = {{value|0|0|80}}
 }}
 |{{item drops infobox
-| [[Queen Bee]]|1|10%
+| [[Queen Bee]]|1|{{mode|10%|{{dv|25%|33.33%}}}}
 }}
 }}
 {{distinguish|Bee|a vanilla enemy}}

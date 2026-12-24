@@ -22,7 +22,7 @@
 | debuffduration2 = 3 seconds (Shield)
 }}
 |{{item drops infobox
-|[[Cryogen]]|1|20%
+|[[Cryogen]]|1|{{mode|20%|{{dv|25%|33.33%}}}}
 }}
 }}
 

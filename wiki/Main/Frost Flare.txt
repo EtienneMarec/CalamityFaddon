@@ -14,7 +14,7 @@
 | debuffduration = 2, 4, or 6 seconds (Melee attacks)
 }}
 |{{item drops infobox
-| [[Cryogen]]|1|20%
+| [[Cryogen]]|1|{{mode|20%|{{dv|25%|33.33%}}}}
 }}
 }}
 {{distinguish|Frosty Flare|a [[Spy weapon]] sold by the [[Archmage]]}}

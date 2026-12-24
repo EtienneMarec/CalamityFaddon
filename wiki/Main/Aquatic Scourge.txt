@@ -20,7 +20,7 @@
 | Deepsea Staff|1|{{dv|25%|33.33%}}
 | Scourge of the Seas|1|{{dv|25%|33.33%}}
 | Aquatic Emblem|1|100%
-| Corrosive Spine|1|{{dv|11.11%|12.5%}}
+| Corrosive Spine|1|{{mode|{{dv|11.11%|12.5%}}|{{dv|25%|33.33%}}}}
 | Sea's Searing|1|10%
 | Deep Diver|1|10%
 | Greater Healing Potion|8-14|100%

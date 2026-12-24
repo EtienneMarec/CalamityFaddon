@@ -8,7 +8,7 @@
 | defense = {{mode|5|0}}
 }}
 |{{item drops infobox
-| [[King Slime]]|1|10%
+| [[King Slime]]|1|{{mode|10%|{{dv|25%|33.33%}}}}
 }}
 }}
 

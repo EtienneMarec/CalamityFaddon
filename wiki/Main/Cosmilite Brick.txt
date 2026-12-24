@@ -14,7 +14,7 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[The Devourer of Gods]]|{{dv|155-265|205-335}}|100%
+| [[The Devourer of Gods]]|{{mode|{{dv|155-265|205-335}}|{{dv|150-250|200-320}}}}|100%
 }}
 }}
 

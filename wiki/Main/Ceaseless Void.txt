@@ -18,7 +18,7 @@
 | duration = 1 second (Dark Energy Ball)
 | debufftip = Gravity around you is distorted
 | debuffchance = 100%
-| Dark Plasma|{{dv|2-3|4-6}}|100%
+| Dark Plasma|{{mode|{{dv|2-3|4-6}}|{{dv|10-12|12-16}}}}|100%
 | Mirror Blade|1|{{dv|25%|33.33%}}
 | Void Concentration Staff|1|{{dv|25%|33.33%}}
 | The Evolution|1|100%

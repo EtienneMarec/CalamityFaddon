@@ -8,7 +8,7 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Storm Weaver]]| {{dv|5-8|7-10}} | 100%
+| [[Storm Weaver]]| {{mode|{{dv|5-8|7-10}}|{{dv|10-12|12-16}}}} | 100%
 }}
 }}
 

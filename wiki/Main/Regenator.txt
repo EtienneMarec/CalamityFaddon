@@ -9,7 +9,7 @@
 | sell = {{value|0|9|60}}
 }}
 |{{item drops infobox
-| [[Calamitas]]|1|10%
+| [[Calamitas]]|1|{{mode|10%|{{dv|25%|33.33%}}}}
 }}
 }}
 

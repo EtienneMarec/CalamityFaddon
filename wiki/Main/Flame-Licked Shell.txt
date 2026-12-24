@@ -13,7 +13,7 @@
 | element1 = Fire
 }}
 |{{item drops infobox
-| [[Brimstone Elemental]]|1|10%
+| [[Brimstone Elemental]]|1|{{mode|10%|{{dv|10%|100%}}}}
 }}
 }}
 

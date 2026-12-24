@@ -8,7 +8,7 @@
 }}
 |{{item drops infobox
 | [[Blighted Eye]]<br/>[[Calamity Eye]]|1|50%
-| [[Calamitas]] |{{dv|1-2|1-3}}|100%
+| [[Calamitas]] |{{mode|{{dv|5-12|10-16}}|{{dv|5-12|1-3}}}}|100%
 }}
 }}
 
