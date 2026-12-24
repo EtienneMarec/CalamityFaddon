@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 2
 | use = {{mode|24|30}}
-| tooltip = Summons a flying orthocera sentry at the mouse position
+| tooltip = {{mode|Summons a flying orthocera sentry at the mouse position|<br/>Summons a sentry<br/>Summons a flying orthocera to spit [[Irradiated]] and [[Venom]] streams at your enemies}}
 | debuff = Venom
 | debufftip = Losing life
 | debuffchance = 100%

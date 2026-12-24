@@ -10,7 +10,7 @@
 | auto = yes
 | use = {{mode|23|30}}
 | velocity = {{mode|10|0.1}}
-| tooltip = Casts flaming pumpkins
+| tooltip = {{mode|Casts flaming pumpkins|<br/>Summons a sentry<br/>Grows a pumpkin patch that sprouts pumpkins nearby<br/>Pumpkins will hop out when approached by nearby creatures or players<br/>Once out, they will aggressively tackle enemies, exploding on hit<br/>'No thoughts behind those eyes'}}
 | proj = Flaming Pumpkin.png
 | projcaption = Flaming Pumpkin
 | element1 = Fire
@@ -30,6 +30,9 @@ Its projectiles emit a significant amount of light particles that fall down thro
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 {{-}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

@@ -7,7 +7,7 @@
 | mana = 10
 | knockback = 3.5
 | use = 29
-| tooltip = Summons small skeletons to fight for you<br/>The skeletons leave behind bone cells as they move
+| tooltip = {{mode|Summons small skeletons to fight for you<br/>The skeletons leave behind bone cells as they move|<br/>Uses 1 minion slot<br/>Summons small skeletons to fight for you}}
 | buff = Small Skeleton (buff) | bufflink = no
 | bufftip = A skeleton is observing you
 | stack = 1

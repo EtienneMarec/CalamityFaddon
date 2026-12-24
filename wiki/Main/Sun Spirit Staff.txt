@@ -7,7 +7,7 @@
 | mana = 10
 | use = 28
 | stack = 1
-| tooltip = Summons a solar spirit to protect you<br/>There can only be one spirit
+| tooltip = {{mode|Summons a solar spirit to protect you<br/>There can only be one spirit|<br/>Uses 1 minion slot<br/>Summons a solar spirit to protect you<br/>Repeated summons increase its power}}
 | buff = Solar Spirit (buff)| bufflink = no
 | bufftip = The solar spirit will protect you
 | rare = 1
@@ -27,6 +27,9 @@ The '''Sun Spirit Staff''' is a craftable [[Hardmode]] [[summon weapon]]. It sum
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

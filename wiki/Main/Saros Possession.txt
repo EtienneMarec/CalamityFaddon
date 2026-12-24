@@ -10,7 +10,7 @@
 | sell = {{value|0|28}}
 | use = 9
 | velocity = 10
-| tooltip = Gain absolute control over light itself<br/>Summons a radiant aura<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of minion slots used
+| tooltip = {{mode|Gain absolute control over light itself<br/>Summons a radiant aura<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of minion slots used|<br/>Uses 1 minion slot<br/>Summons a radiant aura harnessing the power of primordial light<br/>Repeated summons increase the power of the aura<br/>Left Click with full summon slots to channel Totality Ray<br/>Totality Ray decays while in use and recharges when not in use<br/>'A ballet of light and shadow, torn from the sky'}}
 | hardmode = yes
 | postml = yes
 | buff = Saros Possession (buff) | bufflink = no
@@ -34,6 +34,7 @@
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The player glows incredibly bright while the radiant aura is summoned.
 *When summoned, the minion's damage is multiplied by: log<sub>3</sub> of the player's remaining minion slots, plus one. The damage value is rounded down to the nearest integer.
 **For example, if the player had 4 remaining minion slots when the item was used, the resulting base damage would be 963. <code>426 * (1 + log<sub>3</sub>4) = 426 * 2.26186 = 963.55</code>, rounded down.

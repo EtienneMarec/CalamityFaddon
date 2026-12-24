@@ -3474,6 +3474,27 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] En Full Fandom, ces armes ont l'image du wiki à une taille normale en main (elles étaient deux fois trop petites).
 - [ ] En Calamity++, de même pour Malachite, Nucleosynthesis, Orderbringer et The Enforcer.
 
+## 302. Armes d'invocation de 2022 (Full Fandom)
+
+`/wikigive Belladonna Spirit Staff, Calamari's Lament, Caustic Staff, Cinder Blossom Staff, Dazzling Stabber Staff`
+`/wikigive Dreadmine Staff, Ethereal Subjugator, Harvest Staff, Herring Staff, Igneous Exaltation, Squirrel Squire Staff`
+`/wikigive Cosmic Immaterializer, Plantation Staff, Saros Possession, Sirius, Sun Spirit Staff, Cosmilamp`
+`/wikigive Tundra Flame Blossoms Staff, Void Concentration Staff, Flowers of Mortality, Tactical Plague Engine`
+
+- [ ] Chaque créature reste tant que son buff est là et disparaît quand on l'annule (clic droit sur l'icône).
+- [ ] Belladonna : trois pétales serrés, puis cinq en éventail vers le haut ; Cinder Blossom : trois braises en cloche qui restent au sol.
+- [ ] Calamari's Lament : le calamar crache de l'encre et fonce sur les ennemis lointains ; Ethereal Subjugator : une demi-place chacun.
+- [ ] Caustic Staff : épines qui donnent tour à tour cinq debuffs, seulement avec une arme d'invocation ou un outil en main.
+- [ ] Dazzling Stabber : lames en éventail au-dessus de la tête, qui foncent en ellipse ; Herring Staff : harengs qui chargent.
+- [ ] Dreadmine Staff : mines posées près des blocs, qui explosent toutes ensemble quand la tourelle disparaît.
+- [ ] Harvest Staff : arme magique, citrouilles qui rebondissent ; Squirrel Squire : l'écureuil tombe doucement et lance des glands.
+- [ ] Igneous Exaltation : lames en orbite ; clic droit = elles partent vers le curseur, chaque coup fait tomber trois petites lames.
+- [ ] Plantation Staff (3 places) : graines, épines et spores ; sous 75 % de vie, la petite Plantera fonce sur les ennemis.
+- [ ] Saros Possession et Sirius : prennent toutes les places libres et frappent plus fort avec plus de places.
+- [ ] Tundra Flame Blossoms : trois fleurs, une place chacune ; Sun Spirit Staff : un seul esprit, rayons jaunes.
+- [ ] Void Concentration Staff (3 places) : aura et orbes ; clic droit = trou noir qui grossit, attire les ennemis puis explose.
+- [ ] Cosmic Immaterializer : demande 10 places ; Cosmilamp : 2 places ; Flowers of Mortality : 2,5 places.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

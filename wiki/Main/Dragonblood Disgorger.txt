@@ -5,7 +5,7 @@
 | mana = 10
 | knockback = 4
 | damagetype = Summon
-| tooltip = Summons a skeletal dragon and her two children<br/>Requires 6 minion slots to be summoned<br/>There can only be one family
+| tooltip = {{mode|Summons a skeletal dragon and her two children<br/>Requires 6 minion slots to be summoned<br/>There can only be one family|<br/>Uses 6 minion slots<br/>Summons a skeletal dragon and her two children<br/>Baby spits burst into blood orbs upon hitting an enemy<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]<br/>There can only be one family at a time}}
 | buff = Skeletal Dragons (buff) | bufflink= no
 | bufftip = Big happy family
 | rare = 12

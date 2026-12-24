@@ -7,7 +7,7 @@
 | mana = 10
 | use = 9
 | auto = yes
-| tooltip = Summons a phantom to protect you<br/>Each phantom takes only half of a minion slot
+| tooltip = {{mode|Summons a phantom to protect you<br/>Each phantom takes only half of a minion slot|<br/>Uses 1 minion slot<br/>Summons a phantom to protect you}}
 | buff = Phantom (buff) | bufflink= no
 | bufftip = The phantom will protect you
 | rare = 13
@@ -31,6 +31,9 @@ The '''Ethereal Subjugator''' is a Godseeker Mode [[Summon weapons|summon weapon
 
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *The Ethereal Subjugator is very good at crowd control due to the piercing laser beam.

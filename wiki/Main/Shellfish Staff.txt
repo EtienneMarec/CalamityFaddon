@@ -10,7 +10,7 @@
 | use = 24
 | auto = yes
 | mana = 10
-| tooltip = Summons a shellfish to fight for you<br/>Takes up 2 minion slots
+| tooltip = {{mode|Summons a shellfish to fight for you<br/>Takes up 2 minion slots|<br/>Uses 2 minion slots<br/>Summons a shellfish to latch onto enemies and inflict Shellfish Claps}}
 | hardmode = yes
 | buff = Shellfish (buff) | bufflink= no
 | bufftip = The shellfish will protect you

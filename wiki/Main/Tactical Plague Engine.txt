@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 0.5
 | use = {{mode|14|24}}
-| tooltip = Summons a plague jet to pummel your enemies into submission<br/>Jets will fire ammo from your inventory, 66% chance to not consume ammo<br/>Sometimes shoots a missile instead of a bullet
+| tooltip = {{mode|Summons a plague jet to pummel your enemies into submission<br/>Jets will fire ammo from your inventory, 66% chance to not consume ammo<br/>Sometimes shoots a missile instead of a bullet|<br/>Uses 1 minion slot<br/>Summons a [[Plague]] jet to pummel your enemies into submission<br/>Jets will fire bullets from your inventory<br/>Sometimes shoots a missile instead of a bullet<br/>50% chance to save ammo<br/>Missiles do not consume ammo}}
 | buff = Tactical Plague Engine (buff) | bufflink = no
 | bufftip = A giant plague jet is following you
 | debuff = Plague

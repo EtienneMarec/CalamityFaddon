@@ -6931,6 +6931,27 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - Quatre images écartées à tort comme « illustrations » sont reprises : The Enforcer (tous les modes), Cosmic Immaterializer, Dragon's
   Breath et The Maelstrom (Full Fandom) ; et trois qui manquaient en Full Fandom : Aqueous Hunter Drone, Vigorous Candle, Weightless Candle.
 
+### Armes d'invocation de 2022 en Full Fandom (24/12)
+
+- **[choix]** 18 armes d'invocation se comportent de nouveau comme sur leur page (`Common/Legacy/FullFandomSummonWeapons.cs`, `2` et `3`,
+  une classe par arme, base `OldGun<T>`), avec leurs créatures reprises de Calamity 2.0.1.005
+  (`Content/Legacy/Projectiles/Summon/LegacySummon1224.cs`, `b` et `c`). Calamity++ garde les armes de Calamity.
+- **La page passe avant le code de 2022** quand les deux diffèrent (valeur du code entre parenthèses) :
+  - Cinder Blossom Staff : salve de trois braises lancées en cloche, qui retombent sur l'ennemi et restent au sol (une braise en ligne
+    droite, sans chute) ; durée du vol de 40 à 60 images, valeur choisie ;
+  - Plantation Staff : seulement Poisoned, 5 s au contact (tentacules comprises), 3 s pour la graine verte, la boule d'épines et la spore,
+    1 s pour la graine rose (Venom en plus) ;
+  - Saros Possession : le multiplicateur 1 + log3(places) n'est plus adouci au-dessus de 3 (la page dit que seule la limite de
+    10 000 dégâts existe) ;
+  - Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s et On Fire! 3 s pour Cosmic Immaterializer (le double).
+- **[choix]** Places de créature données par les pages (`FullFandomSummonDetails.cs`) : Cosmilamp 2 (1), Flowers of Mortality une demi-place
+  par fleur (3 en tout), Void Concentration Staff 3 (4). Tactical Plague Engine : 66 % de munitions épargnées (50 %).
+- **[technique]** Chaque créature a son propre buff (`Content/Legacy/Buffs/Summon/LegacyMinionBuffs1224.cs`) : ceux de Calamity surveillent la
+  créature actuelle. Le +5 % de dégâts de Void Concentration vient de son buff ; l'aura est dessinée par la créature.
+- **[technique]** Clic droit de Igneous Exaltation et de Void Concentration Staff : repris de `CalamityGlobalItem` 2.0.1.005, qui l'a perdu.
+- Treize autres invocations font déjà ce que dit leur page et n'en reçoivent que l'infobulle. Cnidarian garde celle de Calamity : sa page
+  décrit la canne à pêche actuelle dans le texte, mais un ancien yoyo dans l'infobulle.
+
 ### Armes de mêlée de 2022 en Full Fandom (24/12)
 
 - **[choix]** 25 armes de mêlée frappent de nouveau comme sur leur page (`Common/Legacy/FullFandomMeleeWeapons.cs` et

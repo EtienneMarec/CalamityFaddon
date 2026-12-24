@@ -5,7 +5,7 @@
 | use = 9
 | mana = 10
 | knockback = 3
-| tooltip = Summons a frigid entity with a head<br/>If the entity already exists, using this item again will cause it to gain more heads
+| tooltip = {{mode|Summons a frigid entity with a head<br/>If the entity already exists, using this item again will cause it to gain more heads|<br/>Summons a frigid endothermic entity with one head<br/>If the entity already exists, using this item again will cause it to gain more heads}}
 | buff = Endo Hydra (buff) | bufflink= no
 | bufftip = The endo hydra will protect you… for some reason
 | rare = 14

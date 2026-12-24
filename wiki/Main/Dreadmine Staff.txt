@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 4.5
 | damagetype = summon
-| tooltip = Summons a dreadmine turret to fight for you
+| tooltip = {{mode|Summons a dreadmine turret to fight for you|<br/>Summons a sentry<br/>Summons a turret that swarms your enemies with sea mines}}
 | rare = 7
 | sell = {{value|0|12}}
 | stack = 1
@@ -28,6 +28,7 @@ The '''Dreadmine Staff''' is a craftable [[Hardmode]] [[sentry]]. It summons a s
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Dreadmines only spawn near blocks, however this does not include platforms.
 **Exploiting this mechanic can allow for extremely high focused DPS, but will require considerable excavation to ensure the spawns are properly concentrated.
 *When the Dreadmine Turret is despawned, all of its mines detonate at once. This ability is not very useful combatively but should be noted when one wishes to move a turret.

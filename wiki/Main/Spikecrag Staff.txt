@@ -9,7 +9,7 @@
 | use = 19
 | auto = yes
 | stack = 1
-| tooltip = Summons a spikecrag to protect you
+| tooltip = {{mode|Summons a spikecrag to protect you|<br/>Summons a sentry<br/>Summons a bed of stalagmites to spray spikes at your enemies}}
 | rare = 8
 | sell = {{value|0|16}}
 | hardmode = yes

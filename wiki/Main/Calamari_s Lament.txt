@@ -10,7 +10,7 @@
 | rare = 13
 | sell = {{value|0|28}}
 | stack = 1
-| tooltip = Summons a squid to fight for you
+| tooltip = {{mode|Summons a squid to fight for you|<br/>Uses 1 minion slot<br/>Summons a miniature squid that viciously inks enemies<br/>At long distance, the squid will fire aggressively homing ink volleys<br/>At close range, the squid will latch onto enemies and deal increased damage<br/>'In the Abyss, all kinds of resources are scarce.<br/>Every species is solitary. There simply is not enough to share.'}}
 | buff = Calamari (buff) | bufflink = no
 | bufftip = The squid will protect you
 | hardmode = yes
@@ -37,6 +37,9 @@
 [[File:Calamari's Lament (demo).gif|frame|left|The Calamari minion rapidly firing upon a [[Super Dummy]] once it is exposed.]]
 
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes

@@ -5,6 +5,8 @@ using System.Reflection;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Debug;
 using CalamityMod;
+using CalamityFandom.Content.Legacy.Projectiles.Summon;
+using CalamityMod.Items.Weapons.Summon;
 using CalamityMod.Items.Weapons.Melee;
 using CalamityMod.Projectiles.BaseProjectiles;
 using Microsoft.Xna.Framework;
@@ -172,6 +174,9 @@ namespace CalamityFandom.Common.Legacy
             Player player = Main.player[Main.myPlayer] = new Player { whoAmI = Main.myPlayer, active = true, Center = start, selectedItem = 0 };
             player.inventory[0] = item;
             player.statLife = player.statLifeMax2 = 500;
+            // The staffs that need several minion slots
+            player.maxMinions = 10;
+            player.maxTurrets = 3;
             if (stealth)
             {
                 player.Calamity().wearingRogueArmor = true;
@@ -182,6 +187,9 @@ namespace CalamityFandom.Common.Legacy
             target.Center = start + new Vector2(120f, 0f);
             // The cursor is on the target
             Main.screenPosition = target.Center;
+            // A minion summoned exactly at the center of its target would have no direction to take
+            if (item.CountsAsClass(DamageClass.Summon))
+                Main.screenPosition += new Vector2(-24f, -16f);
             Main.mouseX = Main.mouseY = 0;
             target.immortal = false;
             target.life = target.lifeMax = 10000000;
@@ -206,6 +214,9 @@ namespace CalamityFandom.Common.Legacy
             // The rocks of Roxcalibur rise far above the target: it is put on their way
             if (item.ModItem is Roxcalibur)
                 target.Center = start + new Vector2(75f, -135f);
+            // The turret only lays its mines next to blocks, and there are none here
+            if (item.ModItem is DreadmineStaff)
+                Projectile.NewProjectile(new EntitySource_WorldEvent(), target.Center + new Vector2(-60f, 0f), Vector2.Zero, ModContent.ProjectileType<LegacyDreadmine>(), damage, knockback, Main.myPlayer);
             BaseIdleHoldoutProjectile.CheckForEveryHoldout(player);
             // The blade itself deals nothing here: only what it causes is counted
             if (!item.noMelee && ItemLoader.CanHitNPC(item, player, target) != false)
@@ -214,6 +225,9 @@ namespace CalamityFandom.Common.Legacy
             {
                 player.channel = tick < 120;
                 player.itemAnimation = Math.Max(0, player.itemAnimation - 1);
+                // Counted again by the minions of the player at every frame
+                player.slotsMinions = 0f;
+                player.numMinions = 0;
                 for (int i = 0; i < Main.maxProjectiles; i++)
                     if (Main.projectile[i].active)
                         Main.projectile[i].Update(i);

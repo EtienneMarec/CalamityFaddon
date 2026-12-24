@@ -7,7 +7,7 @@
 | mana = 10
 | knockback = 4.5
 | use = {{mode|24|36}}
-| tooltip = Summons an orbiting blade<br/>Right click to launch all blades towards the cursor
+| tooltip = {{mode|Summons an orbiting blade<br/>Right click to launch all blades towards the cursor|<br/>Uses 1 minion slot<br/>Summons an Igneous blade that orbits around you<br/>When your minion slots are full, Left Click again to launch all blades towards the cursor<br/>This ability has a two-second cooldown that requires holding this item<br/>Press the assigned hotkey while holding this item to change the rotation direction}}
 | buff = Igneous Blade (buff) | bufflink = no
 | bufftip = A Blade is orbiting you
 | stack = 1
@@ -39,6 +39,9 @@ Its best [[modifier]] is '''Ruthless''' or '''Mythical'''. The Mythical modifier
 
 {{-}}
 {{Unholy Core}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes

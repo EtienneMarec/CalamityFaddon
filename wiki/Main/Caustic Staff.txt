@@ -8,7 +8,7 @@
 | mana = 10
 | knockback = 2
 | use = 24
-| tooltip = Summons a mini dragon to fight for you<br/>The dragon can inflict several debilitating debuffs if you hold a summon weapon or tool
+| tooltip = {{mode|Summons a mini dragon to fight for you<br/>The dragon can inflict several debilitating debuffs if you hold a summon weapon or tool|<br/>Uses 1 minion slot<br/>Summons a mini dragon to fight for you<br/>The dragon attacks faster and inflicts more debuffs the more are summoned}}
 | buff = Caustic Dragon (buff) | bufflink = no
 | bufftip = A mini jungle dragon is following you
 | stack = 1
@@ -51,6 +51,7 @@ The '''Caustic Staff''' is a craftable [[Hardmode]] [[summon weapon]]. When used
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The debuffs inflicted from the thorns must time out and cannot be refreshed before the next debuff can be applied.
 {{Master Template Weapons
 | show-main = yes

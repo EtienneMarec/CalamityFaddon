@@ -7,7 +7,7 @@
 | use = 14
 | mana = 10
 | knockback = 4
-| tooltip = Summons a foreboding aura that attacks by firing void orbs<br/>Minion damage is increased by 5% while the aura is active<br/>Requires three minion slots to use<br/>Only one may exist<br/>Right click to launch a black hole that grows in size
+| tooltip = {{mode|Summons a foreboding aura that attacks by firing void orbs<br/>Minion damage is increased by 5% while the aura is active<br/>Requires three minion slots to use<br/>Only one may exist<br/>Right click to launch a black hole that grows in size|<br/>Uses 4 minion slots<br/>Summons an endless darkness that surrounds you with orbiting dark energies<br/>While the dark energies are orbiting you, you take 15% less damage from all attacks<br/>Right Click to condense the energy onto a target, focusing your minions on them and creating homing beams<br/>When the focused enemy takes damage from any source, they will be struck by additional dark energies<br/>These dark energy are twice as strong when the strike was from a minion or sentry<br/>After 10 seconds, the dark energy will resume orbiting you}}
 | buff = Concentrated Void | bufflink = no
 | bufftip = The infinite void yearns for more...
 | rare = 12
@@ -31,6 +31,9 @@ The '''Void Concentration Staff''' is a Godseeker Mode [[summon weapon]] that dr
 {{Modifier|summon}}
 {{-}}
 <references/>
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes

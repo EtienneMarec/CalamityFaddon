@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 1
 | use = 34
-| tooltip = Summons a cute forest spirit that scatters toxic petals
+| tooltip = {{mode|Summons a cute forest spirit that scatters toxic petals|<br/>Uses 1 minion slot<br/>Summons a cute forest spirit that flings magical petals}}
 | buff = Belladonna Spirit (buff) | bufflink = no
 | bufftip = A cute forest spirit is following you
 | debuff = Poisoned
@@ -33,6 +33,9 @@ The '''Belladonna Spirit Staff''' is a craftable [[Pre-Hardmode]] [[summon weapo
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *[[wikipedia:Atropa_belladonna|Belladonna]], also known as Deadly Nightshade, is a type of herb known for its extremely toxic properties.

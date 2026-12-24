@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 3
 | use = 19
-| tooltip = Summons four decaying flowers over your head<br/>The combined flowers consume two minion slots
+| tooltip = {{mode|Summons four decaying flowers over your head<br/>The combined flowers consume two minion slots|<br/>Uses 2 minion slots<br/>Summons four decaying [[Plague]] flowers over your head}}
 | buff = Wither Blossoms | bufflink = no
 | bufftip = Pestilence surrounds you
 | debuff = Plague

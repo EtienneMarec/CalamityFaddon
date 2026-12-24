@@ -10,7 +10,7 @@
 | use = 14
 | auto = yes
 | mana = 10
-| tooltip = Summons a cosmic lantern to fight for you<br/>Takes up 2 minion slots
+| tooltip = {{mode|Summons a cosmic lantern to fight for you<br/>Takes up 2 minion slots|<br/>Uses 1 minion slot<br/>Summons a cosmic lantern above your head to fight for you}}
 | hardmode = yes
 | postml = yes
 | buff = Cosmilamp (buff) | bufflink= no

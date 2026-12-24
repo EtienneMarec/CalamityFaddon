@@ -6,7 +6,7 @@
 | damagetype = summon
 | use = {{mode|19|20}}
 | mana = 10
-| tooltip = Summons aureus bombers to fight for you<br/>Aureus bombers explode on enemy impact<br/>Does not consume minion slots
+| tooltip = {{mode|Summons aureus bombers to fight for you<br/>Aureus bombers explode on enemy impact<br/>Does not consume minion slots|<br/>Summons aureus bombers to chase down your enemies<br/>Aureus bombers explode violently on enemy impact, spreading the [[Astral Infection]]<br/>Does not consume minion slots}}
 | velocity = 10
 | knockback = 5
 | rare = 7

@@ -7,7 +7,7 @@
 | mana = 10
 | use = 19
 | stack = 1
-| tooltip = Summons an astral hive to protect you
+| tooltip = {{mode|Summons an astral hive to protect you|<br/>Summons a sentry<br/>Summons an astraglomerate to spawn glomerings at your enemies<br/>Glomerings spread the [[Astral Infection]] on impact}}
 | rare = 7
 | auto = yes
 | sell = {{value|0|12}}

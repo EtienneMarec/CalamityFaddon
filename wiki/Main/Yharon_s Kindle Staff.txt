@@ -7,7 +7,7 @@
 | mana = 10
 | use = 9
 | auto = yes
-| tooltip = Summons a fiery draconid to fight for you<br/>Requires 5 minion slots to use
+| tooltip = {{mode|Summons a fiery draconid to fight for you<br/>Requires 5 minion slots to use|<br/>Uses 5 minion slots<br/>Summons a fiery draconid to fight for you}}
 | rare = 15
 | sell = {{value|0|30}}
 | stack = 1

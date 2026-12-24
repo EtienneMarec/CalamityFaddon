@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 1
 | damagetype = summon
-| tooltip = Summons a miniature plantera to protect you<br/>Fires seeds, spiky balls, and spore clouds from afar to poison targets<br/>Enrages when you get under 75% health and begins ramming enemies<br/>Occupies 3 minion slots and there can only be one
+| tooltip = {{mode|Summons a miniature plantera to protect you<br/>Fires seeds, spiky balls, and spore clouds from afar to poison targets<br/>Enrages when you get under 75% health and begins ramming enemies<br/>Occupies 3 minion slots and there can only be one|<br/>Uses 3 minion slots<br/>Summons a miniature Plantera to devastate enemies with floral fury<br/>There can only be one Mini Plantera at a time}}
 | buff = Plantation | bufflink = no
 | bufftip = The miniature plantera will protect you
 | debuff = Poisoned
@@ -42,6 +42,9 @@ The '''Plantation Staff''' is a craftable [[Hardmode]] [[summon weapon]]. It sum
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *The Plantation staff is very good for crowd-control and ground-based enemies, but does very poorly against faster flying enemies such as Calamitas, as it spends most of the time trying to catch up to them instead of attacking.

@@ -3,7 +3,7 @@
 | damage = 560
 | damagetype = Summon
 | mana = 10
-| tooltip = Summons a cosmic energy spiral to fight for you<br/>The orb will fire swarms of homing energy bolts when enemies are detected by it<br/>Requires 10 minion slots to use and there can only be one energy spiral<br/>Without a summoner armor set bonus this minion will deal less damage
+| tooltip = {{mode|Summons a cosmic energy spiral to fight for you<br/>The orb will fire swarms of homing energy bolts when enemies are detected by it<br/>Requires 10 minion slots to use and there can only be one energy spiral<br/>Without a summoner armor set bonus this minion will deal less damage|<br/>Uses 10 minion slots<br/>Summons a cosmic energy spiral to fight for you<br/>The spiral will fire swarms of homing energy bolts when enemies are detected by it<br/>Struck enemies are cleansed by Miracle Blight<br/>There can only be one energy spiral}}
 | buff = Cosmic Energy (buff) | bufflink = no
 | bufftip = The cosmic energy will protect you
 | rare = 15
@@ -53,6 +53,7 @@ In Calamity++, it inflicts Miracle Blight instead of these debuffs.
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *If the player is not wearing the [[Tarragon armor]] summoner set or any later sets in progression, the minion deals 34% less damage.
 **The [[Omega Blue armor|Omega Blue]] and [[Fearmonger armor|Fearmonger]] armor sets will ''not'' have reduced damage.
 

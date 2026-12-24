@@ -5,7 +5,7 @@
 | mana = 10
 | knockback = 5
 | use = 14
-| tooltip = Summons five rainbow flowers over your head<br/>The combined flowers consume two and a half minion slots
+| tooltip = {{mode|Summons five rainbow flowers over your head<br/>The combined flowers consume two and a half minion slots|<br/>Uses 3 minion slots<br/>Summons five rainbow flowers over your head}}
 | buff = Flowers of Mortality (buff) | bufflink = no
 | bufftip = Celestial blossoms surround you
 | stack = 1

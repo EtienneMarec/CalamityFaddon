@@ -7,7 +7,7 @@
 | mana = 10
 | knockback = 3
 | use = 24
-| tooltip = Summons three unusual flowers over your head<br/>Each flower consumes one minion slot
+| tooltip = {{mode|Summons three unusual flowers over your head<br/>Each flower consumes one minion slot|<br/>Uses 3 minion slots<br/>Summons three flarefrost orchids over your head<br/>Each flower consumes one minion slot}}
 | buff = Tundra Flame Blossom (buff) | bufflink = no
 | bufftip = A perfect unison of balance and beauty
 | stack = 1
@@ -37,6 +37,9 @@ The '''Tundra Flame Blossoms Staff''' is a craftable [[Hardmode]] [[summon weapo
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
 {{Flarefrost}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes

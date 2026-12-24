@@ -80,6 +80,8 @@ namespace CalamityFandom.Common.Debug
         public float Zoom { get; set; } = 1f;
         /// <summary>Right clicks on the target every second (accessories with a right click).</summary>
         public bool RightClick { get; set; }
+        /// <summary>Minion slots of the player. A summon weapon is then used only until its minion is there.</summary>
+        public int Minions { get; set; }
         /// <summary>Buff given at the start (class name), mostly for a pet or a minion.</summary>
         public string Buff { get; set; }
         /// <summary>Furniture placed on the ground under the start, between two chests, then right clicked with this item in the inventory.</summary>
@@ -695,6 +697,12 @@ namespace CalamityFandom.Common.Debug
     {
         public override bool IsLoadingEnabled(Mod mod) => Showcase.Enabled;
 
+        public override void PostUpdateEquips()
+        {
+            if (Showcase.Playing && Showcase.Current.Minions > 0)
+                Player.maxMinions = Showcase.Current.Minions;
+        }
+
         public override void SetControls()
         {
             if (!Showcase.Playing)
@@ -703,7 +711,8 @@ namespace CalamityFandom.Common.Debug
             // Mana does not come back while attacking
             Player.statMana = Player.statManaMax2;
             // A weapon without auto reuse needs a new click each time
-            Player.controlUseItem = Showcase.Current.Weapon != null && target != null
+            bool summoned = Showcase.Current.Minions > 0 && Player.ownedProjectileCounts[Player.HeldItem.shoot] > 0;
+            Player.controlUseItem = Showcase.Current.Weapon != null && target != null && !summoned
                 && (Player.HeldItem.autoReuse || Player.releaseUseItem || Player.itemAnimation > 0);
             if (target != null)
             {

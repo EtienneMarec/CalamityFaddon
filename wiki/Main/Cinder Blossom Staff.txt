@@ -6,7 +6,7 @@
 | mana = 10
 | knockback = 2
 | use = 29
-| tooltip = Summons a really hot flower over your head<br/>There can only be one flower
+| tooltip = {{mode|Summons a really hot flower over your head<br/>There can only be one flower|<br/>Uses 1 minion slot<br/>Summons scorching flower over your head<br/>There can only be one flower}}
 | buff = Cinder Blossom (buff) | bufflink = no
 | bufftip = A hot, searing flower is floating uncomfortably close to you
 | stack = 1
@@ -27,6 +27,9 @@ The '''Cinder Blossom Staff''' is a craftable [[Pre-Hardmode]] [[summon weapon]]
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes

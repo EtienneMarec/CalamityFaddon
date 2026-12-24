@@ -7,7 +7,7 @@
 | knockback = 2
 | damagetype = Summon
 | rare = 12
-| tooltip = Summons a holy blade to fight for you
+| tooltip = {{mode|Summons a holy blade to fight for you|<br/>Uses 1 minion slot<br/>Summons three holy daggers made of profaned materials to fight for you<br/>Holy flame daggers gallantly turn all that oppose them to ashes<br/>Crystalline daggers gracefully carve foes to ribbons<br/>Profane daggers brutishtly splinter and reform eternally<br/>'Ever onward, towards Her future'}}
 | buff = Dazzling Stabber (buff) | bufflink= no
 | bufftip = En garde
 | debuff = Holy Flames
@@ -33,6 +33,7 @@ The '''Dazzling Stabber Staff''' is a Godseeker Mode [[summon weapon]] that drop
 {{Modifier|summon}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *[[Storm Weaver]] takes only 50% damage from the Dazzling Stabber Staff.
 
 == Trivia ==

@@ -10,7 +10,7 @@
 | sell = {{value|0|56}}
 | use = 9
 | velocity = 10
-| tooltip = Summons the brightest star in the night sky to shine upon your foes<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of slots used
+| tooltip = {{mode|Summons the brightest star in the night sky to shine upon your foes<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of slots used|<br/>Uses 1 minion slot<br/>Summons the brightest star in the sky, Sirius, to protect you<br/>Continue summoning to complete Canis Major<br/>Repeated summons increase its power greatly, even after the constellation is complete<br/>Sirius passively generates Starbursts when targeting enemies<br/>When Starbursts are full, Sirius consumes them to launch a powerful piercing quasar that inflicts Voidfrost<br/>'A guide to a dream never realized'}}
 | hardmode = yes
 | postml = yes
 | buff = Sirius (buff) | bufflink = no
@@ -35,6 +35,7 @@
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The multiplier for the minion's damage is the natural log of the number of slots it occupies, plus 1.
 **Notably, when the minion occupies 3 slots, it has roughly double its initial damage. When the minion occupies 8 slots, it has roughly triple its initial damage. The minion requires 20 slots in order to have roughly quadruple its initial damage.
 *The amount of enemies that the minion's beam can pierce through is equal to the number of slots it occupies.

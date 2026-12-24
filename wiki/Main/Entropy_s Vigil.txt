@@ -11,7 +11,7 @@
 | use = 24
 | stack = 1
 | velocity = {{mode|10|1}}
-| tooltip = Summons Calamitas and her brothers to protect you<br/>One minion trio takes two minion slots
+| tooltip = {{mode|Summons Calamitas and her brothers to protect you<br/>One minion trio takes two minion slots|<br/>Uses 2 minion slots<br/>Summons a mini Calamitas Clone and her brothers to protect you}}
 | buff = Blighted Eyes (buff) | bufflink = no
 | bufftip = Calamitas and her brothers will protect you
 | debuff = Brimstone Flames

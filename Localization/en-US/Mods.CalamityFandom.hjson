@@ -8705,6 +8705,46 @@ Projectiles: {
 	LegacyUrchinMaceWhirlpool.DisplayName: Whirlpool
 	LegacyTriactisHammer.DisplayName: Triactis' True Paladinian Mage-Hammer of Might
 	LegacyMageHammerBoom.DisplayName: Explosion
+	LegacyBelladonnaSpirit.DisplayName: Belladonna Spirit
+	LegacyBelladonnaPetal.DisplayName: Belladonna Petal
+	LegacyCalamariMinion.DisplayName: Calamari
+	LegacyCalamariInk.DisplayName: Calamari Ink
+	LegacyCinderBlossom.DisplayName: Cinder Blossom
+	LegacyCinder.DisplayName: Cinder
+	LegacyCosmicEnergySpiral.DisplayName: Cosmic Energy
+	LegacyCosmicBlast.DisplayName: Cosmic Blast
+	LegacyCosmicBlastBig.DisplayName: Cosmic Star
+	LegacyDazzlingStabber.DisplayName: Dazzling Stabber
+	LegacyPhantomGuy.DisplayName: Phantom
+	LegacyGhostFire.DisplayName: Ghost Fire
+	LegacyFlamingPumpkin.DisplayName: Flaming Pumpkin
+	LegacyHerringMinion.DisplayName: Herring
+	LegacyTundraFlameBlossom.DisplayName: Tundra Flame Blossom
+	LegacyTundraFlameBlossomsOrb.DisplayName: Blossom Orb
+	LegacyDreadmineTurret.DisplayName: Dreadmine Turret
+	LegacyDreadmine.DisplayName: Dreadmine
+	LegacyIgneousBlade.DisplayName: Igneous Blade
+	LegacyIgneousBladeStrike.DisplayName: Igneous Blade
+	LegacyPlantSummon.DisplayName: Miniature Plantera
+	LegacyPlantSeed.DisplayName: Plantera Seed
+	LegacyPlantSeedGreen.DisplayName: Plantera Seed
+	LegacyPlantThornBall.DisplayName: Thorn Ball
+	LegacyPlantSporeCloud.DisplayName: Spore Cloud
+	LegacyPlantTentacle.DisplayName: Plantera's Tentacle
+	LegacySarosAura.DisplayName: Saros Aura
+	LegacySarosSunfire.DisplayName: Saros Sunfire
+	LegacySarosMicrosun.DisplayName: Saros Microsun
+	LegacySiriusMinion.DisplayName: Sirius
+	LegacySiriusBeam.DisplayName: Sirius Beam
+	LegacySiriusExplosion.DisplayName: Sirius Explosion
+	LegacySquirrelSquireMinion.DisplayName: Squirrel Squire
+	LegacySquirrelSquireAcorn.DisplayName: Acorn
+	LegacySolarPixie.DisplayName: Solar Pixie
+	LegacyVoidConcentrationAura.DisplayName: Concentrated Void Aura
+	LegacyVoidConcentrationBlackhole.DisplayName: Black Hole
+	LegacyVoidConcentrationOrb.DisplayName: Void Orb
+	LegacyCausticStaffSummon.DisplayName: Caustic Dragon
+	LegacyCausticStaffProjectile.DisplayName: Caustic Thorn
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -9639,6 +9679,81 @@ ArcanumMenu: {
 }
 
 Buffs: {
+	LegacyBelladonnaSpiritBuff: {
+		DisplayName: Belladonna Spirit
+		Description: A cute forest spirit is following you
+	}
+
+	LegacyCalamariMinionBuff: {
+		DisplayName: Calamari
+		Description: The squid will protect you
+	}
+
+	LegacyCinderBlossomBuff: {
+		DisplayName: Cinder Blossom
+		Description: A hot, searing flower is floating uncomfortably close to you
+	}
+
+	LegacyCosmicEnergySpiralBuff: {
+		DisplayName: Cosmic Energy
+		Description: The cosmic energy will protect you
+	}
+
+	LegacyDazzlingStabberBuff: {
+		DisplayName: Dazzling Stabber
+		Description: En garde
+	}
+
+	LegacyPhantomGuyBuff: {
+		DisplayName: Phantom
+		Description: The phantom will protect you
+	}
+
+	LegacyHerringMinionBuff: {
+		DisplayName: Herring
+		Description: The herring will protect you
+	}
+
+	LegacyTundraFlameBlossomBuff: {
+		DisplayName: Tundra Flame Blossom
+		Description: A perfect unison of balance and beauty
+	}
+
+	LegacyIgneousBladeBuff: {
+		DisplayName: Igneous Blade
+		Description: A blade is orbiting you
+	}
+
+	LegacyPlantSummonBuff: {
+		DisplayName: Plantation
+		Description: The miniature plantera will protect you
+	}
+
+	LegacySarosAuraBuff: {
+		DisplayName: Saros Possession
+		Description: A radiant aura protects you
+	}
+
+	LegacySiriusMinionBuff: {
+		DisplayName: Sirius
+		Description: A bit too bright, but it helps you
+	}
+
+	LegacySolarPixieBuff: {
+		DisplayName: Solar Spirit
+		Description: The solar spirit will protect you
+	}
+
+	LegacyVoidConcentrationAuraBuff: {
+		DisplayName: Concentrated Void
+		Description: The infinite void yearns for more...
+	}
+
+	LegacyCausticStaffSummonBuff: {
+		DisplayName: Caustic Dragon
+		Description: A mini jungle dragon is following you
+	}
+
 	ReadyChiBuff: {
 		DisplayName: Chi
 		Description: 50% increased damage and 15% increased damage reduction until you move or attack

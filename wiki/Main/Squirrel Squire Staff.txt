@@ -5,7 +5,7 @@
 | knockback = 0.5
 | mana = 10
 | use = 34
-| tooltip = Summons a squirrel squire to fight for you
+| tooltip = {{mode|Summons a squirrel squire to fight for you|<br/>Summons a sentry<br/>Summons a squirrel to throw acorns at your enemies}}
 | rare = 0
 | sell = {{value|0|0|10}}
 | auto = yes
@@ -28,6 +28,9 @@ The '''Squirrel Squire Staff''' is a craftable [[Pre-Hardmode]] [[sentry]] that 
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The squirrel's usage of a propeller to fly is a reference to [https://shovelknight.fandom.com/wiki/Propeller_Rat Propeller Rats] from the game ''[[wikipedia:Shovel Knight|Shovel Knight]]''.

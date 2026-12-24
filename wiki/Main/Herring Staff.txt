@@ -11,7 +11,7 @@
 | stack = 1
 | use = 29
 | velocity = 10
-| tooltip = Summons a Herring to fight for you<br/>Each herring takes only half of a minion slot
+| tooltip = {{mode|Summons a Herring to fight for you<br/>Each herring takes only half of a minion slot|<br/>Uses 1 minion slot<br/>Summons a school of herrings to fight for you}}
 | buff = Herring (buff)| bufflink = no
 | bufftip = The herring will protect you
 | element1 = Water
@@ -30,6 +30,7 @@ The '''Herring Staff''' is a [[Pre-Hardmode]] [[summon weapon]]  that is found i
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Herring minions will not target any enemies off-screen.
 *This weapon can also be obtained from the [[Abyssal Crate]] after either [[The Slime God]] or [[Wall of Flesh]] have been defeated.
 

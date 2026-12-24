@@ -102,6 +102,15 @@ PAGES = [
     # Mêlée : font déjà ce que dit la page (Common/Legacy/FullFandomYoyoShots.cs pour les pourcentages)
     "Air Spinner", "Aorta", "Clam Crusher", "Cosmic Discharge", "Earthen Pike", "Fault Line", "Nadir", "Riptide",
     "Shimmerspark", "Sulphurous Grabber", "The God's Gambit", "The Microwave", "Yin-Yo",
+    # Armes d'invocation (Common/Legacy/FullFandomSummonWeapons.cs, 2 et 3)
+    "Belladonna Spirit Staff", "Calamari's Lament", "Caustic Staff", "Cinder Blossom Staff", "Cosmic Immaterializer",
+    "Dazzling Stabber Staff", "Dreadmine Staff", "Ethereal Subjugator", "Harvest Staff", "Herring Staff",
+    "Igneous Exaltation", "Plantation Staff", "Saros Possession", "Sirius", "Squirrel Squire Staff",
+    "Sun Spirit Staff", "Tundra Flame Blossoms Staff", "Void Concentration Staff",
+    # Invocations : font déjà ce que dit la page (places de créature : Common/Legacy/FullFandomSummonDetails.cs)
+    "Borealis Bomber", "Cosmilamp", "Dragonblood Disgorger", "Endo Hydra Staff", "Entropy's Vigil",
+    "Flowers of Mortality", "Hive Pod", "Orthocera Shell", "Shellfish Staff", "Spikecrag Staff",
+    "Staff of Necrosteocytes", "Tactical Plague Engine", "Wither Blossoms Staff", "Yharon's Kindle Staff",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [
