@@ -37,7 +37,9 @@ BIG_DIFF = 48    # écart d'un canal (0-255) au-delà duquel un pixel est « net
 
 
 # Objets que nous animons nous-mêmes alors que l'image du wiki est fixe : garder l'animation
-OWN_ANIMATION = {"PrimordialOre"}
+OWN_ANIMATION = {"PrimordialOre", "GlitteringAstralEye"}
+# Image reprise à la main, ou classe qui n'est pas un objet (le buff d'une page d'objet)
+OWN_ANIMATION |= {"OnyxOverlordsGunsaw", "FutabaBuff"}
 
 
 def ModClassClash(cls):
@@ -172,8 +174,11 @@ def same_as_a_frame(wiki, code, frames):
     return False
 
 
-def usable(wiki):
-    """Ramène une image du wiki agrandie à sa taille d'icône ; None si c'est une illustration."""
+def usable(wiki, code):
+    """Ramène une image du wiki agrandie à sa taille d'icône ; None si c'est une illustration. Une grande image pas plus grande que
+    celle du code est déjà à sa taille (Dragon Rage : 128 x 140 ; réduite, l'arme était deux fois trop petite en main)."""
+    if max(wiki.size) > MAX_SPRITE and wiki.width <= code.width * 1.4 and wiki.height <= code.height * 1.4:
+        return wiki
     for k in (1, 2, 3, 4):
         w, h = wiki.width // k, wiki.height // k
         if wiki.width % k or wiki.height % k:
@@ -236,7 +241,7 @@ def main():
             if "wall" in (page.get("type") or "").lower() or page["title"].lower().endswith(" wall"):
                 skipped.append((page["title"], "mur (image du mur posé)"))
                 continue
-            icon = usable(wiki)
+            icon = usable(wiki, code)
             if icon is None:
                 skipped.append((page["title"], f"illustration {wiki.width}x{wiki.height}"))
                 continue
@@ -290,7 +295,7 @@ def main():
         if frames and draws_own_frames(source):
             skipped.append((page["title"], "objet animé dessiné par son propre code (garde son animation)"))
             continue
-        icon = usable(wiki)
+        icon = usable(wiki, code)
         if icon is None:
             skipped.append((page["title"], f"illustration {wiki.width}x{wiki.height}"))
             continue

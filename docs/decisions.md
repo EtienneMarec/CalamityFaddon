@@ -6923,6 +6923,14 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - **[choix]** Laissés : **Profaned Shard** (la page se contredit : « Underground » dans l'infobulle, Hallow ou Underworld dans le texte), **Rift Reeler**
   (trois à cinq lignes, quatre dans le jeu), **Hermit's Box** (Calamity fait déjà réapparaître tout le monde avec toute sa vie), **MOAB**.
 
+### Taille des grandes images du wiki (24/12)
+
+- **[technique]** `tools/gen_sprites.py` réduisait de moitié toute image de plus de 96 px : 29 armes (Dragon Rage, Exoblade, Heavenly Gale,
+  Banshee Hook, Malachite, Orderbringer, Nucleosynthesis...) étaient deux fois trop petites en main, et leur lame portait moins loin.
+  Une image pas plus grande que 1,4 fois celle de Calamity garde maintenant sa taille.
+- Quatre images écartées à tort comme « illustrations » sont reprises : The Enforcer (tous les modes), Cosmic Immaterializer, Dragon's
+  Breath et The Maelstrom (Full Fandom) ; et trois qui manquaient en Full Fandom : Aqueous Hunter Drone, Vigorous Candle, Weightless Candle.
+
 ### Armes de mêlée de 2022 en Full Fandom (24/12)
 
 - **[choix]** 25 armes de mêlée frappent de nouveau comme sur leur page (`Common/Legacy/FullFandomMeleeWeapons.cs` et

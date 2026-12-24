@@ -3466,6 +3466,14 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Triactis : le marteau traverse tout et explose sur chaque ennemi ; True Caustic Edge : rayon qui rebondit.
 - [ ] Urchin Mace : tourner deux secondes puis lâcher = tourbillon vers le curseur ; Sulphurous Grabber : anneaux de sept bulles.
 
+## 301. Taille des grandes armes
+
+`/wikigive Banshee Hook, Exoblade, Heavenly Gale, Vivid Clarity, The Burning Sky, Photon Ripper, Phoenix Flame Barrage`
+`/wikigive Malachite, Nucleosynthesis, Orderbringer, The Enforcer, Cosmic Immaterializer, Dragon's Breath`
+
+- [ ] En Full Fandom, ces armes ont l'image du wiki à une taille normale en main (elles étaient deux fois trop petites).
+- [ ] En Calamity++, de même pour Malachite, Nucleosynthesis, Orderbringer et The Enforcer.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur
