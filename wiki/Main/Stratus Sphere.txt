@@ -11,7 +11,7 @@
 | auto = yes
 | use = 45
 | velocity = 7
-| tooltip = Fires an energy orb containing the essence of our stratosphere<br/>Up to six of these can be active at a time
+| tooltip = {{mode|Fires an energy orb containing the essence of our stratosphere<br/>Up to six of these can be active at a time|<br/>Launches a singularity which exerts influence on all entities in a large area around it<br/>Influenced players gain Starbursts over time and will consume Starbursts to fly when out of flight time<br/>Right Click to cause Starbursts to form a barrier, causing you to lose Starbursts instead of health<br/>Launching the singularity deactivates the barrier, and creating a barrier deactivates the singularity<br/>This weapon scales with the average of all your damage stats<br/>'Channeling souls into stars, an inane concept'}}
 | hardmode = yes
 | postml = yes
 | proj = Stratus Sphere (projectile).gif
@@ -41,6 +41,9 @@ The '''Stratus Sphere''' is a craftable Godseeker Mode [[magic weapon]]. When us
 | item4 = Nebula Arcanum
 }}
 
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The name is a pun on the word "[[wikipedia:Stratosphere|stratosphere]]", a major layer of the Earth's atmosphere.

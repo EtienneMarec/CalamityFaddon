@@ -5,7 +5,7 @@
 | use = 21
 | knockback = 9
 | velocity = 21
-| tooltip = Its use as a tool is to quickly separate a single object into two<br/>That is also its use as a weapon<br/>Swings a spear which envelops struck foes in an energy field<br/>When done swinging, the spear discharges an extra pulse of energy<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Its use as a tool is to quickly separate a single object into two<br/>That is also its use as a weapon<br/>Swings a spear which envelops struck foes in an energy field<br/>When done swinging, the spear discharges an extra pulse of energy<br/>Current Charge: [CHARGE]|<br/>Swings a spear which envelops struck foes in an energy field<br/>When finished, the spear discharges an extra pulse of energy<br/>'A tool which quickly and neatly cleaves one object into two.<br/>Its efficiency and reliability as a weapon is unmistakable.'}}
 | stack = 1
 | auto = yes
 | rare = a

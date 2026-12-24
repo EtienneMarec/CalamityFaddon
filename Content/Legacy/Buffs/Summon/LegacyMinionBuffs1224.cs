@@ -1,5 +1,6 @@
 using Terraria;
 using Terraria.ModLoader;
+using CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal;
 using CalamityFandom.Content.Legacy.Projectiles.Summon;
 
 namespace CalamityFandom.Content.Legacy.Buffs.Summon
@@ -95,5 +96,11 @@ namespace CalamityFandom.Content.Legacy.Buffs.Summon
     public class LegacyCausticStaffSummonBuff : SlimeBuff<LegacyCausticStaffSummon>
     {
         public override string Texture => "CalamityMod/Buffs/Summon/CausticStaffBuff";
+    }
+
+    /// <summary>Snake Eyes.</summary>
+    public class LegacySnakeEyesSummonBuff : SlimeBuff<LegacySnakeEyesSummon>
+    {
+        public override string Texture => "CalamityMod/Buffs/Summon/SnakeEyesBuff";
     }
 }

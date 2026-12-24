@@ -5,7 +5,7 @@
 | mana = 10
 | use = {{mode|24|36}}
 | knockback = 2
-| tooltip = Laser technology used in this case for both targeting and defense<br/>Summons a powerful weapon above your head that fires lasers at nearby enemies<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Laser technology used in this case for both targeting and defense<br/>Summons a powerful weapon above your head that fires lasers at nearby enemies<br/>Current Charge: [CHARGE]|<br/>Uses 1 minion slot<br/>Summons a powerful scanner module above your head that fires lasers at nearby enemies}}
 | stack = 1
 | auto = yes
 | rare = a

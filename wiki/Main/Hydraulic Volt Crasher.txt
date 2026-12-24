@@ -8,7 +8,7 @@
 | knockback = 12
 | hardmode = yes
 | rare = a
-| tooltip = Good for both stamping metal plates and instantly fusing them, as well as crushing enemies.<br/>An electrically charged jackhammer which shocks all nearby foes on hit
+| tooltip = {{mode|Good for both stamping metal plates and instantly fusing them, as well as crushing enemies.<br/>An electrically charged jackhammer which shocks all nearby foes on hit|<br/>An electrically charged jackhammer which shocks all nearby foes on hit<br/>Press Right Click to use without hammering down walls<br/>'A device made to electrically stamp metal plates, instantly fusing them.<br/>Naturally, it can also function as a devastating weapon.'}}
 | sell = {{value|0|4|80}}
 | toolspeed = 4
 | debuff = Electrified

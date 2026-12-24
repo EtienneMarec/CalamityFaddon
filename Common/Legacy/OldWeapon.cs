@@ -173,6 +173,8 @@ namespace CalamityFandom.Common.Legacy
                 projectile.active = false;
             Player player = Main.player[Main.myPlayer] = new Player { whoAmI = Main.myPlayer, active = true, Center = start, selectedItem = 0 };
             player.inventory[0] = item;
+            if (item.Calamity().UsesCharge)
+                item.Calamity().Charge = item.Calamity().MaxCharge;
             player.statLife = player.statLifeMax2 = 500;
             player.statMana = player.statManaMax2 = 400;
             // The staffs that need several minion slots

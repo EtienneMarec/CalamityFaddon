@@ -6931,6 +6931,22 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - Quatre images écartées à tort comme « illustrations » sont reprises : The Enforcer (tous les modes), Cosmic Immaterializer, Dragon's
   Breath et The Maelstrom (Full Fandom) ; et trois qui manquaient en Full Fandom : Aqueous Hunter Drone, Vigorous Candle, Weightless Candle.
 
+### Armes de Draedon's Arsenal et sans classe en Full Fandom (24/12)
+
+- **[choix]** Dix armes se comportent de nouveau comme sur leur page en Full Fandom (`Common/Legacy/FullFandomArsenalWeapons.cs`, base `OldGun<T>`) :
+  Claret Cannon, Coldheart Icicle, Eye of Magnus, Lunic Eye, Phaseslayer, Plasma Caster, Pulse Pistol, Pulse Rifle, Snake Eyes, Stratus Sphere.
+  Calamity++ garde les armes de Calamity. La charge reste gérée par `ArsenalCharge.cs`.
+- **Version reprise** : Calamity 2.0.1.005, sauf Stratus Sphere (magique, retirée le 11/06/2022, commit `a159624571`) et Coldheart Icicle (épée
+  courte, retirée le même jour, commit `47024abf15`), que les pages décrivent telles qu'elles étaient avant leur retrait.
+- **La page passe avant le vieux code** : Stratus Sphere lâche 5 séries de 6 lames (7 dans le code) et 6 orbes au plus (7) ; Eye of Magnus et Lunic Eye
+  additionnent les bonus des 5 classes (le code en faisait la moyenne), n'ont aucune chance de critique et refusent les modificateurs. Trash of
+  Magnus, objet du wiki avec la même note, suit cette règle dans les deux modes (elle comptait la moyenne).
+- **[technique]** Coldheart Icicle : 1 dégât affiché, puis 2 % de la vie maximale par un second coup qui ignore défense et réduction ; ni Providence,
+  ni segments de ver, ni mannequins. Le buff Invincible ne fait plus rien tant qu'elle est en main (page, Full Fandom).
+- **[choix]** Phaseslayer : dégâts selon la vitesse de la page (53,5 % à l'arrêt, 100 % à 360°/s), rayons à 15 %, et lame courte sous 25 % de charge.
+  En Calamity++, la courbe de Calamity (100 % à l'arrêt, 146,5 % à 360°/s) est maintenant écrite sur la page.
+- Laissé : l'Hydraulic Volt Crasher n'électrise que 3 ennemis voisins à la fois (la page : tous ceux à portée).
+
 ### Debuffs des ennemis au contact : pages contre jeu (24/12)
 
 - **[choix]** En Full Fandom, 56 ennemis et boss de Calamity infligent au contact les debuffs de leur page (table `NPCS` de

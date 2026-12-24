@@ -5,7 +5,7 @@
 | use = 14
 | velocity = 16
 | knockback = 4
-| tooltip = Can be used to quickly send out an electromagnetic blast<br/>Hurls an unstable device which sticks to the ground and shocks nearby enemies with lightning<br/>Stealth strikes make the device emit a large, damaging EMP field<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Can be used to quickly send out an electromagnetic blast<br/>Hurls an unstable device which sticks to the ground and shocks nearby enemies with lightning<br/>Stealth strikes make the device emit a large, damaging EMP field<br/>Current Charge: [CHARGE]|<br/>Hurls an unstable device which sticks to the ground and shocks nearby enemies with lightning<br/>Stealth strikes make the device emit a large, damaging electromagnetic field}}
 | stack = 1
 | auto = yes
 | rare = a

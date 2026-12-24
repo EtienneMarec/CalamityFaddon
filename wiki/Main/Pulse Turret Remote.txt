@@ -5,7 +5,7 @@
 | mana = 10
 | use = {{mode|24|30}}
 | knockback = {{mode|0|0.25}}
-| tooltip = A device used to defend against the weaker, less cognizant rogue creations of Draedon<br/>Summons a pulse turret which eradicates nearby foes with focused energy blasts<br/>Only one pulse turret may exist at a time<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|A device used to defend against the weaker, less cognizant rogue creations of Draedon<br/>Summons a pulse turret which eradicates nearby foes with focused energy blasts<br/>Only one pulse turret may exist at a time<br/>Current Charge: [CHARGE]|<br/>Summons a sentry<br/>Summons a turret to fire explosive pulse blasts at your enemies<br/>Only one pulse turret may exist at a time}}
 | stack = 1
 | auto = yes
 | rare = a

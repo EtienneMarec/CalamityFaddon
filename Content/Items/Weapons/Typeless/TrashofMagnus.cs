@@ -44,6 +44,11 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 
         public override bool AllowPrefix(int pre) => false;
 
+        // The whole bonus of each class, as in the "Notes" of its page
+        public override void ModifyWeaponDamage(Player player, ref StatModifier damage) => damage += Common.Legacy.FullFandomArsenalWeapons.ClasslessBonus(player);
+
+        public override void ModifyWeaponCrit(Player player, ref float crit) => crit = 0f;
+
         public override void ModifyResearchSorting(ref ContentSamples.CreativeHelper.ItemGroup itemGroup)
             => itemGroup = (ContentSamples.CreativeHelper.ItemGroup)CalamityResearchSorting.ClasslessWeapon;
     }

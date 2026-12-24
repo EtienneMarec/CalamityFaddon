@@ -161,6 +161,9 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 
         public override void Update(Player player, ref int buffIndex)
         {
+            // Coldheart Icicle.txt, "Notes"; it is a weapon in Full Fandom only
+            if (global::CalamityFandom.Common.Config.FandomMode.IsFull && player.HeldItem.ModItem is CalamityMod.Items.Weapons.Typeless.ColdheartIcicle)
+                return;
             player.GetModPlayer<LegacyPotionPlayer>().Invincible = true;
             foreach (int buff in Immunities)
                 player.buffImmune[buff] = true;

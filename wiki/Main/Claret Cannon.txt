@@ -8,7 +8,7 @@
 | knockback = 5.5
 | use = {{mode|9|10}}
 | velocity = {{mode|24|12}}
-| tooltip = Converts musket balls into strings of 3 {{sic}} bloody tears that drain enemy health
+| tooltip = {{mode|Converts musket balls into strings of 3 {{sic}} bloody tears that drain enemy health|<br/>Fires a hypercondensed claret round<br/>The round explodes upon striking an enemy and releases blood orbs<br/>The explosion shreds enemies, dramatically reducing their defense<br/>Picking up the blood orbs will reduce [[Potion Sickness]] when possible<br/>If you do not have [[Potion Sickness]], your natural regeneration will be enhanced<br/>Can only fire once every 10 seconds<br/>This weapon scales with the average of all your damage stats}}
 | rare = 12
 | sell = {{value|0|24}}
 | hardmode = yes
@@ -32,6 +32,9 @@ The '''Claret Cannon''' is a craftable Godseeker Mode [[gun]] that shoots bullet
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The word "claret" can refer to a color of deep red or a variety of French wine. It is also an informal term for blood.

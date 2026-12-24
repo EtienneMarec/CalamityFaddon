@@ -5,7 +5,7 @@
 | use = 20
 | knockback = 8
 | velocity = 20
-| tooltip = Heavy duty flails, each containing a powerful generator which is activated upon launch<br/>Throws two dragon heads that emit electrical fields<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Heavy duty flails, each containing a powerful generator which is activated upon launch<br/>Throws two dragon heads that emit electrical fields<br/>Current Charge: [CHARGE]|<br/>Throws two mechanical dragon heads that emit damaging electrical fields<br/>'Yharim specifically requested this weapon to be modelled after the Dragons of old.<br/>How trite.'}}
 | stack = 1
 | auto = yes
 | rare = a

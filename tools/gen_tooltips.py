@@ -117,6 +117,12 @@ PAGES = [
     "Recitation of the Beast", "SHPC", "Seething Discharge", "Shaderain Staff", "Ultra Liquidator", "Vesuvius",
     # Magiques : font déjà ce que dit la page
     "Alula Australis", "Night's Ray", "Parasitic Scepter", "Tactician's Trump Card", "Vehemence", "Waywasher",
+    # Draedon's Arsenal et armes sans classe (Common/Legacy/FullFandomArsenalWeapons.cs)
+    "Claret Cannon", "Coldheart Icicle", "Eye of Magnus", "Lunic Eye", "Phaseslayer", "Plasma Caster", "Pulse Pistol",
+    "Pulse Rifle", "Snake Eyes", "Stratus Sphere",
+    # Draedon's Arsenal : font déjà ce que dit la page
+    "Galvanizing Glaive", "Hydraulic Volt Crasher", "Mounted Scanner", "Pulse Dragon", "Pulse Turret Remote",
+    "System Bane", "Wave Pounder",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [
@@ -144,7 +150,7 @@ def main():
         classes = [c["class"] for c in (page or {}).get("calamity") or []]
         raw = pick_mode((page or {}).get("fields", {}).get("tooltip"), "fandom") or ""
         # Touche : [nom], remplacé dans le jeu par la touche choisie (WikiTooltips) ; « </br> » est une faute de la page
-        text = clean_text(re.sub(r"\{\{key\|([^}|]*)\}\}", r"[\1]", raw).replace("</br>", "<br/>"))
+        text = clean_text(re.sub(r"\{\{key\|([^}|]*)\}\}", r"[\1]", raw).replace("</br>", "<br/>").replace("{{sic}} ", ""))
         # Ligne ajoutée par Calamity, qui connaît la charge
         # et défense, que le jeu affiche déjà
         text = "\n".join(line for line in text.split("\n") if "[CHARGE]" not in line and not re.fullmatch(r"\d+ defense", line))

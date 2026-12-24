@@ -10,7 +10,7 @@
 | stack = 1
 | rare = 4
 | sell = {{value|0|2|40}}
-| tooltip = Fires lunic beams that reduce enemy protection<br/>This weapon scales with all your damage stats at once
+| tooltip = {{mode|Fires lunic beams that reduce enemy protection<br/>This weapon scales with all your damage stats at once|<br/>Fires seeking energy bolts that cause enemies to become [[Marked]]<br/>This weapon scales with the average of all your damage stats}}
 | debuff = Marked
 | debufftip = Damage reduction reduced
 | debuffduration = 8 seconds
@@ -31,9 +31,10 @@ The '''Lunic Eye''' is a [[Hardmode]] [[Classless weapons|classless weapon]] whi
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not have any critical strike chance and cannot gain any from [[coverings]], [[Modifier]]s, [[Buff]]s and [[Covering]] bonuses.
 *As this weapon does not count as a specific weapon type, it does not provoke the penalty on minions' damage when holding a non-summoner weapon, making it an indispensable asset for [[Summon weapons|summon]]-based characters.
-*The damage multiplication is equal to the sum of all the damage multiplication across each of the 5 classes (Melee, Ranged, Mage, Summoner, [[Spy]]).
+*The damage multiplication is equal to the sum of all the damage multiplication across each of the 5 classes (Melee, Ranged, Mage, Summoner, [[Spy]]). In Calamity++, it is the average of the 5 classes instead of their sum, and critical strike chance bonuses apply.
 **e.g. If the player has +10% melee damage, +30% ranged damage and +5% Spy damage, the Lunic Eye will deal 45% more damage.
 
 == Trivia ==

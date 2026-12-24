@@ -3531,6 +3531,20 @@ Se laisser toucher par chaque ennemi et regarder les icônes de debuff.
 - [ ] Full Fandom, `/wikispawn Mantis Shrimp`, `Aero Slime` : plus aucun debuff.
 - [ ] Deux modes, `/wikispawn Boar Cat`, `Frost Hog`, `Glitch` : Feral Bite et Poisoned ; Frostburn et Frozen ; Vaporfied (et parfois Cursed).
 
+## 306. Armes de Draedon's Arsenal et sans classe (Full Fandom)
+
+`/wikigive Claret Cannon, Coldheart Icicle, Eye of Magnus, Lunic Eye, Stratus Sphere, Musket Ball`
+`/wikigive Phaseslayer, Plasma Caster, Pulse Pistol, Pulse Rifle, Snake Eyes`
+Les armes de la seconde ligne doivent d'abord être chargées à la Charging Station.
+
+- [ ] Claret Cannon : rafales de 3 ; avec des Musket Balls, larmes rouges qui soignent 1 PV une fois sur deux ; plus de temps de recharge.
+- [ ] Coldheart Icicle : épée courte, 1 dégât affiché, l'ennemi perd 2 % de sa vie à chaque coup ; rien sur Providence.
+- [ ] Eye of Magnus et Lunic Eye : rayons qui suivent l'ennemi, explosent et infligent Marked ; le premier rend 1 PV et 25 de mana.
+- [ ] Stratus Sphere : orbe dans la main ; grosse planète qui ralentit puis lâche des lames qui reviennent vers elle ; 6 au plus.
+- [ ] Phaseslayer : plus elle tourne vite, plus elle fait mal ; lame plus courte quand la charge passe sous 25 %.
+- [ ] Plasma Caster : grosse explosion verte, clic droit trois fois plus rapide ; Pulse Pistol et Rifle : le tir rebondit d'un ennemi à l'autre.
+- [ ] Snake Eyes : la sentinelle tourne en carré autour de l'ennemi en tirant des lasers.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

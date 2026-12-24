@@ -5,7 +5,7 @@
 | use = {{mode|20|64}}
 | velocity = {{mode|5.2|8}}
 | knockback = {{mode|0|3}}
-| tooltip = Fires a pulse that arcs to a new target on enemy hits<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Fires a pulse that arcs to a new target on enemy hits<br/>Current Charge: [CHARGE]|<br/>Fires a pulse orb that tracks nearby targets<br/>After hitting an enemy, the pulse orb will split in two<br/>Pulse orb pierce will increase when killing enemies}}
 | stack = 1
 | auto = yes
 | rare = a
@@ -24,6 +24,9 @@ The weapon consumes 0.1 units of [[charge]] per use and has a maximum charge of 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The Pulse Pistol was initially a ranged weapon in the [https://www.youtube.com/watch?v=yJcq6H2Hj7o trailer] for the [[1.4.5.001]] update.

@@ -3,7 +3,7 @@
 | stack = 1
 | auto = yes
 | damagetype = Ranged
-| tooltip = Draedon's former pulse rifle, used in emergencies for creations which turned against him<br/>When the pulse hits a target it will arc to another nearby target<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Draedon's former pulse rifle, used in emergencies for creations which turned against him<br/>When the pulse hits a target it will arc to another nearby target<br/>Current Charge: [CHARGE]|<br/>Fires an enhanced pulse beam that dissipates into 4 high-frequency pulse orbs on hit<br/>Pulse orbs aggressively track nearby targets and track faster the more they hit<br/>Pulse orb pierce will not decrease when killing enemies or dealing low damage<br/>'My own personal weapon, used to stamp out failed creations.<br/>I have backed up the schematics in the event of the original's destruction.'}}
 | damage = 1420
 | knockback = {{mode|0|0.25}}
 | rare = a
@@ -30,6 +30,9 @@ The weapon consumes 0.24 units of [[charge]] per use and has a maximum charge of
 
 {{-}}
 {{Draedon's Arsenal}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-ranged = yes

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Weapon
 | damagetype = Magic
-| tooltip = Industrial tool used to fuse metal together with super-heated plasma<br/>Right click for turbo mode<br/>Current Charge: [CHARGE]
+| tooltip = {{mode|Industrial tool used to fuse metal together with super-heated plasma<br/>Right click for turbo mode<br/>Current Charge: [CHARGE]|<br/>Press Left Click to fire a large, exploding plasma bolt<br/>Press Right Click to fire in turbo mode, increasing rate of fire but with hindered accuracy}}
 | debuff = On Fire!
 | debuffchance = 100%
 | debufftip = Losing life

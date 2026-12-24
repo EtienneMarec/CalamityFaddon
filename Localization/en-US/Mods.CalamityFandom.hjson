@@ -8771,6 +8771,15 @@ Projectiles: {
 	LegacyAetherfluxCannonHoldout.DisplayName: Aetherflux Cannon
 	LegacyPhasedGodRay.DisplayName: Phased God Ray
 	LegacyCoralSpike.DisplayName: Coral Spike
+	LegacyClaretCannonProj.DisplayName: Claret Cannon
+	LegacyMagnusBeam.DisplayName: Beam
+	LegacyLunicBeam.DisplayName: Beam
+	LegacyPulsePistolShot.DisplayName: Pulse Bolt
+	LegacyPulseRifleShot.DisplayName: Pulse Bolt
+	LegacySnakeEyesSummon.DisplayName: Snake Eyes
+	LegacyPlasmaCasterShot.DisplayName: Plasma Bolt
+	LegacyStratusSphereProj.DisplayName: Stratus Sphere
+	LegacyCrescent.DisplayName: Crescent Cutter
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -9785,6 +9794,10 @@ Buffs: {
 		Description: Resistant to cold effects
 	}
 
+	LegacySnakeEyesSummonBuff: {
+		DisplayName: Snake Eyes
+		Description: Always watching...
+	}
 	ReadyChiBuff: {
 		DisplayName: Chi
 		Description: 50% increased damage and 15% increased damage reduction until you move or attack
