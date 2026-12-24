@@ -10,7 +10,7 @@
 | tooltip = Baking it may attract something...
 }}
 |{{item drops infobox
-| [[Purgatory Arbiter, Umbrus]]|{{dv|1|}}|100%
+| [[Purgatory Arbiter, Umbrus]]|1|100%
 }}
 }}
 

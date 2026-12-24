@@ -23,7 +23,7 @@
 | element2 = Electricity
 }}
 |{{item drops infobox
-|[[XP-00 Hypnos]]|1|100%
+|[[XP-00 Hypnos]]|1|25%
 }}
 }}
 

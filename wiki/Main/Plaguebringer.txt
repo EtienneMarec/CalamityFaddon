@@ -23,7 +23,7 @@
 | duration = 2 seconds (Contact)<br/>5 seconds (Plague rocket)<br/>4 seconds (Stinger explosion)<br/>
 | debufftip = You are rotting from the inside
 | Plague Cell Canister|8-12| 100%
-| Plagued Fuel Pack|1| 10%
+| Plagued Fuel Pack|1|{{mode|10%|25%}}
 | Plague Caller|1| 2%
 | hardmode = yes
 | banner = yes

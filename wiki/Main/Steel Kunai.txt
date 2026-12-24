@@ -17,7 +17,7 @@
 | element1 = Dark
 }}
 |{{item drops infobox
-| [[Sigmund]]|1|33.33%
+| [[Sigmund]]|1|{{dv|25%|33.33%}}
 }}
 }}
 

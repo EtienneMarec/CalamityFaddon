@@ -51,6 +51,7 @@ python tools/check_tooltips.py                  # infobulles de wiki/ / infobull
 python tools/gen_plus_tooltips.py               # infobulle de Calamity++ ajoutée aux pages qui ne donnent que celle de Full Fandom (--write) ; après selftest --mode all
 python tools/gen_tooltips.py                    # infobulles du wiki reprises en Full Fandom quand seul le texte diffère (liste PAGES) -> WikiData/tooltips.json
 python tools/check_infoboxes.py                 # infobox de wiki/ / vraies valeurs du jeu (exportées par l'auto-test) -> reports/infoboxes.md
+python tools/check_drops.py                     # butin des pages d'objets / butin du jeu, par mode (après selftest.py --mode all) -> reports/drops.md
 python tools/check_sources.py                   # objets impossibles à obtenir en jeu (après selftest.py --mode all) -> reports/sources.md
 python tools/check_asset_paths.py               # chemins d'images et de sons du code qui ne mènent à aucun fichier
 python tools/showcase/record.py --scenes f.json # le jeu se lance et se filme seul (vidéos, GIF, revue visuelle) ; tools/showcase/README.md

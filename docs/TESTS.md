@@ -3403,6 +3403,13 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Spear of Paleolith : pluie de fossiles sur le trajet ; Bloodsoaked Crasher : ralentit sur l'ennemi et rend 3 PV par coup.
 - [ ] Sand Dollar : s'empile jusqu'à 2, un boomerang en l'air par exemplaire.
 
+## 298. Butins des pages
+
+`/wikispawn` ou combat normal. Les chances exactes sont vérifiées par l'auto-test.
+
+- [ ] Ceasing Void ou Sigmund (tué plusieurs fois) : l'armure God Slayer tombe en entier (casque, plastron, jambières), jamais une pièce seule.
+- [ ] Destroyer of Sanity ou Pandora : au moins une arme à chaque victoire, parfois deux ou trois.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

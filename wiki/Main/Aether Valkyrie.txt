@@ -27,7 +27,7 @@
 | money = {{value|0|1|50}}
 | Aerialite Ore|45-60|100%
 | Storm Saber|1|20%
-| Eye of the Storm|1|{{dv|25%|33.33%}}
+| Eye of the Storm|1|{{mode|{{dv|25%|33.33%}}|33.33%}}
 | hardmode = no
 | banner = yes
 | hurt = NPC_Hit_23.wav

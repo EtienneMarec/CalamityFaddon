@@ -9,7 +9,7 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-| [[The Forbidden Lantern]]|20 | 100%
+| [[The Forbidden Lantern]]|{{dv|20-25|30-35}} | 100%
 }}
 }}
 '''Shattered Prisms''' are [[Hardmode]] [[Crafting materials|Crafting Materials]], that are dropped from [[The Forbidden Lantern]] Boss. Their only use is to craft [[Shatterite Bar]]s

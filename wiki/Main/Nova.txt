@@ -11,7 +11,7 @@
 | money = {{value|0|0|11|0}}
 | Stardust|{{dv|2-3|3-4}}|100%
 | Titan Finger|1|2%
-| Glorious End|1|14.29%
+| Glorious End|1|{{mode|14.29%|10%}}
 | custom| {{item|Stellar Cannon|note=(After defeating [[Astrum Aureus]])|wrap=y}}|14.29%
 | custom| {{item|Comet Shard|note=(When running into [[Astral Ore]])|wrap=y}}|100%
 | hardmode = yes

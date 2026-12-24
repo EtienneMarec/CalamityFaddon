@@ -14,7 +14,7 @@ Shield=[[File:Wulfrum Rover Shield.png]]
 | defense = 4<br/>13 (supercharged)
 | knockback = 85%
 | money = {{value|0|0|1|15}}
-| Wulfrum Bar | 1 | 100%
+| Wulfrum Bar|{{mode|1|1-2}}|100%
 | custom | {{item|Energy Core|note=(While supercharged)|wrap=y}} | 100%
 | Rover Drive | 1 | 10%
 | Wulfrum Battery | 1 | 7%

@@ -10,7 +10,7 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-| [[Phytogen]]|1|20%
+| [[Phytogen]]|1|100%
 }}
 }}
 

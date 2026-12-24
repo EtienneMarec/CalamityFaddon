@@ -15,7 +15,7 @@
 | stack = 1
 }}
 |{{item drops infobox
-|[[Aether Valkyrie]]|1|{{dv|25%|33.33%}}
+|[[Aether Valkyrie]]|1|{{mode|{{dv|25%|33.33%}}|33.33%}}
 }}
 }}
 {{summoned|Cloud Elemental (minion)|name=Aether Valkyrie|type=minion}}

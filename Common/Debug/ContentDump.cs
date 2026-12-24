@@ -91,11 +91,11 @@ namespace CalamityFandom.Common.Debug
             var drops = new List<object>();
             for (int npc = NPCID.NegativeIDCount + 1; npc < NPCLoader.NPCCount; npc++)
                 if (npc != 0)
-                    drops.Add(new { from = "npc", id = NpcKey(npc), items = Drops(Main.ItemDropsDB.GetRulesForNPCID(npc, false)) });
-            drops.Add(new { from = "npc", id = "every NPC", items = Drops(new GlobalLoot(Main.ItemDropsDB).Get()) });
+                    drops.Add(new { from = "npc", id = NpcKey(npc), name = Lang.GetNPCNameValue(npc), items = Drops(Main.ItemDropsDB.GetRulesForNPCID(npc, false)), rates = Rates(Main.ItemDropsDB.GetRulesForNPCID(npc, false)) });
+            drops.Add(new { from = "npc", id = "every NPC", items = Drops(new GlobalLoot(Main.ItemDropsDB).Get()), rates = Rates(new GlobalLoot(Main.ItemDropsDB).Get()) });
             for (int item = 1; item < ItemLoader.ItemCount; item++)
                 if (Main.ItemDropsDB.GetRulesForItemID(item) is { Count: > 0 } rules)
-                    drops.Add(new { from = "item", id = ItemKey(item), items = Drops(rules) });
+                    drops.Add(new { from = "item", id = ItemKey(item), items = Drops(rules), rates = Rates(rules) });
 
             return new
             {
@@ -109,6 +109,7 @@ namespace CalamityFandom.Common.Debug
                     tiles = r.requiredTile.Select(TileKey)
                 }),
                 drops,
+                rerated = WikiLoot.Rerated,
                 // Crafting stations: tile -> items that place it, or another tile that counts as it
                 stations = Enumerable.Range(1, ItemLoader.ItemCount - 1).Where(i => ContentSamples.ItemsByType[i].createTile >= 0)
                     .SelectMany(i => (TileLoader.GetTile(ContentSamples.ItemsByType[i].createTile)?.AdjTiles ?? Array.Empty<int>())
@@ -123,12 +124,51 @@ namespace CalamityFandom.Common.Debug
             };
         }
 
-        private static IEnumerable<string> Drops(List<IItemDropRule> rules)
+        private static IEnumerable<string> Drops(List<IItemDropRule> rules) => DropRates(rules).Select(d => ItemKey(d.itemId)).Distinct().ToList();
+
+        /// <summary>Item, quantity, chance, conditions and difficulty of every drop, in Normal then in Expert (tools/check_drops.py).</summary>
+        private static List<object> Rates(List<IItemDropRule> rules)
+        {
+            int gameMode = Main.GameMode;
+            var rates = new List<object>();
+            try
+            {
+                foreach (int mode in new[] { GameModeID.Normal, GameModeID.Expert })
+                {
+                    Main.GameMode = mode;
+                    rates.AddRange(DropRates(rules).Select(d => new object[]
+                    {
+                        ItemKey(d.itemId), d.stackMin, d.stackMax, Math.Round(d.dropRate, 5),
+                        d.conditions?.Select(c => $"{c.GetType().Name}: {Description(c)}").ToArray() ?? Array.Empty<string>(),
+                        mode == GameModeID.Expert ? "expert" : "normal"
+                    }));
+                }
+            }
+            finally
+            {
+                Main.GameMode = gameMode;
+            }
+            return rates;
+        }
+
+        private static string Description(IItemDropRuleCondition condition)
+        {
+            try
+            {
+                return condition.GetConditionDescription();
+            }
+            catch (Exception)
+            {
+                return null;
+            }
+        }
+
+        private static List<DropRateInfo> DropRates(List<IItemDropRule> rules)
         {
             var found = new List<DropRateInfo>();
             foreach (IItemDropRule rule in rules)
                 rule.ReportDroprates(found, new DropRateInfoChainFeed(1f));
-            return found.Select(d => ItemKey(d.itemId)).Distinct().ToList();
+            return found;
         }
 
         private static string ItemKey(int type) => type < ItemID.Count ? "Terraria/" + ItemID.Search.GetName(type) : ItemLoader.GetItem(type).FullName;

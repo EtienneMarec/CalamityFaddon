@@ -16,7 +16,7 @@
 |{{summoned|Stiriatic Walkie|type=pet}}
 |}
 {{item drops infobox
-| [[Stiriatic Walkie]]|1|10%}}
+| [[Stiriatic Walkie]]|1|5%}}
 The '''Crystallised Stiriatic Chunk''' is a [[pet]] summoning item obtained from [[Stiriatic Walkie]]s. It summons an a Striatic Walkie to follow the player.
 
 == Trivia ==

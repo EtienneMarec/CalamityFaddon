@@ -15,7 +15,7 @@
 | projcaption = Plague Cloud
 }}
 |{{item drops infobox
-| [[Plaguebringer]] | 1 | 10%
+| [[Plaguebringer]] | 1 | {{mode|10%|25%}}
 }}
 }}
 

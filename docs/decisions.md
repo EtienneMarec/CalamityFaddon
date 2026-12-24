@@ -950,9 +950,19 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
 
 ## 7. Butin (`tools/gen_loot.py`, `Common/WikiData/WikiLoot.cs`)
 
-- **[choix]** Additif : seuls les objets que le PNJ ne lâche pas déjà sont ajoutés ; chances existantes inchangées.
+- **[choix]** Additif : seuls les objets que le PNJ ne lâche pas déjà sont ajoutés ; chances existantes inchangées en Calamity++ ; en Full Fandom, voir « Chances de la page » plus bas.
   **[validé 21/10]** En Full Fandom, les drops du jeu absents de la page sont en plus retirés.
-- **[choix]** Chance et quantité du mode normal (Expert : voir les sacs ci-dessous).
+- **[choix]** (24/12) Chance et quantité : celles du mode normal, et celles de l'Expert quand la page les donne (`{{dv}}`), pour les ennemis
+  comme pour les boss (avant : ennemis au mode normal seulement). Deux modes.
+- **[choix]** (24/12) **Chances de la page** : en Full Fandom, un objet que Calamity donne déjà prend la chance et la quantité de la page (65 butins,
+  liste dans `reports/drops.md`) ; une condition du jeu (après Plantera...) reste. Pas touchés : ennemis du mod, objets cités deux fois,
+  pages de variantes (Phantom Spirit, Plague Charger), boss, tirages groupés de Calamity (Slag Magnum et Earthen Pike : 53 % au lieu de 25 %).
+- **[choix]** (24/12) « At least one of the following N weapons will always drop » : chaque arme a sa chance, et une au moins tombe (règle de Calamity).
+  Avant : une seule, toujours. Si une seule arme du groupe existe dans le mod (Goozma, Olistene), elle tombe à chaque fois.
+- **[choix]** (24/12) « The following three items will always drop together » : un seul tirage pour tout l'ensemble (Ceasing Void, Sigmund, Calamitas,
+  Evil Animatronic). Avant : la première pièce seule.
+- **[choix]** (24/12) Page d'objet et page d'ennemi en désaccord : celle de l'ennemi gagne, c'est elle qui est appliquée ; pages d'objets corrigées
+  (15, dont Giant Pearl 66,67 %, Tree-Crown Wings et Spectral Veil 100 %). `tools/check_drops.py` liste les écarts qui restent.
 - **[choix]** Conditions écrites en note (`{{item|X|note=(After defeating Golem)}}`) : appliquées quand le jeu sait les
   vérifier (`tools/gen_loot.py` → `parse_condition`, `Common/WikiData/WikiLootCondition.cs`) : boss vaincus (vanilla et
   Calamity ; « Hardmode » = Wall of Flesh, « Godseeker Mode » = Moon Lord, « Calamitas » = le clone), biome du joueur

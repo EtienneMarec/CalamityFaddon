@@ -22,7 +22,7 @@
 | element4 = Stab
 }}
 |{{item drops infobox
-| [[Clamitas]] {{fantag|Calamity: Community Remix}}| 1 | 25%
+| [[Clamitas]] {{fantag|Calamity: Community Remix}}| 1 | 100%
 }}
 }}
 

@@ -7,7 +7,7 @@
 | sell = {{value|0|0|0|80}}
 }}
 |{{item drops infobox
-|[[Wulfrum Rover]]|1|100%
+|[[Wulfrum Rover]]|{{mode|1|1-2}}|100%
 |[[Wulfrum Gyrator]]|1-2|100%
 |[[Wulfrum Drone]]|{{dv|1-3|1-4}}|100%
 |[[Wulfrum Hovercraft]]<br/>[[Wulfrum Pylon]]|2-3|100%

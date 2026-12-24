@@ -1439,6 +1439,24 @@ namespace CalamityFandom.Common.Debug
                 "« Any Boss » : pas de Conquest Fragment par segment ni en double (Desert Scourge), un pour King Slime");
             Expect(WikiLoot.GenericAdded.Count >= 14 && WikiLoot.GenericAdded.Any(g => g.Contains("Any Boss")),
                 $"butin : {WikiLoot.GenericAdded.Count} sources génériques (« Any Boss », « any Jungle enemy »...)");
+            // 24/12: armor sets that fall together, "at least one of the following", page rates in Full Fandom
+            List<DropRateInfo> RatesOf(int npc)
+            {
+                var rates = new List<DropRateInfo>();
+                foreach (var rule in Main.ItemDropsDB.GetRulesForNPCID(npc, false))
+                    rule.ReportDroprates(rates, new DropRateInfoChainFeed(1f));
+                return rates;
+            }
+            var animatronic = RatesOf(WikiNames.FindNPCs("Evil Animatronic").FirstOrDefault());
+            Expect(new[] { "Animatronic Head", "Animatronic Torso", "Animatronic Legs" }.All(n => animatronic.Count(r => r.itemId == WikiRecipes.ResolveItem(n)) == 1),
+                "butin : les trois pièces de l'Animatronic tombent, une seule fois chacune");
+            var voidSet = RatesOf(ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>());
+            Expect(new[] { "God Slayer Chestplate", "God Slayer Leggings" }.All(n => voidSet.Any(r => r.itemId == WikiRecipes.ResolveItem(n) && Math.Abs(r.dropRate - 0.05f) < 0.001f)),
+                "butin : l'ensemble God Slayer du Ceasing Void tombe complet (5 %)");
+            Expect(WikiLoot.Added.Any(a => a.what.StartsWith("au moins un parmi")), "butin : groupes « au moins une de ces armes »");
+            var staff = RatesOf(ModContent.NPCType<CalamityMod.NPCs.Abyss.EidolonWyrmHead>()).Where(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Weapons.Magic.EidolonStaff>()).ToList();
+            Expect(staff.Count == 1 && Math.Abs(staff[0].dropRate - (FandomMode.IsFull ? 0.1f : 1 / 3f)) < 0.001f && WikiLoot.Rerated.Count > 0 == FandomMode.IsFull,
+                $"butin : chance de la page en Full Fandom seulement (Eidolon Staff {staff.FirstOrDefault().dropRate:P1}, {WikiLoot.Rerated.Count} butins)");
             // Draedon's Remote (Astrum Aureus): dropped by the ported Armored Digger; Mayhem mode loot kept in Full Fandom
             int remote = WikiRecipes.ResolveItem("Draedon's Remote");
             Expect(remote == ModContent.ItemType<Content.Legacy.Items.SummonItems.DraedonsRemote>(), "Draedon's Remote porté");

@@ -18,7 +18,7 @@
 | stack = 1
 }}
 |{{item drops infobox
-| [[Shockstorm Shuttle]] | 1 | 8%
+| [[Shockstorm Shuttle]] | 1 | {{mode|8%|5%}}
 }}
 }}
 {{summoned|Futaba (minion)|type=minion}}

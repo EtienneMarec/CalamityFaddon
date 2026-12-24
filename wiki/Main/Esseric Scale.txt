@@ -10,7 +10,7 @@
 | epilogue = yes
 }}
 {{item drops infobox
-| [[Esserwyrm]] |15-25| 100%
+| [[Esserwyrm]] |20| 100%
 }}
 
 '''Esseric Scale''' is a post-[[Purgatory Arbiter, Umbrus]] epilogue [[crafting material]] dropped by the [[Esserwyrm]] [[Superbosses|superboss]] in the [[Sky Abyss]] biome. It is used to craft Abysscent equipment. It is the Abysscent counterpart of the [[Skyline Tooth]].

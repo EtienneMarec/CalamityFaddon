@@ -29,7 +29,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Abysscent Derailer",
@@ -37,7 +38,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Evercoldance",
@@ -45,7 +47,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cored Line",
@@ -53,7 +56,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Lacerang",
@@ -61,7 +65,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Abyssal Jewel Trophy",
@@ -314,15 +319,42 @@
      "item": "Eye of the Storm",
      "min": 1,
      "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Eye of the Storm",
+     "min": 1,
+     "max": 1,
      "chance": 0.25,
-     "chanceExpert": 0.3333
+     "chanceExpert": 0.3333,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Essence of Sunlight",
+     "min": 8,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Essence of Sunlight.txt",
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Essence of Sunlight",
      "min": 2,
      "max": 3,
      "chance": 1.0,
-     "itemPage": "Essence of Sunlight.txt"
+     "itemPage": "Essence of Sunlight.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -345,7 +377,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Stardust Cannon",
@@ -354,7 +387,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Abyssal Sky",
@@ -363,7 +397,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Astrosphere Staff",
@@ -372,7 +407,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Incandescent Nox",
@@ -381,7 +417,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Olistene Trophy",
@@ -696,7 +733,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Barinautical",
@@ -705,7 +743,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Downpour",
@@ -714,7 +753,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Deepsea Staff",
@@ -723,7 +763,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Scourge of the Seas",
@@ -732,7 +773,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Aquatic Emblem",
@@ -858,7 +900,8 @@
      "max": 1,
      "chance": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Reloadable Rapid-Fire Shooter",
@@ -866,7 +909,8 @@
      "max": 1,
      "chance": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Energized Scrap Spikes",
@@ -874,7 +918,8 @@
      "max": 1,
      "chance": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Demonic Bone Ash",
@@ -1033,7 +1078,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Star Sputter",
@@ -1042,7 +1088,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Starfall",
@@ -1051,7 +1098,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Godspawn Helix Staff",
@@ -1060,7 +1108,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Regulus Riot",
@@ -1069,7 +1118,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Quasar",
@@ -1188,13 +1238,13 @@
      "chance": 1.0,
      "minExpert": 11,
      "maxExpert": 16,
-     "note": "(After defeating<br/>Astrum Deus)",
+     "note": "(After defeating<br/>Astral Deus)",
      "condition": {
       "downed": [
-       "astrum deus"
+       "astral deus"
       ]
      },
-     "conditionText": "After defeating Astrum Deus"
+     "conditionText": "After defeating Astral Deus"
     },
     {
      "item": "Titan Finger",
@@ -1299,7 +1349,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Aurora Blazer",
@@ -1308,7 +1359,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Auroradical Throw",
@@ -1317,7 +1369,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Borealis Bomber",
@@ -1326,7 +1379,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Nebulash",
@@ -1335,7 +1389,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Gravistar Sabaton",
@@ -1621,7 +1676,7 @@
      "max": 1,
      "chance": 0.5,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     },
     {
      "item": "Genesis",
@@ -1629,7 +1684,7 @@
      "max": 1,
      "chance": 0.5,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     }
    ]
   },
@@ -2058,7 +2113,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Lashes of Chaos",
@@ -2067,7 +2123,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Oblivion",
@@ -2076,7 +2133,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Entropy's Vigil",
@@ -2085,7 +2143,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Void of Calamity",
@@ -2122,8 +2181,11 @@
      "min": 1,
      "max": 1,
      "chance": 0.1,
+     "with": [
+      "Robes of Calamity"
+     ],
      "group": 2,
-     "groupAlways": true
+     "groupAlways": false
     },
     {
      "item": "Calamitas Trophy",
@@ -2339,8 +2401,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.05,
+     "with": [
+      "Ancient God Slayer Chestplate",
+      "Ancient God Slayer Leggings"
+     ],
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     },
     {
      "item": "Ceaseless Void Trophy",
@@ -2421,8 +2487,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.05,
+     "with": [
+      "God Slayer Chestplate",
+      "God Slayer Leggings"
+     ],
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     },
     {
      "item": "Ceasing Void Trophy",
@@ -2453,7 +2523,7 @@
    "boss": false,
    "drops": [
     {
-     "item": "Scoria Ore",
+     "item": "Abyss Ore",
      "min": 10,
      "max": 26,
      "chance": 1.0,
@@ -2745,13 +2815,25 @@
      "item": "Desert Medallion",
      "min": 1,
      "max": 1,
-     "chance": 0.5
+     "chance": 0.1,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Amidias' Spark",
      "min": 1,
      "max": 1,
      "chance": 0.25
+    },
+    {
+     "item": "Desert Medallion",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Profaned Shard",
@@ -2922,7 +3004,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Hyphae Rod",
@@ -2931,7 +3014,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Mycelial Claws",
@@ -2940,7 +3024,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Fungicide",
@@ -2949,7 +3034,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Infested Clawmerang",
@@ -2958,7 +3044,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Puff Shroom",
@@ -2967,7 +3054,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Fungal Clump",
@@ -3120,7 +3208,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Glacial Crusher",
@@ -3129,7 +3218,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Icebreaker",
@@ -3138,7 +3228,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Avalanche",
@@ -3147,7 +3238,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Snowstorm Staff",
@@ -3156,7 +3248,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Soul of Cryogen",
@@ -3238,7 +3331,19 @@
      "item": "Essence of Eleum",
      "min": 1,
      "max": 1,
-     "chance": 0.5
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -3508,7 +3613,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Glacial Crusher",
@@ -3517,7 +3623,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Icebreaker",
@@ -3526,7 +3633,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Avalanche",
@@ -3535,7 +3643,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Snowstorm Staff",
@@ -3544,7 +3653,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Soul of Cyrogen",
@@ -3741,7 +3851,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Barinade",
@@ -3750,7 +3861,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Storm Spray",
@@ -3759,7 +3871,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Aquatic Discharge",
@@ -3768,7 +3881,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Scourge of the Desert",
@@ -3777,7 +3891,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Ocean Crest",
@@ -3928,7 +4043,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Draftogen",
@@ -3937,7 +4053,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Fleshly Megaphone",
@@ -3946,7 +4063,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Neural Whipper-Snapper",
@@ -3955,7 +4073,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Hemorr-Rang",
@@ -3964,7 +4083,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Brain of Cthulhu Mask",
@@ -4031,7 +4151,7 @@
      "conditionText": "After defeating Calamitas"
     },
     {
-     "item": "Scoria Ore",
+     "item": "Abyss Ore",
      "min": 3,
      "max": 9,
      "chance": 1.0,
@@ -4474,7 +4594,10 @@
      "item": "Eidolon Staff",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Lumenyl",
@@ -4529,6 +4652,15 @@
       ]
      },
      "conditionText": "After defeating Polterghast"
+    },
+    {
+     "item": "Eidolon Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -4620,7 +4752,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Coldetecht",
@@ -4628,7 +4761,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Coldant Firestarter",
@@ -4636,7 +4770,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cored Line",
@@ -4644,7 +4779,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Gluehunter",
@@ -4652,7 +4788,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Gluelic Blade",
@@ -4660,7 +4797,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Evercoldance",
@@ -4668,7 +4806,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Lacerang",
@@ -4676,7 +4815,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Noctic Weaver",
@@ -4684,7 +4824,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Staff of the Esserwyrm",
@@ -4692,7 +4833,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Waterfrosia",
@@ -4700,7 +4842,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cute Scales",
@@ -4802,8 +4945,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.0087,
+     "with": [
+      "Animatronic Torso",
+      "Animatronic Legs"
+     ],
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     }
    ]
   },
@@ -5134,7 +5281,10 @@
      "item": "Flak Toxicannon",
      "min": 1,
      "max": 1,
-     "chance": 0.05
+     "chance": 0.1,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Cadaverous Carrion",
@@ -5142,6 +5292,15 @@
      "max": 1,
      "chance": 0.05,
      "chanceExpert": 0.06
+    },
+    {
+     "item": "Flak Toxicannon",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -5883,7 +6042,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sewage Slime Cannon",
@@ -5892,7 +6052,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Contagion Gauntlet",
@@ -5901,7 +6062,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Reformed Slime Staff",
@@ -5910,7 +6072,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Splatterspit Kunai",
@@ -5919,7 +6082,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Vassal's Royal Litter",
@@ -5927,7 +6091,8 @@
      "max": 1,
      "chance": 0.5,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Super Slime Soaker",
@@ -5935,7 +6100,8 @@
      "max": 1,
      "chance": 1.0,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Aristocratic Dainty",
@@ -5952,7 +6118,8 @@
      },
      "conditionText": "Always on first kill",
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Goozma Trophy",
@@ -6057,7 +6224,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sand Sharknado Staff",
@@ -6066,7 +6234,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sandslasher",
@@ -6075,7 +6244,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sandstorm (weapon)",
@@ -6084,7 +6254,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Shifting Sands",
@@ -6093,7 +6264,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Tumbleweed",
@@ -6102,7 +6274,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sand Shark Tooth Necklace",
@@ -6474,13 +6647,37 @@
      "item": "Ancient Ice Chunk",
      "min": 1,
      "max": 1,
-     "chance": 0.3333
+     "chance": 0.2,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Frost Barrier",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.2,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Ancient Ice Chunk",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Frost Barrier",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -6897,7 +7094,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Atlantis",
@@ -6906,7 +7104,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Brackish Flask",
@@ -6915,7 +7114,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Gastric Belcher Staff",
@@ -6924,7 +7124,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Greentide",
@@ -6933,7 +7134,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Leviathan Teeth",
@@ -6942,7 +7144,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Leviatitan",
@@ -6951,7 +7154,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Leviathan Ambergris",
@@ -7414,7 +7618,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sob Story",
@@ -7423,7 +7628,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cat o' Nine Tails",
@@ -7432,7 +7638,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "The Creeper",
@@ -7441,7 +7648,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Lesser Healing Potion",
@@ -7449,7 +7657,8 @@
      "max": 15,
      "chance": 1.0,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Monstro Mask",
@@ -7608,7 +7817,10 @@
      "item": "Glorious End",
      "min": 1,
      "max": 1,
-     "chance": 0.1429
+     "chance": 0.1,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Stellar Cannon",
@@ -7629,6 +7841,15 @@
      "max": 1,
      "chance": 1.0,
      "note": "(When running into Astral Ore)"
+    },
+    {
+     "item": "Glorious End",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -7872,7 +8093,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Fina's Gun",
@@ -7881,7 +8103,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Corrupt Hypno Flute",
@@ -7890,7 +8113,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Pandora's Chest",
@@ -7899,7 +8123,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Mambel-Jambo",
@@ -7908,7 +8133,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Pandora Trophy",
@@ -8202,13 +8428,25 @@
      "item": "Plagued Fuel Pack",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.25,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Plague Caller",
      "min": 1,
      "max": 1,
      "chance": 0.02
+    },
+    {
+     "item": "Plagued Fuel Pack",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Oil Bottle",
@@ -8994,7 +9232,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Dazzling Stabber Staff",
@@ -9003,7 +9242,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Holy Collider",
@@ -9012,7 +9252,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Molten Amputator",
@@ -9021,7 +9262,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Profaned Nucleus",
@@ -9030,7 +9272,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Purge Guzzler",
@@ -9039,7 +9282,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Telluric Glare",
@@ -9048,7 +9292,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Solar Flare",
@@ -9057,7 +9302,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Purgatory Blaster",
@@ -9066,7 +9312,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Blazing Core",
@@ -9292,7 +9539,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Seared Shredder",
@@ -9301,7 +9549,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Molten Piercer",
@@ -9310,7 +9559,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "The Generator",
@@ -9319,7 +9569,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Hell's Bells",
@@ -9328,7 +9579,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Soul of Pyrogen",
@@ -9439,7 +9691,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Reactor Accelerator",
@@ -9447,7 +9700,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Spiralis",
@@ -9455,7 +9709,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Microsodic Staff",
@@ -9463,7 +9718,8 @@
      "max": 1,
      "chance": 0.2,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sodis Trophy",
@@ -9471,7 +9727,8 @@
      "max": 1,
      "chance": 0.1,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Mantis Leg Plate",
@@ -9744,6 +10001,12 @@
    "boss": true,
    "drops": [
     {
+     "item": "Creation Bars",
+     "min": 10,
+     "max": 30,
+     "chance": 1.0
+    },
+    {
      "item": "Soul of the universe",
      "min": 5,
      "max": 10,
@@ -9946,8 +10209,21 @@
      "item": "Oracle Headphones",
      "min": 1,
      "max": 1,
+     "chance": 0.05,
+     "itemPage": "Oracle Headphones.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Oracle Headphones",
+     "min": 1,
+     "max": 1,
      "chance": 0.08,
-     "itemPage": "Oracle Headphones.txt"
+     "itemPage": "Oracle Headphones.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -10012,8 +10288,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.05,
+     "with": [
+      "God Slayer Chestplate",
+      "God Slayer Leggings"
+     ],
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     },
     {
      "item": "Sigmund Trophy",
@@ -10091,8 +10371,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.05,
+     "with": [
+      "Ancient God Slayer Chestplate",
+      "Ancient God Slayer Leggings"
+     ],
      "group": 1,
-     "groupAlways": true
+     "groupAlways": false
     },
     {
      "item": "Signus Trophy",
@@ -10529,7 +10813,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Scorching Dagger",
@@ -10538,7 +10823,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Perfect Light",
@@ -10547,7 +10833,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Steamthrower",
@@ -10556,7 +10843,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Magmadrop Staff",
@@ -10565,7 +10853,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Melt Staff",
@@ -10574,7 +10863,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Hot Ball",
@@ -10585,7 +10875,8 @@
      "maxExpert": 75,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cauldron's Contents",
@@ -11026,7 +11317,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Blunderbuss",
@@ -11035,7 +11327,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Prosthesis",
@@ -11044,7 +11337,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Fusion Array",
@@ -11053,7 +11347,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Shock Cutter",
@@ -11062,7 +11357,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "John Wulfrum Mask",
@@ -11267,7 +11563,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Fetid Emesis",
@@ -11276,7 +11573,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Septic Skewer",
@@ -11285,7 +11583,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Vitriolic Viper",
@@ -11294,7 +11593,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cadaverous Carrion",
@@ -11303,7 +11603,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Toxicant Twister",
@@ -11312,7 +11613,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Mutated Truffle",
@@ -11419,7 +11721,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sausage Maker",
@@ -11428,7 +11731,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Bloody Rupture",
@@ -11437,7 +11741,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Blood Bath",
@@ -11446,7 +11751,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Vein Burster",
@@ -11455,7 +11761,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Eviscerator",
@@ -11464,7 +11771,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Blood Clot Staff",
@@ -11473,7 +11781,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Tooth Ball",
@@ -11484,7 +11793,8 @@
      "maxExpert": 75,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Bloody Worm Tooth",
@@ -11571,7 +11881,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Disease",
@@ -11580,7 +11891,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Diseased Pike",
@@ -11589,7 +11901,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Metal Ball",
@@ -11598,7 +11911,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Pandemic",
@@ -11607,7 +11921,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Sewer Brewer",
@@ -11616,7 +11931,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Malevolence",
@@ -11625,7 +11941,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Reemergence",
@@ -11634,7 +11951,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Pestilent Defiler",
@@ -11643,7 +11961,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Blight Spewer",
@@ -11652,7 +11971,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "The Hive",
@@ -11661,7 +11981,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Blow Pipe",
@@ -11670,7 +11991,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Plague Staff",
@@ -11679,7 +12001,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Toxic Wisdom",
@@ -11688,7 +12011,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "The Needler",
@@ -11697,7 +12021,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Plaguecom Tablet",
@@ -11706,7 +12031,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Fuel Cell Bundle",
@@ -11715,7 +12041,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Infected Remote",
@@ -11724,7 +12051,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Decomposition",
@@ -11733,7 +12061,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Cirrhotipede",
@@ -11742,7 +12071,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "The Inflator's Controller",
@@ -11751,7 +12081,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Poison I-Bee",
@@ -11760,7 +12091,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Phlegm",
@@ -11769,7 +12101,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Contaminated Dish",
@@ -11778,7 +12111,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Infected Dagger Misses No Skeptics",
@@ -11787,7 +12121,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Li'l Mine",
@@ -11796,7 +12131,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Death-Needle Stinger",
@@ -11805,7 +12141,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Trash of Magnus",
@@ -11814,7 +12151,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Hi-Scan Camera",
@@ -11823,7 +12161,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Varroa Hack",
@@ -11832,7 +12171,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Romulus",
@@ -12163,7 +12503,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Abyssal Tome",
@@ -12172,7 +12513,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Eldritch Tome",
@@ -12181,7 +12523,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Crimslime Staff",
@@ -12190,7 +12533,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Corroslime Staff",
@@ -12199,7 +12543,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Slime Puppet Staff",
@@ -12208,7 +12553,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Mana Polarizer",
@@ -12747,7 +13093,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Blunderbuss",
@@ -12756,7 +13103,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Prosthesis",
@@ -12765,7 +13113,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Fusion Array",
@@ -12774,7 +13123,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Shock Cutter",
@@ -12783,7 +13133,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Wulfrum Treasure Pinger",
@@ -12972,7 +13323,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Vortex",
@@ -12981,7 +13333,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Thundering Staff",
@@ -12990,7 +13343,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Extermination",
@@ -12999,7 +13353,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Piercing Gale",
@@ -13008,7 +13363,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Staff of the Megamechworm",
@@ -13017,7 +13373,8 @@
      "chance": 0.25,
      "chanceExpert": 0.3333,
      "group": 1,
-     "groupAlways": true
+     "groupAlways": true,
+     "groupAtLeast": true
     },
     {
      "item": "Supercharged Heart",
@@ -13146,8 +13503,11 @@
     {
      "item": "Wulfrum Bar",
      "min": 1,
-     "max": 1,
-     "chance": 1.0
+     "max": 2,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Energy Core",
@@ -13174,6 +13534,15 @@
      "chance": 0.07
     },
     {
+     "item": "Wulfrum Bar",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
      "item": "Oil Bottle",
      "min": 1,
      "max": 1,
@@ -13193,7 +13562,7 @@
    "boss": false,
    "drops": [
     {
-     "item": "Wulfrum Metal Scrap",
+     "item": "Wulfrum Bar",
      "min": 1,
      "max": 2,
      "chance": 1.0
@@ -13829,9 +14198,34 @@
      "item": "Shinobi Blade",
      "min": 1,
      "max": 1,
+     "chance": 0.0667,
+     "itemPage": "Shinobi Blade.txt",
+     "chanceExpert": 0.1,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shinobi Blade",
+     "min": 1,
+     "max": 1,
      "chance": 0.04,
      "itemPage": "Shinobi Blade.txt",
-     "chanceExpert": 0.0667
+     "chanceExpert": 0.0667,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Staff of Necrosteocytes",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0667,
+     "itemPage": "Staff of Necrosteocytes.txt",
+     "chanceExpert": 0.1,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Staff of Necrosteocytes",
@@ -13839,7 +14233,10 @@
      "max": 1,
      "chance": 0.04,
      "itemPage": "Staff of Necrosteocytes.txt",
-     "chanceExpert": 0.0667
+     "chanceExpert": 0.0667,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -15617,9 +16014,23 @@
      "item": "Defective Sphere",
      "min": 1,
      "max": 1,
+     "chance": 0.04,
+     "itemPage": "Defective Sphere.txt",
+     "chanceExpert": 0.0667,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Defective Sphere",
+     "min": 1,
+     "max": 1,
      "chance": 0.2,
      "itemPage": "Defective Sphere.txt",
-     "chanceExpert": 0.33
+     "chanceExpert": 0.33,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -15642,7 +16053,20 @@
      "max": 1,
      "chance": 0.5,
      "itemPage": "Essence of Chaos.txt",
-     "chanceExpert": 1.0
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Chaos",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Chaos.txt",
+     "chanceExpert": 1.0,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Twisted Tendril",
@@ -15929,9 +16353,30 @@
      "item": "Keelhaul",
      "min": 1,
      "max": 1,
+     "chance": 0.0667,
+     "itemPage": "Keelhaul.txt",
+     "modes": [
+      "plus"
+     ],
+     "note": "(After Leviathan and Anahita have been defeated)",
+     "condition": {
+      "downed": [
+       "leviathan"
+      ],
+      "keep": true
+     },
+     "conditionText": "After Leviathan and Anahita have been defeated"
+    },
+    {
+     "item": "Keelhaul",
+     "min": 1,
+     "max": 1,
      "chance": 0.04,
      "itemPage": "Keelhaul.txt",
      "chanceExpert": 0.0667,
+     "modes": [
+      "fandom"
+     ],
      "note": "(After Leviathan and Anahita have been defeated)",
      "condition": {
       "downed": [
@@ -16282,9 +16727,22 @@
      "item": "Essence of Eleum",
      "min": 1,
      "max": 1,
+     "chance": 1.0,
+     "itemPage": "Essence of Eleum.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
      "chance": 0.3333,
      "itemPage": "Essence of Eleum.txt",
-     "chanceExpert": 0.5
+     "chanceExpert": 0.5,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16297,9 +16755,22 @@
      "item": "Essence of Eleum",
      "min": 1,
      "max": 1,
+     "chance": 1.0,
+     "itemPage": "Essence of Eleum.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
      "chance": 0.3333,
      "itemPage": "Essence of Eleum.txt",
-     "chanceExpert": 0.5
+     "chanceExpert": 0.5,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16312,9 +16783,22 @@
      "item": "Essence of Eleum",
      "min": 1,
      "max": 1,
+     "chance": 1.0,
+     "itemPage": "Essence of Eleum.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
      "chance": 0.3333,
      "itemPage": "Essence of Eleum.txt",
-     "chanceExpert": 0.5
+     "chanceExpert": 0.5,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16325,10 +16809,25 @@
    "drops": [
     {
      "item": "Essence of Eleum",
+     "min": 8,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Essence of Eleum.txt",
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Eleum",
      "min": 1,
      "max": 2,
      "chance": 1.0,
-     "itemPage": "Essence of Eleum.txt"
+     "itemPage": "Essence of Eleum.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16456,9 +16955,30 @@
      "item": "Essence of Sunlight",
      "min": 1,
      "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Sunlight.txt",
+     "modes": [
+      "plus"
+     ],
+     "note": "(in Hardmode)",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    },
+    {
+     "item": "Essence of Sunlight",
+     "min": 1,
+     "max": 1,
      "chance": 0.3333,
      "itemPage": "Essence of Sunlight.txt",
-     "chanceExpert": 0.5
+     "chanceExpert": 0.5,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16471,9 +16991,48 @@
      "item": "Essence of Sunlight",
      "min": 1,
      "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Sunlight.txt",
+     "modes": [
+      "plus"
+     ],
+     "note": "(in Hardmode)",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    },
+    {
+     "item": "Essence of Sunlight",
+     "min": 1,
+     "max": 1,
      "chance": 0.3333,
      "itemPage": "Essence of Sunlight.txt",
-     "chanceExpert": 0.5
+     "chanceExpert": 0.5,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Sky Glaze",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0333,
+     "itemPage": "Sky Glaze.txt",
+     "modes": [
+      "plus"
+     ],
+     "note": "(After the Eye of Cthulhu has been defeated)",
+     "condition": {
+      "downed": [
+       "eye of cthulhu"
+      ],
+      "keep": true
+     },
+     "conditionText": "After the Eye of Cthulhu has been defeated"
     },
     {
      "item": "Sky Glaze",
@@ -16482,6 +17041,9 @@
      "chance": 0.02,
      "itemPage": "Sky Glaze.txt",
      "chanceExpert": 0.0333,
+     "modes": [
+      "fandom"
+     ],
      "note": "(After the Eye of Cthulhu has been defeated)",
      "condition": {
       "downed": [
@@ -16507,12 +17069,27 @@
    "drops": [
     {
      "item": "Essence of Sunlight",
+     "min": 8,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Essence of Sunlight.txt",
+     "minExpert": 10,
+     "maxExpert": 12,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Essence of Sunlight",
      "min": 1,
      "max": 1,
      "chance": 1.0,
      "itemPage": "Essence of Sunlight.txt",
      "minExpert": 1,
-     "maxExpert": 2
+     "maxExpert": 2,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16813,9 +17390,22 @@
      "item": "Joyful Heart",
      "min": 1,
      "max": 1,
+     "chance": 0.05,
+     "itemPage": "Joyful Heart.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Joyful Heart",
+     "min": 1,
+     "max": 1,
      "chance": 0.04,
      "itemPage": "Joyful Heart.txt",
-     "chanceExpert": 0.0667
+     "chanceExpert": 0.0667,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -16856,9 +17446,23 @@
      "item": "Life Jelly",
      "min": 1,
      "max": 1,
+     "chance": 0.1,
+     "itemPage": "Life Jelly.txt",
+     "chanceExpert": 0.1429,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Life Jelly",
+     "min": 1,
+     "max": 1,
      "chance": 0.075,
      "itemPage": "Life Jelly.txt",
-     "chanceExpert": 0.125
+     "chanceExpert": 0.125,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -17235,11 +17839,24 @@
    "drops": [
     {
      "item": "Shock Grenade",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0833,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
      "min": 3,
      "max": 8,
      "chance": 0.25,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.3333
+     "chanceExpert": 0.3333,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -17340,11 +17957,33 @@
    "drops": [
     {
      "item": "Solar Veil",
+     "min": 2,
+     "max": 4,
+     "chance": 0.5,
+     "itemPage": "Solar Veil.txt",
+     "modes": [
+      "plus"
+     ],
+     "note": "(After Calamitas or Plantera have been defeated)",
+     "condition": {
+      "downedAny": [
+       "calamitas",
+       "plantera"
+      ],
+      "keep": true
+     },
+     "conditionText": "After Calamitas or Plantera have been defeated"
+    },
+    {
+     "item": "Solar Veil",
      "min": 1,
      "max": 4,
      "chance": 0.5,
      "itemPage": "Solar Veil.txt",
      "chanceExpert": 0.75,
+     "modes": [
+      "fandom"
+     ],
      "note": "(After Calamitas or Plantera have been defeated)",
      "condition": {
       "downedAny": [
@@ -17364,11 +18003,33 @@
    "drops": [
     {
      "item": "Solar Veil",
+     "min": 2,
+     "max": 4,
+     "chance": 0.5,
+     "itemPage": "Solar Veil.txt",
+     "modes": [
+      "plus"
+     ],
+     "note": "(After Calamitas or Plantera have been defeated)",
+     "condition": {
+      "downedAny": [
+       "calamitas",
+       "plantera"
+      ],
+      "keep": true
+     },
+     "conditionText": "After Calamitas or Plantera have been defeated"
+    },
+    {
+     "item": "Solar Veil",
      "min": 1,
      "max": 4,
      "chance": 0.5,
      "itemPage": "Solar Veil.txt",
      "chanceExpert": 0.75,
+     "modes": [
+      "fandom"
+     ],
      "note": "(After Calamitas or Plantera have been defeated)",
      "condition": {
       "downedAny": [
@@ -17632,7 +18293,7 @@
      "chance": 0.3333
     },
     {
-     "item": "Wulfrum Metal Scrap",
+     "item": "Wulfrum Bar",
      "min": 20,
      "max": 26,
      "chance": 1.0
@@ -18568,7 +19229,7 @@
      "chance": 0.1
     },
     {
-     "item": "Malachite",
+     "item": "Garnet",
      "min": 1,
      "max": 1,
      "chance": 0.1
@@ -19008,7 +19669,7 @@
      "chance": 0.3333
     },
     {
-     "item": "Divine Geode",
+     "item": "Divine Bar",
      "min": 20,
      "max": 30,
      "chance": 1.0
@@ -19617,7 +20278,7 @@
  "crates": {
   "Terraria/WoodenCrate": [
    {
-    "item": "Wulfrum Metal Scrap",
+    "item": "Wulfrum Bar",
     "min": 3,
     "max": 5,
     "chance": 0.25
@@ -19625,7 +20286,7 @@
   ],
   "Terraria/WoodenCrateHard": [
    {
-    "item": "Wulfrum Metal Scrap",
+    "item": "Wulfrum Bar",
     "min": 3,
     "max": 5,
     "chance": 0.25
@@ -19633,7 +20294,7 @@
   ],
   "Terraria/IronCrate": [
    {
-    "item": "Wulfrum Metal Scrap",
+    "item": "Wulfrum Bar",
     "min": 5,
     "max": 8,
     "chance": 0.25
@@ -19647,7 +20308,7 @@
   ],
   "Terraria/IronCrateHard": [
    {
-    "item": "Wulfrum Metal Scrap",
+    "item": "Wulfrum Bar",
     "min": 5,
     "max": 8,
     "chance": 0.25
@@ -19876,7 +20537,7 @@
     "conditionText": "Post-Golem"
    },
    {
-    "item": "Uelibloom Bar",
+    "item": "Tarragon Bar",
     "min": 1,
     "max": 3,
     "chance": 0.1,
@@ -19981,7 +20642,7 @@
     "conditionText": "Post-Golem"
    },
    {
-    "item": "Uelibloom Bar",
+    "item": "Tarragon Bar",
     "min": 1,
     "max": 3,
     "chance": 0.1,
@@ -21567,7 +22228,7 @@
     "conditionText": "Post-Calamitas"
    },
    {
-    "item": "Scoria Bar",
+    "item": "Abyss Bar",
     "min": 1,
     "max": 3,
     "chance": 0.1,
@@ -22002,7 +22663,7 @@
     "conditionText": "Post-Calamitas"
    },
    {
-    "item": "Scoria Bar",
+    "item": "Abyss Bar",
     "min": 1,
     "max": 3,
     "chance": 0.1,
@@ -22562,6 +23223,7 @@
   "Astrageldon (Lore)": "Astrageldon",
   "Astrageldon Mask": "Boss Masks",
   "Astrageldon Trophy": "Trophies",
+  "Astral Deus (Lore)": "Astral Deus",
   "Astral Deus Mask": "Boss Masks",
   "Astral Deus Trophy": "Trophies",
   "Astral Infection (Lore)": "Astral Infection",
@@ -22606,7 +23268,6 @@
   "Desert Scourge Trophy": "Trophies",
   "Destroyer of Sanity (Lore)": "Destroyer of Sanity",
   "Devourer of Gods Mask": "Boss Masks",
-  "Divine Geode": "Divine Bar",
   "Draedon Mask": "Boss Masks",
   "Dragonfolly Mask": "Boss Masks",
   "Encrypted Schematic (Hell)": "Encrypted Schematic (Underworld)",
@@ -22637,7 +23298,6 @@
   "Jungle Dragon, Yharon (Lore)": "Jungle Dragon, Yharon",
   "Leviathan Mask": "Boss Masks",
   "Leviathan Trophy": "Trophies",
-  "Malachite": "Garnet",
   "Miracle Matter (Lore)": "Miracle Matter",
   "Monstro (Lore)": "Monstro",
   "Monstro Trophy": "Trophies",
@@ -22668,7 +23328,6 @@
   "Ravager Mask": "Meatmetal Sans Mask",
   "Robes of Calamity": "Set of Calamity",
   "Schematic": "Schematic (Sunken Sea)",
-  "Scoria Bar": "Abyss Bar",
   "Scoria Ore": "Abyss Ore",
   "Signus Mask": "Boss Masks",
   "Signus Trophy": "Trophies",
@@ -22722,7 +23381,6 @@
   "Treasure Coffer": "Treasure Bag",
   "Treasure Crate": "Treasure Bag",
   "Treasure Pod (Astrageldon )": "Treasure Bag",
-  "Uelibloom Bar": "Tarragon Bar",
   "Vacuillium Ore": "Apocalyptic Ore",
   "Vertebrae": "Vertebra",
   "Victory Shard": "Conquest Fragment",

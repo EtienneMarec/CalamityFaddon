@@ -15,7 +15,7 @@
 | element1 = Dark
 }}
 |{{item drops infobox
-| [[Deadly Sphere]]|1|{{dv|20%|33%}}
+| [[Deadly Sphere]]|1|{{mode|{{dv|20%|33%}}|{{dv|4%|6.67%}}}}
 }}
 }}
 

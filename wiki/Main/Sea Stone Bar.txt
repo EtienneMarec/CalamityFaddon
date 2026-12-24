@@ -12,7 +12,7 @@
 | research = 25
 }}
 |{{item drops infobox
-| [[Grand Thunder Cnidrion]] | 16-20 | 100%
+| [[Grand Thunder Cnidrion]] | 15-20 | 100%
 }}
 }}
 

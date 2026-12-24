@@ -8,10 +8,10 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-| [[Cryon]]| 1 | 50%
-| [[Ice Tortoise]]<br/>[[Icy Merman]]<br/>[[Ice Elemental]]| 1 | {{dv|33.33%|50%}}
+| [[Cryon]]| 1 | {{mode|50%|100%}}
+| [[Ice Tortoise]]<br/>[[Icy Merman]]<br/>[[Ice Elemental]]| 1 | {{mode|{{dv|33.33%|50%}}|100%}}
 | [[Ice Clasper]]| 1 | 100%
-| [[Ice Golem]]| 1-2 | 100%
+| [[Ice Golem]]| {{mode|1-2|{{dv|8-10|10-12}}}} | 100%
 | [[Cryogen]]| {{dv|4-8|5-9}} | 100%
 | [[Angry Dog]] (After [[Cryogen]] has been defeated)|1|33.33%
 }}

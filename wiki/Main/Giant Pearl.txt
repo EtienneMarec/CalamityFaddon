@@ -11,7 +11,7 @@
 | sell = {{value|0|0|40}}
 }}
 |{{item drops infobox
-| [[Giant Clam]] (Once [[Desert Scourge]] has been defeated) | 1 | 33.33%
+| [[Giant Clam]] (Once [[Desert Scourge]] has been defeated) | 1 | 66.67%
 }}
 }}
 

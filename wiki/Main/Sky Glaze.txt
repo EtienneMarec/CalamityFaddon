@@ -18,7 +18,7 @@
 | element1 = Holy
 }}
 |{{item drops infobox
-| [[Harpy]] (After the [[Eye of Cthulhu]] has been defeated)|1| {{dv|2%|3.33%}}
+| [[Harpy]] (After the [[Eye of Cthulhu]] has been defeated)|1| {{mode|{{dv|2%|3.33%}}|3.33%}}
 }}
 }}
 

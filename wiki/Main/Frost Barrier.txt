@@ -13,7 +13,7 @@
 | debuffduration = 3-4 seconds
 }}
 |{{item drops infobox
-| [[Ice Clasper]]|1|10%
+| [[Ice Clasper]]|1|{{mode|10%|20%}}
 }}
 }}
 

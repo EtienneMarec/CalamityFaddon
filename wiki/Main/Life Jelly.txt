@@ -8,7 +8,7 @@
 | stack = 1
 }}
 |{{item drops infobox
-|[[Pink Jellyfish]]| 1 |{{dv|7.5%|12.5%}}
+|[[Pink Jellyfish]]| 1 |{{mode|{{dv|7.5%|12.5%}}|{{dv|10%|14.29%}}}}
 |[[Mirage Jelly]]| 1 |{{dv|14.29%|20%}}
 }}
 }}

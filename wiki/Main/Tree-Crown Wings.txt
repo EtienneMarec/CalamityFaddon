@@ -10,11 +10,11 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Ceaseless Void]]|1|10%
+| [[Ceaseless Void]]|1|100%
 }}
 }}
 
-'''Tree-Crown Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide, rarely dropped by [[Ceaseless Void]]. They have far superior wing stats to other wings of their tier, however they have a major drawback in the form of increasing all damage taken by 30%.
+'''Tree-Crown Wings''' are a Godseeker Mode [[Wings|wing]]-type [[covering]] that allow the player to fly and glide, dropped by [[Ceaseless Void]]. They have far superior wing stats to other wings of their tier, however they have a major drawback in the form of increasing all damage taken by 30%.
 
 == Notes ==
 *These wings can be considered similarly to the [[Dimensional Soul Artifact]], where they grant both a large upside and downside. Due to this they are recommended to be worn by experienced players who can take advantage of the vastly increased mobility and more successfully evade attacks, reducing the drawbacks.

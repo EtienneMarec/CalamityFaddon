@@ -21,7 +21,7 @@
 | element1 = Magic
 }}
 |{{item drops infobox
-| [[Nova]] | 1 | 14.29%
+| [[Nova]] | 1 | {{mode|14.29%|10%}}
 }}
 }}
 

@@ -13,7 +13,7 @@
 | bannername = Eidolon Wyrm Juvenile Banner
 | money = {{gc|25}}
 | Voidstone|30-40|100%
-| Eidolon Staff|1|10%
+| Eidolon Staff|1|{{mode|10%|33.33%}}
 | custom | {{item|Lumenyl|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|6-8|8-11}})|100%
 | custom | {{item|Ectoplasm|note=(After defeating<br/>[[Plantera]])|wrap=y}} (8-12)| 100%
 | custom | {{item|Eidolic Wail|note=(After defeating [[Polterghast]])|wrap=y}}|33.33%

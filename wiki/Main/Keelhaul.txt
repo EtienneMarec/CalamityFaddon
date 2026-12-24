@@ -21,10 +21,10 @@
 | element1 = Water
 }}
 |{{item drops infobox
-| [[Giant Cursed Skull]] (After [[Leviathan and Anahita]] have been defeated) | 1 | {{dv|4%|6.67%}}
+| [[Giant Cursed Skull]] (After [[Leviathan and Anahita]] have been defeated) | 1 | {{mode|{{dv|4%|6.67%}}|6.67%}}
 }}
 }}
-The '''Keelhaul''' is a [[Hardmode]] [[wand]] that has a {{dv|4%|6.67%}} chance to drop from [[Giant Cursed Skull]]s in the [[Dungeon]] after [[Leviathan and Anahita]] have been defeated. When used, a small blue projectile is fired in the cursor's direction that creates a geyser upon impact with a tile or an enemy. The geyser stays in place and rapidly damages any enemy that it makes contact with. The geyser can pierce unlimited enemies and ignores tiles, and disappears four seconds after it is spawned.
+The '''Keelhaul''' is a [[Hardmode]] [[wand]] that has a {{mode|{{dv|4%|6.67%}}|6.67%}} chance to drop from [[Giant Cursed Skull]]s in the [[Dungeon]] after [[Leviathan and Anahita]] have been defeated. When used, a small blue projectile is fired in the cursor's direction that creates a geyser upon impact with a tile or an enemy. The geyser stays in place and rapidly damages any enemy that it makes contact with. The geyser can pierce unlimited enemies and ignores tiles, and disappears four seconds after it is spawned.
 
 {{Modifier|magic}}
 

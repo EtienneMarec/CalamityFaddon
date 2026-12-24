@@ -17,7 +17,7 @@
 | duration2 = 0.5 seconds
 | debufftip2 = Cannot move and defense is shattered
 | banner = yes
-| Essence of Eleum| 1 | 50%
+| Essence of Eleum|1|{{mode|50%|100%}}
 | immune1 = Kami Flu
 | immune2 = Glacial State
 | immune3 = Exo Freeze

@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using System.Text.Json;
+using CalamityMod;
 using CalamityFandom.Common.Config;
 using Terraria;
 using Terraria.GameContent.Bestiary;
@@ -40,6 +41,10 @@ namespace CalamityFandom.Common.WikiData
             public string ConditionText { get; set; }
             public int Group { get; set; }
             public bool GroupAlways { get; set; }
+            /// <summary>"At least one of the following": each item rolls its own chance, and one is given if they all fail.</summary>
+            public bool GroupAtLeast { get; set; }
+            /// <summary>Items that fall with this one (armor sets written on a single line).</summary>
+            public List<string> With { get; set; }
             /// <summary>Item only mentioned ("custom" line without a chance: bag, relic): not added, not removed.</summary>
             public bool Listed { get; set; }
             /// <summary>Mode-specific drop ("fandom" / "plus"), from a {{mode}}; empty = both.</summary>
@@ -233,6 +238,7 @@ namespace CalamityFandom.Common.WikiData
             MissingNPCs.Clear();
             GenericAdded.Clear();
             Variants.Clear();
+            Rerated.Clear();
             AlreadyDropped = Conditional = Conditioned = RemovedNotOnWiki = RemovedFromBags = ReplacedByCondition = 0;
         }
 
@@ -272,8 +278,10 @@ namespace CalamityFandom.Common.WikiData
                 }
                 if (IsVariantFamily(types))
                 {
+                    variantFamily = true;
                     foreach (int variant in types)
                         ApplyToNPC(variant, npcData);
+                    variantFamily = false;
                     Variants.Add($"{title} ({types.Count})");
                     continue;
                 }
@@ -338,10 +346,113 @@ namespace CalamityFandom.Common.WikiData
             return new CommonDrop(item, 1000000, Math.Max(1, min), Math.Max(min, max), numerator);
         }
 
-        private static IItemDropRule NormalDrop(int item, DropData d) => Drop(item, d.Min, d.Max, d.Chance);
+        private static IItemDropRule NormalDrop(int item, DropData d) => Together(Drop(item, d.Min, d.Max, d.Chance), d);
 
         private static IItemDropRule ExpertDrop(int item, DropData d) =>
-            Drop(item, d.MinExpert ?? d.Min, d.MaxExpert ?? d.Max, d.ChanceExpert ?? d.Chance);
+            Together(Drop(item, d.MinExpert ?? d.Min, d.MaxExpert ?? d.Max, d.ChanceExpert ?? d.Chance), d);
+
+        private static IItemDropRule Together(IItemDropRule rule, DropData d)
+        {
+            foreach (string name in d.With ?? new())
+                if (Resolve(new DropData { Item = name }) is > 0 and int other)
+                    rule.OnSuccess(ItemDropRule.Common(other));
+            return rule;
+        }
+
+        /// <summary>Drop of an enemy that is not a boss: the values of the page in Normal, then in Expert when they differ.</summary>
+        private static IItemDropRule EnemyDrop(int item, DropData d) => d.MinExpert == null && d.MaxExpert == null && d.ChanceExpert == null
+            ? NormalDrop(item, d) : new DropBasedOnExpertMode(NormalDrop(item, d), ExpertDrop(item, d));
+
+        /// <summary>The page describes several enemies of the same name, each with its own loot (Phantom Spirit, Plague Charger).</summary>
+        private static bool variantFamily;
+
+        /// <summary>Drops of enemies whose chance or quantity now comes from the page (Full Fandom), for the report.</summary>
+        public static List<string> Rerated { get; } = new();
+
+        /// <summary>
+        /// Full Fandom: removes the game's rules for this item when they do not give what the page says. Kept as they are: the enemies of
+        /// this mod, items listed twice on the page and rules that give several items.
+        /// </summary>
+        private static bool UsePageRates(int npc, int item, DropData drop, NPCData npcData)
+        {
+            if (!FandomMode.IsFull || variantFamily || NPCLoader.GetNPC(npc)?.Mod is CalamityFandom || npcData.Drops.Count(d => FandomMode.Applies(d.Modes) && Resolve(d) == item) > 1)
+                return false;
+            var rules = Main.ItemDropsDB.GetRulesForNPCID(npc, false).Where(r => Rates(new[] { r }).Any(d => d.itemId == item)).ToList();
+            if (rules.Any(r => Keep.Contains(r) || Added.Any(a => a.npc == npc && a.rule == r) || Rates(new[] { r }).Any(d => d.itemId != item)))
+                return false;
+
+            string before = "";
+            bool same = true;
+            int gameMode = Main.GameMode;
+            try
+            {
+                foreach (int mode in new[] { GameModeID.Normal, GameModeID.Expert })
+                {
+                    Main.GameMode = mode;
+                    bool expert = mode == GameModeID.Expert;
+                    var rates = Rates(rules).Where(d => d.conditions?.Any(c => expert ? c is Conditions.NotExpert : c is Conditions.IsExpert) != true).ToList();
+                    int min = expert ? drop.MinExpert ?? drop.Min : drop.Min, max = expert ? drop.MaxExpert ?? drop.Max : drop.Max;
+                    double chance = expert ? drop.ChanceExpert ?? drop.Chance : drop.Chance;
+                    same &= rates.Count == 1 && rates[0].stackMin == min && rates[0].stackMax == max && Math.Abs(rates[0].dropRate - chance) < 0.005;
+                    before += (expert ? " / " : "") + string.Join(" + ", rates.Select(d => $"{d.stackMin}-{d.stackMax} à {d.dropRate:P1}"
+                        + (d.conditions?.Any(c => c is not (Conditions.IsExpert or Conditions.NotExpert)) == true ? " (condition)" : "")));
+                }
+            }
+            finally
+            {
+                Main.GameMode = gameMode;
+            }
+            if (same)
+                return false;
+            foreach (var rule in rules)
+                Main.ItemDropsDB.RemoveFromNPC(npc, rule);
+            Rerated.Add($"{Lang.GetNPCNameValue(npc)} : {Describe(item, drop.Min, drop.Max, drop.Chance)}"
+                + $" / {drop.MinExpert ?? drop.Min}-{drop.MaxExpert ?? drop.Max} à {drop.ChanceExpert ?? drop.Chance:P1} (jeu : {before})");
+            return true;
+        }
+
+        /// <summary>
+        /// Full Fandom: same as <see cref="UsePageRates"/> for a rule that also gives other items or has a condition (after Plantera):
+        /// only the part that gives this item is replaced, its condition stays. Items of Calamity only, whose rules belong to one enemy.
+        /// </summary>
+        private static bool UsePageRatesInside(int npc, int item, DropData drop, NPCData npcData)
+        {
+            if (!FandomMode.IsFull || variantFamily || ItemLoader.GetItem(item)?.Mod is not CalamityMod.CalamityMod
+                || NPCLoader.GetNPC(npc)?.Mod is CalamityFandom || npcData.Drops.Count(d => FandomMode.Applies(d.Modes) && Resolve(d) == item) > 1)
+                return false;
+            var spots = new List<(IItemDropRule rule, Action<IItemDropRule> replace)>();
+            void Visit(IItemDropRule rule, Action<IItemDropRule> replace)
+            {
+                if (replace != null && rule is CommonDrop { itemId: var id } && id == item && rule.ChainedRules.Count == 0)
+                    spots.Add((rule, replace));
+                for (int i = 0; i < rule.ChainedRules.Count; i++)
+                {
+                    int index = i;
+                    Visit(rule.ChainedRules[i].RuleToChain, rule.ChainedRules[i] is Chains.TryIfSucceeded
+                        ? page => rule.ChainedRules[index] = new Chains.TryIfSucceeded(page) : null);
+                }
+            }
+            var rules = Main.ItemDropsDB.GetRulesForNPCID(npc, false).Where(r => Rates(new[] { r }).Any(d => d.itemId == item)).ToList();
+            if (rules.Count != 1 || Keep.Contains(rules[0]) || Added.Any(a => a.npc == npc && a.rule == rules[0]))
+                return false;
+            Visit(rules[0], page =>
+            {
+                Main.ItemDropsDB.RemoveFromNPC(npc, rules[0]);
+                Main.ItemDropsDB.RegisterToNPC(npc, page);
+            });
+            if (spots.Count != 1 || spots[0].rule is not CommonDrop old || Rates(rules).Count(d => d.itemId == item) != 1)
+                return false;
+            double chance = (double)old.chanceNumerator / old.chanceDenominator;
+            if (Math.Abs(chance - drop.Chance) < 0.005 && Math.Abs(chance - (drop.ChanceExpert ?? drop.Chance)) < 0.005
+                && old.amountDroppedMinimum == drop.Min && old.amountDroppedMaximum == drop.Max && drop.MinExpert == null && drop.MaxExpert == null)
+                return false;
+            IItemDropRule rated = EnemyDrop(item, drop);
+            spots[0].replace(old is ItemDropWithConditionRule conditional ? When(conditional.condition, rated) : rated);
+            Rerated.Add($"{Lang.GetNPCNameValue(npc)} : {Describe(item, drop.Min, drop.Max, drop.Chance)}"
+                + $" / {drop.MinExpert ?? drop.Min}-{drop.MaxExpert ?? drop.Max} à {drop.ChanceExpert ?? drop.Chance:P1}"
+                + $" (jeu : {old.amountDroppedMinimum}-{old.amountDroppedMaximum} à {chance:P1}, condition gardée)");
+            return true;
+        }
 
         private static IItemDropRule When(IItemDropRuleCondition condition, IItemDropRule rule)
         {
@@ -432,10 +543,16 @@ namespace CalamityFandom.Common.WikiData
                 string what = Describe(item, drop.Min, drop.Max, drop.Chance) + when;
                 if (!boss)
                 {
+                    // Full Fandom: the page's chance and quantity, when Calamity has changed them since the wiki was written
+                    if (avail.ContainsKey(item) && condition == null && UsePageRates(npc, item, drop, npcData))
+                        avail.Remove(item);
                     if (avail.ContainsKey(item))
+                    {
+                        UsePageRatesInside(npc, item, drop, npcData);
                         AlreadyDropped++;
+                    }
                     else
-                        RegisterNPC(npc, If(NormalDrop(item, drop)), what);
+                        RegisterNPC(npc, If(EnemyDrop(item, drop)), what);
                     return;
                 }
                 if (avail.TryGetValue(item, out var a) && a.normal)
@@ -471,8 +588,17 @@ namespace CalamityFandom.Common.WikiData
                     continue;
                 }
                 int[] items = entries.Select(e => e.item).ToArray();
-                IItemDropRule OneOf() => items.Length == 1 ? ItemDropRule.Common(items[0]) : ItemDropRule.OneFromOptionsNotScalingWithLuck(1, items);
-                string what = "un parmi : " + string.Join(", ", items.Select(Lang.GetItemNameValue));
+                DropData first = entries[0].drop;
+                bool atLeast = first.GroupAtLeast && first.Chance < 1;
+                IItemDropRule OneOf(bool expert)
+                {
+                    if (items.Length == 1)
+                        return ItemDropRule.Common(items[0]);
+                    double chance = expert ? first.ChanceExpert ?? first.Chance : first.Chance;
+                    return atLeast ? DropHelper.CalamityStyle(new Fraction((int)Math.Round(chance * 10000), 10000), items)
+                        : ItemDropRule.OneFromOptionsNotScalingWithLuck(1, items);
+                }
+                string what = (atLeast ? $"au moins un parmi ({first.Chance:P1} chacun) : " : "un parmi : ") + string.Join(", ", items.Select(Lang.GetItemNameValue));
                 bool InNormal() => items.Any(i => avail.TryGetValue(i, out var a) && a.normal);
                 bool InExpert() => items.Any(i => avail.TryGetValue(i, out var a) && a.expert);
 
@@ -481,21 +607,21 @@ namespace CalamityFandom.Common.WikiData
                     if (items.Any(avail.ContainsKey))
                         AlreadyDropped += items.Length;
                     else
-                        RegisterNPC(npc, OneOf(), what);
+                        RegisterNPC(npc, atLeast && first.ChanceExpert != null ? new DropBasedOnExpertMode(OneOf(false), OneOf(true)) : OneOf(false), what);
                     continue;
                 }
                 if (InNormal())
                     AlreadyDropped += items.Length;
                 else
-                    RegisterNPC(npc, When(new Conditions.NotExpert(), OneOf()), what + " (mode normal)");
+                    RegisterNPC(npc, When(new Conditions.NotExpert(), OneOf(false)), what + " (mode normal)");
                 if (expertDirect)
                 {
                     if (!InExpert())
-                        RegisterNPC(npc, When(new Conditions.IsExpert(), OneOf()), what + " (Expert, direct)");
+                        RegisterNPC(npc, When(new Conditions.IsExpert(), OneOf(true)), what + " (Expert, direct)");
                 }
                 else if (!items.Any(bagAvail.ContainsKey))
                 {
-                    RegisterBag(bag, OneOf(), what);
+                    RegisterBag(bag, OneOf(true), what);
                     foreach (int i in items)
                         bagAvail[i] = (true, true);
                 }

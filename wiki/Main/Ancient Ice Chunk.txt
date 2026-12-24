@@ -19,7 +19,7 @@
 | element2 = Smash
 }}
 |{{item drops infobox
-| [[Ice Clasper]]|1|33.33%
+| [[Ice Clasper]]|1|{{mode|33.33%|20%}}
 }}
 }}
 {{summoned|Ice Clasper (minion)|type=minion}}

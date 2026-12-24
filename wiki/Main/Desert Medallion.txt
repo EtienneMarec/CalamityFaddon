@@ -8,7 +8,7 @@
 | sell = No value
 }}	
 |{{item drops infobox
-| [[Cnidrion]]|1 | 50%
+| [[Cnidrion]]|1 | {{mode|50%|10%}}
 }}
 }}
 

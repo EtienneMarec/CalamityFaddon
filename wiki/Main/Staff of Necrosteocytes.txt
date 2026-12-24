@@ -20,7 +20,7 @@
 | element2 = Smash
 }}
 |{{item drops infobox
-| [[Dark Caster]] | 1 | {{dv|4%|6.67%}}
+| [[Dark Caster]] | 1 | {{mode|{{dv|4%|6.67%}}|{{dv|6.67%|10%}}}}
 }}
 }}
 {{summoned|Small Skeleton|type=minion}}

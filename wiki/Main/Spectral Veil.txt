@@ -10,7 +10,7 @@ The dodge has a 70 second cooldown<br/>This cooldown is shared with all other do
 | postml = yes
 }}
 |{{item drops infobox
-| [[Signus, Envoy of the Devourer]]|1|10%
+| [[Signus, Envoy of the Devourer]]|1|100%
 }}
 }}
 

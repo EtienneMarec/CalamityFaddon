@@ -18,8 +18,8 @@
 | banner = yes
 | money = {{value|0|0|25|0}}
 | Essence of Eleum| 1 | 100%
-| Ancient Ice Chunk| 1 | 33.33%
-| Frost Barrier| 1 | 10%
+| Ancient Ice Chunk|1|{{mode|33.33%|20%}}
+| Frost Barrier|1|{{mode|10%|20%}}
 | hardmode = yes
 | immune1 = Confused
 | immune2 = Kami Flu

@@ -14,7 +14,7 @@
 | immune2 = Kami Flu
 | ai = Cnidrion AI
 | money = {{value|0|0|25}}
-| Desert Medallion|1|50%
+| Desert Medallion|1|{{mode|50%|10%}}
 | Amidias' Spark|1|25%
 | banner = yes
 | hurt = NPC_Hit_12.wav

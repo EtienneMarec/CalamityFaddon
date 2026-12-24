@@ -76,7 +76,11 @@ def parse_drops(positional):
         tok = positional[i].strip()
         if tok.lower() == "group" and i + 2 < len(positional):
             group_id += 1
-            group = {"id": group_id, "text": clean_name(positional[i + 1]), "always": "always" in positional[i + 1].lower()}
+            title = positional[i + 1].strip().lower()
+            # « At least one of the following... » : chaque objet a sa chance, un au moins tombe. « The following three items
+            # will always drop together » : pas un tirage, chaque ligne garde sa chance
+            group = {"id": group_id, "text": clean_name(positional[i + 1]), "atLeast": title.startswith("at least one"),
+                     "always": "always" in title and not title.startswith("the following")}
             try:
                 group_left = int(re.sub(r"\D", "", positional[i + 2]) or 0)
             except ValueError:
@@ -84,6 +88,7 @@ def parse_drops(positional):
             i += 3
             continue
         note = hidden_note = None
+        together = []
         if tok.lower() == "custom" and i + 1 < len(positional):
             m = re.search(r"\{\{\s*item\s*\|([^|}]*)(.*?)\}\}", positional[i + 1], re.I | re.S)
             name = clean_name(m.group(1)) if m else clean_name(positional[i + 1])
@@ -96,6 +101,8 @@ def parse_drops(positional):
                 drops.append({"item": name, "listed": True})
                 i += 2
                 continue
+            # « {{item|Helm}} {{item|Chestplate}} {{item|Leggings}} » sur une seule ligne : l'ensemble tombe d'un coup
+            together = [] if "•" in positional[i + 1] else [clean_name(n) for n in re.findall(r"\{\{\s*item\s*\|([^|}]*)", positional[i + 1])[1:]]
             # Quantité écrite après le modèle : « {{item|Depth Cells|...}} ({{dv|1-2|2-3}}) »
             after = positional[i + 1][m.end():] if m else ""
             qm = re.search(r"\((.*)\)", after)
@@ -120,6 +127,8 @@ def parse_drops(positional):
             problems.append(name or tok[:60])
             continue
         drop = {"item": name, "min": qty[0], "max": qty[1], "chance": round(chance, 6)}
+        if together:
+            drop["with"] = together
         # Valeurs Expert du {{dv}} (sac ou drop direct en Expert, voir WikiLoot.cs), seulement si elles diffèrent
         qty_x, chance_x = parse_qty(qty_raw, True) or qty, parse_chance(chance_raw, True)
         if qty_x != qty:
@@ -137,6 +146,8 @@ def parse_drops(positional):
         if group and group_left > 0:
             drop["group"] = group["id"]
             drop["groupAlways"] = group["always"]
+            if group["atLeast"]:
+                drop["groupAtLeast"] = True
             group_left -= 1
         drops.append(drop)
     return drops, problems
@@ -410,7 +421,7 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
 
     known = {(norm(t), canon(d["item"])) for t, v in npcs.items() for d in v["drops"]}
     titles = {norm(p["title"]) for p in index.values()} - {""}
-    added, generic, unread = 0, 0, 0
+    added, generic = 0, 0
     for page in sorted(index.values(), key=lambda p: p.get("title", "")):
         if page.get("kind") != "content" or not page.get("infobox", "").startswith("item"):
             continue
@@ -419,14 +430,21 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
         if not m:
             continue
         body = extract_template(text, m.start())
-        if has_mode(body):
-            unread += 1  # pas encore de {{mode}} dans ces infobox
-            continue
-        tokens = [t.strip() for t in split_all(body)[0]]
         item = page["title"]
-        cells = [(source, tokens[i + 1], tokens[i + 2]) for i in range(0, len(tokens) - 2, 3)
-                 for source in split_sources(tokens[i], titles)]
-        for source, qty_raw, chance_raw in cells:
+
+        def read_cells(view):
+            tokens = [t for t in (t.strip() for t in split_all(view)[0]) if t]
+            return [(source, tokens[i + 1], tokens[i + 2]) for i in range(0, len(tokens) - 2, 3)
+                    for source in split_sources(tokens[i], titles)]
+
+        # {{mode|Full Fandom|Calamity++}} : une ligne qui diffère entre les deux modes est marquée du sien
+        if has_mode(body):
+            fandom, plus = (read_cells(pick_mode(body, mode)) for mode in ("fandom", "plus"))
+            cells = [(*c, None if c in fandom else ["plus"]) for c in plus] + [(*c, ["fandom"]) for c in fandom if c not in plus]
+        else:
+            cells = [(*c, None) for c in read_cells(body)]
+        mine = set()
+        for source, qty_raw, chance_raw, modes in cells:
             cm = re.match(r"^(.*?)\s*\((.*)\)\s*$", source)
             name, cond_raw = (cm.group(1), cm.group(2)) if cm else (source, None)
             name = clean_name(name)
@@ -445,6 +463,8 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
                 if not entry:
                     generic_skipped.append((item, source, why))
                     continue
+                if modes == ["fandom"]:  # sources génériques : pas encore de valeur par mode en jeu
+                    continue
                 entry.update({"item": item, "min": qty[0], "max": qty[1], "chance": round(chance, 6),
                               "source": source, "itemPage": page["file"]})
                 generic_drops.append(entry)
@@ -453,8 +473,10 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
             name = NPC_PAGES.get(name, name)
             target = "" if name in OWN_NPC else redirects.get(norm(name), "")
             title = by_norm.get(norm(name)) or by_norm.get(norm(target)) or name
-            if (norm(title), canon(item)) in known:
+            key = (norm(title), canon(item))
+            if key in known and key not in {k[:2] for k in mine} or (*key, str(modes)) in mine:
                 continue
+            mine.add((*key, str(modes)))
             difficulty, chance_raw, after = split_difficulty(chance_raw)
             # « {{revengeance|7-10|}} » dans la quantité : le butin entier est réservé à cette difficulté
             qm = re.fullmatch(r"\{\{\s*(expert|revengeance|death)\s*\|([^{}|]+)\|?\s*\}\}", qty_raw)
@@ -477,6 +499,8 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
                 drop["minExpert"], drop["maxExpert"] = qty_x
             if chance_x is not None and abs(chance_x - chance) > 1e-6:
                 drop["chanceExpert"] = round(chance_x, 6)
+            if modes:
+                drop["modes"] = modes
             if cond_raw:
                 note = f"({cond_raw})"
                 drop["note"] = note
@@ -507,7 +531,7 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
     nameless = [d["item"] for t, v in npcs.items() if not norm(t) for d in v["drops"] if d.get("itemPage")]
     if nameless:
         raise SystemExit("butins attribués à un PNJ sans nom : " + ", ".join(nameless))
-    return {"added": added, "generic": generic, "unread": unread}
+    return {"added": added, "generic": generic}
 
 
 def main():

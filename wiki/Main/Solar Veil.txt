@@ -8,7 +8,7 @@
 | hardmode = yes
 }}
 |{{item drops infobox
-| [[tgc:Reaper|Reaper]] and [[Psycho]] (After [[Calamitas]] or [[Plantera]] have been defeated)| 1-4 | {{dv|50%|75%}}
+| [[tgc:Reaper|Reaper]] and [[Psycho]] (After [[Calamitas]] or [[Plantera]] have been defeated)| {{mode|1-4|2-4}} | {{mode|{{dv|50%|75%}}|50%}}
 }}
 }}
 
