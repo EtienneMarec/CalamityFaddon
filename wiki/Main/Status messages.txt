@@ -169,7 +169,7 @@
 || The first Exo Mech is defeated.
 || The Exo Mech with the higher remaining health reappears on its own. || {{color|#9BFFFF ●|#9BFFFF}}
 |-
-| ''"Your progress steadily against more difficult challenges."''
+| ''"You progress steadily against more difficult challenges."''
 || The first Exo Mech is defeated.
 || Dialogue, no effect. || {{color|#9BFFFF ●|#9BFFFF}}
 |-
@@ -540,6 +540,10 @@ The following messages will only appear if the [https://forums.terraria.org/inde
 | ''"The LORDE is approaching..."'' || 0.000001% (or 1 in 100,000,000) chance every frame if the day is April Fools Day. ||{{color|#DC143C ●|#DC143C}}
 |-
 |}
+
+== Notes ==
+* In [[Calamity++]], the messages that the Calamity Mod has rewritten since then keep its current texts: some of the progression messages, the lines of [[Draedon]], [[The Devourer of Gods]] and the [[Boss Rush]], and most death messages, which have more variants.
+* {{item|Revengeance}} and {{item|Death}} announce the change of difficulty with the message of the Calamity Mod instead of the ones above.
 
 == Footnotes ==
 <references/>

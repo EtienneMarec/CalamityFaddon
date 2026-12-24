@@ -3652,6 +3652,12 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Full Fandom, `/wikigive Spadefish` : une pioche qu'on tient et qui creuse, sans rien lancer. Calamity++ : lancée, comme dans Calamity.
 - [ ] Deux modes, `/wikispawn Blue Demon` : ni le feu ni le poison ne prennent sur lui.
 
+## 319. Messages du wiki (Full Fandom)
+
+- [ ] Se laisser toucher par la tête du Devourer of Gods : « A fatal mistake! », « Delicious... », « Did that hurt? »... ; par sa queue : « Of all my segments to get hit by... ».
+- [ ] Lancer le Boss Rush : une seule phrase, « Hmm? Ah, another contender. Very well, may the ritual commence! », et le premier boss arrive sans long dialogue.
+- [ ] Mourir de la Plague : « ... didn't vaccinate. » ou « ...'s flesh was melted by the plague. ».
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

@@ -1,0 +1,87 @@
+{
+ "_doc": "Texts of the wiki page Status messages that differ from the ones of Calamity (Full Fandom, Common/WikiData/WikiMessages.cs). Keys: Mods.CalamityMod.<key>. Written by hand.",
+ "full": {
+  "Status.Progression.SkyOreText": "The ground is glittering with cyan light.",
+  "Status.Progression.AbyssDropsText": "The ocean depths are trembling.",
+  "Status.Progression.AstralBossText": "The seal of the stars has been broken! You can now mine Astral Ore.",
+  "Status.Progression.AuricOreText": "A godly aura has blessed the world's caverns.",
+  "Status.Progression.HardmodeOreTier4Text": "The hallow has been blessed with consecrated stone!",
+  "Status.Progression.FutureOreText": "A cold and dark energy has materialized in space. And a fish.",
+  "Status.Boss.CalamitasBossText2": "The brothers have been reborn!",
+  "Status.Boss.ProfanedBossText": "The air is burning...",
+  "Status.Boss.DoGSubphase1": "Don't get cocky, kid!",
+  "Status.Boss.DraedonIntroductionText3": "You will battle my creations which have surpassed gods.",
+  "Status.Boss.DraedonIntroductionText4": "And you will prove your disposition in battle.",
+  "Status.Boss.DraedonExoPhase2Text1": "Your performance falls neatly within the margin of error.",
+  "Status.Boss.DraedonExoPhase3Text1": "Ever since I was alerted to your presence, I have been processing your battles in order to make my machines stronger.",
+  "Status.Boss.DraedonExoPhase5Text2": "...I sought perfection. Fate must have favored irony, for that must have been my first mistake.",
+  "Status.Boss.DraedonExoPhase6Text3": "I will show you the full fury of my final machine.",
+  "Status.Boss.DraedonEndText2": "Nearly as alien as I, to this land and its history.",
+  "Status.Boss.DraedonEndText3": "...Excuse my introspection. I must gather my thoughts after watching that display.",
+  "Status.Boss.DraedonEndText5": "You too have spilled blood, but it may be enough to usher in a new age... Of what, I do not know. But it is something I am eager to see.",
+  "Status.Boss.DraedonEndText9": "I must acknowledge your triumph, but I will now return to my machinery.",
+  "Status.Death.BurningBlood2": "{0} became a blood geyser.",
+  "Status.Death.BrimstoneFlames2": "{0} was consumed by the black flames.",
+  "Status.Death.BrimstoneFlames3": "{0} was consumed by the black flames.",
+  "Status.Death.Plague3": "{0}'s flesh was melted by the plague.",
+  "Status.Death.Plague2": "{0} didn't vaccinate.",
+  "Status.Death.HolyFlames3": "{0} fell prey to their sins.",
+  "Status.Death.HeavyBleeding1": "{0} lost too much blood.",
+  "Status.Death.HeavyBleeding2": "{0} lost too much blood.",
+  "Status.Death.HeavyBleeding3": "{0} lost too much blood.",
+  "Status.Death.VulnerabilityHex1": "{0} was charred by the brimstone inferno.",
+  "Status.Death.VulnerabilityHex2": "{0} was charred by the brimstone inferno.",
+  "Status.Death.VulnerabilityHex3": "{0} was charred by the brimstone inferno.",
+  "Status.Death.SearingLava2": "{0}'s soul was released by the lava.",
+  "Status.Death.Dragonfire1": "{0} disintegrated into ashes.",
+  "Status.Death.Dragonfire2": "{0} disintegrated into ashes.",
+  "Status.Death.Dragonfire3": "{0} disintegrated into ashes.",
+  "Status.Death.Dragonfire4": "{0} disintegrated into ashes.",
+  "Status.Death.HolyInferno": "{0} was turned to ashes by the Profaned Goddess.",
+  "Status.Death.Shadowflame": "{0}'s spirit was turned to ash.",
+  "Status.Death.CrushDepth3": "{0} was crushed by the pressure.",
+  "Status.Death.AstralInfection3": "{0}'s infection spread too far.",
+  "Status.Death.GodSlayerInferno1": "{0}'s soul was extinguished.",
+  "Status.Death.GodSlayerInferno2": "{0}'s soul was extinguished.",
+  "Status.Death.GodSlayerInferno3": "{0}'s soul was extinguished.",
+  "Status.Death.SulphuricPoisoning2": "{0} was melted by the toxic waste.",
+  "Status.Death.SulphuricPoisoning3": "{0} was melted by the toxic waste.",
+  "Status.Death.AbyssDrown3": "{0} is food for the Wyrms.",
+  "Status.Death.Nightwither": "{0} was incinerated by lunar rays.",
+  "Status.Death.BloodBoiler1": "{0} suffered from severe anemia.",
+  "Status.Death.Goldfish": "{0} was once again impaled by a Goldfish."
+ },
+ "devourerHead": [
+  "A fatal mistake!",
+  "Good luck recovering from that!",
+  "Delicious...",
+  "Did that hurt?",
+  "Nothing personal, kid."
+ ],
+ "devourerTail": [
+  "Are you honestly that bad at dodging?",
+  "Of all my segments to get hit by..."
+ ],
+ "lunaticCultist": "A star-spawned horror tunnels through the astral infection.",
+ "moonLord": "Cosmic terrors are watching...",
+ "bossRush": [
+  [
+   "Hmm? Ah, another contender. Very well, may the ritual commence!"
+  ],
+  [
+   "Hmm? Oh, you're still alive. Unexpected and exhilarating, but don't get complacent just yet."
+  ],
+  [
+   "Hmm? Persistent aren't you? Perhaps you have some hope of prosperity, unlike last challengers."
+  ],
+  [
+   "Hmm? Your perseverance is truly a trait to behold. You've come further than even the demigods in such a short time.",
+   "May your skills remain sharp for the remaining challenges."
+  ],
+  [
+   "Hmm? So you've made it to the final tier, a remarkable feat enviable by even the mightiest of gods.",
+   "Go forth and conquer the ritual's end!"
+  ]
+ ],
+ "bossRushEnd": "Hmm? You expected a reward beyond this mere pebble? Patience, the true reward will come apparent in time."
+}
