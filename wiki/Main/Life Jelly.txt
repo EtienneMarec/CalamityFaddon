@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = +20 max life<br/>Standing still boosts life regen
+| tooltip = {{mode|+20 max life<br/>Standing still boosts life regen|<br/>Using a healing potion spawns a pink aura that lasts for 30 seconds<br/>The aura grants +2 HP/s life regen}}
 | rare = 1
 | sell = {{value|0|0|20}}
 | stack = 1
@@ -18,6 +18,10 @@ The '''Life Jelly''' is a [[Pre-Hardmode]] [[covering]] dropped by [[Pink Jellyf
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Equipables
 | show-main = yes

@@ -3,7 +3,7 @@
 | type = Covering
 | type2 = Crafting material
 | defense = {{mode|4|10}}
-| tooltip = You will freeze enemies near you when you are struck<br/>You are immune to the chilled debuff
+| tooltip = {{mode|You will freeze enemies near you when you are struck<br/>You are immune to the chilled debuff|<br/>You will freeze nearby enemies when you are struck<br/>Grants immunity to [[Chilled]] and [[Frostburn]]}}
 | sell = {{value|0|2|40}}
 | rare = 4
 | stack = 1
@@ -30,6 +30,9 @@ It also grants immunity to the [[Chilled]] debuff.
 == Tips ==
 *If players are having trouble finding one, wait for the [[Traveling Merchant]] to arrive and use a [[Cosmolight]] to make it a full moon. The merchant will remain at your house and his items will update to the full moon, allowing players to easily obtain the Frost Barrier.
 *If used with knockback immunity, it can potentially trap enemies in the player, killing them very quickly.
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

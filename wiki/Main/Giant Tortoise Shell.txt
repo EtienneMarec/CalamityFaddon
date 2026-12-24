@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip =  10% decreased movement speed<br/>Enemies take damage when they hit you
+| tooltip =  {{mode|10% decreased movement speed<br/>Enemies take damage when they hit you|<br/>Grants immunity to knockback<br/>10% increased damage reduction and 10% reduced dash velocity<br/>Taking a hit restores dash velocity and reduces defense and damage reduction for 3 seconds}}
 | sell = {{value|0|2|40}}
 | defense = {{mode|14|6}}
 | stack = 1
@@ -23,6 +23,7 @@ The '''Giant Tortoise Shell''' is a [[Hardmode]] [[covering]] dropped by [[Giant
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This item's effects stacks with other Thorns effects.
 {{Master Template Equipables
 | show-main = yes

@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = 5% increased damage reduction, plus 9 defense and increased life regen while in the Jungle<br/>Poison and Venom immunity<br/>Honey-like life regen with no speed penalty<br/>Most bee/hornet enemies and projectiles do 75% damage to you
+| tooltip = {{mode|5% increased damage reduction, plus 9 defense and increased life regen while in the Jungle<br/>Poison and Venom immunity<br/>Honey-like life regen with no speed penalty<br/>Most bee/hornet enemies and projectiles do 75% damage to you|<br/>Natural life regen is 50% more potent}}
 | rare = 5
 | sell = {{value|0|4|80}}
 | stack = 1
@@ -20,6 +20,7 @@ The '''Honey Dew''' is a craftable [[Hardmode]] [[covering]]. It grants 5% [[Dam
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The effects of honey life regen provided by Honey Dew will not stack with the Honey buff that a player gets when standing in honey.
 {{-}}
 {{Master Template Equipables

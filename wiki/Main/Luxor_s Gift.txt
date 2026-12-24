@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Weapons fire unique projectiles based on the damage type they have<br/>Some weapons are unable to receive this bonus
+| tooltip = {{mode|Weapons fire unique projectiles based on the damage type they have<br/>Some weapons are unable to receive this bonus|<br/>Summons a scarab launcher that follows you closely<br/>The scarab fires different projectiles at enemies depending on what class the held weapon belongs to<br/>Held item class is not updated when holding a tool<br/>When not in use, the scarab will condense itself into a small orb of light}}
 | sell = {{value|0|0|80}}
 | element1 = Stab
 | element2 = Holy
@@ -31,6 +31,7 @@
 |}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Most [[True melee]] weapons are not affected as well as various vanilla weapons such as the [[Minishark]].
 *The projectiles deal less damage when used with weapons with a use time less than 10.
 **The damage decreases by 10% for each point of use time below 10, i.e. a use time of 4 would deal 60% less damage.

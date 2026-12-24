@@ -2,7 +2,7 @@
 | type = Covering
 | type2 = Crafting material
 | defense = 2
-| tooltip = Increased defense by 5 when submerged in liquid<br/>Increases movement speed and life regen while wearing the Victide armor
+| tooltip = {{mode|Increased defense by 5 when submerged in liquid<br/>Increases movement speed and life regen while wearing the Victide armor|<br/>Increased defense by 5 when submerged in liquid<br/>10% increased movement speed and +1 HP/s life regen while wearing Victide armor}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | stack = 1

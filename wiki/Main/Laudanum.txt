@@ -3,7 +3,7 @@
 | {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Converts certain debuffs into buffs and extends their durations<br/>Debuffs affected: Darkness, Blackout, Confused, Slow, Weak, Broken Armor,<br/>Armor Crunch, War Cleave, Chilled, Ichor and Obstructed<br/>Revengeance drop
+| tooltip = {{mode|Converts certain debuffs into buffs and extends their durations<br/>Debuffs affected: Darkness, Blackout, Confused, Slow, Weak, Broken Armor,<br/>Armor Crunch, War Cleave, Chilled, Ichor and Obstructed<br/>Revengeance drop|<br/>Converts certain debuffs into buffs and extends their durations<br/>This also removes immunities to these debuffs if you have them}}
 | sell = {{value|0|0|80}}
 | stack = 1
 | rare = 3

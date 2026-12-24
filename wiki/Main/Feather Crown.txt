@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 15% increased Spy projectile velocity<br/>Stealth strikes cause feathers to fall from the sky on enemy hits
+| tooltip = {{mode|15% increased Spy projectile velocity<br/>Stealth strikes cause feathers to fall from the sky on enemy hits|<br/>Summons a Skyline Feather every 2 seconds, up to a maximum of 5<br/>Each Skyline Feather increases magic damage by 2% and decreases mana cost by 1%<br/>With 5 feathers, increases magic critical strike chance by 5% and all magic attacks inflict Static Discharge<br/>Running out of mana or drinking a mana potion sheds all feathers<br/>Upon shedding a feather, no new feathers can be gained for 5 seconds<br/>Feathers are transparent and silent if visibility is disabled}}
 | sell = {{value|0|0|80}}
 | rare = 3
 | stack = 1
@@ -21,6 +21,9 @@ If the player utilizes a stealth strike and hits an enemy with this covering equ
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Increases pick speed by 15% while underground
+| tooltip = {{mode|Increases pick speed by 15% while underground|<br/>Increases mining speed by 10%<br/>Provides immunity to damage from falling blocks}}
 | rare = 1
 | sell = {{value|0|0|20}}
 | stack = 1
@@ -14,6 +14,9 @@ The '''Ancient Fossil''' is a craftable [[Pre-Hardmode]] [[covering]]. While equ
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == Trivia ==
 *The item's sprite is based on an [[wikipedia:Ammonoidea|Ammonite]] fossil.

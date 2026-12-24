@@ -6862,6 +6862,40 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
   d'un alcool, la régénération est de 2, comme sur la page. Pas de menu en multijoueur ni pendant un boss (page).
 - **[technique]** Bandeau du wiki : les pages dont l'infobulle vient de `WikiData/tooltips.json` ne sont plus « Partly done ».
 
+### Accessoires de 2022 rendus en Full Fandom (24/12)
+
+54 accessoires de plus font ce que dit leur page (`Common/Legacy/FullFandomCoverings.cs` et `ReworkedCoverings.cs`), plus l'Affliction (13 de défense). Calamity++ garde
+ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne donne pas de chiffre, valeur de la version 2022 (2.0.1.005). Sauf :
+
+- **[choix]** **Alluring Bait** : poissons de potion par biome choisis d'après les pages (lave, Sunken Sea, Astral, surface/ciel, souterrain, corruption,
+  carmin, hallow, neige, jungle, Brimstone Crag) ; ni caisse, ni poisson de quête, ni prise dans le miel remplacés.
+- **[choix]** **Coin of Deceit** : une attaque furtive part dès 85 % de la jauge et n'en prend que 85 % ; une autre réduction de coût passe avant.
+- **[choix]** **Crown Jewel** : 2 de régénération, 4 de plus sous un debuff qui blesse : total 6 (la page disait 5, corrigé). L'alcool coupe la
+  régénération, pas la défense.
+- **[choix]** **Sand Cloak** : touche « Sand Cloak Effect » (C) ; voile immobile de 15 s, 7 de dégâts que rien n'augmente ; le délai de 30 s part avec le voile.
+- **[choix]** **Statis' Void Sash** : trois faux par ruée (375 de dégâts, meilleure classe du joueur), God Slayer Inferno 1 s.
+- **[choix]** **Toxic Heart** : aura de 300 px, 50 de dégâts par seconde, Plague 2 s.
+- **[choix]** **Trinket of Chi** : le bonus couvre toute l'attaque qui le consomme ; une attaque avant la fin de la seconde remet le compte à zéro.
+- **[choix]** **Mana Polarizer** : soin de 20 % des dégâts x part de mana restante, réduit à chaque ennemi traversé ; délai de vol de vie de Calamity.
+- **[choix]** **Bloodstained Glove** : 1 PV par attaque furtive, au premier ennemi touché.
+- **[choix]** **Necklace of Vexation** : avec l'armure Reaver complète (n'importe quel casque), Cursed Inferno 1,5 s et Venom 2 s.
+- **[choix]** **Honey Dew** : liste d'abeilles et frelons de la page List of Bee resistances ; l'effet du miel ne s'ajoute pas au vrai buff Honey pour les
+  dégâts dans le temps.
+- **[choix]** **Voltaic Jelly**, **Nucleogenesis** : Electrified 1 s ; **Statis' Blessing**, **Statis' Curse**, **Nucleogenesis** : Holy Flames 3 s. Pas par les fouets.
+- **[choix]** **Iron Boots** : chute à 9 au lieu de la vitesse du liquide, rien d'autre (ni onde de choc, ni immunité aux chutes).
+- **[technique]** Les deux ceintures de Statis gardent le clic droit de Calamity qui coupe l'escalade des murs.
+- **[choix]** **Bloom Stone** : 3 de régénération au sol la nuit, 6 le jour (page) ; fleurs et plantes à teinture comme en 2022.
+- **[choix]** **Chaos Stone** : le Mana Sickness garde sa durée mais prend le nom et l'icône de Mana Burn ; jusqu'à 36 PV par seconde (page ; 18 en 2022).
+- **[choix]** **Luxor's Gift** : projectiles de 2022 (sprites de l'époque) ; le Green Sign suit le joueur et fonce toutes les 40 images.
+- **[choix]** **Corrosive Spine** : Venom 4 s (page ; Poisoned en 2022), nuages à 30 de dégâts au coup, 100 quand le joueur est touché.
+- **[choix]** **Fungal Symbiote** : cinq champignons par coup d'épée, un toutes les 6 images pour les projectiles de vraie mêlée, 15 au plus.
+- **[choix]** **Moonstone Crown** : l'emporte sur la Feather Crown ; sigils de 45 de dégâts qui traversent tout, 5 au plus.
+- **[choix]** **Abaddon** : moitié des dégâts de Brimstone Flames, l'ancien et le faible.
+- **[choix]** **Bloodflare Core** : défense perdue = dégâts reçus, jusqu'à la moitié de la défense ; elle revient de 40 points par seconde (page ; 15 en
+  2022), 1 PV par point. Plus d'immunité au recul.
+- **[choix]** **Giant Pearl** : rayon de 120 px, 7,5 blocs (la page disait 3, corrigé) ; éteinte pendant un boss.
+- **[technique]** Pas refait : Seraph Tracers (ses vitesses d'aile sont encore à comparer).
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

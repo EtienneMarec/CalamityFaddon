@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | stack = 1
-| tooltip = +1 defense and 5% increased movement speed<br/>Press {{key|Sand Cloak Effect}} to consume 25% of your maximum stealth to create a protective dust veil which provides +6 defense and +2 life regen<br/>This effect has a 30 second cooldown before it can be used again
+| tooltip = {{mode|+1 defense and 5% increased movement speed<br/>Press {{key|Sand Cloak Effect}} to consume 25% of your maximum stealth to create a protective dust veil which provides +6 defense and +2 life regen<br/>This effect has a 30 second cooldown before it can be used again|<br/>Dashing creates a large protective sand veil which damages enemies inside it<br/>The sand veil lasts 15 seconds, but dissipates early if you dash again<br/>The veil slowly follows you, and any player inside it gains 3 defense and 75% acceleration<br/>After dissipating, the sand veil has a 15 second cooldown before it can be used again}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | proj = Sand Cloak Veil.png
@@ -26,6 +26,7 @@ The '''Sand Cloak''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Desert 
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The dust veil deals 7 typeless damage, cannot critically strike, and does not scale with any damage boosts.
 
 [[File:Sand Cloak Aura.png|frame|left|The Sand Cloak's deployed dust veil.]]

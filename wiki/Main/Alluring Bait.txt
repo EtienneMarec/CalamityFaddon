@@ -3,7 +3,7 @@
 | stack = 1
 | rare = 1
 | sell = {{value|0|0|20}}
-| tooltip = 30 increased fishing power during the day<br/>45 increased fishing power during the night<br/>60 increased fishing power during a solar eclipse<br/>Greatly increases chance of catching potion ingredient fish
+| tooltip = {{mode|30 increased fishing power during the day<br/>45 increased fishing power during the night<br/>60 increased fishing power during a solar eclipse<br/>Greatly increases chance of catching potion ingredient fish|<br/>Increases fishing power by 10<br/>Increases the yield of potion ingredient fish}}
 }}
 
 '''Alluring Bait''' is a [[Pre-Hardmode]] [[covering]] that is caught while [[fishing]] in the [[Sulphurous Sea]] or [[Abyss]]. It increases the player's fishing power by 30 during day, 45 during night, and 60 during a [[Solar Eclipse]]. It also increases the chance to catch fish that are materials in [[Potion]]s.
@@ -15,6 +15,7 @@ Alluring Bait increases the chance to catch potion fish through the formula (Fis
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Alluring Bait can only be caught with a 1/25 (4%) chance if fishing with between 40 and 159 [[Fishing Power|fishing power]].
 *Despite having "Bait" in its name, it is an [[covering]] and not [[tgc:Bait|fishing bait]].
 {{-}}

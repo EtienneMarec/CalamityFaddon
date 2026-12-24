@@ -1,6 +1,6 @@
 {{item infobox
 | type = Crafting material
-| tooltip = Mmm... a delicacy, to be sure!<br/>Best served cold
+| tooltip = {{mode|Mmm... a delicacy, to be sure!<br/>Best served cold|<br/>Left Click will remove health and mana upgrades, use with no Calamity upgrades to remove vanilla upgrades<br/>Right Click will remove Rage and Adrenaline upgrades, plus other miscellaneous boosters such as Demon Heart<br/>Removed boosters will be vomited out of you as items}}
 | stack = 9999
 | rare = 1
 | sell = {{value|0|0|0|32}}

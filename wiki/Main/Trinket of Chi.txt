@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = After 1 second of standing still and not attacking you gain a buff<br/>The buff boosts your damage by 50% and decreases damage taken by 15%<br/>The buff deactivates if you move or attack once
+| tooltip = {{mode|After 1 second of standing still and not attacking you gain a buff<br/>The buff boosts your damage by 50% and decreases damage taken by 15%<br/>The buff deactivates if you move or attack once|<br/>Increases damage reduction by 20% if you avoid taking damage for 10 seconds<br/>This buff expires on hit<br/>+0.5 HP/s life regen for you and your teammates}}
 | buff = Chi | bufflink = no
 | bufftip = Your next attack is boosted and you are more resilient
 | duration = Infinite (when not moving or attacking)
@@ -16,6 +16,7 @@ The '''Trinket of Chi''' is a [[Pre-Hardmode]] [[covering]] found in the Surface
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *If the player un-equips the covering then all bonuses are lost.
 *Even if staying still, being on a [[mount]] will not grant any bonuses and will revoke any bonuses the player has, just the same as when moving.
 

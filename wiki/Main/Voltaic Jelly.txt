@@ -3,7 +3,7 @@
 | stack = 1
 | type = Covering
 | type2 = Crafting material
-| tooltip = +1 max minions<br/>Minion attacks inflict Electrified
+| tooltip = {{mode|+1 max minions<br/>Minion attacks inflict Electrified|<br/>Increases your max number of minions by 1<br/>Minion attacks inflict Static Discharge}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | debuff = Electrified
@@ -21,6 +21,10 @@ The '''Voltaic Jelly''' is a [[Pre-Hardmode]] [[covering]] dropped by [[Ghost Be
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Equipables
 | show-main = yes

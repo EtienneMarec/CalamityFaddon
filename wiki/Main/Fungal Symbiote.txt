@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Various melee weapons emit mushrooms in true melee range<br/>True melee strikes deal 15% more damage
+| tooltip = {{mode|Various melee weapons emit mushrooms in true melee range<br/>True melee strikes deal 15% more damage|<br/>You grow mushrooms on the grass beneath you<br/>Consuming mushrooms provides [[Mushy]], granting 3 defense and +1 HP/s life regen<br/>10% increased damage while you have [[Mushy]]}}
 | sell = {{value|0|0|80}}
 | rare = 3
 | element1 = Poison
@@ -19,6 +19,9 @@ The '''Fungal Symbiote''' is a [[Pre-Hardmode]] [[covering]] found in the [[Glow
 
 == Tips ==
 *The Fungal Symbiote is extremely effective when combined with the [[Mandible Claws]], [[Mycelial Claws]], or the [[Fetid Baghnakhs]], allowing them to create barrages of mushrooms to damage enemies.
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Equipables

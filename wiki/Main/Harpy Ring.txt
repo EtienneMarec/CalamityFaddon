@@ -2,7 +2,7 @@
 | type = Covering
 | type2 = Crafting material
 | rare = 3
-| tooltip = 10% increased movement speed<br/>Boosts your maximum flight time by 20%
+| tooltip = {{mode|10% increased movement speed<br/>Boosts your maximum flight time by 20%|<br/>20% increased movement speed and flight time}}
 | sell = {{value|0|0|80}}
 | stack = 1
 }}
@@ -17,6 +17,7 @@ The '''Harpy Ring''' is a craftable [[Pre-Hardmode]] [[covering]] that increases
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The Harpy Ring will not give any bonus flight time if the Angel Treads are already equipped.
 
 {{Aerialite}}

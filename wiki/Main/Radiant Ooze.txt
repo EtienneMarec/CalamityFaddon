@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip =  You emit light and regen life more quickly at night
+| tooltip =  {{mode|You emit light and regen life more quickly at night|<br/>+0.5 to +2.5 HP/s life regen based on missing health<br/>You emit yellow light if visibility is enabled}}
 | sell = {{value|0|2|40}}
 | stack = 1
 | rare = 4
@@ -17,6 +17,10 @@ The '''Radiant Ooze''' is a [[Pre-Hardmode]] [[covering]]. It makes the player e
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{Purified Gel}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{Master Template Equipables
 | show-main = yes
 | show-coverings = yes

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 5% increased damage reduction, +5 defense, and increased life regen while in the Jungle<br/>Immunity to Poison
+| tooltip = {{mode|5% increased damage reduction, +5 defense, and increased life regen while in the Jungle<br/>Immunity to Poison|<br/>Natural life regen is 75% more potent and returns 100% faster}}
 | rare = 3
 | sell = {{value|0|0|80}}
 | stack = 1
@@ -15,6 +15,9 @@ The '''Living Dew''' is a craftable [[Pre-Hardmode]] [[covering]] that grants im
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

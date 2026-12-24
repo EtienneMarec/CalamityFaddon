@@ -4,7 +4,7 @@
 | rare = 3
 | stack = 1
 | sell = {{value|0|0|80}}
-| tooltip = Reduces the damage caused by the pressure of the abyss while out of breath<br/>Removes the bleed effect caused by the upper layers of the abyss
+| tooltip = {{mode|Reduces the damage caused by the pressure of the abyss while out of breath<br/>Removes the bleed effect caused by the upper layers of the abyss|<br/>Reduces the damage caused by drowning in the abyss<br/>Removes the increased breath loss of [[Crush Depth]]}}
 }}
 
 The '''Depths Charm''' is an [[covering]] found in [[Shadow Chest]]s in the [[Abyss]]. It reduces the damage the player takes when out of breath in the Abyss by 30 damage per second. It also removes the bleed effect caused by the Abyss. It is part of the recipe for the [[Abyssal Diving Gear]]. Despite not being in the tooltip, it also reduces the damage the player takes from the [[Crush Depth]] [[debuff]] from 18 health per second to 9 health per second.

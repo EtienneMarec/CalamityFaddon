@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 10% increased movement and jump speed
+| tooltip = {{mode|10% increased movement and jump speed|<br/>12% increased movement and jump speed}}
 | rare = 3
 | sell = {{value|0|0|20}}
 | stack = 1
@@ -17,6 +17,9 @@ The '''Vital Jelly''' is a [[Pre-Hardmode]] [[covering]] dropped by [[Green Jell
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Equipables

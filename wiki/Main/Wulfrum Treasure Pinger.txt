@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Furniture
-| tooltip = Consumes Energy Orbs to send out radio waves that mark chests
+| tooltip = {{mode|Consumes Energy Orbs to send out radio waves that mark chests|<br/>Locates nearby metal that's hopefully more valuable than wulfrum<br/>This contraption seems incredibly shoddy. It'll break sooner than later for sure}}
 | imagealt = [[File:Wulfrum Treasure Pinger.png]]&nbsp;[[File:Wulfrum Treasure Pinger.png]]
 | width = 2
 | height = 2

@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Reduces the damage caused by the Brimstone Flames debuff and provides immunity to Searing Lava
+| tooltip = {{mode|Reduces the damage caused by the Brimstone Flames debuff and provides immunity to Searing Lava|<br/>Critical strikes curse enemies with Bane that scales off of your critical strike chance<br/>When critically hit, enemies spread all debuffs they are afflicted with that are weaker than your Bane to nearby enemies<br/>Equip this covering to view your current Bane damage}}
 | rare = 5
 | sell = {{value|0|4|80}}
 | stack = 1
@@ -18,6 +18,9 @@ The '''Abaddon''' is a [[Hardmode]] [[covering]] that drops from the [[Brimstone
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == Trivia ==
 *In the Bible, [[wikipedia:Abaddon|Abaddon]] is the name of a bottomless pit of destruction as well as an angel of the abyss.

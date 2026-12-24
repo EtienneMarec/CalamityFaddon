@@ -2,7 +2,7 @@
 | type = Covering
 | type2 = Crafting material
 | image = Statis' Curse.gif
-| tooltip = Increased max minions by 3, does not stack with downgrades<br/>10% increased minion damage<br/>Increased minion knockback<br/>Minions inflict holy flames and shadowflames on hit
+| tooltip = {{mode|Increased max minions by 3, does not stack with downgrades<br/>10% increased minion damage<br/>Increased minion knockback<br/>Minions inflict holy flames and shadowflames on hit|<br/>Increases your max number of minions by 3, and summon damage by 12%<br/>Increased minion knockback<br/>Minion attacks inflict [[Shadowflame]], and grants immunity to [[Shadowflame]]<br/>Does not stack with downgrades}}
 | debuff = Shadowflame
 | debuffduration = 3 seconds (On minion hits)
 | debuffchance = 100%
@@ -27,6 +27,9 @@ The '''Statis' Curse''' is a craftable [[Hardmode]] [[covering]]. It increases t
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

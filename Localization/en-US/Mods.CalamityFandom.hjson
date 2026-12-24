@@ -8526,6 +8526,17 @@ Projectiles: {
 	GodterminalCluster.DisplayName: Cluster Bullet
 	SpinningWhirlhammer.DisplayName: Architect Whirlhammer
 	ArchitectoryHammer.DisplayName: Architect Whirlhammer
+	SashScythe.DisplayName: Cosmic Scythe
+	DustVeil.DisplayName: Dust Veil
+	RedOrb.DisplayName: Red Orb
+	BlueLightningBolt.DisplayName: Blue Lightning Bolt
+	OrangePendant.DisplayName: Orange Pendant
+	PurpleScorpion.DisplayName: Purple Scorpion
+	GreenSign.DisplayName: Green Sign
+	CrownSigil.DisplayName: Moon Sigil
+	RadioactiveCloud1.DisplayName: Corrosive Cloud
+	RadioactiveCloud2.DisplayName: Corrosive Cloud
+	RadioactiveCloud3.DisplayName: Corrosive Cloud
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -9460,6 +9471,11 @@ ArcanumMenu: {
 }
 
 Buffs: {
+	ReadyChiBuff: {
+		DisplayName: Chi
+		Description: 50% increased damage and 15% increased damage reduction until you move or attack
+	}
+
 	ReaperSharkBuff: {
 		DisplayName: Reaper Shark
 		Description: The Reaper Shark awaits your command
@@ -13582,9 +13598,12 @@ FullFandomHydra: {
 
 FlameCube.Crash: "{0} crashed the Brimthrone at full speed."
 
+ManaBurnTip: The excess of mana sears your body and mind
+
 Keybinds: {
 	AstralTeleport.DisplayName: Astral Teleport
 	AstralArcanumUIToggle.DisplayName: Astral Arcanum UI Toggle
+	SandCloakEffect.DisplayName: Sand Cloak Effect
 	SharkRecall.DisplayName: Shark Recall
 	AbysscentGuard.DisplayName: Abysscent Guard
 	ScrollAbility.DisplayName: Scroll Ability

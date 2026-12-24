@@ -2,7 +2,7 @@
 |{{item infobox
 | image = Aero Stone.gif
 | type = Covering
-| tooltip = One of the ancient relics<br/>Increases flight time, movement speed and jump speed by 10%
+| tooltip = {{mode|One of the ancient relics<br/>Increases flight time, movement speed and jump speed by 10%|<br/>Grants 0.83 additional seconds of flight time<br/>You slowly recover flight time while in the air while not flying or gliding<br/>'One of the ancient relics'}}
 | sell = {{value|0|0|40}}
 | rare = 2
 | stack = 1
@@ -17,6 +17,9 @@ The '''Aero Stone''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Desert 
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Equipables

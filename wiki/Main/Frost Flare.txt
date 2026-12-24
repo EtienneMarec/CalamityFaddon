@@ -4,7 +4,7 @@
 | type = Covering
 | type2 = Crafting material
 | stack = 1
-| tooltip = All melee attacks and projectiles inflict frostburn<br/>Immunity to frostburn, chilled, and frozen<br/>Being above 75% life grants 10% increased damage<br/>Being below 25% life grants 20 defense and 15% increased max movement speed and acceleration<br/>Grants resistance against cold attacks
+| tooltip = {{mode|All melee attacks and projectiles inflict frostburn<br/>Immunity to frostburn, chilled, and frozen<br/>Being above 75% life grants 10% increased damage<br/>Being below 25% life grants 20 defense and 15% increased max movement speed and acceleration<br/>Grants resistance against cold attacks|<br/>All attacks and projectiles inflict [[Frostbite]]<br/>Being above 50% life grants 10% increased damage<br/>Being below 50% life grants 10 defense and 15% increased max movement speed and acceleration<br/>Grants resistance against cold attacks, [[Frostburn]], [[Chilled]] and [[Frozen]]}}
 | rare = 5
 | sell = {{value|0|4|80}}
 | hardmode = yes
@@ -30,6 +30,7 @@ Like the [[Warmth Potion]], this covering reduces damage from all enemies and pr
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *There is a 25% chance for Frostburn to be inflicted for 6 seconds, a 37.5% chance to be inflicted for 4 seconds, and a 37.5% chance to be inflicted for 2 seconds.
 *The cold resistance granted by this covering does not stack with the [[Warmth]] or the [[Molten]] [[buff]]s.
 {{-}}

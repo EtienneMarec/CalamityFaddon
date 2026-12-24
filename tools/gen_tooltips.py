@@ -43,6 +43,16 @@ PAGES = [
     "Deadshot Brooch", "Eldritch Soul Artifact", "Elemental Quiver", "Godly Soul Artifact", "Raider's Talisman", "Vampiric Talisman",
     "Rotten Dogtooth", "Spectral Veil", "Ursa Sergeant", "Void of Extinction", "Yharim's Insignia", "Dark God's Sheath", "Grand Gelatin",
     "Gravistar Sabaton", "Astral Arcanum", "Sand Shark Tooth Necklace", "Reaper Tooth Necklace",
+    # Refaits par FullFandomCoverings.cs
+    "Aero Stone", "Alluring Bait", "Ambrosial Ampoule", "Ancient Fossil", "Angel Treads", "Archaic Powder", "Badge of Bravery",
+    "Bloodstained Glove", "Bloody Worm Tooth", "Coin of Deceit", "Craw Carapace", "Crown Jewel", "Deep Diver", "Ethereal Talisman",
+    "Frost Barrier", "Frost Flare", "Giant Tortoise Shell", "Glove of Recklessness", "Harpy Ring", "Honey Dew", "Ink Bomb", "Iron Boots",
+    "Life Jelly", "Living Dew", "Mana Polarizer", "Mirage Mirror", "Necklace of Vexation", "Nucleogenesis", "Ocean Crest", "Ornate Shield",
+    "Radiant Ooze", "Rotten Brain", "Ruin Medallion", "Sand Cloak", "Sigil of Calamitas", "Spelunker's Amulet", "Statis' Blessing",
+    "Statis' Curse", "Statis' Ninja Belt", "Statis' Void Sash", "Toxic Heart", "Trinket of Chi", "Vital Jelly", "Voltaic Jelly", "Affliction",
+    # Refaits par ReworkedCoverings.cs
+    "Abaddon", "Bloodflare Core", "Giant Pearl", "Bloom Stone", "Chaos Stone",
+    "Corrosive Spine", "Feather Crown", "Fungal Symbiote", "Luxor's Gift", "Moonstone Crown",
     # Refaits par FullFandomOldShots.cs
     "Acid Round", "Verium Bullet", "Napalm Arrow", "Terra Disk", "Terra Ray", "Tome of Fates", "Old Lord Oathsword", "Minigun",
     "Metal Monstrosity", "Caustic Edge", "Bouncing Eyeball", "Illustrious Knives", "The Hive",
@@ -50,7 +60,8 @@ PAGES = [
     "Onyxia", "Azathoth", "Eye of the Storm", "Elemental Axe", "Godspawn Helix Staff", "Terra Lance", "Rare Elemental in a Bottle",
     "Staff of the Mechworm", "Oracle Headphones",
     # Accessoires qui font déjà ce que dit la page
-    "Nuclear Rod", "Star-Tainted Generator",
+    "Nuclear Rod", "Star-Tainted Generator", "Shield of the Ocean", "Depths Charm", "The Bee", "Unstable Granite Core", "Starbuster Core",
+    "Laudanum",
     # Objets refaits en Full Fandom (Common/Legacy/FullFandomOldWeapons3.cs)
     "Exoblade", "Rusty Beacon Prototype", "Star Swallower Containment Unit", "Mutated Truffle", "Wulfrum Digging Turtle",
     "Cosmolight", "Celestial Jewel",

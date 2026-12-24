@@ -1,7 +1,7 @@
 {{item infobox
 | image = Unstable Granite Core.gif
 | type = Covering
-| tooltip = Three sparks are released on critical hits
+| tooltip = {{mode|Three sparks are released on critical hits|<br/>Gain an energy field that periodically zaps enemies with arcing energy<br/>The arcing energy ignores a substantial amount of enemy defense}}
 | sell = {{value|0|0|80}}
 | rare = 3
 | stack = 1

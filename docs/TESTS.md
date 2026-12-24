@@ -3353,6 +3353,24 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Chaotic Fish : s'ouvre au clic droit (5 à 10 essences). Disgusting Meat : ne s'utilise plus.
 - [ ] Calamity++ : ces cinq objets sont ceux de Calamity (l'escargot n'attire rien).
 
+## 295. Accessoires de 2022 (Full Fandom)
+
+`/wikigive Sand Cloak, Coin of Deceit, Trinket of Chi, Toxic Heart, Statis' Void Sash, Mana Polarizer, Alluring Bait`
+
+- [ ] Sand Cloak, avec une armure de Spy : la touche C prend un quart de la furtivité et pose un voile de sable immobile, 15 s ; plus rien avant 30 s.
+- [ ] Coin of Deceit, avec une armure de Spy : l'attaque furtive part un peu avant la jauge pleine et en laisse un peu.
+- [ ] Trinket of Chi : une seconde immobile sans attaquer donne le buff ; il part en bougeant ou après une seule attaque.
+- [ ] Toxic Heart : un cercle vert autour du joueur blesse les ennemis proches une fois par seconde.
+- [ ] Statis' Void Sash : une ruée laisse trois faux qui poursuivent les ennemis.
+- [ ] Mana Polarizer, avec une arme magique : des orbes soignent, plus fort quand la mana est haute.
+- [ ] `/wikigive Luxor's Gift, Chaos Stone, Bloodflare Core, Fungal Symbiote, Moonstone Crown, Bloom Stone, Giant Pearl`
+- [ ] Luxor's Gift : épée qui tire, arc, magie, arme de Spy et bâton d'invocation donnent chacun leur projectile (orbe rouge, éclair, pendentif, scorpion, signe vert).
+- [ ] Chaos Stone : boire deux potions de mana montre « Mana Burn », qui brûle le joueur mais ne baisse pas les dégâts magiques.
+- [ ] Bloodflare Core : un coup reçu fait baisser la défense, qui remonte vite en soignant.
+- [ ] Fungal Symbiote : une épée sans projectile sème des champignons. Moonstone Crown : une attaque furtive fait tomber trois éclats de lune.
+- [ ] Bloom Stone : marcher sur l'herbe fait pousser des fleurs. Giant Pearl : ralentit les ennemis proches, sauf pendant un boss.
+- [ ] Alluring Bait : pêcher une trentaine de fois en surface donne quelques poissons de potion (Damselfish dans le ciel, Armored Cavefish sous terre).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

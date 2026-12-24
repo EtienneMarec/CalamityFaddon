@@ -2,7 +2,7 @@
 | image = Sigil of Calamitas.gif
 | type = Covering
 | type2 = Crafting material
-| tooltip = 15% increased magic damage and 10% decreased mana usage<br/>+100 max mana<br/>Increases pickup range for mana stars
+| tooltip = {{mode|15% increased magic damage and 10% decreased mana usage<br/>+100 max mana<br/>Increases pickup range for mana stars|<br/>Increases maximum mana by 60<br/>15% increased magic damage<br/>Increases pickup range for mana stars}}
 | rare = 8
 | sell = {{value|0|12}}
 | stack = 1
@@ -16,6 +16,9 @@ The '''Sigil of Calamitas''' is a craftable [[Hardmode]] [[covering]]. It grants
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip =  Summons release an astral explosion on enemy hits<br/>+1 max minion
+| tooltip =  {{mode|Summons release an astral explosion on enemy hits<br/>+1 max minion|<br/>Increases your max number of minions by 1<br/>Summons release an astral explosion on enemy hits}}
 | sell = {{value|0|9|60}}
 | stack = 1
 | rare = 7

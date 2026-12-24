@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 5% increased damage reduction and increased melee stats<br/>10% increased damage reduction and melee stats when below 50% life
+| tooltip = {{mode|5% increased damage reduction and increased melee stats<br/>10% increased damage reduction and melee stats when below 50% life|<br/>10% increased melee damage}}
 | rare = 3
 | sell = {{value|0|0|80}}
 | stack = 1
@@ -19,6 +19,10 @@ If the player lives in a [[Corruption]] world, defeating [[The Hive Mind]] for t
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Equipables
 | show-main = yes

@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | defense = {{mode|8|0}}
-| tooltip = 15% increased damage, movement speed and +15 defense while underwater<br/>While underwater you gain the ability to dash great distances
+| tooltip = {{mode|15% increased damage, movement speed and +15 defense while underwater<br/>While underwater you gain the ability to dash great distances|<br/>Allows the ability to dash with a shorter cooldown<br/>This dash can ram through enemies without taking damage<br/>Provides greatly improved water mobility}}
 | stack = 1
 | rare = 5
 | hardmode = yes
@@ -22,6 +22,9 @@ The '''Deep Diver''' is a [[Hardmode]] [[covering]] that drops from the [[Aquati
 == Tips ==
 *Using this covering alongside an item that eliminates water physics such as [[Victide armor]] or the [[Sea Shell]] greatly increases the distance and velocity of the dash.
 *This covering has the longest base dash distance of any dashing item. This makes it well worth it even in the endgame, providing that the player uses an underwater arena.
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == Trivia ==
 *It was formerly the [[rare variant]] of the [[Shield of the Ocean]]

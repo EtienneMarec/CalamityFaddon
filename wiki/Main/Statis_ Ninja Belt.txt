@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 6% increased jump speed and allows constant jumping<br/>Increased fall damage resistance by 35 blocks<br/>Can climb walls, dash, and dodge attacks<br/>The dodge has a 90 second cooldown<br/>This cooldown is shared with all other dodges and reflects
+| tooltip = {{mode|6% increased jump speed and allows constant jumping<br/>Increased fall damage resistance by 35 blocks<br/>Can climb walls, dash, and dodge attacks<br/>The dodge has a 90 second cooldown<br/>This cooldown is shared with all other dodges and reflects|<br/>Provides a high-speed dash<br/>10% increased movement speed, 32% increased jump speed and negates fall damage<br/>Increases movement acceleration and deceleration by 1.6x<br/>Allows the user to swim, climb walls, and auto jump<br/>Grants or improves the ability to dodge attacks<br/>Shift-Right Click this item in your inventory to toggle the Climbing Claws}}
 | image = Statis'_Ninja_Belt.gif
 | rare = 13
 | stack = 1
@@ -19,6 +19,9 @@ The '''Statis' Ninja Belt''' is a craftable Godseeker Mode [[covering]] that com
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

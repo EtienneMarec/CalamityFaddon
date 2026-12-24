@@ -4,7 +4,7 @@
 | type = Light Pet
 | stack = 1
 | research = 1
-| tooltip = A fossil of a prehistoric creature, long forgotten in the deep abyss<br/>Summons a pet Escargidolon Snail to follow you<br/>May attract unwanted attention in the abyss...
+| tooltip = {{mode|A fossil of a prehistoric creature, long forgotten in the deep abyss<br/>Summons a pet Escargidolon Snail to follow you<br/>May attract unwanted attention in the abyss...|<br/>Summons a pet Escargidolon Snail to follow you<br/>Slightly reduces creatures' ability to detect you in the abyss while equipped}}
 | rare = 1
 | use = 19
 | sell = {{value|0|0|20}}

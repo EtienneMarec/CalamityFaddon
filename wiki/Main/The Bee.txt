@@ -2,7 +2,7 @@ __NOTOC__
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = When at full HP, your damage is increased based on your damage reduction</br>Damage taken at full HP is halved</br>This has a 10 second cooldown
+| tooltip = {{mode|When at full HP, your damage is increased based on your damage reduction</br>Damage taken at full HP is halved</br>This has a 10 second cooldown|<br/>When at full HP, your damage is increased based on your damage reduction<br/>Damage taken at full HP is halved<br/>Any energy shields must be fully charged for this effect to apply<br/>This has a 6 second cooldown}}
 | stack = 1
 | rare = 3
 | sell = {{value|0|0|80}}

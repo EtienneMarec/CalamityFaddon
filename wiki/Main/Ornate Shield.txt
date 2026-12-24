@@ -6,7 +6,7 @@
 | rare = 5
 | sell = {{value|0|4|80}}
 | stack = 1
-| tooltip = Boosted damage reduction and health while wearing the Daedalus armor<br/>Grants a frost dash
+| tooltip = {{mode|Boosted damage reduction and health while wearing the Daedalus armor<br/>Grants a frost dash|<br/>Allows the ability to dash<br/>This dash can ram through enemies without taking damage}}
 | debuff = Glacial State
 | debufftip = Cannot move and defense is shattered
 | debuffchance = 100%
@@ -23,6 +23,10 @@ The '''Ornate Shield''' is a craftable [[Hardmode]] [[covering]] that provides 8
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Cryonic}}
 {{Master Template Equipables

@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = You lose up to half your defense after taking damage<br/>Lost defense regenerates over time<br/>You gain 1 health for every 1 defense gained as it regenerates
+| tooltip = {{mode|You lose up to half your defense after taking damage<br/>Lost defense regenerates over time<br/>You gain 1 health for every 1 defense gained as it regenerates|<br/>Grants immunity to knockback<br/>Recovering defense damage heals you, each defense recovered gives 1 HP<br/>Taking damage converts at least half of your total defense in defense damage}}
 | rare = 12
 | sell = {{value|0|24}}
 | stack = 1
@@ -22,6 +22,7 @@ The '''Bloodflare Core''' is a Godseeker Mode [[covering]] dropped by the [[Rava
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This covering pairs well with Melee focused builds as melee armor sets tend to have the highest defense stats out of other builds.
 *While intended to be obtained from fighting the Ravager after it has been buffed, the item can alternatively be obtained alongside a wealth of crafting materials by defeating Ravager before Providence, storing the bag, and then opening it ''after'' defeating Providence. This allows a player to avoid the hassle of engaging the boosted Ravager, which can prove quite challenging even with the powerful gear obtained from Providence herself, especially in higher difficulties.
 

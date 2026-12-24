@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = One of the ancient relics<br/>You quickly regenerate life while on the ground<br/>This effect works best during daytime<br/>Flowers grow if you are standing on grass<br/>Random dye plants will grow while standing on grassless dirt
+| tooltip = {{mode|One of the ancient relics<br/>You quickly regenerate life while on the ground<br/>This effect works best during daytime<br/>Flowers grow if you are standing on grass<br/>Random dye plants will grow while standing on grassless dirt|<br/>Healing Potions are 50% more effective, but provide their healing over time<br/>Grappling hooks retract and pull the player 30 mph faster, and grow a flower at hookpoints<br/>Touching a flower makes it burst into pollen which gives a temporary boost to potion healing over time<br/>Potion healing slows drastically when at full health<br/>'One of the ancient relics'}}
 | sell = {{value|0|9|60}}
 | stack = 1
 | rare = 7
@@ -21,6 +21,7 @@ The Bloom Stone also gives the player an augmented [[Flower Boots]] effect, allo
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Standing on a liquid with a [[Water Walking Potion]] or a similar effect will not grant the extra life regen.
 
 {{-}}

@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = Gives you and all other players on your team +1 life regen,<br/>+10% max life, 7% damage reduction, 13 defense, and 10% increased damage
+| tooltip = {{mode|Gives you and all other players on your team +1 life regen,<br/>+10% max life, 7% damage reduction, 13 defense, and 10% increased damage|<br/>Gives all teammates +0.5 HP/s life regen, +10% max life, 7% damage reduction, 9 defense and 10% increased damage}}
 | buff = Afflicted | bufflink = no
 | duration = Infinite (to teammates)
 | bufftip = Empowered by otherworldly spirits
@@ -30,6 +30,7 @@ Affliction (and the Afflicted buff) provides the following bonuses:
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Its behavior of buffing teammates is similar to the [[Paladin's Shield]], however, the wearer experiences no negative effects.
 *The bonuses from the buff and the item itself do not stack with each other.
 

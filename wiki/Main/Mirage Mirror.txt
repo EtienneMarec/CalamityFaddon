@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Bend light around you<br/>Reduces enemy aggression outside of the abyss<br/>Stealth generates 30% faster when standing still and 20% faster while moving
+| tooltip = {{mode|Bend light around you<br/>Reduces enemy aggression outside of the abyss<br/>Stealth generates 30% faster when standing still and 20% faster while moving|<br/>Reduces enemy aggression outside of the abyss<br/>Stealth generates 25% faster when standing still and 12% faster while moving<br/>'Bend light around you'}}
 | sell = {{value|0|0|80}}
 | rare = 3
 | stack = 1
@@ -15,6 +15,10 @@ The '''Mirage Mirror''' is a craftable [[Pre-Hardmode]] [[Spy]] [[covering]]. Wh
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Equipables
 | show-main = yes

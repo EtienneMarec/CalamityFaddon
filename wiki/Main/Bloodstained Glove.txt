@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Stealth strikes have +10 armor peneration and heal for 1 HP
+| tooltip = {{mode|Stealth strikes have +10 armor penetration and heal for 1 HP|<br/>Stealth strikes have +8 armor penetration and heal for 5 HP}}
 | sell = {{value|0|0|80}}
 | rare = 3
 | stack = 1
@@ -21,6 +21,7 @@ The '''Bloodstained Glove''' is a craftable [[Pre-Hardmode]] [[Spy]] [[covering]
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This covering is the counterpart to the [[Filthy Glove]] dropped by [[The Hive Mind]].
 *This covering can synergize quite well with [[Sticky Spiky Ball]]s, due to the fact that their stealth strike effect throws 7 balls that each can hit up to 5 times. If all of the balls hit enemies, they can heal the player for a total of 35 health, as every hit will heal 1 HP. Furthermore, the extra armor piercing can potentially cause them to deal up to 175 extra damage compared to a stealth strike without the covering, if the enemy's defense is over 10 but not so high that the damage is reduced to 1 per hit even with the extra pierce.
 {{-}}

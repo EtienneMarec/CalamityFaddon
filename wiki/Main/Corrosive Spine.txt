@@ -3,7 +3,7 @@
 | type = Covering
 | defense = {{mode|4|0}}
 | stack = 1
-| tooltip = 10% increased movement speed<br/>All Spy weapons inflict venom and spawn clouds on enemy hits<br/>You release a ton of clouds everywhere on hit
+| tooltip = {{mode|10% increased movement speed<br/>All Spy weapons inflict venom and spawn clouds on enemy hits<br/>You release a ton of clouds everywhere on hit|<br/>5% increased movement speed<br/>50% increased Sickness and Water debuff damage<br/>All attacks inflict [[Irradiated]] and reduces the severity of the sulphuric waters<br/>You burst into radioactive clouds when struck}}
 | debuff = Venom
 | debufftip = Losing life
 | debuffchance = 100%
@@ -30,6 +30,10 @@ The '''Corrosive Spine''' is a [[Hardmode]] [[covering]] that drops from the [[A
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Equipables
 | show-main = yes

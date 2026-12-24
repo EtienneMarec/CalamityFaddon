@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Increased max minions by 2 and 10% increased minion damage<br/>Increased minion knockback<br/>Minions inflict holy flames on hit
+| tooltip = {{mode|Increased max minions by 2 and 10% increased minion damage<br/>Increased minion knockback<br/>Minions inflict holy flames on hit|<br/>Increases your max number of minions by 2, and summon damage by 12%<br/>Increased minion knockback}}
 | debuff2 = Holy Flames
 | debuffduration2 = 3 seconds (On minion hits)
 | debufftip2 = Dissolving from holy light
@@ -25,6 +25,9 @@ The '''Statis' Blessing''' is a craftable [[Hardmode]] [[covering]] that grants 
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 |show-main=yes

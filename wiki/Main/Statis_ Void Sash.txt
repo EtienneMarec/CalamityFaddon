@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | image = Statis'_Void_Sash.gif
-| tooltip = 12% increased jump speed and allows constant jumping<br/>Grants immunity to fall damage<br/>Can climb walls, dash and dodge attacks<br/>The dodge has a 90 second cooldown<br/>This cooldown is shared with all other dodges and reflects<br/>Dashes leave homing scythes in your wake
+| tooltip = {{mode|12% increased jump speed and allows constant jumping<br/>Grants immunity to fall damage<br/>Can climb walls, dash and dodge attacks<br/>The dodge has a 90 second cooldown<br/>This cooldown is shared with all other dodges and reflects<br/>Dashes leave homing scythes in your wake|<br/>Provides a high-speed dash<br/>20% increased movement speed, 32% increased jump speed, and negates fall damage<br/>Increases movement acceleration and deceleration by 1.85x<br/>Allows the user to swim, climb walls, and auto jump<br/>Grants or improves the ability to dodge attacks<br/>Shift-Right Click this item in your inventory to toggle the Climbing Claws}}
 | covering = True
 | rare = 14
 | sell = {{value|0|28}}
@@ -27,6 +27,9 @@ The '''Statis' Void Sash''' is a craftable Godseeker Mode [[covering]]. It grant
 
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == Trivia ==
 *The scythes created when dashing heavily resemble [[Signus, Envoy of the Devourer|Signus]]' scythes.

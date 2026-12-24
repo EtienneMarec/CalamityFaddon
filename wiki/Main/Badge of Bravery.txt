@@ -1,7 +1,7 @@
 {|align=right
 |{{item infobox
 | type = Covering
-| tooltip = 15% increased melee speed<br/>Increases melee damage and melee crit by 5%<br/>+5 armor penetration
+| tooltip = {{mode|15% increased melee speed<br/>Increases melee damage and melee crit by 5%<br/>+5 armor penetration|<br/>Increases melee damage and critical strike chance by 10%<br/>Increases melee armor penetration by 5}}
 | covering = True
 | stack = 1
 | hardmode = yes
@@ -20,6 +20,10 @@ The '''Badge of Bravery''' is a craftable Godseeker Mode [[covering]] which incr
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{Uelibloom}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{Master Template Equipables
 |show-main=yes
 |show-combat=yes

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Extreme Speed!<br/>36% increased running acceleration<br/>Increased flight time<br/>Greater mobility on ice<br/>Water and lava walking<br/>Immunity to the On Fire! debuff<br/>Temporary immunity to lava
+| tooltip = {{mode|Extreme Speed!<br/>36% increased running acceleration<br/>Increased flight time<br/>Greater mobility on ice<br/>Water and lava walking<br/>Immunity to the On Fire! debuff<br/>Temporary immunity to lava|<br/>Allows flight, super fast running, and extra mobility on ice<br/>12% increased movement speed and 10% increased flight time<br/>Provides the ability to walk on water, honey & lava<br/>Grants immunity to fire blocks and 7 seconds of immunity to lava<br/>Reduces damage from touching lava<br/>'Extreme speed!'}}
 | stack = 1
 | rare = 6
 | sell = {{value|0|7|20}}
@@ -20,6 +20,7 @@ When equipped, they grant the ability to fly, sprint up to 40 mph, walk on [[tgc
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *When Angel Treads are equipped, equipping Rocket Boots or any of their upgrades will not stack their flight boost.
 *The lava immunity stacks with the [[Lava Charm]] and [[Lava Waders]].
 

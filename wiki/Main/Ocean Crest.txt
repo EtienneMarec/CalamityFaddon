@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = Most ocean enemies become friendly and provides waterbreathing
+| tooltip = {{mode|Most ocean enemies become friendly and provides waterbreathing|<br/>You recover air while standing still underwater<br/>15% increased mining speed while wet}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | stack = 1
@@ -18,6 +18,7 @@ The '''Ocean Crest''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Desert
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This item will not stack with the [[Aquatic Emblem]] or [[Gills]] [[buff]].
 *In the [[Abyss]], equipping this item will only slow the speed at which breath is lost, rather than stop it from draining entirely.
 

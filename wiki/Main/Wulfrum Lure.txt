@@ -5,7 +5,7 @@
 | use = 7
 | fish = 30
 | rare = 3
-| tooltip = Shouldn't electricity deter fish?
+| tooltip = {{mode|Shouldn't electricity deter fish?|<br/>Consumes Energy Cores to emit a wulfrum signal that lures Wulfrum automatons out<br/>The signal lasts for 30 seconds}}
 | sell = {{value|0|0|78}}
 | proj = Wulfrum Lure (bobber).png
 | projcaption = Bobber

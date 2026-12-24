@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Revenge<br/>20% increased damage when under 50% life<br/>All attacks inflict Cursed Inferno and Venom while wearing Reaver armor
+| tooltip = {{mode|Revenge<br/>20% increased damage when under 50% life<br/>All attacks inflict Cursed Inferno and Venom while wearing Reaver armor|<br/>Up to 30% increased damage the lower your life is<br/>All attacks inflict [[Venom]]<br/>Revenge}}
 | stack = 1
 | rare = 7
 | sell = {{value|0|9|60}}
@@ -26,6 +26,9 @@ The '''Necklace of Vexation''' is a craftable [[Hardmode]] [[covering]] that inc
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == Trivia ==
 *Vexation is the state of being annoyed, frustrated, or worried.

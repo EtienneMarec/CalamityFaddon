@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Stealth strikes only expend 50% of your max stealth<br/>6% increased Spy damage, and 6% increased Spy crit chance
+| tooltip = {{mode|Stealth strikes only expend 50% of your max stealth<br/>6% increased Spy damage, and 6% increased Spy crit chance|<br/>Stealth strikes only expend 75% of your max stealth<br/>6% increased spy damage and spy crit chance}}
 | sell = {{value|0|4|80}}
 | rare = 5
 | hardmode = yes
@@ -15,6 +15,10 @@ The '''Ruin Medallion''' is a craftable [[Hardmode]] [[Spy]] [[covering]]. When 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Unholy Core}}
 {{Master Template Equipables

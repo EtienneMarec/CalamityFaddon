@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = You emit light<br/>7% increased damage reduction and increased life regen<br/>Freeze, chill, and frostburn immunity
+| tooltip = {{mode|You emit light<br/>7% increased damage reduction and increased life regen<br/>Freeze, chill, and frostburn immunity|<br/>+1 to +3 HP/s life regen based on missing health<br/>Natural life regen is 75% more potent and returns 100% faster<br/>You emit yellow light if visibility is enabled}}
 | defense = {{mode|6|0}}
 | rare = 5
 | sell = {{value|0|4|80}}
@@ -16,6 +16,9 @@ The '''Ambrosial Ampoule''' is a craftable [[Hardmode]] [[covering]] that gives 
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 == Trivia ==
 *An ampoule is a sealed glass container containing a liquid.

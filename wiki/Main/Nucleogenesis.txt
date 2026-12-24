@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip =  Increased max minions by 4, does not stack with downgrades<br/>15% increased minion damage<br/>Increased minion knockback<br/>Minions inflict a variety of debuffs<br/>Minions spawn damaging sparks on enemy hits
+| tooltip =  {{mode|Increased max minions by 4, does not stack with downgrades<br/>15% increased minion damage<br/>Increased minion knockback<br/>Minions inflict a variety of debuffs<br/>Minions spawn damaging sparks on enemy hits|<br/>Increases your max number of minions by 4<br/>Grants immunity to [[Shadowflame]] and [[Irradiated]]<br/>15% increased summon damage, and increased minion knockback<br/>Minions inflict a variety of debuffs<br/>Minions spawn damaging sparks on enemy hits<br/>Does not stack with downgrades}}
 | image = Nucleogenesis.gif
 | sell = {{value|0|28}}
 | stack = 1
@@ -51,6 +51,7 @@ While equipped, all minions will inflict the following [[debuffs]]:
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The spark effect will override the [[Starbuster Core]]'s explosion, the [[Nuclear Rod]]'s aura, and the [[Jelly-Charged Battery]]'s orbs.
 
 == Trivia ==

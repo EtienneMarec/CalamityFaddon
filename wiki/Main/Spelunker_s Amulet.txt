@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Spelunker effect and 15% increased mining speed
+| tooltip = {{mode|Spelunker effect and 15% increased mining speed|<br/>Spelunker effect and 10% increased mining speed}}
 | stack = 1
 | sell = {{value|0|2|40}}
 | rare = 4
@@ -15,6 +15,9 @@ The '''Spelunker's Amulet''' is a craftable [[Hardmode]] [[covering]] that grant
 
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{Master Template Equipables
 | show-main = yes

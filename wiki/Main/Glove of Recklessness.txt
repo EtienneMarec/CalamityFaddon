@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Increases Spy attack speed by 12% but decreases damage by 10%<br/>Adds inaccuracy to Spy weapons
+| tooltip = {{mode|Increases Spy attack speed by 12% but decreases damage by 10%<br/>Adds inaccuracy to Spy weapons|<br/>Increases spy attack speed by 15%, but decreases damage by 10% and crit by 5%<br/>15% increased stealth regeneration<br/>Makes spy weapons slightly inaccurate}}
 | buy = {{value|0|60}}
 | sell = {{value|0|9|60}}
 | rare = 7
@@ -15,6 +15,7 @@ The '''Glove of Recklessness''' is a [[Hardmode]] [[Spy]] [[covering]] purchased
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This covering is the direct counterpart to the [[Glove of Precision]].
 
 == Tips ==

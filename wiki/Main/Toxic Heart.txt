@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = Summons a plague aura around you that damages nearby enemies<br/>Makes you immune to the Plague debuff
+| tooltip = {{mode|Summons a plague aura around you that damages nearby enemies<br/>Makes you immune to the Plague debuff|<br/>Your heart beats with the [[Plague]], pulsing outside of your body<br/>Pulse frequency scale with regen, and pulses that kill enemies pulse again to heal you<br/>50% increased Sickness debuff damage<br/>Effects are transparent and silent if visibility is disabled}}
 | rare = 8
 | sell = {{value|0|12}}
 | stack = 1
@@ -22,6 +22,9 @@ The '''Toxic Heart''' is a [[Hardmode]] [[covering]] dropped by [[The Plaguebrin
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Equipables

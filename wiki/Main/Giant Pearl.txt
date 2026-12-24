@@ -2,7 +2,7 @@
 |{{item infobox
 | stack = 1
 | type = Covering
-| tooltip = You have a light aura around you<br/>Enemies within the aura are slowed down<br/>Does not work while a boss is alive<br/>Provides a small amount of light in the abyss
+| tooltip = {{mode|You have a light aura around you<br/>Enemies within the aura are slowed down<br/>Does not work while a boss is alive<br/>Provides a small amount of light in the abyss|<br/>You have a light aura around you<br/>Enemies within the aura are slowed down<br/>Increases visibility range in the abyss}}
 | rare = 2
 | debuff = Pearl Aura | debufflink = no
 | debufftip = Slowed down
@@ -15,13 +15,14 @@
 }}
 }}
 
-The '''Giant Pearl''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Giant Clam]] [[mini boss]] after the [[Desert Scourge]] has been defeated. When equipped, it causes the player to emit light and inflict all [[enemies]] within a 3 block radius with the '''Pearl Aura''' [[debuff]], which slows down their horizontal and vertical speeds considerably.
+The '''Giant Pearl''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Giant Clam]] [[mini boss]] after the [[Desert Scourge]] has been defeated. When equipped, it causes the player to emit light and inflict all [[enemies]] within a 7.5 block radius with the '''Pearl Aura''' [[debuff]], which slows down their horizontal and vertical speeds considerably.
 
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The slowing effect of Pearl Aura does not take effect while any [[bosses]] are alive.
 
 == Trivia ==

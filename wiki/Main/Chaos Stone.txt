@@ -2,7 +2,7 @@
 |{{item infobox
 | image= Chaos Stone.gif
 | type = Covering
-| tooltip = One of the ancient relics<br/>Mana Sickness from drinking mana potions is replaced by Mana Burn<br/>Mana Burn deals damage over time relative to the intensity of the debuff<br/>This debuff does not reduce your magic damage
+| tooltip = {{mode|One of the ancient relics<br/>Mana Sickness from drinking mana potions is replaced by Mana Burn<br/>Mana Burn deals damage over time relative to the intensity of the debuff<br/>This debuff does not reduce your magic damage|<br/>Disables automatic potion consumption<br/>Items that consume mana can be used even without the required mana amount<br/>Mana usage can overflow into negative mana, causing you to both receive and inflict Mana Burn<br/>The lower your mana, the more intense the manafire burns<br/>Negative Mana is capped at your maximum mana amount}}
 | debuff = Mana Burn | debufflink = no
 | debufftip = The excess of mana sears your body and mind
 | sell = {{value|0|9|60}}
@@ -22,6 +22,7 @@ The '''Chaos Stone''' is a [[Hardmode]] [[covering]] dropped by [[Calamitas]] wi
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Identically to Mana Sickness, the Mana Burn duration increases by 5 seconds every time a [[Mana Potion]] is consumed, and cannot exceed 10 seconds.
 
 {{-}}

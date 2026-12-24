@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = Increases max mana by 50 and magic damage by 6%<br/>Life regen lowered by 3 if mana is above 50% of its maximum<br/>Grants spectre healing, the amount healed scales with your mana<br/>The healing only works while holding a magic weapon<br/>The more mana you have, the more you heal
+| tooltip = {{mode|Increases max mana by 50 and magic damage by 6%<br/>Life regen lowered by 3 if mana is above 50% of its maximum<br/>Grants spectre healing, the amount healed scales with your mana<br/>The healing only works while holding a magic weapon<br/>The more mana you have, the more you heal|<br/>Increases maximum mana by 40<br/>Provides life regeneration and magic damage that scales based on how much mana you have<br/>Lower mana means more life regeneration, but less magic damage<br/>These scale from -2 to +2 HP/s, and 15% to 5% damage<br/>The provided regeneration is halved when under Mana Sickness<br/>Magic projectiles steal enemy life}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | stack = 1
@@ -18,6 +18,7 @@ The '''Mana Polarizer''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Sli
 {{recipes|ingredient=Mana Overloader}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *The health drain effect directly subtracts from any life regeneration the player has. If the player naturally regenerates less than 1.5 health per second, the Mana Polarizer will cause continuous damage over time while its user is above 50% mana.
 *The health drain of the Mana Polarizer is considered a damaging debuff, which can activate the defensive bonuses of the [[Crown Jewel]].
 

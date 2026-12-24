@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Stealth strikes only expend 85% of your max stealth<br/>6% increased Spy crit chance
+| tooltip = {{mode|Stealth strikes only expend 85% of your max stealth<br/>6% increased Spy crit chance|<br/>Stealth strikes only expend 90% of your max stealth<br/>6% increased spy crit chance}}
 | sell = {{value|0|0|20}}
 | rare = 1
 | stack = 1
@@ -14,6 +14,10 @@ The '''Coin of Deceit''' is a craftable [[Pre-Hardmode]] [[Spy]] [[covering]]. W
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Equipables
 | show-main = yes

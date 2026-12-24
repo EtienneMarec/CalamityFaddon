@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 15% increased Spy projectile velocity<br/>Stealth strikes summon lunar flares on enemy hits<br/>Spy projectiles very occasionally summon moon sigils behind them
+| tooltip = {{mode|15% increased Spy projectile velocity<br/>Stealth strikes summon lunar flares on enemy hits<br/>Spy projectiles very occasionally summon moon sigils behind them|<br/>Increases maximum mana by 40<br/>Summons a Lunar Sigil every 2 seconds, up to a maximum of 10<br/>Each Lunar Sigil increases magic damage by 2% and reduces mana cost by 1%<br/>With 5 sigils, increases mana regeneration by +5 MP/s<br/>With 10 sigils, increases magic critical strike chance by 10% and all magic attacks inflict [[Moon Burnt]]<br/>Running out of mana or using a mana potion shatters all sigils<br/>Upon shattering a sigil, no new sigils can appear for 5 seconds<br/>Sigils are transparent and silent if visibility is disabled}}
 | sell = {{value|0|22}}
 | rare = 11
 | stack = 1
@@ -24,6 +24,9 @@ If the player utilizes a stealth strike and hits an enemy with this covering equ
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 
 {{-}}
 {{PureLuminite}}

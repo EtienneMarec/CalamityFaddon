@@ -4,7 +4,7 @@
 | rare = 3
 | stack = 1
 | sell = {{value|0|0|80}}
-| tooltip = Allows you to fall faster in liquids
+| tooltip = {{mode|Allows you to fall faster in liquids|<br/>Hold DOWN to increase your maximum fall speed, even in water<br/>Upon hitting the ground, a shockwave is created at your feet<br/>The shockwave scales in both damage and size the longer you fall for<br/>Negates fall damage}}
 }}
 {{distinguish|Iron Greaves|a piece of [[Iron armor]]}}
 
@@ -15,6 +15,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *This item can also be obtained from the [[Abyssal Crate]] after either [[The Slime God]] or [[Wall of Flesh]] have been defeated.
 
 == Trivia ==

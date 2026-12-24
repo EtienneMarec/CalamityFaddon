@@ -1,7 +1,7 @@
 {{item infobox
 | type = Grab bag
 | tags = Fished
-| tooltip = The horns lay a curse on those who touch it<br/>Right click to extract essence
+| tooltip = {{mode|The horns lay a curse on those who touch it<br/>Right click to extract essence|<br/>'Caught in the Brimstone Crag'}}
 | rare = 2
 | stack = 9999
 | sell = {{value|0|0|10}}

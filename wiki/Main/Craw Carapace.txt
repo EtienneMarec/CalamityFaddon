@@ -3,7 +3,7 @@
 | type = Covering
 | type2 = Crafting material
 | defense = 3
-| tooltip = 5% increased damage reduction<br/>Enemies take damage when they touch you
+| tooltip = {{mode|5% increased damage reduction<br/>Enemies take damage when they touch you|<br/>7% increased damage<br/>Attackers take damage and are inflicted with Crumbling}}
 | rare = 1
 | sell = {{value|0|0|20}}
 | stack = 1
@@ -22,6 +22,7 @@ The '''Craw Carapace''' is a [[Pre-Hardmode]] [[covering]] dropped by [[Crawdad]
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the covering has the effects of the Calamity Mod, given by its Calamity++ tooltip.
 *Some worlds may never spawn [[Crawdad]]s, due to the unique spawn mechanic they share with [[Salamander]]s and [[Giant Shelly|Giant Shellies]], making this item unobtainable there. However, one can still find the [[Giant Shell]] and craft [[The Absorber]] in these worlds.
 *This item stacks with other Thorns effects.
 

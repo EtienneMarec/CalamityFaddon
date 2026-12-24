@@ -39,6 +39,7 @@ namespace CalamityFandom.Common.WikiData
 
         private const string ArcanumKey = "[Astral Arcanum UI Toggle]";
         private const string TeleportKey = "[Astral Teleport]";
+        private const string SandCloakKey = "[Sand Cloak Effect]";
 
         public override bool IsLoadingEnabled(Mod mod) => FandomMode.IsFull;
 
@@ -77,11 +78,16 @@ namespace CalamityFandom.Common.WikiData
             {
                 if (line.Text.Contains("[LEVEL HERE]"))
                     line.Text = line.Text.Replace("[LEVEL HERE]", Main.LocalPlayer.GetModPlayer<AccessoryPlayer>().RaiderCrits.ToString());
-                if (line.Text.Contains(ArcanumKey))
-                    line.Text = line.Text.Replace(ArcanumKey, ArcanumMenu.Toggle.GetAssignedKeys() is { Count: > 0 } keys ? keys[0] : "[NONE]");
-                if (line.Text.Contains(TeleportKey))
-                    line.Text = line.Text.Replace(TeleportKey, Legacy.OldCoveringsPlayer.TeleportKey.GetAssignedKeys() is { Count: > 0 } teleport ? teleport[0] : "[NONE]");
+                ShowKey(line, ArcanumKey, ArcanumMenu.Toggle);
+                ShowKey(line, TeleportKey, OldCoveringsPlayer.TeleportKey);
+                ShowKey(line, SandCloakKey, FullFandomCoverings.SandCloakKey);
             }
+        }
+
+        private static void ShowKey(TooltipLine line, string name, ModKeybind key)
+        {
+            if (line.Text.Contains(name))
+                line.Text = line.Text.Replace(name, key.GetAssignedKeys() is { Count: > 0 } keys ? keys[0] : "[NONE]");
         }
     }
 }
