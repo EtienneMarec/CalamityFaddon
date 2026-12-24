@@ -6,7 +6,4 @@
 | sell = {{value|0|8}}
 }}
 
-it's a job that's a gouda
-
-
-job... pretty scary word isn't it
+The '''Gouda Job''' is an item sold by [[The Big Cheese]] for {{gc|40}} once the [[Boss Rush]] has been defeated. It has no use.

@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Hardened Chitin''' is a Godseeker Mode crafting material.
+'''Hardened Chitin''' is a Godseeker Mode crafting material made from 20 of each of the scales, shells and teeth dropped by sea and desert creatures, up to the [[Reaper Tooth|Reaper Teeth]] of the [[Reaper Shark]]. It is used directly to craft [[Something]], the last step before the [[Essence of Absolute]].
 
 
 == Crafting ==

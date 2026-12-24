@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Seed Bags''' are a [[Hardmode]] Mode crafting material.
+'''Seed Bags''' are a [[Hardmode]] crafting material made from 20 of every herb seed, grass seed and other [[tgc:Seeds|seed]]. Their only use is to craft [[Floral Biomass]]. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]].
 
 
 == Crafting ==

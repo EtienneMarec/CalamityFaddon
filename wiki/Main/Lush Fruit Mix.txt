@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Lush Fruit Mix''' is a [[Hardmode]] crafting material.
+'''Lush Fruit Mix''' is a [[Hardmode]] crafting material made from 20 of every [[tgc:Fruit|fruit]] of Terraria, along with cacti, pumpkins and dye plants. Its only use is to craft [[Floral Biomass]]. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]].
 
 
 == Crafting ==

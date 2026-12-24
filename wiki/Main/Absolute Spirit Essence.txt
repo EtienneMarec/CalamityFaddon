@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Absolute Spirit Essence''' is a Godseeker Mode crafting material.
+'''Absolute Spirit Essence''' is a Godseeker Mode crafting material made from [[Ascendant Spirit Essence]], [[Essence Core]]s and [[Condensed Energy]]. It is used directly to craft [[Something]], the last step before the [[Essence of Absolute]].
 
 
 == Crafting ==

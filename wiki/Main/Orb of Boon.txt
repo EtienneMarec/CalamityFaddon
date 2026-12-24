@@ -6,7 +6,7 @@
 | hardmode = yes
 }}
 
-'''Orbs of Boon''' are [[Hardmode]] [[crafting materials]].
+'''Orbs of Boon''' are [[Hardmode]] [[crafting materials]] which combine the five other orbs with [[Cryonic Bar]]s and [[Lumenyl]]. They are used from the end of [[Hardmode]] to the endgame, up to [[Shadowspec Bar]]s.
 
 == Crafting==
 === Recipe ===

@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Essence Cores''' are a Godseeker Mode crafting material.
+'''Essence Cores''' are a Godseeker Mode crafting material made from [[Soul Flux]], [[Profaned Core]]s and [[Orb of Boon|Orbs of Boon]]. Their only use is to craft [[Absolute Spirit Essence]]. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]].
 
 
 == Crafting ==

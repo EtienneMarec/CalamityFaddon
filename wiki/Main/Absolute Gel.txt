@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Absolute Gel''' is a Godseeker Mode crafting material.
+'''Absolute Gel''' is a Godseeker Mode crafting material made from Clotted Gel and [[Primordial Life]]. It is used directly to craft [[Something]], the last step before the [[Essence of Absolute]]. It cannot be crafted yet: Clotted Gel is not in the mod.
 
 
 == Crafting ==

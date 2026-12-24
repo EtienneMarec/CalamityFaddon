@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Primordial Life''' is a Godseeker Mode crafting material.
+'''Primordial Life''' is a Godseeker Mode crafting material made from 20 of each of the five kinds of biomass. Its only use is to craft [[Absolute Gel]]. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]]. It cannot be crafted yet: the aquatic, alien, insect and visceral biomasses are not in the mod.
 
 
 == Crafting ==

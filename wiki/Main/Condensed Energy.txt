@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Condensed Energy''' is a Godseeker Mode crafting material.
+'''Condensed Energy''' is a Godseeker Mode crafting material made from 20 of each of the materials dropped by the [[Sentinels of the Devourer]] and the [[Polterghast]], along with [[Primordial Light Shard]]s. Its only use is to craft [[Absolute Spirit Essence]]. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]].
 
 
 == Crafting ==

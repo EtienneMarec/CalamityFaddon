@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Herbal Mixture''' is a [[Hardmode]] Mode crafting material.
+'''Herbal Mixture''' is a [[Hardmode]] crafting material made from 20 of every [[tgc:Herbs|herb]], including the [[Flah]]. Its only use is to craft [[Floral Biomass]]. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]].
 
 
 == Crafting ==

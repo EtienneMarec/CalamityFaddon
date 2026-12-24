@@ -8,7 +8,7 @@
 }}
 }}
 
-'''Floral Biomass''' is a Godseeker Mode crafting material.
+'''Floral Biomass''' is a Godseeker Mode crafting material which gathers the plant materials of the game. Its only use is to craft [[Primordial Life]], along with the four other kinds of biomass. It is one of the materials of the long crafting chain that leads to [[Something]] and the [[Essence of Absolute]].
 
 
 == Crafting ==
