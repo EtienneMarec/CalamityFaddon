@@ -109,7 +109,7 @@ def fix_wikitext(text):
         # Dans un tableau, « | {{mode|...}} » est une cellule : elle garde ses deux valeurs
         lines, depth = text.split("\n"), 0
         for i, l in enumerate(lines):
-            start = l.lstrip(": *")
+            start = re.sub(r"^(?:[:*\s]|</?\w+[^<>]*>)+", "", l)  # « </noinclude>{| »
             if start.startswith("{|"):
                 depth += 1
             elif start.startswith("|}") and not start.startswith("|}}"):
