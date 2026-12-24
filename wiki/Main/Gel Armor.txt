@@ -14,7 +14,7 @@
 | vulnerable1 = Fire
 | vulnerable2 = Unholy
 }}
-{{summoned|Baby Slimetype=minion}}
+{{summoned|Baby Slime|type=minion}}
 
 '''Gel armor''' is a craftable [[Pre-Hardmode]] [[Covering]] set made from [[Unpurified Gel]]. It can be upgraded into [[Statigel armor]] once the Slime Gods have been defeated.
 
