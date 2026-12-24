@@ -20,7 +20,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
     /// Wiki: Cosmic Elemental.txt — rare pre-Hardmode cavern enemy that behaves like a Granite Elemental
     /// (goes through walls, curls into a ball when hit in Expert); Confused 3 s on contact; rare swords as loot
     /// (Bone Sword 4%, Starfury 2%, Enchanted Sword 1%, Arkhalis 0.5%).
-    /// TODO: Cosmic Stone and Arcanoid Orb (not in the mod yet; WikiLoot will add them from the infobox).
+    /// Cosmic Stone and Arcanoid Orb: added by WikiLoot from the infobox.
     /// </summary>
     public class CosmicElemental : ModNPC
     {

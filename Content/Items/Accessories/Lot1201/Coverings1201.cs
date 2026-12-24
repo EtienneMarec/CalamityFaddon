@@ -77,7 +77,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Wiki: Jewel Core.txt (historical content) — 20% chance of Evercold 3 s on each attack. Dropped by the Esserwyrm (TODO).</summary>
+    /// <summary>Wiki: Jewel Core.txt (historical content) — 20% chance of Evercold 3 s on each attack. Dropped by the Esserwyrm.</summary>
     public class JewelCore : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

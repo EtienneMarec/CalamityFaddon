@@ -7,7 +7,6 @@ namespace CalamityFandom.Content.Items.Accessories
     /// <summary>
     /// Wiki: Icicle Ring.txt — life drops by 15 HP/s down to a third of max life (rounded up); in exchange,
     /// spells no longer cost mana and magic deals 50% more damage. Dropped at 1% by Frost Imps.
-    /// TODO: Frost Imp (invented enemy, not created yet): the ring has no source yet.
     /// </summary>
     public class IcicleRing : ModItem
     {

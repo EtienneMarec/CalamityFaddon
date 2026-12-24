@@ -16,7 +16,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Batch of 30/11 (4): wiki tools. Missing sources (TODO): Umbrus (Umbren Sprayer).
+// Batch of 30/11 (4): wiki tools.
 
 namespace CalamityFandom.Content.Items.Tools.Lot1130
 {
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
     /// <summary>
     /// Wiki: Umbren Sprayer.txt — jet of chaos mist (40 blocks, very fast, through blocks and enemies) that does not
     /// hurt: any NPC hit (enemy, critter, town NPC, boss) vanishes in purple smoke, with no loot, and a boss
-    /// is not counted as defeated. No ammo or mana. Dropped by Umbrus (TODO).
+    /// is not counted as defeated. No ammo or mana. Dropped by Umbrus.
     /// </summary>
     public class UmbrenSprayer : ModItem
     {

@@ -221,4 +221,4 @@ All other attacks are removed and Olistene only uses two attacks:
 == Notes ==
 * The [[Taming]] method of Olistene, which the Taming page does not give, is to stay inside a closed room (valid housing) in Caelus for 45 seconds in total while she is alive, without hurting her.
 * The minions of the Light Portal are simple: Light Pods fly like Demon Eyes, Light Floaters keep their distance and shoot light spears, and Light Clusters charge at the player.
-* {{Todo|1=The [[Radiant Paladin]] does not move in yet, and the trophy and lore item are not in the game.}}
+* {{Todo|1=The [[Radiant Paladin]] does not move in yet, and the lore item is not in the game.}}

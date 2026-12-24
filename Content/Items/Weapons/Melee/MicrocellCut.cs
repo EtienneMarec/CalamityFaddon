@@ -13,8 +13,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     /// Disease (decision of 30/10): each enemy killed releases 3 homing stars at 75% damage that inflict
     /// Ancient Astral Blight 4 s. Shortflurry: one astral star per hit (data from the Shortstrike page).
     /// Wiki values: 1222 damage, use 4, knockback 5.5, velocity 9, rarity C4, sells for 5 platinum.
-    /// Wiki recipe: 10 Lethal Disease Canister + Disease at the Aquatic Hypercomputer (invented station, not
-    /// created yet: TODO, the recipe will apply by itself once the station and the ingredient exist).
+    /// Wiki recipe: 10 Lethal Disease Canister + Disease at the Aquatic Hypercomputer (invented
+    /// station).
     /// </summary>
     public class MicrocellCut : ModItem
     {

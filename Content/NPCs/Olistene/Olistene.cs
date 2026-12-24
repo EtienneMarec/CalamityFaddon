@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
     /// Rev.: the portal shoots Light Bolts, two Lightning Orbs. Loot: WikiLoot (infobox).
     /// [choix] Speed, rate and range values; portal minions (Light Pod, Light Floater, Light Cluster) made
     /// simple; "Light Cluster" ("Worm AI"): a ball that rushes, no body; placeholder sprites except Olistene and the altar
-    /// (tools/gen_olistene_assets.py). TODO: Radiant Paladin (town NPC with no page), trophy, lore item.
+    /// (tools/gen_olistene_assets.py). TODO: Radiant Paladin (town NPC with no page), lore item.
     /// Taming [choix, to be validated] (missing from the Taming page): "guardian" of Caelus: stay 45 cumulative s in a closed
     /// room (valid housing) of Caelus during the fight, without hurting her.
     /// </summary>

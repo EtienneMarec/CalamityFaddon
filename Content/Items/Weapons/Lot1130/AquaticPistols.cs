@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Vector2? HoldoutOffset() => new Vector2(-2f, 0f);
     }
 
-    /// <summary>Wiki: Shattered Pistol.txt — seashatter bullet that bursts into 6 after ~8 blocks; Suffocation and Wet 2 s. Dropped by The Forbidden Lantern (5%, TODO with the boss).</summary>
+    /// <summary>Wiki: Shattered Pistol.txt — seashatter bullet that bursts into 6 after ~8 blocks; Suffocation and Wet 2 s. Dropped by The Forbidden Lantern (5%).</summary>
     public class ShatteredPistol : ShatterPistol<SeashatterBullet>
     {
         protected override void Stats()
@@ -439,7 +439,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     /// <summary>
     /// Wiki: Incandescent Nox.txt — non-consumable spy javelin: Vaporfied 2.5 s. Stealth strike: on contact with an
     /// enemy or a block, it drops lasting embers that inflict Holy Flames 1.5 s. Dropped by Aetherial Guardian,
-    /// Olistene (TODO with the boss). [choix] 5 embers at 30% damage, 3 s.
+    /// Olistene. [choix] 5 embers at 30% damage, 3 s.
     /// </summary>
     public class IncandescentNox : ModItem
     {

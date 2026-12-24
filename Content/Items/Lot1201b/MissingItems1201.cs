@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
     /// Wiki: Regeterrence.txt — Revengeance covering: doubles life, half of which becomes soul cartridges; a hit
     /// taken opens a cartridge (reduced damage, bloody fireballs); the "Destroy" key crushes one (stronger balls,
     /// more stealth); 20 s to repair a crushed cartridge. Balls: Abyssal Flames and Vulnerability Hex 5 s.
-    /// Dropped by the Hemogoblin Shark and the Blood Eel (20% in Revengeance, TODO: missing).
+    /// Dropped by the Hemogoblin Shark and the Blood Eel (20% in Revengeance).
     /// [choix] 4 cartridges each worth one eighth of the doubled life (so max life stays the same, plus 4 buffers);
     /// an open cartridge halves the hit and also repairs in 20 s; 4 balls (8 at 200% when crushing) at 300 +
     /// 50% of the hit; crushing gives back 25% stealth.

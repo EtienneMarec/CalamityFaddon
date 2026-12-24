@@ -12,7 +12,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Batch of 01/12 (6): Star Flare, Helios Partisan, Deicide. Missing source: the Starborn Princess (Star Flare, TODO).
+// Batch of 01/12 (6): Star Flare, Helios Partisan, Deicide. Star Flare: dropped by the Starborn Princess.
 // "Embers of Duality" = Calamity's God Slayer Inferno (decision of the BH batch, section 11).
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
@@ -20,7 +20,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     /// <summary>
     /// Wiki: Star Flare.txt — Epilogue yoyo (range 50, infinite duration) that constantly releases fast celestial heads
     /// that home on enemies through blocks: 200,000% of the yoyo's damage, always critical; Holy Flames and God
-    /// Slayer Inferno 2 s, Embers of Duality 6 s. Dropped by the Starborn Princess after Umbrus (TODO). [choix] One head every
+    /// Slayer Inferno 2 s, Embers of Duality 6 s. Dropped by the Starborn Princess after Umbrus. [choix] One head every
     /// 20 frames.
     /// </summary>
     public class StarFlare : ModItem

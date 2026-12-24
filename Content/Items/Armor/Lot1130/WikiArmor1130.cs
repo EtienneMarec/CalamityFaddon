@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Entropic
 
     /// <summary>
-    /// Wiki: Entropic Armor.txt — multiclass, after Umbrus (who drops a piece, 50%: TODO with the boss). Skull 30
+    /// Wiki: Entropic Armor.txt — multiclass, after Umbrus (who drops a piece, 50%). Skull 30
     /// defense, +40% damage, +140 HP and mana; Tunic 20, +20%, +60 HP and mana, 40% chance not to consume
     /// ammo, mana or spy weapons; Boots 30, +60% speed, 40% likewise. Set: +80% damage and speed,
     /// all attacks inflict Umbric Fumes (the wiki's "Umbrus Fumes"). [technique] The saved mana is a 40% cost

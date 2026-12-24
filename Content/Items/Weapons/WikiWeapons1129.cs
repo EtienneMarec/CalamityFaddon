@@ -16,9 +16,9 @@ using Terraria.ModLoader;
 using Terraria.Utilities;
 
 // Batch BG (29/11): 18 wiki weapons with a short page (infobox values, behaviours from the prose).
-// Sources not yet in the game (TODO with them): the Collector and its Blueprints (Hand Hook, Wrenching whip,
-// Wrecking Ball, Flint), The General (Winter Breeze, Christmas Carol), the Wet Rat (The Watered Pew Pew), the Sloome
-// (Elusive Feather), The Wall of Bronze (A M S), XP-00 Hypnos (Neuraze), Sodis (Reactor Accelerator).
+// Sources: the Collector and its Blueprints (Hand Hook, Wrenching whip, Wrecking Ball, Flint), The General (Winter
+// Breeze, Christmas Carol), the Wet Rat (The Watered Pew Pew), the Sloome (Elusive Feather), The Wall of Bronze (A M S),
+// XP-00 Hypnos (Neuraze). TODO: Sodis (Reactor Accelerator), not in the game yet.
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {

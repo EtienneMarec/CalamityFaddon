@@ -328,7 +328,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     /// <summary>
     /// Wiki: Wulfrum Shock Cutter.txt — bursts of 3 cutters affected by gravity, without piercing; right click held: the
     /// cutters in flight come back; stealth strike: glowing cutters, faster, that hit twice (80% each).
-    /// TODO: loot of The Inventors (boss invented by the wiki, not in the mod yet).
+    /// Loot of The Inventors.
     /// </summary>
     public class WulfrumShockCutter : RogueWeapon
     {

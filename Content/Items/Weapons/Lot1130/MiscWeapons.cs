@@ -16,9 +16,9 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.Utilities;
 
-// Batch of 30/11 (continued): wiki weapons whose source does not exist yet (Cheat Sheet; TODO with them): Pandora, the
-// Hypnotized Witch (Mambel-Jambo), the Snowman (Midas' Handshake, Hailstorm), the Wulfrum Megamechwyrm (Electrical
-// Discharge), Purgatory Arbiter, Umbrus (Noxcalibur), XB-10 Nortazzo (Exo Dragonblade).
+// Batch of 30/11 (continued): wiki weapons. Sources: Pandora, the Hypnotized Witch (Mambel-Jambo), the Snowman
+// (Midas' Handshake, Hailstorm), Purgatory Arbiter, Umbrus (Noxcalibur). Not in the game yet (Cheat Sheet; TODO with them):
+// the Wulfrum Megamechwyrm (Electrical Discharge), XB-10 Nortazzo (Exo Dragonblade).
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     /// <summary>
     /// Wiki: Midas_ Handshake.txt — coin submachine gun (like the Coin Gun: coin damage x3), very fast and
     /// inaccurate; 95% chance not to consume a coin; enemies hit get Midas (more coins on death)
-    /// and drop a purely visual spray of coins; no modifier. Sold for 100,000 Chips by the Snowman (TODO).
+    /// and drop a purely visual spray of coins; no modifier. Sold for 100,000 Chips by the Snowman.
     /// </summary>
     public class MidasHandshake : ModItem
     {
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     /// <summary>
     /// Wiki: Hailstorm.txt — snowball rifle that charges while fire is held: under 3 s, small fast
     /// ball (100); 3 to 7 s, medium ball (250, big recoil); over 7 s, large ball (500) that rolls on the ground and
-    /// pierces 10 enemies. Sold by the Snowman (TODO).
+    /// pierces 10 enemies. Sold by the Snowman.
     /// </summary>
     public class Hailstorm : ModItem
     {

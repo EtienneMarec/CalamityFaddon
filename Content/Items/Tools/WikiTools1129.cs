@@ -17,7 +17,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Batch BJ (29/11): wiki tools. Sources not in the game yet (TODO with them): Exodygen (Gem of Exodygen), the
+// Batch BJ (29/11): wiki tools. Sources not in the game yet (TODO with them): the
 // "Mucormycotic" Plaguebringer Goliath (Psy Rod), Stiriatic Ore (which the Abysscent Pickaxe is for mining).
 
 namespace CalamityFandom.Content.Items.Tools

@@ -12,7 +12,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Batch of 30/11: Goozma's weapons (wiki pages). Goozma does not exist yet: Cheat Sheet (TODO: its loot). They
+// Batch of 30/11: Goozma's weapons (wiki pages). Dropped by Goozma. They
 // change after Supreme Calamitas ("Pre-SCal" / "Post-SCal" tooltips of the pages), except the Tiny Planet.
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130

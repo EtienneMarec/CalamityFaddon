@@ -13,7 +13,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
     /// Multiple harpoons (Dualpoon, Triploon): N parallel harpoons that travel a little way then return to the player, with no
-    /// gravity or visible chain (Trivia; [validé] on 30/11, 2nd feedback, in both modes). TODO: the Agent (invented wiki NPC)
+    /// gravity or visible chain (Trivia; [validé] on 30/11, 2nd feedback, in both modes). The Agent (invented wiki NPC)
     /// also gives them.
     /// </summary>
     public abstract class MultiHarpoon : ModItem

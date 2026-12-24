@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
 // Batch of 30/11 (21): Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quadlens Staff, Vitreomance.
-// Missing sources: XP-00 Hypnos (Planetarium), Pandora, the Hypnotized Witch (Corrupt Hypno Flute): TODO with them.
+// Sources: XP-00 Hypnos (Planetarium), Pandora, the Hypnotized Witch (Corrupt Hypno Flute).
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     /// Wiki: Planetarium.txt — wand: burst of lasers going straight up (they pierce enemies above the
     /// player); once out of the top of the screen, each picks a random enemy (the boss if one is on screen) and
     /// comes back down from the top of the screen above it until it hits, then explodes (3-block radius). Vaporfied, Holy Flames,
-    /// Brimstone Flames: 25% each, 1.5 s. Dropped by XP-00 Hypnos (25%, TODO).
+    /// Brimstone Flames: 25% each, 1.5 s. Dropped by XP-00 Hypnos (25%).
     /// [choix] 6° spread between lasers; without a target, the laser disappears.
     /// </summary>
     public class Planetarium : ModItem
@@ -283,7 +283,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     /// Wiki: Corrupt Hypno Flute.txt — red notes that bounce and pierce everything for 5 s; Corrupt Hypnotization
     /// 7 s (60 HP/s). An enemy killed under this debuff comes back as a hypnotized ghost: same AI, 75% of the weapon's
     /// base damage, slower, takes no more damage and dies after 80 s. Bosses, mini-bosses and Godseeker Mode enemies
-    /// immune. Dropped by Pandora, the Hypnotized Witch (TODO).
+    /// immune. Dropped by Pandora, the Hypnotized Witch.
     /// [choix] "Godseeker Mode enemy" = more than 5000 base HP; the ghost hits the enemies it touches (once
     /// per 20 frames) and its projectiles become friendly; 40% slower; no loot.
     /// </summary>

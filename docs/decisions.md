@@ -8473,3 +8473,8 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
   wiki), Lightly Weathered Waxed Copper Brick. **[choix]** Texture provisoire tirée de l'icône : barre = icône réduite, minerai = pierre avec des éclats, brique = rangs.
 - Pioche des pages : 200 (Aegisalt, Ferozium, Violium), 210 (Antlion). Toujours pas générés dans le monde (aucune page ne le dit).
 - **[choix]** Cheese reste une nourriture (un objet mangé ne se pose pas) ; Greedy Chest garde son usage (posé sur un coffre) ; Q.C.S.T.T. se lance depuis l'inventaire.
+
+### Bandeau « partly done » (24/12)
+
+- **[technique]** 14 pages étaient encore marquées « en partie faites » à cause d'un `TODO` périmé dans le commentaire de leur classe (sources arrivées depuis : Umbrus, Pandora,
+  XP-00 Hypnos, Snowman, Starborn Princess, Inventors, Olistene, Esserwyrm, Frost Imp...). `TODO` retirés. Règle : en ajoutant un boss ou un PNJ, chercher son nom dans les `TODO`.

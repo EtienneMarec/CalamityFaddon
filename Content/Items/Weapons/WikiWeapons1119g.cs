@@ -14,9 +14,8 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Batch J (19/11): weapons invented by the wiki, sprites and values from the pages. Several drop from invented bosses not yet
-// done (Acidsighter, Ceasing Void, Sigmund, Grand Thunder Cnidrion, XB-10 Nortazzo) or are bought from the Collector (NPC not
-// done yet): TODO with them.
+// Batch J (19/11): weapons invented by the wiki, sprites and values from the pages. Most drop from invented bosses
+// (Acidsighter, Ceasing Void, Sigmund, Grand Thunder Cnidrion) or are sold by the Collector. TODO: XB-10 Nortazzo.
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
