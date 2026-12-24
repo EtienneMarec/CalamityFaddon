@@ -49,7 +49,8 @@
   "Status.Death.AbyssDrown3": "{0} is food for the Wyrms.",
   "Status.Death.Nightwither": "{0} was incinerated by lunar rays.",
   "Status.Death.BloodBoiler1": "{0} suffered from severe anemia.",
-  "Status.Death.Goldfish": "{0} was once again impaled by a Goldfish."
+  "Status.Death.Goldfish": "{0} was once again impaled by a Goldfish.",
+  "BossChecklistIntegration.Ravager.DespawnMessage": "[c/B22222:The automaton of misshapen victims went looking for the true perpetrator.]"
  },
  "devourerHead": [
   "A fatal mistake!",

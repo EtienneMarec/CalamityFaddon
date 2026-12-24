@@ -319,11 +319,11 @@ The following messages will only appear if the [https://forums.terraria.org/inde
 |-
 | ''"The Giant Clam returns hiding in its grotto."'' || Giant Clam || {{color|#7FFFD4 ●|#7FFFD4}}
 |-
-| ''"The mycelium crab has lost interest."'' || Crabulon || {{color|#6495ED ●|#6495ED}}
+| ''"The mycelium crab has gotten too crabby to fight."'' || Crabulon || {{color|#6495ED ●|#6495ED}}
 |-
 | ''"The acidic eye swims back into the seas."'' || Acidsighter || {{color|#8BB039 ●|#8BB039}}
 |-
-| ''"The corrupted colony began searching for a new breeding ground."'' || The Hive Mind || {{color|#9400D3 ●|#9400D3}}
+| ''"The Filthy Mind has decided not to die today."'' || The Hive Mind || {{color|#9400D3 ●|#9400D3}}
 |-
 | ''"The parasitic hive began searching for a new host."'' || The Perforators || {{color|#DC143C ●|#DC143C}}
 |-
@@ -349,15 +349,15 @@ The following messages will only appear if the [https://forums.terraria.org/inde
 |-
 | ''"Astrum Aureus’ program has been executed. Initiate recall."'' || Astrum Aureus || {{color|#FFD700 ●|#FFD700}}
 |-
-| ''"HOSTILE SPECIMENS TERMINATED. INITIATE RECALL TO HOME BASE."'' || The Plaguebringer Goliath || {{color|#00FF00 ●|#00FF00}}
+| ''"PLAGUE HAS BEEN BROUGHT TO HOSTILE SPECIMENS. RETURNING TO HOME BASE."'' || The Plaguebringer Goliath || {{color|#00FF00 ●|#00FF00}}
 |-
 | ''"The automaton of misshapen victims went looking for the true perpetrator."'' || Ravager || {{color|#B22222 ●|#B22222}}
 |-
 | ''"The infected deity retreats to the heavens."'' || Astral Deus || {{color|#FFD700 ●|#FFD700}}
 |-
-| ''"The tyranny abomination has smited every player."'' || Yharim Worm || {{color|#E0A35A ●|#E0A35A}}
+| ''"The writhing, wiggling abomination of the Tyrant has smote every player."'' || Yharim Worm || {{color|#E0A35A ●|#E0A35A}}
 |-
-| ''"The guardians must protect their goddess at all costs."'' || Profaned Guardians || {{color|#FFA500 ●|#FFA500}}
+| ''"The Profaned Guardians continue to guard the Proflames."'' || Profaned Guardians || {{color|#FFA500 ●|#FFA500}}
 |-
 | ''"The failed experiment returns into its reproductive routine."'' || The Dragonfolly || {{color|#FFD700 ●|#FFD700}}
 |-
@@ -373,15 +373,17 @@ The following messages will only appear if the [https://forums.terraria.org/inde
 |-
 | ''"The old duke disappears amidst the acidic downpour."'' || The Old Duke || {{color|#F0E68C ●|#F0E68C}}
 |-
-| ''"The Devourer of Gods has slain everyone and feasted on their essence."'' || The Devourer of Gods || {{color|#00FFFF ●|#00FFFF}}
+| ''"The Devourer of Gods eat the meat."'' || The Devourer of Gods || {{color|#00FFFF ●|#00FFFF}}
 |-
 | ''"The harbingers of goodgement day return to their creator."'' || Horseslimes of the Goopocalypse {{dei}} || {{color|#4866DA ●|#4866DA}}
 |-
-| ''"Yharon found you too weak to stay near your gravestone."'' || Jungle Dragon, Yharon || {{color|#FFA500 ●|#FFA500}}
+| ''"What a shame, at least the master will be pleased to hear of this."'' || Jungle Dragon, Yharon || {{color|#FFA500 ●|#FFA500}}
 |-
 | ''"The titanic machine continues its endless journey through Hell."'' || Wall of Bronze || {{color|#640484 ●|#640484}}
 |-
-| ''"An imperfection after all... what a shame."'' || The Fabricational Quartet, Hypnos, Losbaf || {{color|#7FFFD4 ●|#7FFFD4}}
+| ''"Nothing can beat the power of my gaming chair."'' || The Fabricational Quartet || {{color|#7FFFD4 ●|#7FFFD4}}
+|-
+| ''"An imperfection after all... what a shame."'' || Hypnos, Losbaf || {{color|#7FFFD4 ●|#7FFFD4}}
 |-
 | ''"Please don't waste my time."'' || Supreme Calamitas || {{color|#FFA500 ●|#FFA500}}
 |-
