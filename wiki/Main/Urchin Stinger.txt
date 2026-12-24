@@ -39,6 +39,7 @@ Performing a [[stealth strike]] with Urchin Stingers will cause the next stinger
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Despite resembling a [[tgc:Darts|Dart]], the stingers behave more like knives.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].

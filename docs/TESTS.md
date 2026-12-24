@@ -3600,6 +3600,14 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
       boss mécaniques).
 - [ ] Archmage : vend la Warmth Potion et la Coldheart Icicle ; ses pylônes sont toujours en vente quand il est heureux.
 
+## 312. Piles d'armes de lancer
+
+- [ ] Full Fandom : `/wikigive Cobalt Kunai, Rot Ball, Feather Knife, Titanium Shuriken`. Chaque lancer en consomme un ; environ un sur deux
+      retombe au sol et se ramasse.
+- [ ] Full Fandom : un Cobalt Bar donne 100 Cobalt Kunai en une seule pile.
+- [ ] Calamity++ : un Cobalt Kunai se fabrique à l'unité (10 Cobalt Bar) et ne s'épuise pas.
+- [ ] Delicious Meat : s'empile dans les deux modes ; en Full Fandom, elle est mangée et donne 2 h de buff.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

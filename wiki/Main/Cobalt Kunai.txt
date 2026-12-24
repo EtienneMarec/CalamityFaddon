@@ -26,6 +26,9 @@ Performing a [[stealth strike]] with a Cobalt Kunai causes three homing cobalt e
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Cobalt Bar]] at an [[Iron Anvil]] or [[Lead Anvil]].
+
 {{Master Template Weapons
 |show-main = yes
 |show-rogue = yes

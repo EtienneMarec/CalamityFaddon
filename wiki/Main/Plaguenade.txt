@@ -35,6 +35,7 @@ Performing a [[stealth strike]] with Plaguenades causes the resulting grenade to
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 100 [[Beenade]], 15 [[Plague Cell Canister]] at a [[Mythril Anvil]] or [[Orichalcum Anvil]].
 *[[Astral Deus]] takes only 25% damage from Plaguenades.
 
 == Trivia ==

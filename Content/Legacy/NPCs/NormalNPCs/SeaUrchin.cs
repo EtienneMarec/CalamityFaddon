@@ -72,7 +72,8 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
             return SpawnCondition.OceanMonster.Chance * 0.2f;
         }
 
-        public override void ModifyNPCLoot(NPCLoot npcLoot) => npcLoot.Add(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(ModContent.ItemType<UrchinStinger>(), 1, 15, 25));
+        public override void ModifyNPCLoot(NPCLoot npcLoot) => npcLoot.Add(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(ModContent.ItemType<UrchinStinger>(), 1,
+            Common.WikiData.PageStacks.Quantity(ModContent.ItemType<UrchinStinger>(), 15), Common.WikiData.PageStacks.Quantity(ModContent.ItemType<UrchinStinger>(), 25)));
 
         public override void HitEffect(NPC.HitInfo hit)
         {

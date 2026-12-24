@@ -31,6 +31,7 @@ Performing a [[stealth strike]] with Fantasy Talismans causes the resulting tali
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Solar Veil]], 10 [[Silk]], 5 [[Ectoplasm]] at a [[Mythril Anvil]] or [[Orichalcum Anvil]].
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 

@@ -39,6 +39,7 @@ Performing a [[stealth strike]] with Rot Balls causes a Shaderain cloud to spawn
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{-}}
 {{Rotten Matter}}

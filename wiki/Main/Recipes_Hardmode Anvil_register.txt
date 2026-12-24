@@ -622,6 +622,13 @@
 }}<!--
 -->{{recipes/register
 | station = Mythril Anvil
+| result = Fantasy Talisman | amount = 100
+| Solar Veil | 2
+| Silk | 1
+| Ectoplasm | 1
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
 | result = Crystal Piercer | amount = 100
 | Cryonic Bar | 1
 }}<!--

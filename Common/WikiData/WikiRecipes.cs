@@ -307,7 +307,10 @@ namespace CalamityFandom.Common.WikiData
                 return null; // item from another mod
             quiet = vanilla;
 
-            var resolved = new Resolved { Result = result, Amount = Math.Max(1, recipe.Amount), Page = recipe.Page, Vanilla = vanilla };
+            // Weapon made by the stack on the wiki, but single and reusable in Calamity++: Calamity's own recipe stays
+            if (recipe.Amount > 1 && PageStacks.IsSingle(result) && Main.recipe.Any(r => r.Mod is CalamityMod.CalamityMod && r.createItem.type == result))
+                return null;
+            var resolved = new Resolved { Result = result, Amount = PageStacks.Quantity(result, Math.Max(1, recipe.Amount)), Page = recipe.Page, Vanilla = vanilla };
             bool ok = true;
             foreach (var ingredient in recipe.Ingredients)
             {
@@ -324,7 +327,7 @@ namespace CalamityFandom.Common.WikiData
                     int type = ResolveItem(n);
                     if (type > 0 && !PlusOnlyInFull(type))
                     {
-                        resolved.Ingredients.Add((new HashSet<int> { type }, -1, ingredient.Stack));
+                        resolved.Ingredients.Add((new HashSet<int> { type }, -1, PageStacks.Quantity(type, ingredient.Stack)));
                         continue;
                     }
                     if (groupsByText.TryGetValue(n, out int groupId)
@@ -343,7 +346,8 @@ namespace CalamityFandom.Common.WikiData
                     string key = string.Join("/", ingredient.Items.Select(Normalize));
                     if (groupsByText.TryGetValue(key, out int groupId))
                     {
-                        resolved.Ingredients.Add((RecipeGroup.recipeGroups[groupId].ValidItems.ToHashSet(), groupId, ingredient.Stack));
+                        var valid = RecipeGroup.recipeGroups[groupId].ValidItems.ToHashSet();
+                        resolved.Ingredients.Add((valid, groupId, PageStacks.Quantity(valid.First(), ingredient.Stack)));
                         continue;
                     }
                     foreach (string alt in ingredient.Items.Where(a => ResolveItem(a) <= 0))

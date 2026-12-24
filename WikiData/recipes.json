@@ -46433,6 +46433,34 @@
    "page": "Recipes_Hardmode Anvil_register.txt"
   },
   {
+   "result": "Fantasy Talisman",
+   "amount": 100,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Solar Veil"
+     ],
+     "stack": 2
+    },
+    {
+     "items": [
+      "Silk"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Ectoplasm"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
    "result": "Crystal Piercer",
    "amount": 100,
    "stations": [
@@ -69517,6 +69545,34 @@
     }
    ],
    "page": "Recipes_Solidifier_register.txt"
+  },
+  {
+   "result": "Gel Dart",
+   "amount": 333,
+   "stations": [
+    "Static Refiner"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Purified Gel"
+     ],
+     "stack": 2
+    },
+    {
+     "items": [
+      "Gel"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Hellstone Bar"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Static Refiner_register.txt"
   },
   {
    "result": "Gel Sword",

@@ -30,6 +30,9 @@ In Calamity++, the javelin sticks into enemies and tiles and opens a rift nearby
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 18 [[Meld Blob]] at an [[Ancient Manipulator]].
+
 == Trivia ==
 *This item was previously known as the "Xeroc Pitchfork".
 

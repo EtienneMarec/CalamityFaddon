@@ -48,6 +48,9 @@ In Calamity++, it is instead a high-tech explosive that does not explode. Direct
 {{recipes|ingredient={{PAGENAME}}}}
 
 
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever.
+
 {{-}}
 {{Master Template Weapons
 | show-main = yes

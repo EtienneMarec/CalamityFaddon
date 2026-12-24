@@ -28,6 +28,7 @@ Performing a [[stealth strike]] with Titanium Shurikens causes the shuriken to b
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Titanium Bar]] at a [[Mythril Anvil]] or [[Orichalcum Anvil]].
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{Master Template Weapons
 | show-main = yes

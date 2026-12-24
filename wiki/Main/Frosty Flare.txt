@@ -36,6 +36,7 @@ Performing a [[stealth strike]] with a Frosty Flare will make the weapon deal 90
 {{Modifier|none}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Contrary to their name and appearance, they cannot be used as [[ammo]] for the [[Flare Gun]]. This is referenced in its tooltip.
 *Unlike ordinary flares, Frosty Flares disappear upon impacting blocks and do not stick to them.

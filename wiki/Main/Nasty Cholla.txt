@@ -26,6 +26,9 @@ Performing a [[stealth strike]] with Nasty Chollas will cause five cactus balls 
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 8 [[Cactus]] at a [[Work Bench]].
+
 == Trivia ==
 *"Cholla" is the common name of the [[wikipedia:Cylindropuntia|Cylindropuntia]] genus of cactus.
 {{-}}

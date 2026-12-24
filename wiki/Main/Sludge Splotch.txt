@@ -34,6 +34,7 @@ Performing a [[stealth strike]] with a Sludge Splotch causes the resulting ball 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 50 [[Blighted Gel]], 8 [[Shadow Scale]], by hand.
 *The slowing effect belongs to the [[Fandom Accuracy|Full Fandom]] mode: enemies other than bosses lose half of their horizontal speed. In Calamity++, the sludge only covers enemies in slime.
 
 {{-}}

@@ -5,6 +5,13 @@
 -->
 {{recipes/register
 | station = Static Refiner
+| result = Gel Dart | amount = 333
+| Purified Gel | 2
+| Gel | 6
+| Hellstone Bar | 1
+}}<!--
+-->{{recipes/register
+| station = Static Refiner
 | result = Gel Sword | amount = 1
 | Purified Gel | 12
 | Gel | 30

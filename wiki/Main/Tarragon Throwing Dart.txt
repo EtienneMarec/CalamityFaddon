@@ -26,6 +26,9 @@ Performing a [[stealth strike]] with Tarragon Throwing Darts causes a circle of 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 12 [[Tarragon Bar]] at a [[Mythril Anvil]] or [[Orichalcum Anvil]].
+
 {{-}}
 {{Uelibloom}}
 {{Master Template Weapons

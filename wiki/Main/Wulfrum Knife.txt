@@ -35,6 +35,9 @@ Performing a [[stealth strike]] with Wulfrum Knives causes the resulting knife t
 == Tips ==
 *It serves as an early rogue weapon easier to obtain than options such as the [[Seashell Boomerang]].
 
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Wulfrum Bar]] at an [[Iron Anvil]] or [[Lead Anvil]].
+
 {{Wulfrum}}
 {{Master Template Weapons
 |show-main = yes

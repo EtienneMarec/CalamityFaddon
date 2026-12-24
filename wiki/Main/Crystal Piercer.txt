@@ -33,6 +33,9 @@ Performing a [[stealth strike]] with Crystal Piercer causes the resulting javeli
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 12 [[Cryonic Bar]] at a [[Mythril Anvil]] or [[Orichalcum Anvil]].
+
 {{Cryonic}}
 {{Master Template Weapons
 |show-main = yes

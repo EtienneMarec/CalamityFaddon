@@ -2841,8 +2841,8 @@ namespace CalamityFandom.Common.Debug
                 "notre Night's Gaze masquée hors Full Fandom");
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Bleached Angling Kit")), "l'Aquatic Scourge lâche le Bleached Angling Kit");
             int grenade = WikiRecipes.ResolveItem("Shock Grenade");
-            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == grenade && r.createItem.stack == 100),
-                "Shock Grenade : recette du wiki (100 grenades)");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == grenade && r.createItem.stack == (FandomMode.IsFull ? 100 : 1)),
+                "Shock Grenade : recette du wiki (100 grenades, une seule, réutilisable, en Calamity++)");
             Expect(!WikiLoot.MissingItems.ContainsKey("Calamitas Mask"), "Calamitas Mask = Calamitas Clone Mask (alias du butin)");
             // Abyss Bar: "note=(Post-Golem)" invisible on the wiki, so no condition (decision of 22/10)
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith(Lang.GetItemNameValue(WikiRecipes.ResolveItem("Abyss Bar")) + " 3-8")),

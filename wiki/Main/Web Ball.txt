@@ -27,6 +27,9 @@ Performing a [[stealth strike]] with Web Balls causes the next ball thrown to in
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 30 [[Cobweb]], by hand.
+
 {{-}}
 {{Master Template Weapons
 | show-main = yes

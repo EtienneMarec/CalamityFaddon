@@ -21,6 +21,9 @@ This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*In Calamity++, it keeps the recipe of the Calamity Mod: 10 [[Wulfrum Bar]] at an [[Iron Anvil]] or [[Lead Anvil]].
+
 {{-}}
 {{Master Template Consumables
 | show-main = yes

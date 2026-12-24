@@ -35,6 +35,7 @@ Performing a [[stealth strike]] with Infernal Krises will cause the next dagger 
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Hellstone Bar]], 10 [[Ash Wood]] at an [[Iron Anvil]] or [[Lead Anvil]].
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==

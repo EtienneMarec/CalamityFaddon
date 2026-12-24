@@ -245,6 +245,7 @@ namespace CalamityFandom.Common.WikiData
         // After the recipes: translated names are available and the loot database is filled
         public override void PostAddRecipes()
         {
+            PageStacks.SetBossQuantities();
             ApplyBags();
             ApplyCrates();
             foreach (var (title, npcData) in data.Npcs)
@@ -341,6 +342,7 @@ namespace CalamityFandom.Common.WikiData
 
         private static IItemDropRule Drop(int item, int min, int max, double chance)
         {
+            (min, max) = (PageStacks.Quantity(item, min), PageStacks.Quantity(item, max));
             // Down to 0.001% (Oil Bottle)
             int numerator = Math.Clamp((int)Math.Round(chance * 1000000), 1, 1000000);
             return new CommonDrop(item, 1000000, Math.Max(1, min), Math.Max(min, max), numerator);
@@ -479,6 +481,9 @@ namespace CalamityFandom.Common.WikiData
                 }
             }
             Visit(rules[0], page => replaceRoot(rules[0], page));
+            // Weapon rolled with the others of the boss: Calamity's chance, the page's quantity
+            if (spots.Count == 0 && max > 1 && PageStacks.SetGroupQuantity(rules, item, min, max))
+                return true;
             if (spots.Count != 1 || Rates(rules).Count(d => d.itemId == item) != 1)
                 return false;
             CommonDrop old = spots[0].rule;

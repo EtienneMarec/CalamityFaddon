@@ -25,6 +25,9 @@ Performing a [[stealth strike]] with a Palladium Javelin will cause it to split 
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Palladium Bar]] at an [[Iron Anvil]] or [[Lead Anvil]].
+
 {{-}}
 {{Master Template Weapons
 |show-main = yes

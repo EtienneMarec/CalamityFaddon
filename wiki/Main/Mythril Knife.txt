@@ -42,6 +42,7 @@ Performing a [[stealth strike]] with Mythril Knives will cause the knife to appl
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 10 [[Mythril Bar]] at a [[Mythril Anvil]] or [[Orichalcum Anvil]].
 *The five debuffs of the stealth strike are those of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it inflicts [[Poisoned]], [[Venom]] and [[Irradiated]] for 8 seconds.
 *It is the only one of the six Hardmode ore rogue weapons to not have a piercing ability.
 

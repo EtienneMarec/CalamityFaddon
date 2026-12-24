@@ -962,7 +962,7 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   La page « Treasure Bag » s'applique d'abord au sac, puis la page du boss, qui a le dernier mot. Pièces d'un ensemble (Ancient God
   Slayer) et armes tirées ensemble : inchangées. Pages de boss, d'objets et Treasure Bag : `{{mode|page|jeu en Calamity++}}`.
 - **[technique]** Pas suivis : Rose Stone (tirage groupé) et les armes que la page donne par 30-50 (Hardened Honeycomb, Tooth Ball, Rot Ball) : un seul
-  exemplaire en jeu, elles ne se consomment plus.
+  exemplaire en jeu, elles ne se consomment plus. (Suivies depuis le 24/12 en Full Fandom : « Piles d'armes de lancer ».)
 - **[choix]** (24/12) « At least one of the following N weapons will always drop » : chaque arme a sa chance, et une au moins tombe (règle de Calamity).
   Avant : une seule, toujours. Si une seule arme du groupe existe dans le mod (Goozma, Olistene), elle tombe à chaque fois.
 - **[choix]** (24/12) « The following three items will always drop together » : un seul tirage pour tout l'ensemble (Ceasing Void, Sigmund, Calamitas,
@@ -8384,3 +8384,20 @@ sold », Archmage, Sea King et Bandit (tableaux de Calamity 2.0.1.005, plus quel
   orbe ou un cœur détruit (les deux dans un monde « drunk »). Même règle pour Brain of Confusion et Worm Scarf.
 - **[choix]** Coldheart Icicle chez l'Archmage : la page demande l'addon « Community Remix », dont le contenu fait partie du mod ; toujours vendu.
 - **[choix]** Truffle Worm après Duke Fishron, Bloodworm sans condition (page du Sea King).
+
+### Piles d'armes de lancer et de matériaux (24/12, `Common/WikiData/PageStacks.cs`)
+
+Vingt-cinq armes de lancer (Cobalt Kunai, Infernal Kris, Rot Ball...) sont des piles consommables sur leur page et des armes uniques dans Calamity 2.2.
+Les recettes du wiki en donnaient pourtant 100 d'un coup, dans les deux modes.
+
+- **[choix]** Full Fandom : piles de 9999, consommées, avec les recettes, le butin et les prix de la page (même règle que la Shard of Antumbra). Chance de
+  récupérer l'arme : celle de la page (50 %), sinon celle de 2022 (25 % pour Infernal Kris, Iron Francisca et Lead Tomahawk). Au plus un objet rendu
+  par lancer, même si une attaque furtive en tire plusieurs. Titanium Shuriken furtif : toujours rendu ; Palladium Javelin furtif : jamais (2022).
+- **[choix]** Calamity++ : armes uniques et réutilisables, comme dans Calamity. Leur recette est celle de Calamity (10 Cobalt Bar pour un Cobalt Kunai).
+  Sans recette dans Calamity (Rot Ball, Tooth Ball, Hardened Honeycomb, Shock Grenade) : celle du wiki, pour un seul exemplaire. Butin et ingrédients :
+  un seul aussi (l'armure Sulphurous demandait jusqu'à 50 Urchin Stinger).
+- **[choix]** Delicious Meat, Profaned Core, Fish of Eleum et Sunbeam Fish s'empilent dans les deux modes : les recettes du wiki en demandent des
+  dizaines ou des milliers. Delicious Meat : consommée, 2 h de buff en Full Fandom ; inépuisable en Calamity++, comme dans Calamity.
+- **[choix]** Plasma Grenade : reste réutilisable (déjà le cas en 2022) ; sa recette n'en donne qu'une, pour des lingots de fin de jeu. Page corrigée.
+- **[choix]** Recettes de 2022 ajoutées au wiki : Fantasy Talisman (100, la page la dit fabricable) et Gel Dart (333, en plus du Bandit).
+- **[technique]** Rot Ball, Tooth Ball et Hardened Honeycomb restent dans le tirage groupé de Calamity (sa chance), avec la quantité de la page.

@@ -36,6 +36,7 @@ Performing a [[stealth strike]] with Ice Stars will cause the next star thrown t
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The homing ability of the weapon is extremely unreliable, as they will usually cause the projectile to fall quicker and not hit the [[enemy]] at all.
 *The stars deal one-sixth of the weapon’s base damage, sharply home-in onto enemies, go through tiles, deal typeless damage, and cannot deal critical hits.

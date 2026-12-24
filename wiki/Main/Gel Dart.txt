@@ -30,7 +30,12 @@ Performing a [[stealth strike]] with Gel Darts cause the resulting dart to ignor
 
 {{Modifier|none}}
 
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
 == Notes ==
+*In Calamity++, this weapon is not consumable and does not stack: a single one can be thrown forever. It keeps the recipe of the Calamity Mod: 14 [[Purified Gel]], 14 [[Blighted Gel]] at a [[Solidifier]].
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{-}}
