@@ -87,6 +87,8 @@ def compare_npc(f, n):
     w = re.fullmatch(r"\s*([\d.]+)\s*%?\s*", clean(f.get("dr") or ""))
     if w and abs(float(w.group(1)) - n["dr"] * 100) > 0.6:
         yield "dr", clean(f["dr"])[:40], round(n["dr"] * 100, 1)
+    if text(f.get("immuneall")) and len(n["immune"]) < 500:
+        yield "immuneall", "oui", len(n["immune"])
     have = {norm(text(b)) for b in n["immune"]}
     for i in range(1, 30):
         b = text(f.get(f"immune{i}"))

@@ -4,7 +4,7 @@
 | tooltip = {{mode|Summons the Martian Madness<br/>Not consumable|<br/>Summons the Martian Madness}}
 | rare = 8
 | use = 20
-| buy = {{value|2|50}}
+| buy = {{value|0|50}}
 | sell = {{value|0|10}}
 | hardmode = yes
 | consumable = yes

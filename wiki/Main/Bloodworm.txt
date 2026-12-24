@@ -7,7 +7,7 @@
 | use = 14
 | auto = yes
 | consumable = yes
-| buy = {{value|2}}
+| buy = {{mode|{{value|2}}|{{value|1}}}}
 | sell = No value
 | stack = {{mode|20|9999}}
 }}

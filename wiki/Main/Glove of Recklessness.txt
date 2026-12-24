@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | tooltip = {{mode|Increases Spy attack speed by 12% but decreases damage by 10%<br/>Adds inaccuracy to Spy weapons|<br/>Increases spy attack speed by 15%, but decreases damage by 10% and crit by 5%<br/>15% increased stealth regeneration<br/>Makes spy weapons slightly inaccurate}}
-| buy = {{value|0|60}}
+| buy = {{mode|{{value|0|60}}|{{value|0|48}}}}
 | sell = {{value|0|9|60}}
 | rare = 7
 | stack = 1

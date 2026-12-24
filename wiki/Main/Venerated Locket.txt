@@ -3,7 +3,7 @@
 | stack = 1
 | tooltip = {{mode|10% increased Spy damage<br/>Using a Spy weapon summons a copy of the projectile that falls from the sky<br/>Stealth strikes cause a circular fan of seeking cosmilite knives to be thrown<br/>You'll never be alone, no matter where you go|<br/>10% increased spy damage<br/>Spy projectiles summon a clone from above the cursor<br/>Stealth strikes unleash a ring of seeking cosmilite knives<br/>'You'll never be alone, no matter where you go'}}
 | rare = 14
-| buy = {{value|25}}
+| buy = {{mode|{{value|25}}|{{value|1|40}}}}
 | sell = {{value|0|28}}
 | element1 = Magic
 | element2 = Dark

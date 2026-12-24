@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | tooltip = {{mode|Decreases Spy attack speed by 20% but increases damage and crit by 12% and velocity by 25%|<br/>Decreases spy attack speed by 15%<br/>Increases spy damage and critical strike chance by 10%, and velocity by 15%}}
-| buy = {{value|0|60}}
+| buy = {{mode|{{value|0|60}}|{{value|0|48}}}}
 | sell = {{value|0|9|60}}
 | rare = 7
 | stack = 1

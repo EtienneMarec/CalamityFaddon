@@ -36,6 +36,8 @@ DYNAMIC = {"Cryogen", "BrimstoneElemental", "Yharon", "PolterPhantom"}
 # Cités comme immunités, mais aucun debuff de ce nom n'existe en jeu
 # Au-delà, le total (x 1,5 en Normal, x 2,25 en Expert, plus la chance) dépasse un entier et rien ne tombe
 MAX_COINS = 700_000_000
+# « immuneall » seulement pour la première forme (blindée), et un bras décoratif
+OWN_IMMUNITIES = {"StormWeaverHead", "StormWeaverBody", "StormWeaverTail", "SepulcherArm"}
 NO_DEBUFF = {"Rancor Burn", "On Acid", "Fluorescent"}
 
 
@@ -88,6 +90,8 @@ def npc_fields(f, n, buffs):
         out["drAfter"] = [{"after": STAGES[t], "dr": round(float(v) / 100, 4)} for v, t in tiers]
     elif (m := re.fullmatch(r"\s*([\d.]+)\s*%?\s*", raw)) and float(m.group(1)) <= 90 and abs(float(m.group(1)) - n["dr"] * 100) > 0.6:
         out["dr"] = float(m.group(1)) / 100
+    if text(f.get("immuneall")) and len(n["immune"]) < 500 and n["cls"] not in OWN_IMMUNITIES:
+        out["immuneAll"] = True
     have = {norm(text(b)) for b in n["immune"]}
     missing = []
     for i in range(1, 30):

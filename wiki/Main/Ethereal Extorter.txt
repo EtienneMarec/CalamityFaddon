@@ -3,7 +3,7 @@
 | stack = 1
 | tooltip = {{mode|Spy projectiles explode into homing souls on death<br/>10% increased Spy damage and +10 maximum stealth, however, life regen is reduced by 1|<br/>Spy projectiles explode into homing souls on hit<br/>8% increased spy damage and +5 maximum stealth}}
 | rare = 8
-| buy = {{value|1}}
+| buy = {{mode|{{value|1}}|{{value|0|60}}}}
 | sell = {{value|0|12}}
 | hardmode = yes
 | proj = Phantasmal Soul.gif

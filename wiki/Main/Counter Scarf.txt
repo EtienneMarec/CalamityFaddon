@@ -7,7 +7,7 @@
 | debufftip = Your dodge is recharging
 | debuffduration = 15 seconds
 | rare = 3
-| buy = {{value|0|10}}
+| buy = {{mode|{{value|0|10}}|{{value|0|4}}}}
 | sell = {{value|0|0|80}}
 }}
 

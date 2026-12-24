@@ -9,7 +9,7 @@
 | damagetype = summon
 | tooltip = {{mode|Summons an animated ice construct to protect you<br/>Fire rate and range increase the longer it targets an enemy|<br/>Summons a sentry<br/>Summons an ice construct to unleash the cold upon your enemies<br/>Fire rate and range increase the longer it targets an enemy}}
 | rare = 11
-| buy = {{value|0|48}}
+| buy = {{mode|{{value|0|48}}|{{value|0|36}}}}
 | sell = {{value|0|7|20}}
 | stack = 1
 | auto = yes

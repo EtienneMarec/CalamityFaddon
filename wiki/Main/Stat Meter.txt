@@ -1,6 +1,6 @@
 {{item infobox
 | type = Tool
-| buy = {{value|0|5}}
+| buy = {{mode|{{value|0|5}}|{{value|0|6}}}}
 | sell = {{value|0|1|20}}
 | rare = 1
 | tooltip = Displays almost all player stats<br/>Offensive stats displayed vary with held item

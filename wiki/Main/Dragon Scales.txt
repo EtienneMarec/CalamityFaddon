@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | tooltip = {{mode|Only a living dragon holds true treasure<br/>Spy projectiles create slow fireballs as they travel<br/>Stealth strikes create infernados on death<br/>+10% max run speed and acceleration|<br/>Spy projectiles spawn slow fireballs as they travel<br/>Stealth strikes create infernados where they hit<br/>+10% max run speed and acceleration<br/>Grants immunity to [[Dragon Fire]]<br/>'Only a living dragon holds true treasure'}}
-| buy = {{value|40}}
+| buy = {{mode|{{value|40}}|{{value|1|50}}}}
 | sell = {{value|0|30}}
 | element1 = Fire
 | element2 = Holy

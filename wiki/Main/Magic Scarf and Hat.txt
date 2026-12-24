@@ -5,7 +5,7 @@
 | imageequipped = [[File:Magic Scarf and Hat (equipped).png|Snowman transformation]] [[File:Magic Scarf and Hat (Noseless) (equipped).png|Snowman transformation (Noseless)]]
 | tooltip = Don't let the demons steal your nose<br/>Transforms the holder into a snowman
 | rare = 5
-| buy = {{pc|5}}
+| buy = {{mode|{{pc|5}}|{{value|0|24}}}}
 | sell = {{value|0|4|80}}
 | buff = Popo (buff) | bufflink = no
 | bufftip = You are a snowman now!

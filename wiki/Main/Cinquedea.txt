@@ -10,7 +10,7 @@
 | velocity = 8
 | tooltip = {{mode|Stealth strikes home in after hitting an enemy|<br/>Stealth strikes stick into enemies before launching forward, slicing everything}}
 | rare = 3
-| buy = {{value|0|9}}
+| buy = {{mode|{{value|0|9}}|{{value|0|4}}}}
 | sell = {{value|0|0|80}}
 | stack = 1
 | element1 = Stab

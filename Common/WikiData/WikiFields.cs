@@ -52,6 +52,8 @@ namespace CalamityFandom.Common.WikiData
             public int? Coins { get; set; }
             public DrStage[] DrAfter { get; set; }
             public string[] Immune { get; set; }
+            /// <summary>Immune to every debuff except the whip tags.</summary>
+            public bool ImmuneAll { get; set; }
         }
 
         private class FieldsFile
@@ -92,6 +94,9 @@ namespace CalamityFandom.Common.WikiData
 
         public override void PostSetupContent()
         {
+            foreach ((string key, NPCFields fields) in Npcs)
+                if (fields.ImmuneAll && Applies(key) && ModContent.TryFind(key, out ModNPC npc))
+                    NPCID.Sets.ImmuneToRegularBuffs[npc.Type] = true;
             foreach ((string key, ItemFields fields) in Items)
             {
                 if (!ModContent.TryFind(key, out ModItem item))
@@ -154,6 +159,9 @@ namespace CalamityFandom.Common.WikiData
             test.Expect(UnknownBuffs.Count == 0, $"fields.json : debuffs inconnus : {string.Join(", ", UnknownBuffs)}");
             NPC clam = new();
             clam.SetDefaults(ModContent.NPCType<CalamityMod.NPCs.SunkenSea.GiantClam>());
+            NPC demon = new();
+            demon.SetDefaults(ModContent.Find<ModNPC>("CalamityFandom/BlueDemon").Type);
+            test.Expect(demon.buffImmune[BuffID.OnFire] && demon.buffImmune[BuffID.Poisoned], "Blue Demon : immunisé à tous les debuffs");
             NPC boss = new();
             boss.SetDefaults(ModContent.Find<ModNPC>("CalamityFandom/Carcinogen").Type);
             test.Expect(boss.value == 200000 * (Main.expertMode ? 0.9f * 2.5f : 1.5f), $"Carcinogen : {boss.value} pièces de cuivre");

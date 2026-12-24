@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | tooltip = {{mode|Those scurvy dogs don’t know the first thing about making bank<br/>Summons a coin that revolves around you and steals money from enemies|<br/>Summons Goldie the spy coin to collect nearby coins and light your way<br/>'Once worthless treasure, now a relic of a thief's companionship'}}
-| buy = {{value|1}}
+| buy = {{mode|{{value|1}}|{{value|0|36}}}}
 | sell = {{value|0|7|20}}
 | rare = 5
 | stack = 1

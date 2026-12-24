@@ -8461,6 +8461,10 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - Champ `toolspeed` = `useTime` des outils. La cadence de la page (`use`) ne change plus la vitesse de minage (elle la baissait d'un cran sur une dizaine d'outils de Calamity).
   Gardés : Large Father, The WOBbler, Catastrophe Claybore (« 40 » contredit leur texte), Axe of Purity (14).
 - Spadefish : pioche de mêlée ordinaire en Full Fandom (2.0.1.005) ; en Calamity++ l'arme de Spy lancée de Calamity, à sa cadence (40).
+- Champ `immuneall` : 8 PNJ du mod (Armored Digger, Blue Demon, Green Demon, Ceasing Void, Cyber Draedon, Primordial Rainbow Slime, The Melter, Volcanic Reaper Shark) et la
+  tête du Devourer of Gods (Full Fandom) sont immunisés à tous les debuffs. **[choix]** Sauf les marques de fouet, comme les boss de Calamity. Storm Weaver : la page ne le dit
+  que de sa forme blindée, laissé à Calamity.
+- Champ `buy` : prix de Calamity++ ajouté sur 17 pages (Full Fandom suivait déjà les pages des vendeurs). Martian Distress Beacon corrigé à 50 or, prix de sa vendeuse.
 - `gen_stats.py` plantait depuis le lot des vies de Death Mode (deux fonctions du même nom) : corrigé.
 
 ### Matériaux « placeable » sans image posée (24/12, `tools/gen_items.py`)

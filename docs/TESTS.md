@@ -3650,6 +3650,7 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 
 - [ ] Deux modes, `/wikispawn Hyperfish` : tué, il lâche ~1 or 50 (Normal) ou ~2 or 25 (Expert), plus ~2 argents.
 - [ ] Full Fandom, `/wikigive Spadefish` : une pioche qu'on tient et qui creuse, sans rien lancer. Calamity++ : lancée, comme dans Calamity.
+- [ ] Deux modes, `/wikispawn Blue Demon` : ni le feu ni le poison ne prennent sur lui.
 
 ## Décisions en attente (pas des tests)
 

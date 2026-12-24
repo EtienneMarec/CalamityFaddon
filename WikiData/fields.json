@@ -406,6 +406,15 @@
     "Kami Flu"
    ]
   },
+  "CalamityFandom/ArmoredDiggerBody": {
+   "immuneAll": true
+  },
+  "CalamityFandom/ArmoredDiggerHead": {
+   "immuneAll": true
+  },
+  "CalamityFandom/ArmoredDiggerTail": {
+   "immuneAll": true
+  },
   "CalamityFandom/ArsenousSlime": {
    "immune": [
     "Plague",
@@ -451,6 +460,9 @@
     "Kami Flu"
    ]
   },
+  "CalamityFandom/BlueDemon": {
+   "immuneAll": true
+  },
   "CalamityFandom/BoarCat": {
    "immune": [
     "Confused",
@@ -465,6 +477,9 @@
   },
   "CalamityFandom/Carcinogen": {
    "coins": 200000
+  },
+  "CalamityFandom/CeasingVoid": {
+   "immuneAll": true
   },
   "CalamityFandom/CharmGar": {
    "dr": 0.25,
@@ -528,7 +543,8 @@
    "coins": 80000
   },
   "CalamityFandom/CyberDraedon": {
-   "dr": 0.1
+   "dr": 0.1,
+   "immuneAll": true
   },
   "CalamityFandom/DeathSlime": {
    "immune": [
@@ -688,6 +704,9 @@
    ],
    "coins": 5000
   },
+  "CalamityFandom/GreenDemon": {
+   "immuneAll": true
+  },
   "CalamityFandom/HeavenlyOgsculite": {
    "dr": 0.3,
    "immune": [
@@ -801,7 +820,8 @@
    ]
   },
   "CalamityFandom/PrimordialRainbowSlime": {
-   "dr": 0.22
+   "dr": 0.22,
+   "immuneAll": true
   },
   "CalamityFandom/Profusion": {
    "immune": [
@@ -896,11 +916,17 @@
    ],
    "coins": 14000000
   },
+  "CalamityFandom/TheMelter": {
+   "immuneAll": true
+  },
   "CalamityFandom/TheWallofBronze": {
    "immune": [
     "Frostbite",
     "Pearl Aura"
    ]
+  },
+  "CalamityFandom/VolcanicReaperShark": {
+   "immuneAll": true
   },
   "CalamityFandom/WarSlime": {
    "immune": [
@@ -1287,6 +1313,9 @@
     "Kami Flu"
    ],
    "coins": 1500
+  },
+  "CalamityMod/DevourerofGodsHead": {
+   "immuneAll": true
   },
   "CalamityMod/DraconicSwarmer": {
    "immune": [
