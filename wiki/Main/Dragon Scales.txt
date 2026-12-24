@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Only a living dragon holds true treasure<br/>Spy projectiles create slow fireballs as they travel<br/>Stealth strikes create infernados on death<br/>+10% max run speed and acceleration
+| tooltip = {{mode|Only a living dragon holds true treasure<br/>Spy projectiles create slow fireballs as they travel<br/>Stealth strikes create infernados on death<br/>+10% max run speed and acceleration|<br/>Spy projectiles spawn slow fireballs as they travel<br/>Stealth strikes create infernados where they hit<br/>+10% max run speed and acceleration<br/>Grants immunity to [[Dragon Fire]]<br/>'Only a living dragon holds true treasure'}}
 | buy = {{value|40}}
 | sell = {{value|0|30}}
 | element1 = Fire
@@ -21,6 +21,9 @@
 == Recipe ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The fireballs created from Spy projectiles are called 'DragonShit' in the source code.

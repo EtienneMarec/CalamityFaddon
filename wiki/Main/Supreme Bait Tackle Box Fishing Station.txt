@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = The ultimate fishing covering<br/>Increases fishing skill by 80<br/>Fishing line will never break and decreases chances of bait consumption<br/>Increases chance to catch crates<br/>Sonar potion effect
+| tooltip = {{mode|The ultimate fishing covering<br/>Increases fishing skill by 80<br/>Fishing line will never break and decreases chances of bait consumption<br/>Increases chance to catch crates<br/>Sonar potion effect|<br/>Increases fishing power by 50<br/>Fishing line will never break and decreases chance of bait consumption<br/>Allows fishing in lava}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | stack = 1
@@ -19,6 +19,7 @@ When used in conjuction with the [[Enchanted Pearl]] and the [[Crate Potion]], i
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The boosted chance to catch crates stacks with the [[Enchanted Pearl]] and [[Crate Potion]].
 *This item's effects can stack with all of its equipable components.
 *This item is very useful for obtaining fishing-exclusive items.

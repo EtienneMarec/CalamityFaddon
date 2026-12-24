@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Doubles your max HP<br/>Allows you to be critically hit 25% of the time<br/>After a critical hit, you gain various buffs for ten seconds<br/>Any healing potions consumed during this time period heal 50% more health
+| tooltip = {{mode|Doubles your max HP<br/>Allows you to be critically hit 25% of the time<br/>After a critical hit, you gain various buffs for ten seconds<br/>Any healing potions consumed during this time period heal 50% more health|<br/>Increases max HP by 25%<br/>Healing Potions are 33% more effective<br/>Grants immunity to [[Bleeding]], [[Burning Blood]] and [[Water Leech]]}}
 | rare = 8
 | sell = {{value|0|12}}
 | stack = 1
@@ -23,6 +23,7 @@ The '''Blood Pact''' is a [[Hardmode]] [[covering]] that drops from the [[Ravage
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The critical hit function of the covering causes enemies to deal 31.25% more damage on average. When this is combined with the doubled max hp, the covering gives roughly 52.38% extra maximum life. The 50% boosts to potion healing and life regen from Bloody Boost means that the player's overall healing is similar with this covering than without it. Having more max hp also increases life regen due to the [[tgc:Health regeneration#Technical explanation|life regen formula]].
 *The health potion increasing effect stacks additively with that of the Core of the Blood God.
 

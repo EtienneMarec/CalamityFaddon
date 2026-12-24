@@ -2,7 +2,7 @@
 | stack = 1
 | type = Covering
 | type2 = Crafting material
-| tooltip = +1 max minions and 7% minion damage<br/>Minion attacks spawn orbs of energy and inflict Electrified
+| tooltip = {{mode|+1 max minions and 7% minion damage<br/>Minion attacks spawn orbs of energy and inflict Electrified|<br/>Increases your max number of minions by 1, and summon damage by 7%<br/>Minion attacks create charged orbs}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | debuff = Electrified

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 10% increased damage<br/>Shade rains down when you are hit<br/>You will confuse nearby enemies when you are struck
+| tooltip = {{mode|10% increased damage<br/>Shade rains down when you are hit<br/>You will confuse nearby enemies when you are struck|<br/>Taking damage confuses nearby enemies and spawns a dank creeper<br/>The dank creeper flies above you, exploding into several shaderain clouds<br/>Grants or improves the ability to dodge attacks<br/>After dodging, summon damage and crit chance are boosted by 10%}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | stack = 1
@@ -25,6 +25,7 @@ The '''Amalgamated Brain''' is a craftable [[Hardmode]] [[covering]]. It grants 
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Shade rain deals magic damage and benefits from magic bonuses. However, its damage cannot be increased through any means.
 *The shade rain has a base damage of 60.
 

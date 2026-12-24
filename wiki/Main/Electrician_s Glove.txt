@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Stealth strikes summon sparks on enemy hits<br/>Stealth strikes have +10 armor penetration, deal 10% more damage, and heal for 1 HP
+| tooltip = {{mode|Stealth strikes summon sparks on enemy hits<br/>Stealth strikes have +10 armor penetration, deal 10% more damage, and heal for 1 HP|<br/>Stealth strikes summon sparks on enemy hits and heal you for 10 HP<br/>Stealth strikes also have +8 armor penetration and deal 8% more damage}}
 | sell = {{value|0|4|80}}
 | rare = 5
 | stack = 1
@@ -18,6 +18,9 @@ The '''Electrician's Glove''' is a craftable [[Hardmode]] [[Spy]] [[covering]] t
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

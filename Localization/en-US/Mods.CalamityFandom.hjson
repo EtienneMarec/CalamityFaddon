@@ -8792,6 +8792,8 @@ Projectiles: {
 	LegacyHyperiusSplit.DisplayName: Hyperius Bullet
 	LegacyVanquisherArrowMain.DisplayName: Vanquisher Arrow
 	LegacyVanquisherArrowSplit.DisplayName: Vanquisher Arrow
+	LegacyGladiatorSword.DisplayName: Gladiator Sword
+	LegacyHolyExplosion.DisplayName: Explosion
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -9810,6 +9812,15 @@ Buffs: {
 		DisplayName: Snake Eyes
 		Description: Always watching...
 	}
+	BloodyBoost: {
+		DisplayName: Bloody Boost
+		Description:
+			'''
+			Increased offensive and defensive stats
+			Healing potions grant more health
+			'''
+	}
+
 	ReadyChiBuff: {
 		DisplayName: Chi
 		Description: 50% increased damage and 15% increased damage reduction until you move or attack

@@ -2,7 +2,7 @@
 |{{item infobox
 | image = Dynamo Stem Cells.gif
 | type = Covering
-| tooltip = 10% increased movement speed<br/>Ranged weapons have a chance to fire mini swarmers
+| tooltip = {{mode|10% increased movement speed<br/>Ranged weapons have a chance to fire mini swarmers|<br/>10% increased ranged damage and movement speed<br/>Ranged weapons fire a powerful mini swarmer every 3 seconds<br/>Reduces damage taken from [[Dragon Fire]]}}
 | rare = 11
 | sell = {{value|0|22}}
 | stack = 1
@@ -23,6 +23,9 @@ The '''Dynamo Stem Cells''' is a Godseeker Mode [[covering]] dropped by [[The Dr
 == Crafting ==
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *In real life, [[wikipedia:Stem cell|stem cells]] are used in the process of cloning animals due to their ability to transform into other types of body cells.

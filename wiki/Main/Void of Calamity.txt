@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Cursed? Reduces damage reduction by 10%<br/>15% increase to all damage<br/>Brimstone fire rains down while invincibility is active
+| tooltip = {{mode|Cursed? Reduces damage reduction by 10%<br/>15% increase to all damage<br/>Brimstone fire rains down while invincibility is active|<br/>12% increased damage<br/>Calamitous flames rain down while invincible}}
 | rare = 7
 | sell = {{value|0|9|60}}
 | stack = 1
@@ -26,6 +26,7 @@ The '''Void of Calamity''' is a [[Hardmode]] [[covering]] dropped by [[Calamitas
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Void of Calamity cannot be equipped if the player is wearing the [[Void of Extinction]] covering, and vice versa.
 *The brimstone fire deals typeless damage. It is boosted by the average of player's class bonuses which stacks additively with bonuses to 'all damage', such as the [[Avenger Emblem]].
 **The brimstone fire has a base damage of 30.

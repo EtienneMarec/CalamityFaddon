@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Summons two spirit swords to protect you
+| tooltip = {{mode|Summons two spirit swords to protect you|<br/>Enemies drop a healing orb on kill<br/>Gain an increase to your damage and movement speed the lower your health is, up to 20% at 50% life or below}}
 | sell = {{value|0|0|80}}
 | rare = 3
 | defense = {{mode|5|0}}
@@ -19,6 +19,9 @@ The '''Gladiator's Locket''' is a [[Pre-Hardmode]] [[covering]] found in the Mar
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

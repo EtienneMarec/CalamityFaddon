@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | rare = 14
-| tooltip = Melee attacks and projectiles inflict on fire, frostburn and holy flames<br/>15% increased melee speed, damage, and 5% increased melee critical strike chance<br/>20% increased true melee damage<br/>Temporary immunity to lava<br/>Increased melee knockback
+| tooltip = {{mode|Melee attacks and projectiles inflict on fire, frostburn and holy flames<br/>15% increased melee speed, damage, and 5% increased melee critical strike chance<br/>20% increased true melee damage<br/>Temporary immunity to lava<br/>Increased melee knockback|<br/>Melee attacks and projectiles inflict [[Elemental Mix]]<br/>15% increased melee damage and melee speed<br/>5% increased melee critical strike chance<br/>20% increased true melee damage and increased melee knockback<br/>Enables auto swing for melee weapons and increases their size<br/>Does not stack with downgrades}}
 | stack = 1
 | sell = {{value|0|28}}
 | hardmode = yes
@@ -35,6 +35,7 @@ While wearing the Elemental Gauntlet, any enemy struck by a melee attack will be
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The effects of this also apply to melee damage dealt by friendly NPCs.
 *The true melee damage bonus from the covering does not stack with its Gauntlet-themed downgrades ([[Warloks' Moon Fist]] and lower).
 **However, [[Yharim's Insignia]] isn't affected by this, totalling 30% increased true melee damage when stacked.

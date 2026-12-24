@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Decreases Spy attack speed by 20% but increases damage and crit by 12% and velocity by 25%
+| tooltip = {{mode|Decreases Spy attack speed by 20% but increases damage and crit by 12% and velocity by 25%|<br/>Decreases spy attack speed by 15%<br/>Increases spy damage and critical strike chance by 10%, and velocity by 15%}}
 | buy = {{value|0|60}}
 | sell = {{value|0|9|60}}
 | rare = 7
@@ -15,6 +15,7 @@ The '''Glove of Precision''' is a [[Hardmode]] [[Spy]] [[covering]] purchased fr
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This covering is the direct counterpart to the [[Glove of Recklessness]].
 
 == Tips ==

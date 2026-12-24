@@ -2,7 +2,7 @@
 |{{item infobox
 | image = The Transformer.gif
 | type = Covering
-| tooltip = Taking damage releases a blast of sparks<br/>Immunity to Electrified and you resist all electrical projectile and enemy damage<br/>Enemy bullets do half damage to you and are reflected back at the enemy for 800% their original damage
+| tooltip = {{mode|Taking damage releases a blast of sparks<br/>Immunity to Electrified and you resist all electrical projectile and enemy damage<br/>Enemy bullets do half damage to you and are reflected back at the enemy for 800% their original damage|<br/>Generates an aura around you that creates morphing globs when projectiles pass through it or when enemies are killed<br/>The globs encircle you and deal low damage and knockback to enemies they collide with<br/>The circle can contain up to 30 globs at once<br/>Press the assigned hotkey to transform all globs into needles and launch them at your cursor<br/>'How did this come out of the junk you cobbled together? You're lucky it doesn't transform you'}}
 | stack = 1
 | rare = 4
 | sell = {{value|0|2|40}}
@@ -21,6 +21,9 @@
 
 == Resistances Provided ==
 {{ajax|List of Transformer resistances|width=40%}}
+
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *This covering is great for the post-[[Plantera]] or Godseeker Mode [[Dungeon]] for the resistance it gives to the projectiles of [[Skeleton Sniper]]s and [[Tactical Skeleton]]s as well as often killing them in the process with the reflected bullets.

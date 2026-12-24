@@ -3,7 +3,7 @@
 | stack = 1
 | type = Covering
 | type2 = Crafting material
-| tooltip = Activates a protective shield that grants 15 defense for 10 seconds<br/>The shield then dissipates and recharges for 20 seconds before being reactivated
+| tooltip = {{mode|Activates a protective shield that grants 15 defense for 10 seconds<br/>The shield then dissipates and recharges for 20 seconds before being reactivated|<br/>Gain a barrier with 20 health<br/>The barrier will regenerate 10 seconds after being hit, taking 5 seconds to completely regenerate<br/>Getting hit resets the timer<br/>Can also be scrapped at an extractinator}}
 | rare = 1
 | sell = {{value|0|0|20}}
 }}
@@ -20,6 +20,9 @@ It is later used as an ingredient for [[The Absorber]].
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The name of the covering is a reference to mod developer and wiki editor [[User:RoverdriveX|RoverdriveX]].

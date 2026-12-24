@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Causes stars to fall and grants increased immune time when damaged<br/>Provides life regeneration and reduces the cooldown of healing potions
+| tooltip = {{mode|Causes stars to fall and grants increased immune time when damaged<br/>Provides life regeneration and reduces the cooldown of healing potions|<br/>Releases a burst of homing star-bees, increases movement speed, and drenches you in [[Honey]] after taking damage<br/>Increases the length of invincibility, with it increasing even more when at low health<br/>Shift-Right Click this item in your inventory to toggle Panic Necklace's effect}}
 | rare = 9
 | sell = {{value|0|16}}
 | element1 = Magic
@@ -19,6 +19,7 @@ The '''Deific Amulet''' is a craftable [[Hardmode]] [[covering]]. It directly in
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The falling star effect from the Deific Amulet cannot stack with the [[Rampart of Deities]]. However, it can stack with the [[Star Cloak]] or [[Star Veil]].
 {{-}}
 {{Master Template Equipables

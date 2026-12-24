@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Increases fishing skill<br/> Increases chance to catch crates
+| tooltip = {{mode|Increases fishing skill<br/> Increases chance to catch crates|<br/>Increases fishing power by 10<br/>Increases chance to catch crates and loot-containing fish by 15%<br/>Crate catches are 25% more likely to be higher quality, accompanied by visual pearls}}
 | stack = 1
 | rare = 2
 | sell = {{value|0|0|40}}

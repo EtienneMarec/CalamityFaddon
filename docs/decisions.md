@@ -6961,6 +6961,33 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - Laissé : « la Vanquisher Arrow frappe deux fois en fin de vie » (ni le code de 2022 ni celui d'avant ne le font clairement) ; la Flash Round
   éclate à l'impact ou en fin de vol, comme en 2022 (la page : « après une courte distance », sans chiffre).
 
+### Accessoires de Calamity en Full Fandom, deuxième passe (24/12)
+
+- **[choix]** 26 accessoires ont de nouveau l'effet de leur page (`Common/Legacy/FullFandomAccessories2.cs` et `FullFandomAccessories3.cs`) ; Calamity++
+  garde ceux de Calamity. Quatre autres ne changent que d'infobulle ou de valeur : Dragon Scales (boules de feu 80, infernado 550), Enchanted Pearl,
+  Jelly-Charged Battery, The First Shadowflame.
+- **La page passe avant le code de 2022** (valeur du code entre parenthèses) :
+  - Amalgamated Brain : pluie de 60 dégâts magiques fixes, « ne peut pas être augmentée » (bonus appliqués) ;
+  - Blood Pact : coup critique subi à 2,25 fois les dégâts finaux, Bloody Boost avec aussi 10 % de réduction (rien) ;
+  - Dynamo Stem Cells : 20 % de chance (5 %), 70 % des dégâts au plus, plafond adouci à 1000 ;
+  - Electrician's Glove : étincelles de 20 (10), 1 PV rendu par coup furtif (2) ; Glove of Precision : 12 % / 12 % / 25 % ;
+  - Elemental Gauntlet : 20 % de dégâts de vraie mêlée (10 %) ; Ethereal Extorter : aussi 1 de régénération en moins ;
+  - Spirit Glyph : +10 défense et 5 %, +5 régénération, +20 % ; Hallowed Rune : +8 et 4 %, +3, étoile de 30 ;
+  - Heart of Darkness : 1 % de la jauge de Rage par seconde (Calamity : 2 %) ; Nebulous Core : étoiles de 1500 (250), 100 PV au réveil ;
+  - The Transformer : étincelles de 8 (48) ; balles renvoyées à 800 % ; Venerated Locket : 15 couteaux de 35, copies à 6,5 % ;
+  - Void of Calamity : 15 % (12 %) et 10 % de réduction en moins ; Yharim's Gift : météores de 750 (375) ; Calamity : 212 par coup.
+- **[choix]** « Moyenne des bonus de dégâts » : moyenne des cinq classes (mêlée, distance, magie, invocation, Spy).
+- **[choix]** Draedon's Heart : la régénération rapide à l'arrêt est celle de la Shiny Stone ; les dégâts infligés sont réduits de moitié à l'arrêt même
+  en attaquant, la défense et la régénération seulement sans utiliser d'objet. Plus de Nanomachines en Full Fandom.
+- **[choix]** Old Die : jet entre -7,85 % et +12,05 % à la place de la variation de Terraria ; le meilleur de deux jets avec une arme de Spy (porter un
+  accessoire de Spy ne compte pas). Il ne donne plus de chance.
+- **[choix]** Stress Pills : la moitié de la jauge maximale d'adrénaline perdue par coup, jamais plus que ce que Calamity retire.
+- **[choix]** Rover Drive : le bouclier démarre dès qu'on l'équipe ; il ne dépend pas des coups reçus.
+- **[technique]** Rover Drive affiche le bouclier de l'emplacement de vanité ; les trois debuffs de l'Elemental Gauntlet remplacent Elemental Mix sur la même
+  attaque. La réduction des Brimstone Flames par Asgard's Valor rend 15 des 30 points de vie par 2 secondes.
+- Laissé : bonus de poissons rares du Supreme Bait Tackle Box avec l'Enchanted Pearl et la Crate Potion (sans chiffre) ; The Community (infobulle calculée par
+  Calamity), Rose Stone et Seraph Tracers (seul le texte diffère), Anechoic Plating.
+
 ### Debuffs des ennemis au contact : pages contre jeu (24/12)
 
 - **[choix]** En Full Fandom, 56 ennemis et boss de Calamity infligent au contact les debuffs de leur page (table `NPCS` de

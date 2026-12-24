@@ -3,7 +3,7 @@
 | type = Covering
 | type2 = Crafting material
 | stack = 1
-| tooltip = 5% increased Spy damage and 15% increased Spy projectile velocity<br/>Stealth generates 10% faster<br/>Press {{key|Booster Dash}} to consume 25% of your maximum stealth to perform a swift upwards/diagonal dash which leaves a trail of plagued clouds
+| tooltip = {{mode|5% increased Spy damage and 15% increased Spy projectile velocity<br/>Stealth generates 10% faster<br/>Press {{key|Booster Dash}} to consume 25% of your maximum stealth to perform a swift upwards/diagonal dash which leaves a trail of plagued clouds|<br/>8% increased spy damage and 15% increased spy projectile velocity<br/>Stealth generates 10% faster<br/>Press the assigned hotkey to consume 25% of your maximum stealth to perform a swift upwards diagonal dash<br/>The dash leaves a lingering trail of [[Plague]] clouds<br/>This effect has a 1 second cooldown before it can be used again}}
 | rare = 8
 | sell = {{value|0|12}}
 | debuff = Plague
@@ -28,6 +28,7 @@ Pressing the {{key|Booster Dash}} key causes the player to dash diagonally upwar
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Plagued Fuel Pack cannot be equipped if the player is wearing the [[Blunder Booster]] covering, and vice versa.
 
 {{-}}

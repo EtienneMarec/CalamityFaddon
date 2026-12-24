@@ -3558,6 +3558,25 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] God Slayer Slug : après avoir touché, revient en bleu de derrière le joueur vers le curseur et explose.
 - [ ] Hyperius Bullet : une seconde balle arrive du côté de l'écran et traverse l'ennemi.
 
+## 308. Accessoires de Calamity (Full Fandom)
+
+`/wikigive Asgard's Valor, Blood Pact, Deific Amulet, Draedon's Heart, Dynamo Stem Cells, Electrician's Glove`
+`/wikigive Gladiator's Locket, Rover Drive, Old Die, Stress Pills, Heart of Darkness, Amalgamated Brain`
+`/wikigive Elemental Gauntlet, Ethereal Extorter, Glove of Precision, Plagued Fuel Pack, Venerated Locket`
+`/wikigive Void of Calamity, Yharim's Gift, Nebulous Core, The Transformer, Calamity`
+
+- [ ] Gladiator's Locket : deux épées tournent autour du joueur en sens opposés ; Rover Drive : bouclier 10 s (15 défense), puis 20 s sans.
+- [ ] Blood Pact : vie doublée ; un coup reçu sur quatre fait bien plus mal, avec un son, et donne Bloody Boost 10 s.
+- [ ] Draedon's Heart : immobile sans rien utiliser, la vie remonte vite et la défense augmente ; plus de Nanomachines.
+- [ ] Deific Amulet : trois étoiles tombent quand on est touché ; Amalgamated Brain : pluie sombre pendant l'invincibilité.
+- [ ] Asgard's Valor : le dash fait une petite explosion dorée ; Dynamo Stem Cells : un tir sur cinq lance un mini oiseau.
+- [ ] Electrician's Glove : frappe furtive, des étincelles et 1 PV rendu ; Venerated Locket : 15 couteaux en cercle sur une frappe furtive.
+- [ ] Elemental Gauntlet : les coups de mêlée donnent On Fire!, Frostburn et Holy Flames.
+- [ ] Plagued Fuel Pack : 3 s entre deux dashs ; Stress Pills : un coup ne retire que la moitié de l'adrénaline.
+- [ ] Void of Calamity et Yharim's Gift : pluie de flammes, météores pendant l'invincibilité ; poussière de dragon en marchant (Yharim's Gift).
+- [ ] Nebulous Core : à la mort, réveil avec 100 PV, puis 90 s d'attente ; étoiles autour du joueur.
+- [ ] The Transformer : étincelles quand on est touché, balles ennemies renvoyées.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

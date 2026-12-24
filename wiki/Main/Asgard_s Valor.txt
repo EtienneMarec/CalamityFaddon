@@ -2,7 +2,7 @@
 | type = Covering
 | type2 = Crafting material
 | defense = {{mode|16|4}}
-| tooltip = Grants immunity to knockback<br/>Immune to most debuffs and reduces the damage caused by the Brimstone Flames debuff<br/>+16 defense while submerged in liquid<br/>+20 max life<br/>Grants a holy dash which can be used to ram enemies
+| tooltip = {{mode|Grants immunity to knockback<br/>Immune to most debuffs and reduces the damage caused by the Brimstone Flames debuff<br/>+16 defense while submerged in liquid<br/>+20 max life<br/>Grants a holy dash which can be used to ram enemies|<br/>Grants immunity to knockback<br/>Allows the ability to ram dash<br/>This dash can ram through enemies without taking damage}}
 | rare = 7
 | sell = {{value|0|9|60}}
 | stack = 1
@@ -21,6 +21,7 @@ While equipped, the wearer can double tap a horizontal movement key to perform a
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Directly colliding with an enemy during the shield dash deals 100 melee damage. This direct hit is affected by melee damage bonuses and the wearer's melee critical strike chance.
 *The explosion produced upon colliding with an enemy deals 60 damage. This is not boosted by any player stats.
 *Asgard's Valor provides immunity to [[On Fire!]], [[Bleeding]], [[Broken Armor]], [[Burning]], [[Chilled]], [[Confused]], [[Cursed]], [[Darkness]], [[Frostburn]], [[Poisoned]], [[Searing Lava]], [[Silenced]], [[Slow]], and [[Weak]], as well as [[Glacial State]].

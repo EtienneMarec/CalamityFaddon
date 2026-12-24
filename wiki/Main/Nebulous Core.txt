@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = 10% increased damage <br/>Summons floating nebula stars to protect you<br/>You will survive an attack that would have killed you and be healed 100 HP<br/>This effect has a 90 second cooldown
+| tooltip = {{mode|10% increased damage <br/>Summons floating nebula stars to protect you<br/>You will survive an attack that would have killed you and be healed 100 HP<br/>This effect has a 90 second cooldown|<br/>12% increased damage<br/>Summons floating nebula stars to protect you<br/>Taking a fatal hit revives you to 300 HP<br/>This effect has a 90 second cooldown}}
 | rare = 14
 | sell = {{value|0|28}}
 | stack = 1
@@ -24,6 +24,9 @@ The '''Nebulous Core''' is a Godseeker Mode [[covering]] dropped by [[The Devour
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | type2 = Crafting material
-| tooltip = Whenever your minions hit an enemy you will gain a random buff<br/>These buffs will either boost your defense, summon damage, or life regen for a while
+| tooltip = {{mode|Whenever your minions hit an enemy you will gain a random buff<br/>These buffs will either boost your defense, summon damage, or life regen for a while|<br/>Minion attacks provide various buffs}}
 | sell = {{value|0|0|40}}
 | stack = 1
 | rare = 2
@@ -28,6 +28,9 @@ The '''Spirit Glyph''' is a craftable [[Hardmode]] [[covering]]. Whenever a [[mi
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Although it is primarily a summoner covering, the good defensive boosts from '''Spirit Defense''' and '''Spirit Regen''' make it a decent option for players of other classes if they are willing to use minions.

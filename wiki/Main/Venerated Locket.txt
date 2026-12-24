@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | stack = 1
-| tooltip = 10% increased Spy damage<br/>Using a Spy weapon summons a copy of the projectile that falls from the sky<br/>Stealth strikes cause a circular fan of seeking cosmilite knives to be thrown<br/>You'll never be alone, no matter where you go
+| tooltip = {{mode|10% increased Spy damage<br/>Using a Spy weapon summons a copy of the projectile that falls from the sky<br/>Stealth strikes cause a circular fan of seeking cosmilite knives to be thrown<br/>You'll never be alone, no matter where you go|<br/>10% increased spy damage<br/>Spy projectiles summon a clone from above the cursor<br/>Stealth strikes unleash a ring of seeking cosmilite knives<br/>'You'll never be alone, no matter where you go'}}
 | rare = 14
 | buy = {{value|25}}
 | sell = {{value|0|28}}
@@ -20,6 +20,7 @@ The '''Venerated Locket''' is a Godseeker Mode [[covering]] purchased from the [
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Projectiles created by the Venerated Locket will also create nanoblades when the [[Nanotech]] is equipped.
 *The [[Sylvan Slasher]] will not trigger any effects from this covering.
 

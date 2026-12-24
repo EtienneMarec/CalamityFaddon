@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | stack = 1
-| tooltip = Spy projectiles explode into homing souls on death<br/>10% increased Spy damage and +10 maximum stealth, however, life regen is reduced by 1
+| tooltip = {{mode|Spy projectiles explode into homing souls on death<br/>10% increased Spy damage and +10 maximum stealth, however, life regen is reduced by 1|<br/>Spy projectiles explode into homing souls on hit<br/>8% increased spy damage and +5 maximum stealth}}
 | rare = 8
 | buy = {{value|1}}
 | sell = {{value|0|12}}
@@ -17,6 +17,9 @@ The '''Ethereal Extorter''' is a [[Hardmode]] [[covering]] sold by the [[Bandit]
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{-}}
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

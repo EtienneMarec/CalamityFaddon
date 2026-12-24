@@ -5,7 +5,7 @@
 | stack = 1
 | rare = 15
 | sell = {{value|0|30}}
-| tooltip =Lights your cursor ablaze with the Witch's flames, summoning a burning sigil around it<br/>While equipped your FPS is reduced by 50% and makes the game run in matrix mode<br/>Equip in a vanity slot to change the cursor without dealing damage
+| tooltip ={{mode|Lights your cursor ablaze with the Witch's flames, summoning a burning sigil around it<br/>While equipped your FPS is reduced by 50% and makes the game run in matrix mode<br/>Equip in a vanity slot to change the cursor without dealing damage|<br/>Lights your cursor ablaze with the Witch's flames, engulfing it in a blazing aura<br/>Enemies touching the blaze take immense damage and are inflicted with [[Vulnerability Hex]]<br/>Focusing an enemy for 2.5 seconds curses them, ascending Vulnerability Hex to its True form<br/>Foes afflicted with True Vulnerability Hex take 1.15x damage from all sources<br/>This effect is increased to 2.5x for the blazing cursor itself<br/>Equip in a vanity slot to change the cursor without dealing damage<br/>These changes work in conjunction with the Rainbow Cursor}}
 | hardmode = yes
 | postml = yes
 | debuff = Vulnerability Hex
@@ -30,6 +30,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The damage from the covering and the Vulnerability Hex deal a combined 5874 damage per second.
 
 == Trivia == 

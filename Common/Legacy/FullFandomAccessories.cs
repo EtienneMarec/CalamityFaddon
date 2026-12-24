@@ -53,7 +53,7 @@ namespace CalamityFandom.Common.Legacy
             return !(equippedItem.type == extinction && incomingItem.type == calamity || equippedItem.type == calamity && incomingItem.type == extinction);
         }
 
-        private static void Add<T>(Action<Player> effect) where T : ModItem
+        internal static void Add<T>(Action<Player> effect) where T : ModItem
         {
             Effects[ModContent.ItemType<T>()] = effect;
             MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.UpdateAccessory)), (orig_Accessory<T> orig, T self, Player player, bool hideVisual) =>
@@ -232,7 +232,8 @@ namespace CalamityFandom.Common.Legacy
             }
             static bool Near(float a, float b) => Math.Abs(a - b) < 0.001f;
 
-            test.Expect(Effects.Count == 24, $"wiki accessories: {Effects.Count}/24 hooked");
+            int expected = 24 + FullFandomAccessories2.Count + FullFandomAccessories3.Count;
+            test.Expect(Effects.Count == expected, $"wiki accessories: {Effects.Count}/{expected} hooked");
             Player blood = Wear<ChaliceOfTheBloodGod>();
             test.Expect(Of(blood).BloodGod == full && Near(blood.endurance, 0.08f) == full, $"Core of the Blood God: 8% damage reduction in Full Fandom only ({blood.endurance})");
             Player scarf = Wear<BloodyWormScarf>();

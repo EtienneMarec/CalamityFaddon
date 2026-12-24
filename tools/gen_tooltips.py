@@ -126,6 +126,14 @@ PAGES = [
     # munitions (Common/Legacy/FullFandomAmmo.cs)
     "Bloodfire Arrow", "Bloodfire Bullet", "Elysian Arrow", "Flash Round", "God Slayer Slug", "Holy Fire Bullet",
     "Hyperius Bullet", "Icicle Arrow", "Vanquisher Arrow",
+    # accessoires (Common/Legacy/FullFandomAccessories2.cs), les deux derniers font déjà ce que dit la page
+    "Amalgamated Brain", "Asgard's Valor", "Blood Pact", "Deific Amulet", "Draedon's Heart", "Dynamo Stem Cells",
+    "Electrician's Glove", "Elemental Gauntlet", "Ethereal Extorter", "Gladiator's Locket", "Glove of Precision",
+    "Dragon Scales", "Enchanted Pearl",
+    # FullFandomAccessories3.cs, les deux derniers font déjà ce que dit la page
+    "Calamity", "Hallowed Rune", "Heart of Darkness", "Nebulous Core", "Old Die", "Plagued Fuel Pack", "Rover Drive", "Spirit Glyph",
+    "Stress Pills", "Supreme Bait Tackle Box Fishing Station", "The Transformer", "Venerated Locket", "Void of Calamity", "Yharim's Gift",
+    "Jelly-Charged Battery", "The First Shadowflame",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

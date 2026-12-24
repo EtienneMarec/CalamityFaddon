@@ -1,6 +1,6 @@
 {{item infobox
 | type = Covering
-| tooltip = Lucky for you, the curse doesn't affect you. Mostly.<br/>Increases the randomness of attack damage
+| tooltip = {{mode|Lucky for you, the curse doesn't affect you. Mostly.<br/>Increases the randomness of attack damage|<br/>Increases luck by 20%<br/>'Lucky for you, the curse doesn't affect you. Mostly'}}
 | buy = {{value|0|40}}
 | sell = {{value|0|0|80}}
 | rare = 3
@@ -16,6 +16,9 @@ If the player is holding a [[Spy weapon]] or wearing a Spy [[Covering]], the dam
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{-}}
+== Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| tooltip = The power of a god pulses from within this artifact<br/>Flaming meteors rain down while invincibility is active<br/>Exploding dragon dust is left behind as you move<br/>Damage and movement speed increased by 15%
+| tooltip = {{mode|The power of a god pulses from within this artifact<br/>Flaming meteors rain down while invincibility is active<br/>Exploding dragon dust is left behind as you move<br/>Damage and movement speed increased by 15%|<br/>Grants immunity to knockback<br/>Increases damage by 10% and movement speed by 20%<br/>All attacks inflict Auric Rebuke<br/>Flaming meteors rain down while invincible<br/>'The power to kill a god pulses from within this artifact'}}
 | rare = 11
 | sell = {{value|0|30}}
 | stack = 1
@@ -27,6 +27,7 @@ The '''Yharim's Gift''' is a Godseeker Mode [[covering]] dropped by [[Jungle Dra
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the covering works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The exploding dragon dust deals a total of 20,300 damage over the 58 frames it lasts for, if the enemy is hit by it on every frame.
 *It can be considered a Post-Moon Lord upgrade to the [[Void of Extinction]].
 {{-}}

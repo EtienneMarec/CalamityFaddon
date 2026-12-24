@@ -3,7 +3,7 @@
 | image = The First Shadowflame.gif
 | type = Covering
 | type2 = Crafting material
-| tooltip = It is said that in the past, Prometheus descended from the heavens to grant man fire.<br/>If that were true, then it is surely the demons of hell that would have risen from below to do the same.<br/>Increases max minions by 1 and minions inflict the Shadowflame debuff on enemies.
+| tooltip = {{mode|It is said that in the past, Prometheus descended from the heavens to grant man fire.<br/>If that were true, then it is surely the demons of hell that would have risen from below to do the same.<br/>Increases max minions by 1 and minions inflict the Shadowflame debuff on enemies.|<br/>Increases your max number of minions by 1<br/>Minion attacks inflict [[Shadowflame]], and grants immunity to [[Shadowflame]]}}
 | debuff = Shadowflame
 | debuffchance = 100%
 | debuffduration = 3 seconds (On minion hits)
