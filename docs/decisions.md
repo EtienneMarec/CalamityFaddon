@@ -6945,6 +6945,8 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - **Ennemis générés depuis les pages** (`tools/gen_enemies.py`, `Content/NPCs/WikiEnemy.cs`), tous les modes : tous les debuffs de l'infobox sont
   infligés (seul le premier l'était), avec leur chance (ignorée jusqu'ici) et leur durée exacte (2,5 s était arrondi à 2 s). Une chance ou une durée
   notée pour un projectile (« 25% (glacier) ») ne compte pas pour le contact.
+- Wiki : la page *Debuffs by mode* (`tools/gen_debuff_modes_page.py`) liste les 311 armes et 55 ennemis dont les debuffs changent selon le mode ;
+  les infobox gardent ceux de Full Fandom (un `{{mode}}` dans leur champ debuff casserait le lien et l'icône).
 - **[choix]** Suivi à la lettre malgré sa dureté : Blockhound, Glacial State 20 s ; Exoquartz, Vaporfied 1 heure.
 
 ### Debuffs des armes : pages contre jeu (24/12)

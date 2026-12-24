@@ -2,6 +2,8 @@
 
 Calamity removes the buff slot limit, allowing the concurrent infliction of far more debuffs on enemies.
 
+Some weapons and enemies do not inflict the same debuffs in Full Fandom and in Calamity++: see [[Debuffs by mode]].
+
 == From [[enemies]] ==
 {{item/options|mode=table}}
 {| class="terraria"

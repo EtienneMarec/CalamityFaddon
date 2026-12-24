@@ -1,0 +1,1481 @@
+This page lists the weapons and the enemies of Calamity whose [[debuffs]] are not the same in the two modes. Only the debuffs that differ are shown: a debuff that is missing from a row is the same in both modes. The infobox of each page gives the debuffs of Full Fandom.
+
+== Weapons ==
+{| class="terraria sortable lined"
+! Name
+! Full Fandom
+! Calamity++
+|-
+| {{item|Absolute Zero}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frostbite}} (3 s)<br/>{{item|Frozen}} (0.5 s)
+|-
+| {{item|Abyss Blade}}
+| {{item|Crush Depth}} (5 s)
+| —
+|-
+| {{item|Abyss Shocker}}
+| {{item|Electrified}} (2 s)
+| Static Discharge (2 s)
+|-
+| {{item|Ace's High}}
+| {{item|Brimstone Flames}} (2 s)
+| —
+|-
+| {{item|Acid Round}}
+| {{item|Plague}} (3 s)
+| {{item|Plague}} (1 s)
+|-
+| {{item|Aestheticus}}
+| {{item|Vaporfied}} (2 s)
+| {{item|Vaporfied}} (10 s)
+|-
+| {{item|Alluvion}}
+| {{item|Sulphuric Poisoning}} (4 s)
+| {{item|Acid Venom}} (3 s)
+|-
+| {{item|Anahita's Arpeggio}}
+| —
+| {{item|Wet}} (15 s)
+|-
+| {{item|Ancient Ice Chunk}}
+| —
+| {{item|Frostbite}} (2 s)
+|-
+| {{item|Animosity}}
+| {{item|Acid Venom}} (3 s)
+| {{item|Brimstone Flames}} (5 s)<br/>{{item|Marked}} (3 s)<br/>{{item|Poisoned}} (3 s)<br/>{{item|Shadowflame}} (2 s)<br/>{{item|Vulnerability Hex}} (1 s)
+|-
+| {{item|Aorta}}
+| —
+| {{item|Burning Blood}} (2 s)
+|-
+| {{item|Apoctosis Array}}
+| {{item|Brimstone Flames}} (2 s)
+| —
+|-
+| {{item|Apotheosis}}
+| {{item|Armor Crunch}} (10 s)<br/>{{item|Demon Flames}} (10 s)<br/>{{item|Exo Freeze}} (2 s)<br/>{{item|God Slayer Inferno}} (10 s)
+| {{item|God Slayer Inferno}} (5 s)
+|-
+| {{item|Archerfish}}
+| {{item|Wet}} (4 s)
+| {{item|Riptide}} (2 s)<br/>{{item|Wet}} (2 s)
+|-
+| {{item|Arctic Bear Paw}}
+| {{item|Confused}} (1–3.98 s)<br/>{{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frostbite}} (3 s)<br/>{{item|Frozen}} (0.5 s)
+|-
+| {{item|Arterial Assault}}
+| {{item|Brimstone Flames}} (6 s)
+| —
+|-
+| {{item|Astralachnea Staff}}
+| {{item|Astral Infection}} (3 s)
+| {{item|Astral Infection}}
+|-
+| {{item|Auralis}}
+| {{item|Cursed Inferno}} (7 s)<br/>{{item|Ichor}} (7 s)
+| —
+|-
+| {{item|Aurora Blazer}}
+| {{item|Astral Infection}} (5 s)
+| {{item|Astral Infection}} (20 s)
+|-
+| {{item|Auroradical Throw}}
+| {{item|Astral Infection}} (4 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Avalanche}}
+| {{item|Glacial State}} (0.5 s)
+| {{item|Frozen}} (0.5 s)
+|-
+| {{item|Baleful Harvester}}
+| {{item|On Fire!}} (4 s)
+| {{item|Hellfire}} (1.5–5 s)
+|-
+| {{item|Ball O' Fugu}}
+| {{item|Acid Venom}} (2–3 s)
+| {{item|Poisoned}} (2–3 s)
+|-
+| {{item|Barracuda Gun}}
+| —
+| Laceration (3 s)
+|-
+| {{item|Basher}}
+| {{item|Irradiated}} (5 s)
+| —
+|-
+| {{item|Belching Saxophone}}
+| {{item|Acid Venom}} (3 s)
+| {{item|Poisoned}} (3 s)
+|-
+| {{item|Bladecrest Oathsword}}
+| {{item|On Fire!}} (3–4 s)
+| —
+|-
+| {{item|Blast Barrel}}
+| {{item|On Fire!}} (4 s)
+| {{item|Hellfire}} (4 s)
+|-
+| {{item|Blazing Star}}
+| {{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Blight Spewer}}
+| {{item|Plague}} (4 s)
+| {{item|Plague}} (20 s)
+|-
+| {{item|Blood Bath}}
+| —
+| {{item|Burning Blood}} (2 s)
+|-
+| {{item|Blood Boiler}}
+| {{item|Brimstone Flames}} (4 s)
+| Laceration (20 s)
+|-
+| {{item|Blood Rune}}
+| {{item|Exo Freeze}} (0.5 s)<br/>{{item|Glacial State}} (1 s)
+| {{item|Frozen}} (1 s)
+|-
+| {{item|Bloodfire Arrow}}
+| {{item|Brimstone Flames}} (3 s)
+| —
+|-
+| {{item|Bloodsoaked Crasher}}
+| {{item|Brimstone Flames}} (3 s)
+| Laceration (2 s)
+|-
+| {{item|Bonebreaker}}
+| {{item|Armor Crunch}} (4 s)<br/>{{item|Acid Venom}} (2 s)
+| {{item|Armor Crunch}} (3 s)<br/>{{item|Heavy Bleeding}} (3 s)<br/>{{item|Acid Venom}} (1.5 s)
+|-
+| {{item|Brackish Flask}}
+| —
+| {{item|Riptide}} (5 s)<br/>{{item|Wet}} (5 s)
+|-
+| {{item|Brimblade}}
+| {{item|Brimstone Flames}} (3 s)
+| {{item|Brimstone Flames}} (2 s)
+|-
+| {{item|Brimlance}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (4 s)
+|-
+| {{item|Brimstone Sword}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (3 s)
+|-
+| {{item|Briny Baron}}
+| —
+| {{item|Crush Depth}} (3 s)
+|-
+| {{item|Burning Sea}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (3 s)
+|-
+| {{item|Cadaverous Carrion}}
+| —
+| {{item|Sulphuric Poisoning}} (3 s)
+|-
+| {{item|Calamari's Lament}}
+| {{item|Crush Depth}} (3 s)
+| Hadopelagic Pressure (2–4 s)
+|-
+| {{item|Carnage}}
+| —
+| {{item|Heavy Bleeding}} (2 s)
+|-
+| {{item|Caustic Croaker Staff}}
+| —
+| {{item|Irradiated}} (12 s)
+|-
+| {{item|Caustic Staff}}
+| {{item|On Fire!}} (1–3 s)
+| {{item|Hellfire}} (5 s)
+|-
+| {{item|Chicken Cannon}}
+| —
+| {{item|Dragon Fire}} (5 s)
+|-
+| {{item|Cinder Blossom Staff}}
+| —
+| {{item|On Fire!}} (3 s)
+|-
+| {{item|Cinders of Lament}}
+| —
+| {{item|Vulnerability Hex}} (3 s)
+|-
+| {{item|Clamor Rifle}}
+| —
+| {{item|Eutrophication}} (3 s)
+|-
+| {{item|Claret Cannon}}
+| {{item|Brimstone Flames}} (3 s)
+| {{item|Betsy's Curse}}<br/>Laceration
+|-
+| {{item|Cleansing Blaze}}
+| {{item|God Slayer Inferno}} (4 s)
+| {{item|God Slayer Inferno}} (20 s)
+|-
+| {{item|Cold Divinity}}
+| {{item|Frostburn}} (5 s)
+| {{item|Frostbite}} (5 s)
+|-
+| {{item|Contagion}}
+| {{item|Plague}} (4 s)
+| —
+|-
+| {{item|Contaminated Bile}}
+| {{item|Irradiated}} (3 s)
+| {{item|Irradiated}} (1 s)
+|-
+| {{item|Corpus Avertor}}
+| —
+| {{item|Heavy Bleeding}} (3 s)
+|-
+| {{item|Corroded Caustibow}}
+| {{item|Irradiated}} (1 s)<br/>{{item|Sulphuric Poisoning}} (0.5 s)
+| {{item|Irradiated}} (8 s)
+|-
+| {{item|Cosmic Discharge}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (1 s)<br/>{{item|Moon Burnt}} (3 s)
+| {{item|Frozen}} (1 s)<br/>{{item|Moon Burnt}} (7 s)
+|-
+| {{item|Cosmic Immaterializer}}
+| {{item|Exo Freeze}} (0.5 s)<br/>{{item|Frostburn}} (2.5 s)<br/>{{item|Holy Flames}} (2 s)<br/>{{item|On Fire!}} (3 s)
+| Miracle Blight (3–5 s)
+|-
+| {{item|Cosmic Kunai}}
+| {{item|God Slayer Inferno}} (1 s)
+| Laceration (4 s)<br/>{{item|Whispering Death}} (1 s)
+|-
+| {{item|Cosmic Rainbow}}
+| {{item|Daybroken}} (2.5 s)<br/>{{item|Moon Burnt}} (2.5 s)
+| —
+|-
+| {{item|Cosmic Shiv}}
+| {{item|Brimstone Flames}} (1 s)<br/>{{item|Frostburn}} (1 s)<br/>{{item|God Slayer Inferno}} (1 s)<br/>{{item|Holy Flames}} (1 s)
+| {{item|God Slayer Inferno}} (2 s)
+|-
+| {{item|Crackshot Colt}}
+| —
+| {{item|Midas}} (1 s)
+|-
+| {{item|Cranium Smasher}}
+| —
+| {{item|Heavy Bleeding}} (3 s)
+|-
+| {{item|Crescent Moon}}
+| {{item|Moon Burnt}} (4 s)
+| Voidfrost (3 s)
+|-
+| {{item|Crushsaw Crasher}}
+| {{item|Brimstone Flames}} (3 s)
+| {{item|Heavy Bleeding}} (3 s)
+|-
+| {{item|Cryogenic Staff}}
+| {{item|Frostburn}} (1 s)
+| {{item|Frostbite}} (1 s)
+|-
+| {{item|Cryophobia}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frozen}} (0.5 s)<br/>Wind Chilled (3 s)
+|-
+| {{item|Crystal Piercer}}
+| {{item|Frostburn}} (3 s)
+| {{item|Frostbite}} (2 s)
+|-
+| {{item|Daedalus Golem Staff}}
+| —
+| {{item|Frostbite}} (3 s)
+|-
+| {{item|Dank Staff}}
+| —
+| Brain Rot (1.5 s)
+|-
+| {{item|Darklight Greatsword}}
+| {{item|Frostburn}} (1.5–3 s)<br/>{{item|On Fire!}} (1.5 s)
+| {{item|Frostbite}} (2 s)<br/>{{item|Shadowflame}} (2 s)
+|-
+| {{item|Deathhail Staff}}
+| —
+| {{item|God Slayer Inferno}} (3 s)
+|-
+| {{item|Deathwind}}
+| —
+| {{item|God Slayer Inferno}} (3 s)
+|-
+| {{item|Deep Sea Dumbbell}}
+| {{item|Crush Depth}} (2 s)
+| Hadopelagic Pressure (4 s)
+|-
+| {{item|Deep Wounder}}
+| {{item|Armor Crunch}} (2 s)<br/>{{item|Marked}} (2 s)
+| {{item|Heavy Bleeding}} (2 s)
+|-
+| {{item|Depth Crusher}}
+| {{item|Crush Depth}} (3 s)
+| {{item|Riptide}} (3 s)
+|-
+| {{item|Devil's Devastation}}
+| {{item|On Fire!}} (5–15 s)<br/>{{item|Shadowflame}} (2.5–7.5 s)
+| Demonic Flames (3 s)
+|-
+| {{item|Draconic Destruction}}
+| {{item|Daybroken}} (3 s)
+| {{item|Daybroken}} (1.5 s)<br/>{{item|Dragon Fire}} (1.5 s)<br/>{{item|Oiled}} (1.5 s)<br/>{{item|Slime}} (1.5 s)
+|-
+| {{item|Dragon Pow}}
+| {{item|Daybroken}} (3 s)<br/>{{item|Holy Flames}} (3 s)
+| {{item|Dragon Fire}} (3 s)
+|-
+| {{item|Dragon Rage}}
+| {{item|Daybroken}} (2–3 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|Dragon Fire}} (2–3 s)
+|-
+| {{item|Dragon's Breath}}
+| {{item|On Fire!}} (5 s)
+| {{item|Dragon Fire}} (7–20 s)
+|-
+| {{item|Dragonblood Disgorger}}
+| —
+| {{item|Burning Blood}} (2 s)<br/>Laceration (2 s)
+|-
+| {{item|Drataliornus}}
+| {{item|Daybroken}} (3 s)<br/>{{item|Exo Freeze}} (0.5 s)<br/>{{item|Frostburn}} (2.5 s)<br/>{{item|Holy Flames}} (3 s)<br/>{{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Duke's Decapitator}}
+| —
+| {{item|Heavy Bleeding}} (2 s)
+|-
+| {{item|Dynamic Pursuer}}
+| —
+| {{item|Cursed Inferno}} (3 s)
+|-
+| {{item|Effluvium Bow}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| Wind Chilled (3 s)
+|-
+| {{item|Eidolic Wail}}
+| {{item|Crush Depth}} (4 s)
+| Hadopelagic Pressure (4 s)
+|-
+| {{item|Eidolon Staff}}
+| {{item|Glacial State}} (0.5 s)
+| {{item|Frozen}} (0.5 s)
+|-
+| {{item|Elemental Axe}}
+| {{item|Elemental Mix}} (2 s)
+| {{item|Elemental Mix}} (1 s)
+|-
+| {{item|Elemental Disk}}
+| {{item|Elemental Mix}} (2 s)
+| {{item|Elemental Mix}} (1 s)
+|-
+| {{item|Elemental Lance}}
+| {{item|Elemental Mix}} (2 s)
+| {{item|Elemental Mix}} (0.5 s)
+|-
+| {{item|Elemental Ray}}
+| {{item|Elemental Mix}} (2 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|Elemental Mix}} (0.5 s)
+|-
+| {{item|Elemental Shiv}}
+| {{item|Elemental Mix}} (2 s)
+| {{item|Elemental Mix}} (5 s)
+|-
+| {{item|Elysian Arrow}}
+| {{item|Daybroken}} (5 s)<br/>{{item|Holy Flames}} (3 s)
+| {{item|Dragon Fire}} (5 s)<br/>{{item|Holy Flames}} (1.5 s)
+|-
+| {{item|Endogenesis}}
+| {{item|Exo Freeze}} (1.5 s)<br/>{{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (2 s)
+| {{item|Frozen}} (1 s)<br/>Voidfrost (3 s)
+|-
+| {{item|Energy Staff}}
+| —
+| {{item|Holy Flames}} (3 s)
+|-
+| {{item|Entropy's Vigil}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (5 s)
+|-
+| {{item|Essence Flayer}}
+| {{item|God Slayer Inferno}} (5 s)
+| {{item|God Slayer Inferno}} (3 s)
+|-
+| {{item|Eternal Blizzard}}
+| {{item|Frostburn}} (5 s)
+| {{item|Frostbite}} (3 s)
+|-
+| {{item|Event Horizon}}
+| {{item|Daybroken}} (3 s)
+| —
+|-
+| {{item|Eviscerator}}
+| —
+| {{item|Burning Blood}} (4 s)
+|-
+| {{item|Exoblade}}
+| {{item|Exo Freeze}} (0.5 s)<br/>{{item|Frostburn}} (2.5 s)<br/>{{item|Holy Flames}} (2 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|Frozen}} (1 s)<br/>Miracle Blight (5 s)
+|-
+| {{item|Eye of Night}}
+| {{item|Cursed Inferno}} (2 s)
+| —
+|-
+| {{item|Fallen Paladin's Hammer}}
+| {{item|Brimstone Flames}} (4 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|Brimstone Flames}} (3 s)
+|-
+| {{item|Fault Line}}
+| {{item|On Fire!}} (4 s)
+| {{item|Hellfire}} (4 s)
+|-
+| {{item|Fetid Emesis}}
+| {{item|Sulphuric Poisoning}} (1 s)
+| {{item|Sulphuric Poisoning}} (7 s)
+|-
+| {{item|Fishbone Boomerang}}
+| —
+| {{item|Armor Crunch}} (1 s)<br/>{{item|Acid Venom}} (1 s)
+|-
+| {{item|Flak Kraken}}
+| —
+| {{item|Crush Depth}} (3 s)
+|-
+| {{item|Flare Bolt}}
+| {{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Flarefrost Blade}}
+| {{item|Frostburn}} (2 s)<br/>{{item|On Fire!}} (2 s)
+| {{item|Frostbite}} (2 s)<br/>{{item|Hellfire}} (2 s)
+|-
+| {{item|Flarewing Bow}}
+| —
+| {{item|Hellfire}} (8 s)
+|-
+| {{item|Flash Round}}
+| {{item|Confused}} (5 s)
+| —
+|-
+| {{item|Flowers of Mortality}}
+| {{item|Elemental Mix}} (2 s)
+| {{item|Elemental Mix}} (0.5 s)
+|-
+| {{item|Flurrystorm Cannon}}
+| {{item|Glacial State}} (0.5 s)
+| {{item|Frozen}} (0.5 s)
+|-
+| {{item|Forbidden Oathblade}}
+| {{item|On Fire!}} (4–12 s)<br/>{{item|Shadowflame}} (2–6 s)
+| Demonic Flames (3 s)
+|-
+| {{item|Forbidden Sun}}
+| {{item|On Fire!}} (5 s)
+| {{item|Hellfire}} (5 s)
+|-
+| {{item|Forgotten Apex Wand}}
+| —
+| {{item|Armor Crunch}} (1.5 s)<br/>{{item|Heavy Bleeding}} (1.5 s)
+|-
+| {{item|Frigidflash Bolt}}
+| {{item|Frostburn}} (1.5 s)<br/>{{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Frostcrush Valari}}
+| {{item|Crush Depth}} (2 s)<br/>{{item|Frostburn}} (2 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frostbite}} (2 s)<br/>{{item|Frozen}} (0.75 s)
+|-
+| {{item|Frosty Flare}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frostbite}} (3 s)<br/>{{item|Frozen}} (0.5 s)
+|-
+| {{item|Gacruxian Mollusk}}
+| —
+| {{item|Electrified}} (2 s)<br/>Static Discharge (2 s)
+|-
+| {{item|Galactus Blade}}
+| {{item|Holy Flames}} (3 s)
+| —
+|-
+| {{item|Galaxy Smasher}}
+| {{item|Frostburn}} (1.5 s)<br/>{{item|God Slayer Inferno}} (8 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|God Slayer Inferno}} (7 s)
+|-
+| {{item|Galileo Gladius}}
+| {{item|Moon Burnt}} (5 s)
+| Voidfrost (10 s)
+|-
+| {{item|Gastric Belcher Staff}}
+| —
+| {{item|Acid Venom}} (2 s)
+|-
+| {{item|Gel Dart}}
+| {{item|Slow}} (2 s)
+| —
+|-
+| {{item|Gilded Proboscis}}
+| —
+| Vermillion Flux (15 s)
+|-
+| {{item|Goobow}}
+| —
+| {{item|Slime}} (10 s)
+|-
+| {{item|Greatsword of Blah}}
+| —
+| {{item|Elemental Mix}} (3 s)
+|-
+| {{item|Greentide}}
+| {{item|Poisoned}} (5 s)<br/>{{item|Acid Venom}} (5 s)
+| {{item|Heavy Bleeding}} (3 s)<br/>{{item|Riptide}} (5 s)<br/>{{item|Wet}} (5 s)
+|-
+| {{item|Guidelight of Oblivion}}
+| {{item|Brimstone Flames}} (3 s)
+| —
+|-
+| {{item|Halley's Inferno}}
+| {{item|Moon Burnt}} (4 s)
+| Voidfrost (1.25 s)
+|-
+| {{item|Havoc's Breath}}
+| {{item|Brimstone Flames}} (4 s)
+| {{item|Brimstone Flames}} (20 s)
+|-
+| {{item|Helium Flash}}
+| {{item|Irradiated}} (3 s)
+| —
+|-
+| {{item|Hellborn}}
+| {{item|On Fire!}} (6 s)
+| —
+|-
+| {{item|Hellfire Flamberge}}
+| {{item|On Fire!}} (2 s)
+| {{item|Hellfire}} (2 s)
+|-
+| {{item|Hellkite}}
+| {{item|On Fire!}} (5 s)
+| —
+|-
+| {{item|Helstorm}}
+| {{item|On Fire!}} (6 s)
+| {{item|Hellfire}} (6 s)
+|-
+| {{item|Hematemesis}}
+| —
+| {{item|Heavy Bleeding}} (3 s)
+|-
+| {{item|Hive Pod}}
+| {{item|Astral Infection}} (1 s)
+| —
+|-
+| {{item|Holy Collider}}
+| —
+| {{item|Holy Flames}} (1.5–3 s)
+|-
+| {{item|Holy Fire Bullet}}
+| {{item|Holy Flames}} (5 s)<br/>{{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Hydra}}
+| —
+| {{item|Galvanic Corrosion}} (1 s)<br/>{{item|Acid Venom}} (5 s)
+|-
+| {{item|Hydraulic Volt Crasher}}
+| {{item|Electrified}} (3 s)
+| —
+|-
+| {{item|Hypothermia}}
+| {{item|Frostburn}} (5 s)
+| {{item|Frozen}} (2.5 s)<br/>Voidfrost (5 s)
+|-
+| {{item|Ice Barrage}}
+| {{item|Exo Freeze}} (0.5 s)<br/>{{item|Glacial State}} (1 s)
+| {{item|Frozen}} (1 s)
+|-
+| {{item|Ice Star}}
+| {{item|Frostburn}} (1 s)
+| {{item|Frostbite}} (1 s)
+|-
+| {{item|Icebreaker}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}}<br/>{{item|Moon Burnt}} (3 s)
+| {{item|Frostbite}} (3 s)<br/>{{item|Frozen}}<br/>{{item|Moon Burnt}} (7 s)
+|-
+| {{item|Icicle Arrow}}
+| {{item|Frostburn}} (3 s)
+| {{item|Frostbite}} (3 s)
+|-
+| {{item|Icicle Trident}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frostbite}} (3 s)
+|-
+| {{item|Icy Bullet}}
+| {{item|Glacial State}} (0.5 s)
+| {{item|Frozen}} (2 s)
+|-
+| {{item|Infernal Rift}}
+| {{item|Brimstone Flames}} (3 s)
+| {{item|Hellfire}} (3 s)
+|-
+| {{item|Insidious Impaler}}
+| {{item|Acid Venom}} (1 s)
+| —
+|-
+| {{item|Ion Blaster}}
+| {{item|Brimstone Flames}} (2 s)
+| —
+|-
+| {{item|Jaws of Oblivion}}
+| {{item|Crush Depth}} (2 s)<br/>{{item|Marked}} (2 s)
+| Hadopelagic Pressure (2 s)
+|-
+| {{item|Karasawa}}
+| {{item|Confused}} (5 s)<br/>{{item|Irradiated}} (3 s)<br/>{{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Kelvin Catalyst}}
+| {{item|Frostburn}} (4 s)
+| {{item|Frostbite}} (4 s)
+|-
+| {{item|Lacerator}}
+| —
+| Laceration (3 s)
+|-
+| {{item|Lashes of Chaos}}
+| {{item|Brimstone Flames}} (4 s)
+| {{item|Brimstone Flames}} (3 s)
+|-
+| {{item|Leonid Progenitor}}
+| {{item|Confused}} (5 s)
+| —
+|-
+| {{item|Leviathan Teeth}}
+| {{item|Acid Venom}} (3 s)
+| {{item|Heavy Bleeding}} (3–5 s)
+|-
+| {{item|Leviatitan}}
+| —
+| {{item|Armor Crunch}} (2 s)<br/>{{item|Riptide}} (1 s)
+|-
+| {{item|Lionfish}}
+| —
+| {{item|Poisoned}} (2 s)
+|-
+| {{item|Mad Alchemist's Cocktail Glove}}
+| {{item|Crush Depth}} (2 s)<br/>{{item|Cursed Inferno}} (1 s)<br/>{{item|Frostburn}} (2 s)<br/>{{item|Holy Flames}} (2 s)<br/>{{item|Moon Burnt}} (2 s)<br/>{{item|On Fire!}} (2 s)<br/>{{item|Poisoned}} (2 s)<br/>{{item|Shadowflame}} (2 s)<br/>{{item|Acid Venom}} (2 s)
+| {{item|Elemental Mix}} (15 s)
+|-
+| {{item|Magnomaly Cannon}}
+| {{item|Exo Freeze}} (0.5 s)<br/>{{item|Frostburn}} (2.5 s)<br/>{{item|Holy Flames}} (2 s)<br/>{{item|On Fire!}} (3 s)
+| Miracle Blight (5 s)
+|-
+| {{item|Malevolence}}
+| {{item|Plague}} (10 s)
+| {{item|Plague}} (2 s)
+|-
+| {{item|Mangrove Chakram}}
+| {{item|Cursed Inferno}} (2 s)
+| {{item|Acid Venom}} (2 s)
+|-
+| {{item|Mantis Claws}}
+| {{item|On Fire!}} (3 s)
+| {{item|Heavy Bleeding}} (3 s)
+|-
+| {{item|Megalodon}}
+| —
+| {{item|Crush Depth}} (4 s)<br/>{{item|Riptide}} (1 s)
+|-
+| {{item|Meowthrower}}
+| {{item|Frostburn}} (3 s)
+| —
+|-
+| {{item|Meteor Fist}}
+| {{item|On Fire!}} (2 s)
+| {{item|On Fire!}} (4 s)
+|-
+| {{item|Midnight Sun Beacon}}
+| {{item|Electrified}} (3 s)
+| Auric Rebuke (2 s)
+|-
+| {{item|Minigun}}
+| —
+| Auric Rebuke (4 s)
+|-
+| {{item|Mirror Blade}}
+| —
+| {{item|Moon Burnt}} (5 s)
+|-
+| {{item|Monsoon}}
+| {{item|Sulphuric Poisoning}} (4 s)
+| {{item|Acid Venom}} (3 s)
+|-
+| {{item|Mourningstar}}
+| {{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Mutated Truffle}}
+| —
+| {{item|Sulphuric Poisoning}} (3 s)
+|-
+| {{item|Mythril Knife}}
+| {{item|Armor Crunch}} (5 s)<br/>{{item|Cursed Inferno}} (5 s)<br/>{{item|God Slayer Inferno}} (5 s)<br/>{{item|Irradiated}} (5 s)<br/>{{item|Poisoned}} (5 s)<br/>{{item|Acid Venom}} (5 s)
+| {{item|Irradiated}} (8 s)<br/>{{item|Poisoned}} (8 s)<br/>{{item|Acid Venom}} (8 s)
+|-
+| {{item|Nadir}}
+| —
+| Voidfrost (3 s)
+|-
+| {{item|Napalm Arrow}}
+| —
+| {{item|Brimstone Flames}}
+|-
+| {{item|Needler}}
+| —
+| {{item|Acid Venom}} (1.5 s)
+|-
+| {{item|Neptune's Bounty}}
+| {{item|Crush Depth}} (5 s)
+| Hadopelagic Pressure (5 s)
+|-
+| {{item|Night's Gaze}}
+| {{item|Moon Burnt}} (2 s)
+| Voidfrost (2 s)
+|-
+| {{item|Nuclear Fury}}
+| {{item|Wet}} (10 s)
+| —
+|-
+| {{item|Oblivion}}
+| {{item|Brimstone Flames}} (4 s)
+| {{item|Brimstone Flames}} (5 s)
+|-
+| {{item|Old Lord Oathsword}}
+| {{item|On Fire!}} (10 s)
+| {{item|Hellfire}} (3 s)
+|-
+| {{item|Opal Striker}}
+| —
+| {{item|On Fire!}} (1 s)<br/>{{item|Hellfire}} (2 s)
+|-
+| {{item|Orthocera Shell}}
+| —
+| {{item|Irradiated}} (3 s)
+|-
+| {{item|Pandemic}}
+| {{item|Plague}} (4 s)
+| {{item|Plague}} (5 s)
+|-
+| {{item|Parasitic Scepter}}
+| {{item|Irradiated}} (4 s)
+| {{item|Irradiated}} (3 s)
+|-
+| {{item|Penumbra}}
+| —
+| {{item|Daybroken}} (3 s)<br/>{{item|Moon Burnt}} (3 s)
+|-
+| {{item|Perfect Dark}}
+| —
+| Brain Rot (2 s)
+|-
+| {{item|Pestilent Defiler}}
+| {{item|Plague}} (3 s)<br/>{{item|Poisoned}} (3 s)<br/>{{item|Acid Venom}} (3 s)
+| {{item|Plague}} (2 s)
+|-
+| {{item|Phoenix Flame Barrage}}
+| {{item|Holy Flames}} (5 s)
+| {{item|Dragon Fire}} (3 s)
+|-
+| {{item|Photon Ripper}}
+| —
+| Miracle Blight (8.33 s)
+|-
+| {{item|Plantation Staff}}
+| {{item|Poisoned}} (1–5 s)<br/>{{item|Acid Venom}} (3–5 s)
+| —
+|-
+| {{item|Plasma Caster}}
+| {{item|Cursed Inferno}} (1.5 s)<br/>{{item|On Fire!}} (3 s)
+| —
+|-
+| {{item|Plasma Grenade}}
+| —
+| {{item|Cursed Inferno}} (3 s)
+|-
+| {{item|Poseidon}}
+| —
+| {{item|Eutrophication}} (3 s)
+|-
+| {{item|Prideful Hunter's Planar Ripper}}
+| {{item|Electrified}} (2 s)
+| {{item|Electrified}} (3 s)
+|-
+| {{item|Primordial Ancient}}
+| —
+| {{item|Armor Crunch}} (3 s)
+|-
+| {{item|Primordial Earth}}
+| —
+| {{item|Armor Crunch}} (3 s)
+|-
+| {{item|Prismalline}}
+| {{item|Eutrophication}} (0.25 s)
+| {{item|Eutrophication}} (0.5 s)
+|-
+| {{item|Prismatic Breaker}}
+| {{item|Daybroken}} (2.5–5 s)<br/>{{item|Moon Burnt}} (2.5–5 s)
+| {{item|Elemental Mix}} (5 s)
+|-
+| {{item|Profaned Partisan}}
+| {{item|Holy Flames}} (3 s)
+| {{item|Holy Flames}} (2 s)
+|-
+| {{item|Purge Guzzler}}
+| {{item|Holy Flames}} (3 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|Holy Flames}}
+|-
+| {{item|Recitation of the Beast}}
+| {{item|Brimstone Flames}} (2 s)<br/>{{item|Frostburn}} (2.5 s)<br/>{{item|On Fire!}} (3 s)<br/>{{item|Shadowflame}} (5 s)
+| —
+|-
+| {{item|Red Sun}}
+| {{item|Holy Flames}} (4 s)
+| {{item|Daybroken}} (4 s)
+|-
+| {{item|Reed Blowgun}}
+| —
+| {{item|Riptide}} (2 s)
+|-
+| {{item|Regulus Riot}}
+| {{item|Ancient Astral Blight}}
+| {{item|Astral Infection}} (1 s)
+|-
+| {{item|Rem's Revenge}}
+| {{item|Burning Blood}} (1 s)<br/>{{item|Wither}} (4 s)
+| Laceration (1 s)
+|-
+| {{item|Rot Ball}}
+| {{item|Cursed Inferno}} (1.5 s)
+| Brain Rot (1.5 s)
+|-
+| {{item|Rouge Slash}}
+| —
+| Vermillion Flux (2 s)
+|-
+| {{item|Sanguine Flare}}
+| {{item|Brimstone Flames}} (2 s)
+| Laceration (6 s)
+|-
+| {{item|Sausage Maker}}
+| —
+| {{item|Burning Blood}} (1 s)
+|-
+| {{item|Scorched Earth}}
+| {{item|On Fire!}} (2 s)
+| {{item|Oiled}} (5 s)
+|-
+| {{item|Scourge of the Seas}}
+| {{item|Sulphuric Poisoning}} (2–3 s)
+| {{item|Irradiated}} (1–3 s)
+|-
+| {{item|Sea's Searing}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Sulphuric Poisoning}} (3 s)
+| {{item|Acid Venom}} (3 s)
+|-
+| {{item|Seadragon}}
+| {{item|On Fire!}} (2 s)<br/>{{item|Wet}} (4 s)
+| {{item|Oiled}} (5 s)<br/>{{item|Riptide}} (2 s)<br/>{{item|Wet}} (2 s)
+|-
+| {{item|Seething Discharge}}
+| —
+| {{item|Brimstone Flames}} (2–3 s)
+|-
+| {{item|Septic Skewer}}
+| {{item|Acid Venom}} (2 s)
+| —
+|-
+| {{item|Shadecrystal Barrage}}
+| {{item|Frostburn}} (2 s)
+| {{item|Frostbite}} (2 s)
+|-
+| {{item|Shaderain Staff}}
+| {{item|Shadowflame}} (1 s)
+| Brain Rot (2–3 s)
+|-
+| {{item|Shadethrower}}
+| —
+| Brain Rot (20 s)
+|-
+| {{item|Shimmerspark}}
+| {{item|Frostburn}} (2 s)
+| {{item|Frostbite}} (2 s)
+|-
+| {{item|Sirius}}
+| {{item|Moon Burnt}} (3 s)
+| Voidfrost (10 s)
+|-
+| {{item|Skyfin Bombers}}
+| {{item|Irradiated}} (3 s)
+| {{item|Irradiated}} (1 s)
+|-
+| {{item|Slime Puppet Staff}}
+| —
+| {{item|Slime}} (5 s)
+|-
+| {{item|Sludge Splotch}}
+| {{item|Slow}} (2 s)
+| {{item|Slime}} (2 s)
+|-
+| {{item|Snowstorm Staff}}
+| {{item|Frostburn}} (3 s)
+| {{item|Frostbite}} (3 s)
+|-
+| {{item|Solar Flare}}
+| {{item|Holy Flames}} (4 s)
+| {{item|Holy Flames}} (8 s)
+|-
+| {{item|Solstice Claymore}}
+| {{item|Daybroken}} (3 s)<br/>{{item|Moon Burnt}} (3 s)
+| {{item|Daybroken}} (5 s)<br/>{{item|Moon Burnt}} (5 s)
+|-
+| {{item|Soma Prime}}
+| {{item|Shred}} (6 s)
+| —
+|-
+| {{item|Soul Piercer}}
+| —
+| {{item|God Slayer Inferno}} (3 s)
+|-
+| {{item|Spark Spreader}}
+| {{item|On Fire!}} (1–3 s)
+| {{item|On Fire!}}
+|-
+| {{item|Spear of Destiny}}
+| {{item|Ichor}} (2–10 s)
+| {{item|Ichor}} (3–15 s)
+|-
+| {{item|Spectralstorm Cannon}}
+| {{item|On Fire!}} (5–10 s)
+| {{item|Moon Burnt}}<br/>{{item|Hellfire}} (5 s)
+|-
+| {{item|Spikecrag Staff}}
+| —
+| {{item|Heavy Bleeding}} (2 s)<br/>{{item|Holy Flames}} (3 s)
+|-
+| {{item|Spine of Thanatos}}
+| —
+| Miracle Blight (5 s)
+|-
+| {{item|Spore Knife}}
+| —
+| {{item|Poisoned}} (1 s)
+|-
+| {{item|Staff of Blushie}}
+| {{item|Frostburn}} (5 s)<br/>{{item|Holy Flames}} (5 s)<br/>{{item|On Fire!}} (5 s)
+| —
+|-
+| {{item|Staff of the Mechworm}}
+| —
+| {{item|God Slayer Inferno}} (6 s)
+|-
+| {{item|Star Sputter}}
+| {{item|Ancient Astral Blight}}<br/>{{item|Confused}} (5 s)
+| {{item|Astral Infection}} (2 s)
+|-
+| {{item|Starmada}}
+| {{item|Holy Flames}} (3 s)
+| —
+|-
+| {{item|Starnight Lance}}
+| {{item|Frostburn}} (2 s)
+| {{item|Frostbite}} (2 s)
+|-
+| {{item|Stellar Striker}}
+| —
+| {{item|Moon Burnt}} (8.33 s)
+|-
+| {{item|Storm Ruler}}
+| —
+| Wind Chilled (3 s)
+|-
+| {{item|Storm Saber}}
+| —
+| Wind Chilled (3 s)
+|-
+| {{item|Stormfront Razor}}
+| —
+| Static Discharge (2.5 s)
+|-
+| {{item|Stormjaw Staff}}
+| —
+| Static Discharge (2 s)
+|-
+| {{item|Subduction Slicer}}
+| {{item|Daybroken}} (2 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|Daybroken}} (4 s)<br/>{{item|Hellfire}} (4 s)
+|-
+| {{item|Submarine Shocker}}
+| —
+| Static Discharge (2 s)
+|-
+| {{item|Subsuming Vortex}}
+| {{item|Exo Freeze}} (0.5 s)<br/>{{item|Frostburn}} (2.5 s)<br/>{{item|Holy Flames}} (2 s)<br/>{{item|On Fire!}} (3 s)
+| Miracle Blight (5 s)
+|-
+| {{item|Sulphuric Acid Cannon}}
+| —
+| {{item|Irradiated}} (2 s)<br/>{{item|Sulphuric Poisoning}} (3 s)
+|-
+| {{item|Surge Driver}}
+| —
+| Miracle Blight (5 s)
+|-
+| {{item|Swordsplosion}}
+| {{item|Brimstone Flames}} (1.5 s)<br/>{{item|Frostburn}} (1.5 s)<br/>{{item|Holy Flames}} (1.5 s)
+| —
+|-
+| {{item|Tactician's Trump Card}}
+| {{item|Electrified}} (3 s)
+| {{item|Electrified}} (5 s)
+|-
+| {{item|Taser}}
+| {{item|Electrified}} (2 s)
+| Static Discharge (2 s)
+|-
+| {{item|Tears of Heaven}}
+| {{item|Holy Flames}} (5 s)
+| {{item|Frostbite}} (3 s)<br/>{{item|Hellfire}} (3 s)
+|-
+| {{item|Temporal Umbrella}}
+| {{item|Brimstone Flames}} (1.5 s)<br/>{{item|Frostburn}} (1.5 s)<br/>{{item|Holy Flames}} (1.5 s)
+| {{item|Marked}} (3 s)
+|-
+| {{item|Terratomere}}
+| {{item|Glacial State}} (0.5–1 s)
+| {{item|Frozen}}
+|-
+| {{item|The Burning Sky}}
+| {{item|Daybroken}}
+| {{item|Dragon Fire}} (3 s)
+|-
+| {{item|The God's Gambit}}
+| —
+| {{item|Slime}} (10 s)
+|-
+| {{item|The Hive}}
+| {{item|Plague}} (3 s)
+| {{item|Plague}} (1.5 s)
+|-
+| {{item|The Last Mourning}}
+| {{item|On Fire!}} (5 s)
+| {{item|Daybroken}} (5 s)<br/>{{item|Hellfire}} (1.5 s)
+|-
+| {{item|The Maelstrom}}
+| —
+| Hadopelagic Pressure (3 s)
+|-
+| {{item|The Microwave}}
+| {{item|Ancient Astral Blight}}
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|The Obliterator}}
+| {{item|Frostburn}} (1.5 s)<br/>{{item|On Fire!}} (3 s)
+| {{item|God Slayer Inferno}} (3 s)
+|-
+| {{item|The Oracle}}
+| —
+| Auric Rebuke (1.5 s)
+|-
+| {{item|The Storm}}
+| —
+| {{item|Electrified}} (1.5 s)
+|-
+| {{item|The Wand}}
+| {{item|Daybroken}} (2 s)<br/>{{item|On Fire!}} (4 s)
+| {{item|Dragon Fire}} (5 s)
+|-
+| {{item|Thunderstorm}}
+| —
+| {{item|Electrified}} (2 s)
+|-
+| {{item|Tooth Ball}}
+| {{item|Cursed Inferno}}
+| Brain Rot
+|-
+| {{item|Totality Breakers}}
+| {{item|On Fire!}} (5 s)
+| {{item|Hellfire}} (5 s)
+|-
+| {{item|Toxicant Twister}}
+| {{item|Sulphuric Poisoning}} (2 s)
+| {{item|Sulphuric Poisoning}} (3 s)
+|-
+| {{item|True Caustic Edge}}
+| {{item|Poisoned}} (3–5 s)
+| —
+|-
+| {{item|True Forbidden Oathblade}}
+| —
+| Demonic Flames (3 s)
+|-
+| {{item|True Tyrant's Ultisword}}
+| {{item|On Fire!}} (3 s)<br/>{{item|Acid Venom}} (2.5 s)
+| {{item|Hellfire}} (2 s)<br/>{{item|Acid Venom}} (2 s)
+|-
+| {{item|Tundra Flame Blossoms Staff}}
+| {{item|Frostburn}} (3 s)
+| {{item|Frostbite}} (4 s)<br/>{{item|Hellfire}} (4 s)
+|-
+| {{item|Turbulance}}
+| —
+| Wind Chilled (2 s)
+|-
+| {{item|Tyrant Yharim's Ultisword}}
+| {{item|On Fire!}} (3 s)<br/>{{item|Acid Venom}} (2.5 s)
+| {{item|Hellfire}} (2 s)<br/>{{item|Acid Venom}} (2 s)
+|-
+| {{item|Ultima}}
+| —
+| {{item|Elemental Mix}} (4 s)
+|-
+| {{item|Ultimus Cleaver}}
+| {{item|On Fire!}} (6 s)
+| {{item|Electrified}} (2 s)<br/>{{item|Hellfire}} (6 s)
+|-
+| {{item|Ultra Liquidator}}
+| {{item|Brimstone Flames}} (2–3 s)<br/>{{item|Cursed Inferno}} (1–1.5 s)<br/>{{item|Ichor}} (1–1.5 s)
+| —
+|-
+| {{item|Universal Genesis}}
+| {{item|Frostburn}} (5 s)<br/>{{item|God Slayer Inferno}} (3 s)
+| —
+|-
+| {{item|Universe Splitter}}
+| {{item|Electrified}} (4 s)<br/>{{item|Moon Burnt}} (4 s)
+| {{item|Electrified}} (5 s)
+|-
+| {{item|Urchin Mace}}
+| —
+| {{item|Riptide}} (2–5 s)
+|-
+| {{item|Urchin Stinger}}
+| {{item|Acid Venom}} (3 s)
+| {{item|Irradiated}} (6 s)<br/>{{item|Poisoned}} (3–10 s)
+|-
+| {{item|Utensil Poker}}
+| {{item|Burning Blood}} (3 s)<br/>{{item|Heavy Bleeding}} (5 s)
+| {{item|Heavy Bleeding}} (3 s)<br/>Laceration (6 s)
+|-
+| {{item|Valediction}}
+| {{item|Crush Depth}} (3 s)<br/>{{item|Wet}} (10 s)
+| Hadopelagic Pressure (3 s)
+|-
+| {{item|Vehemence}}
+| {{item|Demon Flames}} (2 s)
+| —
+|-
+| {{item|Vein Burster}}
+| —
+| {{item|Burning Blood}} (2 s)
+|-
+| {{item|Venusian Trident}}
+| {{item|On Fire!}} (5 s)
+| {{item|Daybroken}} (5 s)
+|-
+| {{item|Vesuvius}}
+| —
+| {{item|Hellfire}} (3 s)
+|-
+| {{item|Violence}}
+| —
+| {{item|Vulnerability Hex}} (4 s)
+|-
+| {{item|Virulence}}
+| {{item|Plague}} (4 s)
+| {{item|Plague}} (2 s)
+|-
+| {{item|Viscera}}
+| —
+| {{item|Burning Blood}} (2.5 s)<br/>Laceration (1 s)
+|-
+| {{item|Void Concentration Staff}}
+| —
+| Auric Rebuke (3 s)<br/>{{item|Electrified}} (1.5 s)
+|-
+| {{item|Void Vortex}}
+| —
+| Auric Rebuke (3 s)<br/>{{item|Electrified}} (1.5 s)
+|-
+| {{item|Voidragon}}
+| —
+| Demonic Flames (3 s)<br/>{{item|Whispering Death}} (3 s)
+|-
+| {{item|Voltaic Climax}}
+| —
+| {{item|Electrified}} (1.5 s)
+|-
+| {{item|Vulcanite Lance}}
+| {{item|On Fire!}} (3 s)
+| {{item|Hellfire}} (1.5 s)
+|-
+| {{item|Wind Blade}}
+| —
+| Wind Chilled (3 s)
+|-
+| {{item|Winter's Fury}}
+| {{item|Frostburn}} (3 s)<br/>{{item|Glacial State}} (0.5 s)
+| {{item|Frostbite}} (3 s)<br/>{{item|Frozen}} (0.5 s)
+|-
+| {{item|Wrathwing}}
+| {{item|Daybroken}}
+| {{item|Dragon Fire}} (5 s)
+|-
+| {{item|Wyvern's Call}}
+| —
+| Wind Chilled (3 s)
+|-
+| {{item|Yateveo Bloom}}
+| {{item|Acid Venom}} (2 s)
+| —
+|-
+| {{item|Yharim's Crystal}}
+| —
+| {{item|Dragon Fire}} (3 s)
+|-
+| {{item|Yharon's Kindle Staff}}
+| —
+| {{item|Dragon Fire}} (3 s)
+|}
+
+== Enemies (contact) ==
+{| class="terraria sortable lined"
+! Name
+! Full Fandom
+! Calamity++
+|-
+| {{item|Aero Slime}}
+| —
+| Wind Chilled (2 s)
+|-
+| {{item|Aether Valkyrie}}
+| {{item|Electrified}} (3 s)
+| Wind Chilled (3 s)
+|-
+| {{item|Aquatic Aberration}}
+| {{item|Bleeding}} (4 s)
+| —
+|-
+| {{item|Aries}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Astral Deus}}
+| {{item|Astral Infection}} (8 s)
+| {{item|Astral Infection}} (6 s)
+|-
+| {{item|Astral Probe}}
+| {{item|Astral Infection}} (2 s)
+| —
+|-
+| {{item|Astral Slime}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Astralachnea}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Astrum Aureus}}
+| {{item|Astral Infection}} (8 s)
+| {{item|Astral Infection}} (6 s)
+|-
+| {{item|Aureus Spawn}}
+| {{item|Astral Infection}} (3 s)
+| —
+|-
+| {{item|Aurora Spirit}}
+| {{item|Frostburn}} (1.5 s)
+| {{item|Frostburn}} (2 s)
+|-
+| {{item|Big Sightseer}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Bobbit Worm}}
+| {{item|Crush Depth}} (5 s)
+| Hadopelagic Pressure (5 s)
+|-
+| {{item|Brimling}}
+| {{item|Brimstone Flames}} (2 s)
+| —
+|-
+| {{item|Calamitas}}
+| {{item|Brimstone Flames}} (5 s)
+| {{item|Brimstone Flames}} (4 s)
+|-
+| {{item|Calamity Eye}}
+| {{item|Weak}} (2 s)
+| —
+|-
+| {{item|Cnidrion}}
+| {{item|Wet}} (3 s)
+| —
+|-
+| {{item|Colossal Squid}}
+| {{item|Crush Depth}} (5 s)
+| Hadopelagic Pressure (5 s)
+|-
+| {{item|Corrupt Slime Spawn}}
+| {{item|Weak}} (1.5 s)
+| —
+|-
+| {{item|Crimson Slime Spawn}}
+| {{item|Darkness}} (1.5 s)
+| —
+|-
+| {{item|Cryo Slime}}
+| {{item|Frostburn}} (2 s)
+| {{item|Frostburn}} (3 s)
+|-
+| {{item|Cryogen}}
+| {{item|Frostburn}} (4 s)
+| {{item|Vulnerability Hex}} (3 s)
+|-
+| {{item|Cryon}}
+| {{item|Frostburn}} (2 s)<br/>{{item|Glacial State}} (1 s)
+| {{item|Chilled}} (1.5 s)<br/>{{item|Frostburn}} (3 s)
+|-
+| {{item|Cuttlefish}}
+| {{item|Darkness}} (2 s)
+| {{item|Darkness}} (5 s)
+|-
+| {{item|Despair Stone}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (3 s)
+|-
+| {{item|Earth Elemental}}
+| {{item|Armor Crunch}} (3 s)
+| {{item|Armor Crunch}} (5 s)
+|-
+| {{item|Eidolon Wyrm}}
+| {{item|Crush Depth}} (5 s)
+| Hadopelagic Pressure (5 s)
+|-
+| {{item|Fusion Feeder}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Giant Squid}}
+| {{item|Darkness}} (3 s)
+| {{item|Darkness}} (5 s)
+|-
+| {{item|Great Sand Shark}}
+| {{item|Hemorrhaging}} (3 s)
+| {{item|Heavy Bleeding}} (3 s)
+|-
+| {{item|Hadarian}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Heat Spirit}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (1 s)
+|-
+| {{item|Ice Clasper}}
+| {{item|Frostburn}} (3 s)
+| {{item|Frostburn}} (4 s)
+|-
+| {{item|Jungle Dragon, Yharon}}
+| {{item|Dragon Fire}} (4 s)
+| —
+|-
+| {{item|Luminous Corvina}}
+| {{item|Crush Depth}} (3 s)
+| {{item|Riptide}} (3 s)
+|-
+| {{item|Mantis}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Mantis Shrimp}}
+| —
+| {{item|Broken Armor}} (10 s)
+|-
+| {{item|Moray Eel}}
+| {{item|Acid Venom}} (1.5 s)
+| {{item|Acid Venom}} (2 s)
+|-
+| {{item|Nova}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Oarfish}}
+| {{item|Bleeding}} (4 s)<br/>{{item|Crush Depth}} (1.5 s)
+| {{item|Crush Depth}} (2 s)
+|-
+| {{item|Overloaded Soldier}}
+| {{item|Armor Crunch}} (2 s)<br/>{{item|War Cleave}} (2 s)
+| {{item|Armor Crunch}} (3 s)
+|-
+| {{item|Reaper Shark}}
+| {{item|Crush Depth}} (5 s)<br/>{{item|Feral Bite}} (5 s)
+| Hadopelagic Pressure (5 s)
+|-
+| {{item|Scryllar}}
+| {{item|Brimstone Flames}} (2 s)
+| {{item|Brimstone Flames}} (3 s)
+|-
+| {{item|Small Sightseer}}
+| {{item|Astral Infection}} (1 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Soul Slurper}}
+| {{item|Brimstone Flames}} (2 s)
+| —
+|-
+| {{item|Stellar Culex}}
+| {{item|Astral Infection}} (2 s)
+| {{item|Astral Infection}} (3 s)
+|-
+| {{item|Stormlion}}
+| {{item|Electrified}} (2 s)
+| Static Discharge (2 s)
+|-
+| {{item|Sunskater}}
+| —
+| {{item|Brimstone Flames}} (2 s)<br/>{{item|Burning}} (1 s)<br/>{{item|Cursed Inferno}} (2 s)<br/>{{item|Daybroken}} (2 s)<br/>{{item|Dragon Fire}} (1.5 s)<br/>{{item|Frostburn}} (3 s)<br/>{{item|Frostbite}} (2 s)<br/>{{item|God Slayer Inferno}} (1.5 s)<br/>{{item|Holy Inferno}} (2.5 s)<br/>{{item|On Fire!}} (3 s)<br/>{{item|Hellfire}} (2 s)<br/>{{item|Shadowflame}} (2 s)<br/>{{item|Vulnerability Hex}} (1.5 s)
+|-
+| {{item|Supreme Calamitas}}
+| {{item|Vulnerability Hex}} (10 s)
+| —
+|-
+| {{item|The Devourer of Gods}}
+| {{item|God Slayer Inferno}} (5 s)<br/>{{item|Whispering Death}} (10 s)
+| —
+|-
+| {{item|The Hive Mind}}
+| —
+| Brain Rot (4 s)
+|-
+| {{item|The Magnificent Lightning Avian}}
+| {{item|Electrified}} (3 s)
+| Vermillion Flux
+|-
+| {{item|The Old Duke}}
+| {{item|Irradiated}} (8 s)
+| {{item|Heavy Bleeding}}<br/>{{item|Irradiated}}<br/>{{item|Feral Bite}}
+|-
+| {{item|The Plaguebringer Goliath}}
+| {{item|Plague}} (8 s)
+| {{item|Plague}} (4 s)<br/>{{item|Poisoned}} (8 s)<br/>{{item|Sulphuric Poisoning}} (8 s)<br/>{{item|Acid Venom}} (8 s)
+|-
+| {{item|Viperfish}}
+| {{item|Crush Depth}} (2 s)
+| {{item|Riptide}} (2 s)
+|}
+
+[[Category:Lists]]
