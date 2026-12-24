@@ -12,7 +12,7 @@
 | hardmode = yes
 | velocity = 15
 | critical = 20%
-| tooltip = Fires a long ranged boomerang that explodes into icicles on hit<br/>Stealth strikes throw three short ranged boomerangs along with a spread of icicles
+| tooltip = {{mode|Fires a long ranged boomerang that explodes into icicles on hit<br/>Stealth strikes throw three short ranged boomerangs along with a spread of icicles|<br/>Fires a long ranged frosty boomerang that chips off homing icicles on hit<br/>Stealth strikes throw a boomerang which follows the cursor}}
 | debuff = Frostburn
 | debuffchance = 100%
 | debuffduration = 2 seconds
@@ -46,6 +46,9 @@ Performing a [[stealth strike]] with the Frostcrush Valari will cause three boom
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *A [[wikipedia:Valari|valari]] is a traditional throwing weapon used by the Tamil people of India.

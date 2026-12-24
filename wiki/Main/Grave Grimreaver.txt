@@ -5,7 +5,7 @@
 | use = {{mode|50|48}}
 | knockback = 4
 | velocity = {{mode|16|16.5}}
-| tooltip =  Hurls a cursed scythe which homes in<br/>The scythe summons skulls as it flies and explodes into bats on hit<br/>Stealth strikes spawn a flood of bats and falling skulls<br/>Inflicts cursed flames and confusion<br/>'A dapper skeleton's weapon of choice'
+| tooltip =  {{mode|Hurls a cursed scythe which homes in<br/>The scythe summons skulls as it flies and explodes into bats on hit<br/>Stealth strikes spawn a flood of bats and falling skulls<br/>Inflicts cursed flames and confusion<br/>'A dapper skeleton's weapon of choice'|<br/>Hurls a cursed scythe which homes in<br/>The scythe summons skulls as it flies and explodes into bats on hit<br/>Stealth strikes spawn a flood of bats and falling skulls when destroyed<br/>'A dapper skeleton's weapon of choice'}}
 | stack = 1
 | auto = yes
 | rare = 6

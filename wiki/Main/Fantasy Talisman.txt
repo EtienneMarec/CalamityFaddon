@@ -8,7 +8,7 @@
 | knockback = 6
 | consumable = yes
 | rare = 7
-| tooltip = Fires high velocity talismans that ignore gravity<br/>Talismans attach to enemies, causing them to release lost souls<br/>Stealth strikes release more souls and leave behind souls as they travel
+| tooltip = {{mode|Fires high velocity talismans that ignore gravity<br/>Talismans attach to enemies, causing them to release lost souls<br/>Stealth strikes release more souls and leave behind souls as they travel|<br/>Fires high velocity talismans that ignore gravity<br/>Talismans attach to enemies, releasing vengeful souls that chase them down<br/>Stealth strikes release more souls and erupt into lost souls on death<br/>'Good thing I didn't bet against you!'}}
 | sell = {{value|0|0|12}}
 | use = 15
 | velocity = 18
@@ -31,6 +31,7 @@ Performing a [[stealth strike]] with Fantasy Talismans causes the resulting tali
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 
 == Trivia ==

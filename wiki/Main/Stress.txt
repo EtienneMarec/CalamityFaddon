@@ -59,7 +59,7 @@ The following situations were known to '''decrease''' stress gain:
 *Being near a [[Heart Lantern]]
 *Being near a [[Peace Candle]]
 *Being under the [[Well Fed]] buff
-*Being under the [[Dryad’s Blessing]] buff
+*Being under the [[Dryad's Blessing]] buff
 *Drinking a [[Calming Potion]]
 *Talking to any female NPC.
 *Wearing the [[Stress Pills]]

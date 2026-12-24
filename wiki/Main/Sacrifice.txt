@@ -6,7 +6,7 @@
 | knockback = 4
 | use = 8
 | velocity = {{mode|12|16}}
-| tooltip = Throws sacrificial daggers that lodge themselves in enemies<br/>Right click causes all stuck daggers to fly back at you and give you life<br/>Daggers stuck to enemies release bloodsplosions over time<br/>Stealth strikes provide much more life when returning to you
+| tooltip = {{mode|Throws sacrificial daggers that lodge themselves in enemies<br/>Right click causes all stuck daggers to fly back at you and give you life<br/>Daggers stuck to enemies release bloodsplosions over time<br/>Stealth strikes provide much more life when returning to you|<br/>Throws sacrificial daggers that lodge themselves in enemies<br/>Press Right Click to cause all stuck daggers to fly back at you and give you life<br/>Daggers stuck to enemies release bloodsplosions over time<br/>Stealth strikes lodge for longer and provide much more life when returning to you}}
 | rare = 15
 | sell = {{value|0|30}}
 | element1 = Dark

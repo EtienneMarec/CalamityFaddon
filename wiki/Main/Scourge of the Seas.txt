@@ -4,7 +4,7 @@
 | type2 = Crafting material
 | damagetype = Rogue
 | damage = {{mode|45|50}}
-| tooltip = Snaps apart into a venomous cloud upon striking an enemy<br/>Stealth strikes are coated with vile toxins, afflicting enemies with a powerful debuff
+| tooltip = {{mode|Snaps apart into a venomous cloud upon striking an enemy<br/>Stealth strikes are coated with vile toxins, afflicting enemies with a powerful debuff|<br/>Snaps apart into [[Irradiated]] clouds upon striking an enemy<br/>Stealth strikes cause a longer [[Irradiated]] and are additionally coated with [[Venom]]}}
 | use = 19
 | knockback = 3.5
 | velocity = {{mode|8|10}}
@@ -43,6 +43,9 @@ Performing a [[stealth strike]] with the Scourge of the Seas will cause the next
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{-}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The Scourge of the Seas was implemented based on a community suggestion made by spideradult on the mod's Discord server.

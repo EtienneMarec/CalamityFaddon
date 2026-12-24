@@ -9,7 +9,7 @@
 | velocity = 12
 | damagetype = Rogue
 | rare = 11
-| tooltip = Space chickens, that is all.<br/>Fires random utensils in bursts of three<br/>Grants Well Fed on enemy hits<br/>Stealth strikes replace any utensil with a powerful butcher knife
+| tooltip = {{mode|Space chickens, that is all.<br/>Fires random utensils in bursts of three<br/>Grants Well Fed on enemy hits<br/>Stealth strikes replace any utensil with a powerful butcher knife|<br/>Fires utensils in bursts of three<br/>Stealth strikes replace any utensil with a powerful butcher knife<br/>'Space chickens, that is all'}}
 | sell = {{value|0|22}}
 | stack = 1
 | buff = Well Fed

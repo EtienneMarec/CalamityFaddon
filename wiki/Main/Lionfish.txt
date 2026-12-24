@@ -7,7 +7,7 @@
 | knockback = 2.5
 | velocity = 12
 | stack = 1
-| tooltip = Sticks to enemies and injects a potent toxin<br/>Stealth strikes are trailed by homing urchin spikes
+| tooltip = {{mode|Sticks to enemies and injects a potent toxin<br/>Stealth strikes are trailed by homing urchin spikes|<br/>Sticks to enemies and injects a potent [[Venom]]<br/>The [[Venom]] can stack when more lionfish are stuck in an enemy<br/>Stealth strikes spawn homing urchin spikes as they travel}}
 | debuff = Venom
 | debufftip = Losing life
 | debuffchance = 100%
@@ -34,6 +34,7 @@ Performing a [[stealth strike]] with the Lionfish causes the resulting projectil
 {{Modifier|Spy}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon can also be obtained from the [[Abyssal Crate]] after either [[The Slime God]] or [[Wall of Flesh]] have been defeated.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 

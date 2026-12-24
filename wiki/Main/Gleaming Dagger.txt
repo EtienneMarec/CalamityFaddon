@@ -6,7 +6,7 @@
 | use = 17
 | knockback = 1
 | velocity = 15
-| tooltip = Throws a shiny blade that ricochets towards another enemy on hit<br/>Stealth strikes cause the blades to home in after ricocheting, with each ricochet dealing 20% more damage<br/>Stealth strikes also have increased piercing
+| tooltip = {{mode|Throws a shiny blade that ricochets towards another enemy on hit<br/>Stealth strikes cause the blades to home in after ricocheting, with each ricochet dealing 20% more damage<br/>Stealth strikes also have increased piercing|<br/>Throws a shiny blade that ricochets towards another enemy on hit<br/>Stealth strikes cause the blade to home in after ricocheting, with each ricochet dealing 5% more damage<br/>Stealth strikes also have increased piercing}}
 | proj = Gleaming Dagger (projectile).png
 | projcaption = Gleaming Dagger
 | rare = 1
@@ -26,6 +26,7 @@ Performing a [[stealth strike]] with the Gleaming Dagger will cause the next dag
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon functions identically to the [[Gilded Dagger]].
 {{-}}
 {{Master Template Weapons

@@ -73,7 +73,7 @@ Modicum=[[File:Scramodogen.png]]
 
 '''Cyrogen''' (Japanese: 寒剤 ''Kanzai'') is a [[Hardmode]] [[boss]] that can be fought in the [[Snow biome|Snow]] or [[Ice biome]]s. Cyrogen possesses many phases that it transitions to as its health decreases, and features a multitude of projectiles and enemies that it uses against the player. 
 
-Defeating Cyrogen will free the [[Archmage]], as well as generate [[Cyronic Ore]] in the Ice biome.
+Defeating Cyrogen will free the [[Archmage]], as well as generate [[Cryonic Ore]] in the Ice biome.
 
 == Spawn ==
 Cyrogen does not spawn on its own and requires the player to summon it with a [[Cyro Key]] while in the Snow biome or Ice biome at any time. {{fantag|Catalyst}} Cyrogen is additionally able to be summoned by killing 20 [[Hopper]]s.

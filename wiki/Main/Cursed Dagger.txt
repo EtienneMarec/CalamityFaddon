@@ -7,7 +7,7 @@
 | auto = yes
 | stack = 1
 | rare = 5
-| tooltip = Throws bouncing daggers<br/>Stealth strikes are showered in cursed fireballs
+| tooltip = {{mode|Throws bouncing daggers<br/>Stealth strikes are showered in cursed fireballs|<br/>Throws a fast cursed dagger and two inaccurate weaker daggers<br/>Stealth strikes throw a single dagger that bursts into a [[Cursed Inferno]] vortex}}
 | sell = {{value|0|7|20}}
 | velocity = {{mode|12|19}}
 | type = Weapon
@@ -34,6 +34,10 @@ Performing a [[stealth strike]] with the Cursed Dagger causes the resulting dagg
 {{Modifier|Spy}}
 
 [[File:Cursed Dagger (demo).gif|frame|left|Demonstration of the Cursed Dagger's regular attack and stealth strike.]]
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Weapons
 | show-main = yes

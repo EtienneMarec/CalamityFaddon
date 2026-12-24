@@ -6,7 +6,7 @@
 | auto = yes
 | use = 17
 | knockback = 1
-| tooltip = Throws a burning dagger that starts spinning after travelling a short distance, inflicting additional damage while spinning<br/>Stealth strikes cause the dagger to be engulfed in flames, exploding on contact with walls and enemies
+| tooltip = {{mode|Throws a burning dagger that starts spinning after travelling a short distance, inflicting additional damage while spinning<br/>Stealth strikes cause the dagger to be engulfed in flames, exploding on contact with walls and enemies|<br/>Rapidly throws burning daggers<br/>Stealth strikes engulf the dagger in flames, exploding when hitting walls and enemies}}
 | velocity = 15
 | stack = 9999
 | rare = 3
@@ -33,6 +33,9 @@ Performing a [[stealth strike]] with Infernal Krises will cause the next dagger 
 
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *A [[wikipedia:Kris|kris]] is a traditional Indonesian dagger. But, unlike Infernal Krises, a real kris is used like a shortsword instead of thrown.

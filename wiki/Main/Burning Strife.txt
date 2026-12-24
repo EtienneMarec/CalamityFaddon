@@ -7,7 +7,7 @@
 | critical = 12%
 | damagetype = Spy
 | rare = 5
-| tooltip = Throws a shadowflame spiky ball that bursts into flames<br/>Stealth Strikes make the ball linger and explode more violently<br/>'Definitely not pocket safe'
+| tooltip = {{mode|Throws a shadowflame spiky ball that bursts into flames<br/>Stealth Strikes make the ball linger and explode more violently<br/>'Definitely not pocket safe'|<br/>Throws an enchanted spiky ball that explodes into [[Shadowflame]]<br/>Stealth strikes make the ball erupt into tentacles on hit<br/>'Definitely not pocket safe'}}
 | sell = {{value|0|7|20|0}}
 | proj = Shadowflame Sticky Ball.png
 | projcaption = Shadowflame Sticky Ball
@@ -34,6 +34,10 @@ Performing a [[stealth strike]] with Burning Strife causes the next spiky ball t
 {{Modifier|Spy}}
 
 {{-}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 == Trivia ==
 *The Burning Strife was implemented based on a community suggestion made by Iris Cassandra Saintclaire (known as Lilith Saintclaire at the time) on the mod's Discord server, where it was called "Shadowflame Core".
 

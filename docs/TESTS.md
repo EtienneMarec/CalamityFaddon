@@ -3384,6 +3384,25 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Thief's Dime : s'équipe comme accessoire ; une pièce tourne autour du joueur et fait tomber de l'argent des ennemis.
 - [ ] Bleach Ball : le clic droit ne fait plus rien, il faut la mettre en favori.
 
+## 297. Armes de Spy de 2022 (Full Fandom)
+
+`/wikigive Lionfish, Leviathan Teeth, Snap Clam, Gel Dart, Kylie, Terror Talons, Cosmic Kunai`
+`/wikigive Refraction Rotor, Burning Strife, God's Paranoia, Heavenfallen Stardisk, Frosty Flare, Hardened Honeycomb`
+`/wikigive Ballistic Poison Bomb, Spear of Paleolith, Bloodsoaked Crasher, Sand Dollar, Sludge Splotch`
+
+- [ ] Lionfish, Leviathan Teeth, Snap Clam : se plantent dans l'ennemi, qui perd de plus en plus de vie à chaque projectile planté.
+- [ ] Gel Dart (attaque furtive) et Sludge Splotch : un zombie touché marche deux fois moins vite ; un boss n'est pas ralenti.
+- [ ] Kylie : trois en l'air au plus ; l'attaque furtive en lance trois, rapides et à courte portée.
+- [ ] Terror Talons : griffes en double vague ; l'attaque furtive lance une grande griffe qui traverse.
+- [ ] Cosmic Kunai : l'attaque furtive fait sortir cinq faux autour du joueur, puis elles foncent sur les ennemis.
+- [ ] Refraction Rotor : le disque éclate en 6 fusées, bien plus avec l'attaque furtive.
+- [ ] Burning Strife : la boule rebondit puis explose ; Ballistic Poison Bomb : colle au sol, puis éclats et nuages.
+- [ ] God's Paranoia : une boule en l'air par exemplaire de la pile (10 au plus), collée à l'ennemi ; le clic droit les efface toutes.
+- [ ] Heavenfallen Stardisk : monte, puis part vers le curseur ; en sautant, il éclate en éclairs.
+- [ ] Frosty Flare : grêle autour de la fusée ; Hardened Honeycomb : éclate en morceaux et donne Honey.
+- [ ] Spear of Paleolith : pluie de fossiles sur le trajet ; Bloodsoaked Crasher : ralentit sur l'ennemi et rend 3 PV par coup.
+- [ ] Sand Dollar : s'empile jusqu'à 2, un boomerang en l'air par exemplaire.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

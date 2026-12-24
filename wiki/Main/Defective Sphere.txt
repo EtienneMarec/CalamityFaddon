@@ -7,7 +7,7 @@
 | velocity = 15
 | knockback = 5
 | use = 12
-| tooltip = Fires a variety of deadly spheres with different effects<br/>Stacks up to 5<br/>Stealth strikes launch all 4 sphere types at once
+| tooltip = {{mode|Fires a variety of deadly spheres with different effects<br/>Stacks up to 5<br/>Stealth strikes launch all 4 sphere types at once|<br/>Fires a variety of deadly spheres with different effects<br/>Up to five spheres can be thrown at a time<br/>Stealth strikes launch all 4 sphere types at once}}
 | rare = 8
 | stack = 5
 | sell = {{value|0|3|20}}

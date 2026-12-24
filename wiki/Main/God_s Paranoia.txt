@@ -4,7 +4,7 @@
 | damagetype = Spy
 | knockback = 5
 | use = 14
-| tooltip = Shoots a speedy homing spiky ball. Stacks up to 10.<br/>Attaches to enemies and summons a localized storm of god slayer kunai<br/>Stealth strikes home in faster and summon kunai at a faster rate<br/>Right click to delete all existing spiky balls
+| tooltip = {{mode|Shoots a speedy homing spiky ball. Stacks up to 10.<br/>Attaches to enemies and summons a localized storm of god slayer kunai<br/>Stealth strikes home in faster and summon kunai at a faster rate<br/>Right click to delete all existing spiky balls|<br/>Hurls homing spiky balls which attach to enemies<br/>Attached spiky balls summon a localized storm of god slayer kunai on each hit<br/>Stealth strikes home in faster and hit at a faster rate}}
 | auto = yes
 | stack = 10
 | velocity = {{mode|5|10}}
@@ -32,6 +32,10 @@ Performing a [[stealth strike]] with God's Paranoia causes the resulting spiky b
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{-}}
 {{Cosmilite}}
 {{Master Template Weapons

@@ -3,7 +3,7 @@
 | type2 = Crafting material
 | stack = 9999
 | damagetype = Rogue
-| tooltip = Prove its resistance by throwing it upwards and catching it with your face<br/>Throws a brick that shatters if stealth is full.
+| tooltip = {{mode|Prove its resistance by throwing it upwards and catching it with your face<br/>Throws a brick that shatters if stealth is full.|<br/>Stealth strikes cause the brick to shatter<br/>'Prove its resistance by throwing it upwards and catching it with your face'}}
 | damage = 14
 | knockback = 5
 | critical = 24%

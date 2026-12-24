@@ -8,7 +8,7 @@
 | stack = 1
 | velocity = {{mode|20|17}}
 | knockback = {{mode|6|7}}
-| tooltip = Throws an ichor tipped trident<br/>Stealth strikes are showered in splashes of ichor
+| tooltip = {{mode|Throws an ichor tipped trident<br/>Stealth strikes are showered in splashes of ichor|<br/>Throws a high-velocity [[Ichor]] tipped javelin that pierces through enemies<br/>Stealth strikes impale enemies and deal repeated damage}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | debuff = Ichor (debuff)
@@ -29,6 +29,10 @@ The '''Ichor Spear''' is a [[Hardmode]] [[javelin]] that is rarely dropped by [[
 Performing a [[stealth strike]] with the Ichor Spear causes the resulting javelin to release streams of ichor in random directions as it travels.
 
 {{Modifier|rogue}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Weapons
 | show-main = yes

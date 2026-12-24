@@ -8540,6 +8540,64 @@ Projectiles: {
 	OrbitingDime.DisplayName: Thief's Dime
 	ConvergingCrystal.DisplayName: Relic of Convergence
 	ShadowBlackHole.DisplayName: Black Hole
+	LegacyAdamantiteThrowingAxeProjectile.DisplayName: Adamantite Throwing Axe
+	LegacyBlunderBoosterLightning.DisplayName: Bolt
+	LegacyBallisticPoisonBombProj.DisplayName: Poison Bomb
+	LegacyBallisticPoisonBombSpike.DisplayName: Spike
+	LegacyBallisticPoisonCloud.DisplayName: Cloud
+	LegacyBloodsoakedCrashax.DisplayName: Bloodsoaked Crasher
+	LegacyBlood.DisplayName: Blood
+	LegacyBurningStrifeProj.DisplayName: Shadow Flame Spiky Ball
+	LegacyShadowflameExplosionBig.DisplayName: Shadowflame Explosion
+	LegacyShadowflameExplosion.DisplayName: Shadowflame Explosion
+	LegacyCosmicKunaiProj.DisplayName: Kunai
+	LegacyCosmicScythe.DisplayName: Cosmic Scythe
+	LegacyCursedDaggerProj.DisplayName: Cursed Dagger
+	LegacyFantasyTalismanProj.DisplayName: Talisman
+	LegacyFantasyTalismanStealth.DisplayName: Talisman
+	LegacyLostSoulFriendly.DisplayName: Lost Soul
+	LegacyFishboneBoomerangProjectile.DisplayName: Fishbone Boomerang
+	LegacyValariBoomerang.DisplayName: Frostcrush Valari
+	LegacyValaricicle.DisplayName: Valaricicle
+	LegacyValaricicle2.DisplayName: Valaricicle
+	LegacyFrostyFlareProj.DisplayName: Frosty Flare
+	LegacyFrostShardFriendly.DisplayName: Frost Shard
+	LegacyFrostyFlareStealth.DisplayName: Frosty Flare
+	LegacyGelDartProjectile.DisplayName: Dart
+	LegacyGildedDaggerProj.DisplayName: Gilded Dagger
+	LegacyGleamingDaggerProj.DisplayName: Gleaming Dagger
+	LegacyGodsParanoiaProj.DisplayName: "God's Paranoia"
+	LegacyGodsParanoiaDart.DisplayName: Kunai
+	LegacyHoneycomb.DisplayName: Honeycomb
+	LegacyHoneycombFragment.DisplayName: Honeycomb Fragment
+	LegacyHeavenfallenStardiskBoomerang.DisplayName: Heavenfallen Stardisk
+	LegacyHeavenfallenEnergy.DisplayName: Heavenfallen Energy
+	LegacyIceStarProjectile.DisplayName: Star
+	LegacyKelvinCatalystStar.DisplayName: Kelvin Catalyst Star
+	LegacyIchorSpearProj.DisplayName: Spear
+	LegacyInfernalKrisProjectile.DisplayName: Infernal Kris
+	LegacyInfernalKrisCinder.DisplayName: Infernal Cinder
+	LegacyInfernalKrisExplosion.DisplayName: Infernal Explosion
+	LegacyIronFranciscaProj.DisplayName: Iron Francisca
+	LegacyLeadTomahawkProj.DisplayName: Lead Tomahawk
+	LegacyKylieBoomerang.DisplayName: Kylie
+	LegacyLeviathanTooth.DisplayName: Leviathan Tooth
+	LegacyLionfishProj.DisplayName: Lionfish
+	LegacyUrchinSpikeFugu.DisplayName: Urchin Spike
+	LegacyRefractionRotorProjectile.DisplayName: Prism Shuriken
+	LegacyPrismRocket.DisplayName: Prism Rocket
+	LegacyPrismShurikenBlade.DisplayName: Blade
+	LegacyScourgeoftheSeasProjectile.DisplayName: Moist Scourge
+	LegacyScourgeVenomCloud.DisplayName: Venom Cloud
+	LegacyShinobiBladeProjectile.DisplayName: Shinobi Blade
+	LegacySnapClamProj.DisplayName: Snap Clam
+	LegacySnapClamStealth.DisplayName: Snap Clam
+	LegacySpearofPaleolithProj.DisplayName: Spear
+	LegacyFossilShardThrown.DisplayName: Shard
+	LegacyTalonSmallProj.DisplayName: Terror Talon
+	LegacyTalonLargeProj.DisplayName: Huge Terror Talon
+	LegacyUrchinStingerProj.DisplayName: Stinger
+	LegacySulphuricAcidBubbleFriendly.DisplayName: Acid Bubble
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb

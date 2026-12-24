@@ -6,7 +6,7 @@
 | knockback = 8
 | velocity = 10
 | use = 24
-| tooltip = Throws a stardisk upwards which then launches itself towards your mouse cursor,<br/>explodes into several astral energy bolts if the thrower is moving vertically when throwing it and during its impact<br/>Stealth strikes rain astral energy bolts from the sky
+| tooltip = {{mode|Throws a stardisk upwards which then launches itself towards your mouse cursor,<br/>explodes into several astral energy bolts if the thrower is moving vertically when throwing it and during its impact<br/>Stealth strikes rain astral energy bolts from the sky|<br/>Throws a stardisk upwards which then launches itself towards your mouse cursor<br/>Explodes into a star of astral bolts which spread the [[Astral Infection]]<br/>Stealth strikes rain astral energy bolts from the sky}}
 | rare = 7
 | stack = 1
 | sell = {{value|0|12}}
@@ -31,6 +31,7 @@ Performing a [[stealth strike]] with the Heavenfallen Stardisk will cause astral
 {{Modifier|rogue}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 *The weapon will not form its shards when hovering in a mount or with wings such as the [[Hoverboard]].
 {{-}}

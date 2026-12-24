@@ -6,7 +6,7 @@
 | knockback = 3.25
 | use = 11
 | auto = yes
-| tooltip = Stealth strikes summon lighting bolts on enemy hits
+| tooltip = {{mode|Stealth strikes summon lighting bolts on enemy hits|<br/>Stealth strikes ignore gravity and rain down lightning on enemy hits}}
 | hardmode = yes
 | stack = 9999
 | rare = 4
@@ -28,6 +28,7 @@ Performing a [[stealth strike]] with an Adamantite Throwing Axe will cause the p
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{Master Template Weapons
 |show-main = yes

@@ -6,7 +6,7 @@
 | use = {{mode|15|30}}
 | knockback = 5.5
 | velocity = 3
-| tooltip = Stealth strikes make the boomerang ricochet between enemies<br/>{{color|Though the evaporating Sea Kingdom fought a losing battle, its proud inhabitants did not go down easily.|#5C95A1}}<br/>{{color|As a last resort, they had to fashion weapons from the skeletons of dead animals.|#5C95A1}}
+| tooltip = {{mode|Stealth strikes make the boomerang ricochet between enemies<br/>{{color|Though the evaporating Sea Kingdom fought a losing battle, its proud inhabitants did not go down easily.|#5C95A1}}<br/>{{color|As a last resort, they had to fashion weapons from the skeletons of dead animals.|#5C95A1}}|<br/>Ricochets between up to three enemies<br/>Stealth strikes release rotting bone shards with every ricochet<br/>Though the evaporating Sea Kingdom fought a losing battle, its proud inhabitants did not go down easily.<br/>As a last resort, they had to fashion weapons from the skeletons of dead animals.}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | stack = 1
@@ -32,6 +32,10 @@ Performing a [[stealth strike]] with the Fishbone Boomerang causes the next boom
 {{recipes|view=infobox|result={{PAGENAME}}}}
 ===Used in===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 ==Trivia==
 *If the boomerang hits 10 or more enemies, each hit will create a random sound from the [[Drum Set]]. This does not affect the projectile in any other way.
 {{-}}{{Sea Remains}}{{Master Template Weapons

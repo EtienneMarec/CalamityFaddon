@@ -5,7 +5,7 @@
 |knockback = 2.5
 |velocity = 14
 |consumable = true
-|tooltip = Throws bouncing darts<br/>Stealth strikes ignore gravity and bounce more vigorously<br/>They additionally leak slime and cover enemies in dark sludge
+|tooltip = {{mode|Throws bouncing darts<br/>Stealth strikes ignore gravity and bounce more vigorously<br/>They additionally leak slime and cover enemies in dark sludge|<br/>Throws bouncing gel darts that cover enemies in [[Slimed]]<br/>Stealth strikes ignore gravity, bounce more vigorously, and constantly leak slime}}
 |use = 10
 |debuff = Slime (debuff)
 |debuffchance = 100%
@@ -29,6 +29,10 @@
 Performing a [[stealth strike]] with Gel Darts cause the resulting dart to ignore gravity, bounce farther and faster upon tile collision, pierce or bounce an additional two times, inflict [[Slow]], and releases streams of slime as it travels.
 
 {{Modifier|none}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{-}}
 {{Master Template Weapons
 |show-main = yes

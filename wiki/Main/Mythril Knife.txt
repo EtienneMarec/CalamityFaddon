@@ -7,7 +7,7 @@
 | rare = 4
 | sell = {{value|0|0|2|20}}
 |auto = yes
-| tooltip = Stealth strikes inflict a wide assortment of debuffs
+| tooltip = {{mode|Stealth strikes inflict a wide assortment of debuffs|<br/>Stealth strikes are coated in deadly toxins, inflicting [[Irradiated]], [[Poisoned]], and [[Venom]]}}
 |hardmode = yes
 |stack = 9999
 |velocity = 12
@@ -42,6 +42,7 @@ Performing a [[stealth strike]] with Mythril Knives will cause the knife to appl
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*The five debuffs of the stealth strike are those of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it inflicts [[Poisoned]], [[Venom]] and [[Irradiated]] for 8 seconds.
 *It is the only one of the six Hardmode ore rogue weapons to not have a piercing ability.
 
 == Trivia ==

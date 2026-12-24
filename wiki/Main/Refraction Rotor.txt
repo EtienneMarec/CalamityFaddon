@@ -6,7 +6,7 @@
 | knockback = 8.5
 | use = 16
 | velocity = 18
-| tooltip = Fires a huge prismatic disk shuriken<br/>The shuriken shatters moments after impact into homing rockets<br/>Stealth strikes shatter into many more rockets
+| tooltip = {{mode|Fires a huge prismatic disk shuriken<br/>The shuriken shatters moments after impact into homing rockets<br/>Stealth strikes shatter into many more rockets|<br/>Throws a huge prismatic shuriken<br/>The shuriken shatters moments after impact into homing blades<br/>Stealth strikes throw 3 shurikens that rapidly home on enemies}}
 | rare = 15
 | sell = {{value|0|30}}
 | element1 = Slash
@@ -33,6 +33,9 @@ Performing a [[stealth strike]] with the Refraction Rotor will cause the resulti
 ==Crafting==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Weapons

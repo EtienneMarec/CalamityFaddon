@@ -8,7 +8,7 @@
 | velocity = 12
 | knockback = 5
 | use = 17
-| tooltip = Fires a cloudy javelin that bursts into wind slashes on hit<br/>Wind slashes home if the javelin crits<br/>Stealth strikes are trailed by homing wind slashes
+| tooltip = {{mode|Fires a cloudy javelin that bursts into wind slashes on hit<br/>Wind slashes home if the javelin crits<br/>Stealth strikes are trailed by homing wind slashes|<br/>Fires a cloudy javelin that bursts into wind slashes on hit<br/>Wind slashes occasionally home, and always home if the javelin crits<br/>Stealth strikes are trailed by homing wind slashes}}
 | rare = 3
 | sell = {{value|0|0|80}}
 | proj = Turbulent Wind Slash.gif

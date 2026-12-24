@@ -78,6 +78,15 @@ PAGES = [
     "Tarragon Wings",
     # Invocations (Common/Legacy/FullFandomOldSummons.cs)
     "Infected Remote", "Sun God Staff", "Slime Puppet Staff", "Cadaverous Carrion", "Temporal Umbrella",
+    # Armes de Spy (Common/Legacy/FullFandomRogueWeapons.cs)
+    "Adamantite Throwing Axe", "Ballistic Poison Bomb", "Bloodsoaked Crasher", "Burning Strife", "Cosmic Kunai", "Cursed Dagger",
+    "Fantasy Talisman", "Fishbone Boomerang", "Frostcrush Valari", "Frosty Flare", "Gel Dart", "Gilded Dagger", "Gleaming Dagger",
+    "God's Paranoia", "Hardened Honeycomb", "Heavenfallen Stardisk", "Ice Star", "Ichor Spear", "Infernal Kris", "Iron Francisca",
+    "Lead Tomahawk", "Kylie", "Leviathan Teeth", "Lionfish", "Refraction Rotor", "Scourge of the Seas", "Shinobi Blade", "Snap Clam",
+    "Spear of Paleolith", "Terror Talons", "Urchin Stinger",
+    # Armes de Spy qui font déjà ce que dit la page
+    "Defective Sphere", "Sand Dollar", "Stellar Knife", "Throwing Brick", "Totality Breakers", "Turbulance", "Web Ball", "Sacrifice",
+    "Mythril Knife", "Grave Grimreaver", "Tarragon Throwing Dart", "Utensil Poker", "Sludge Splotch",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

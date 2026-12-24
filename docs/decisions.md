@@ -6913,6 +6913,32 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - **[choix]** Laissés : **Profaned Shard** (la page se contredit : « Underground » dans l'infobulle, Hallow ou Underworld dans le texte), **Rift Reeler**
   (trois à cinq lignes, quatre dans le jeu), **Hermit's Box** (Calamity fait déjà réapparaître tout le monde avec toute sa vie), **MOAB**.
 
+### Armes de Spy de 2022 en Full Fandom (24/12)
+
+- **[choix]** 31 armes de Spy tirent de nouveau comme sur leur page (`Common/Legacy/FullFandomRogueWeapons.cs`, une classe
+  par arme ; base commune `Common/Legacy/OldWeapon.cs`), avec 58 projectiles repris de Calamity 2.0.1.005
+  (`Content/Legacy/Projectiles/Rogue/LegacyRogue1224.cs`). Calamity++ garde les armes de Calamity.
+- **[technique]** `OldWeapon<T>` empêche le tir actuel de Calamity de partir et corrige le bonus de l'attaque furtive : valeur de
+  2022 divisée par la valeur actuelle. Les critiques viennent de `stats.json` ou de la classe actuelle, pas de l'ancien code.
+- **La page passe avant le code de 2022** quand les deux diffèrent :
+  - Adamantite Throwing Axe, Iron Francisca et Lead Tomahawk (attaque furtive) : traversent sans limite (6 et 7 dans le code) ;
+  - Bloodsoaked Crasher : 3 PV rendus à chaque coup (1 PV un coup sur deux) ;
+  - Gilded et Gleaming Dagger : +20 % par ricochet (5 %) ;
+  - God's Paranoia : God Slayer Inferno 5 s (2 s), pile de 10, une boule en l'air par exemplaire ;
+  - Terror Talons : attaque furtive à 325 % (487,5 %) ;
+  - Cosmic Kunai : kunai furtif à 321 %, chaque faux à 256,8 % (100 % et 321 %) ;
+  - Frostcrush Valari : glaçons de l'attaque furtive à 44 % (36,7 %) ;
+  - Urchin Stinger : Venom (Poisoned) ;
+  - Kylie : l'attaque furtive part plus vite, x1,5 **[choix]** (la page ne dit que « higher velocity », le code ralentissait) ;
+  - dégâts par seconde des projectiles plantés : Lionfish 50 chacun (300 à 6), Leviathan Teeth 12 (216 à 18, et non 6 dents),
+    Snap Clam 30 (60 à 2), attaque furtive 15 (75 à 5).
+- **[choix]** Mythril Knife : l'attaque furtive donne les cinq debuffs de la page (Cursed Inferno, Venom, Armor Crunch, Irradiated,
+  God Slayer Inferno, 5 s) en plus de ceux de Calamity. Sludge Splotch : Slow 4 s (2 s pour les éclats). Sand Dollar : pile de 2.
+- **[technique]** Slow ne fait rien à un ennemi dans Terraria. En Full Fandom, il retire la moitié du déplacement horizontal (page Gel
+  Dart : « halved »), sauf aux boss et aux PNJ de ville.
+- Texte de la page repris sans changer l'arme (elle fait déjà ce qui est écrit) : Defective Sphere, Stellar Knife, Throwing Brick,
+  Totality Breakers, Turbulance, Web Ball, Sacrifice, Grave Grimreaver, Tarragon Throwing Dart, Utensil Poker.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

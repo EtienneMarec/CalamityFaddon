@@ -8,7 +8,7 @@
 | knockback = 4
 | velocity = 10
 | use = 8
-| tooltip = Throws knives that stop middair and then home into enemies<br/>Stealth strikes throw a volley of 10 knives in a spread<br/>Za Warudo
+| tooltip = {{mode|Throws knives that stop middair and then home into enemies<br/>Stealth strikes throw a volley of 10 knives in a spread<br/>Za Warudo|<br/>Throws knives that stop midair and then home into enemies, spreading the [[Astral Infection]]<br/>Stealth strikes throw a volley of 10 knives in a spread<br/>'ZA WARUDO'}}
 | rare = 7
 | stack = 1
 | sell = {{value|0|12}}

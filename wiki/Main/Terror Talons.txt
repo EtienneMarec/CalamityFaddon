@@ -5,7 +5,7 @@
 | use = 6
 | velocity = {{mode|10.5|12}}
 | knockback = 3
-| tooltip = Fires small wavering claws<br/>Stealth strikes launch a large, high speed claw which pierces
+| tooltip = {{mode|Fires small wavering claws<br/>Stealth strikes launch a large, high speed claw which pierces|<br/>Fires small wavering claws<br/>Stealth strikes launch a large, high speed claw which slashes multiple times}}
 | rare = 6
 | sell = {{value|0|9|60}}
 | stack = 1
@@ -31,6 +31,7 @@ Performing a [[stealth strike]] with the Terror Talons will cause the next claw 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{-}}
 {{Master Template Weapons

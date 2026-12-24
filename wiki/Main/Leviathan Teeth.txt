@@ -11,7 +11,7 @@
 | use = 9
 | auto = yes
 | hardmode = yes
-| tooltip = Rapidly throws a variety of poisonous fangs that stick to enemies<br/>Stealth strikes cause 3 very fast teeth to be thrown, ignoring gravity and inflicting extreme knockback
+| tooltip = {{mode|Rapidly throws a variety of poisonous fangs that stick to enemies<br/>Stealth strikes cause 3 very fast teeth to be thrown, ignoring gravity and inflicting extreme knockback|<br/>Rapidly throws a spread of teeth that stick into enemies<br/>After sticking to an enemy, the teeth will gouge through them and shoot out the other side<br/>Stealth strikes create a clamping jaw of teeth to maul your foes}}
 | velocity = {{mode|12|7.5}}
 | debuff = Venom
 | debufftip = Losing life
@@ -37,6 +37,9 @@ Performing a [[stealth strike]] with Leviathan Teeth will cause three gravity-ig
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{-}}
 {{Master Template Weapons

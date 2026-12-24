@@ -6,7 +6,7 @@
 | sell = {{value|0|24}}
 | auto = yes
 | damage = {{mode|92|110}}
-| tooltip = Fires a stream of short-range kunai<br/>Stealth strikes spawn 5 Cosmic Scythes which home and explode
+| tooltip = {{mode|Fires a stream of short-range kunai<br/>Stealth strikes spawn 5 Cosmic Scythes which home and explode|<br/>Fires a rapid stream of short-range kunai<br/>Stealth strikes make kunai pierce foes, travel farther, and spawn 9 homing scythes}}
 | debuff = God Slayer Inferno
 | debufftip = Your flesh is burning off
 | debuffchance = 100%
@@ -38,6 +38,9 @@ Performing a [[stealth strike]] with the Cosmic Kunai will deal 321% damage and 
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *The Cosmic Kunai's incredibly high single-target damage has limited usefulness against fast bosses like [[Storm Weaver]] and [[The Devourer of Gods]]; conversely, the Cosmic Kunai is quite effective versus [[Blood Moon]]s and other buffed Calamity events due to its strong single-target damage.

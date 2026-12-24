@@ -11,7 +11,7 @@
 | rare = 5
 | buy = {{value|0|0|5|0}}
 | sell = {{value|0|0|1|0}}
-| tooltip = Throws homing ice stars<br/>Stealth strikes pierce infinitely and spawn ice shards on hit<br/>Ice Stars are too brittle to be recovered after being thrown
+| tooltip = {{mode|Throws homing ice stars<br/>Stealth strikes pierce infinitely and spawn ice shards on hit<br/>Ice Stars are too brittle to be recovered after being thrown|<br/>Throws fast but brittle homing ice stars<br/>Stealth strikes last longer and spawn smaller homing stars on first hits}}
 | debuff = Frostburn
 | debuffduration = 1 second (Ice stars)
 | debuffchance = 100%
@@ -36,6 +36,7 @@ Performing a [[stealth strike]] with Ice Stars will cause the next star thrown t
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The homing ability of the weapon is extremely unreliable, as they will usually cause the projectile to fall quicker and not hit the [[enemy]] at all.
 *The stars deal one-sixth of the weapon’s base damage, sharply home-in onto enemies, go through tiles, deal typeless damage, and cannot deal critical hits.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].

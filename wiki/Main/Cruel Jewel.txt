@@ -23,7 +23,7 @@
 
 Cruel Jewel projects a single thick beam that deals individual damage, splitting and spinning at a fast rate out of the tip of the weapon. Over time, this spin effect slows down. The process for charging Cruel Jewel to max takes approximately 17 seconds, each beam continuing to deal the weapon's full listed damage. The fully diverged beam deals 3.5 times the listed damage, for an output of 210 damage per hit. Each beam can hit 6 times per second individually (every 10  game ticks), which is a maximum of 36 possible hits per second (approximately every 1.7 game ticks). The mana cost will increase massively as the beam diverges.
 
-Due to the weapon's above average mana cost (10 mana 6 times per second when fully charged = 60 mana per second), players will struggle to maintain the beam for more than 8-9 seconds during the progression tier that it is first obtainable. A [[Mana Flower]], [[Celestial Cuffs]], [[Sigil of  Calamitas]], [[Nebula armor]], and a large supply of [[Super Mana Potion]]s or [[Supreme Mana Potion]]s may be required for continuous use.
+Due to the weapon's above average mana cost (10 mana 6 times per second when fully charged = 60 mana per second), players will struggle to maintain the beam for more than 8-9 seconds during the progression tier that it is first obtainable. A [[Mana Flower]], [[Celestial Cuffs]], [[Sigil of Calamitas]], [[Nebula armor]], and a large supply of [[Super Mana Potion]]s or [[Supreme Mana Potion]]s may be required for continuous use.
 
 {{fantag|Catalyst}} Like other beam weapons, 1 point of [[Stamina]] will be removed for every second the weapon is being channeled.
 

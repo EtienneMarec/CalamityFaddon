@@ -8,7 +8,7 @@
 |auto = yes
 |velocity = 22
 |hardmode = yes
-|tooltip = Do not insert in flare gun<br/>Sticks to enemies<br/>Generates a localized hailstorm<br/>Stealth strikes trail snowflakes and summon phantom copies instead of ice shards
+|tooltip = {{mode|Do not insert in flare gun<br/>Sticks to enemies<br/>Generates a localized hailstorm<br/>Stealth strikes trail snowflakes and summon phantom copies instead of ice shards|<br/>Throw a flare that sticks to enemies and rains a hailstorm on them<br/>Stealth strikes summon phantom copies instead of ice shards<br/>'Do not insert in flare gun'}}
 |rare = 6
 |stack = 9999
 |buy = {{value|0|0|8}}
@@ -36,6 +36,7 @@ Performing a [[stealth strike]] with a Frosty Flare will make the weapon deal 90
 {{Modifier|none}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Contrary to their name and appearance, they cannot be used as [[ammo]] for the [[Flare Gun]]. This is referenced in its tooltip.
 *Unlike ordinary flares, Frosty Flares disappear upon impacting blocks and do not stick to them.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].

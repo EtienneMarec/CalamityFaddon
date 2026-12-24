@@ -1,0 +1,143 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using CalamityFandom.Common.Config;
+using CalamityFandom.Common.Debug;
+using CalamityMod;
+using Microsoft.Xna.Framework;
+using Terraria;
+using Terraria.DataStructures;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace CalamityFandom.Common.Legacy
+{
+    /// <summary>
+    /// Weapon of Calamity whose page describes the 2022 version: it fires like it did then in Full Fandom. Calamity++ keeps Calamity's.
+    /// </summary>
+    public abstract class OldWeapon<T> : GlobalItem where T : ModItem
+    {
+        public override bool IsLoadingEnabled(Mod mod) => FandomMode.IsFull;
+
+        public override void Load() => OldWeapons.Items.Add(() => ModContent.ItemType<T>());
+
+        public override bool AppliesToEntity(Item entity, bool lateInstantiation) => lateInstantiation && entity.ModItem is T;
+
+        /// <summary>What a stealth strike had in 2022, divided by what Calamity already gives it.</summary>
+        protected virtual float StealthDamage => 1f;
+        protected virtual float StealthSpeed => 1f;
+        protected virtual float StealthKnockback => 1f;
+
+        public override void ModifyShootStats(Item item, Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback)
+        {
+            if (!player.Calamity().StealthStrikeAvailable())
+                return;
+            damage = (int)(damage * StealthDamage);
+            velocity *= StealthSpeed;
+            knockback *= StealthKnockback;
+        }
+
+        /// <summary>Shot of the 2022 weapon; true: a plain projectile is fired on top.</summary>
+        protected virtual bool Fire(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback) => true;
+
+        // Never lets Calamity's own Shoot run
+        public sealed override bool Shoot(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
+        {
+            if (Fire(item, player, source, position, velocity, type, damage, knockback))
+                Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
+            return false;
+        }
+    }
+
+    /// <summary>Fires every weapon of <see cref="OldWeapon{T}"/> during the self-test, with and without a stealth strike.</summary>
+    public class OldWeapons : ModSystem
+    {
+        internal static readonly List<Func<int>> Items = new();
+
+        public override void Load() => SelfTest.ExtraChecks.Add(Check);
+
+        public override void Unload() => Items.Clear();
+
+        private static void Check(SelfTest test)
+        {
+            if (!FandomMode.IsFull)
+            {
+                test.Expect(Items.Count == 0, "weapons of 2022: Full Fandom only");
+                return;
+            }
+            Player saved = Main.player[Main.myPlayer];
+            Vector2 screen = Main.screenPosition;
+            NPC[] others = Main.npc.Where(n => n.active).ToArray();
+            foreach (NPC npc in others)
+                npc.active = false;
+            Vector2 start = new(Main.maxTilesX * 8f, 3200f);
+            int fine = 0;
+            foreach (int type in Items.Select(t => t()))
+            {
+                Item item = new(type);
+                string name = item.ModItem.Name;
+                try
+                {
+                    int normal = FireOnce(item, start, false), stealth = FireOnce(item, start, true);
+                    bool legacy = ProjectileLoader.GetProjectile(item.shoot) is { Mod.Name: "CalamityFandom" };
+                    if (legacy && normal > 0 && stealth > 0)
+                        fine++;
+                    else
+                        test.Expect(false, $"{name}, weapon of 2022: {normal} damage, stealth strike {stealth}, own projectile {legacy}");
+                }
+                catch (Exception e)
+                {
+                    test.Expect(false, $"{name}, weapon of 2022: {e.GetType().Name} {e.StackTrace?.Split('\n').FirstOrDefault(l => l.Contains("CalamityFandom"))?.Trim()}");
+                }
+            }
+            foreach (NPC npc in others)
+                npc.active = true;
+            Main.player[Main.myPlayer] = saved;
+            Main.screenPosition = screen;
+            test.Expect(fine == Items.Count, $"weapons of 2022: {fine} of {Items.Count} fire and hit");
+        }
+
+        /// <summary>Uses the weapon once at a large target 7 blocks away and returns the damage dealt in four seconds.</summary>
+        private static int FireOnce(Item item, Vector2 start, bool stealth)
+        {
+            foreach (Projectile projectile in Main.projectile)
+                projectile.active = false;
+            Player player = Main.player[Main.myPlayer] = new Player { whoAmI = Main.myPlayer, active = true, Center = start, selectedItem = 0 };
+            player.inventory[0] = item;
+            player.statLife = player.statLifeMax2 = 500;
+            if (stealth)
+            {
+                player.Calamity().wearingRogueArmor = true;
+                player.Calamity().rogueStealthMax = player.Calamity().rogueStealth = 1f;
+            }
+            NPC target = Main.npc[NPC.NewNPC(new EntitySource_WorldEvent(), (int)start.X, (int)start.Y, NPCID.TargetDummy)];
+            target.width = target.height = 80;
+            target.Center = start + new Vector2(120f, 0f);
+            // The cursor is on the target
+            Main.screenPosition = target.Center;
+            Main.mouseX = Main.mouseY = 0;
+            target.immortal = false;
+            target.life = target.lifeMax = 10000000;
+            Vector2 position = player.Center, velocity = new(item.shootSpeed, 0f);
+            int type = item.shoot, damage = item.damage;
+            float knockback = item.knockBack;
+            ItemLoader.ModifyShootStats(item, player, ref position, ref velocity, ref type, ref damage, ref knockback);
+            ItemLoader.Shoot(item, player, new EntitySource_ItemUse_WithAmmo(player, item, 0), position, velocity, type, damage, knockback);
+            for (int tick = 0; tick < 240; tick++)
+            {
+                for (int i = 0; i < Main.maxProjectiles; i++)
+                    if (Main.projectile[i].active)
+                        Main.projectile[i].Update(i);
+                target.velocity = Vector2.Zero;
+                for (int i = 0; i < target.immune.Length; i++)
+                    target.immune[i] = Math.Max(0, target.immune[i] - 1);
+            }
+            int dealt = target.lifeMax - target.life;
+            foreach (Projectile projectile in Main.projectile)
+                projectile.active = false;
+            foreach (NPC npc in Main.ActiveNPCs)
+                npc.active = false;
+            return dealt;
+        }
+    }
+}

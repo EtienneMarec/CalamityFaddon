@@ -10,7 +10,7 @@
 | use = 26
 | auto = yes
 | hardmode = yes
-| tooltip = Throws an ancient spear that shatters enemy armor<br/>Spears rain fossil shards as they travel<br/>Stealth strikes travel slower but further, raining more fossil shards
+| tooltip = {{mode|Throws an ancient spear that shatters enemy armor<br/>Spears rain fossil shards as they travel<br/>Stealth strikes travel slower but further, raining more fossil shards|<br/>Throws an ancient spear that shatters into fossil shards upon hitting an enemy<br/>Stealth strikes remain impaled in the enemy for 10 seconds<br/>While an enemy is impaled, all spears that strike them erupt into even more fossil shards}}
 | debuff = Armor Crunch
 | debufftip = Your armor is shredded
 | debuffchance= 100%
@@ -35,6 +35,9 @@ Performing a [[stealth strike]] with the Spear of Paleolith will cause the next 
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Forbidden}}
 {{Master Template Weapons

@@ -11,7 +11,7 @@
 | stack = 9999
 | consumable = True
 | use = 20
-| tooltip = Fires a honeycomb that shatters into fragments<br/>Grants the honey buff to the player it touches<br/>Stealth strikes can bounce off walls and enemies
+| tooltip = {{mode|Fires a honeycomb that shatters into fragments<br/>Grants the honey buff to the player it touches<br/>Stealth strikes can bounce off walls and enemies|<br/>Fires a honeycomb that shatters into fragments<br/>Stealth strikes grant the [[Honey]] buff on hit and spawn bees}}
 | buff = Honey (buff)
 | duration = 5 seconds
 | bufftip = Life regeneration is increased
@@ -36,6 +36,7 @@ Performing a [[stealth strike]] with Hardened Honeycombs will cause the next hon
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{-}}
 {{Master Template Weapons

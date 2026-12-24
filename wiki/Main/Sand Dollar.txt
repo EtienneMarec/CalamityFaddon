@@ -6,7 +6,7 @@
 | velocity = 14
 | knockback = 3.5
 | use = 14
-| tooltip = Stacks up to 2<br/>Stealth strikes throw 2 long ranged sand dollars that explode into coral shards on enemy hits
+| tooltip = {{mode|Stacks up to 2<br/>Stealth strikes throw 2 long ranged sand dollars that explode into coral shards on enemy hits|<br/>Throws up to 2 returning sand dollars<br/>Stealth strikes throw 2 long ranged sand dollars that explode into coral shards on enemy hits}}
 | rare = 2
 | stack = 2
 | buy = {{value|0|1}}
@@ -22,6 +22,9 @@ The '''Sand Dollar''' is a [[Pre-Hardmode]] [[Spy]] [[boomerang]] that is purcha
 Performing a [[stealth strike]] with Sand Dollar causes two sand dollars to be thrown out regardless of stack size. They travel farther before returning to the player and spawns a gravity-affected coral shard on enemy hits.
 
 {{Modifier|none}}
+
+== Notes ==
+*The stack of two belongs to the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the weapon does not stack and throws up to two boomerangs.
 
 == Trivia ==
 *In real life, [[wikipedia:Sand dollar|sand dollars]] are a type of burrowing sea urchin, known for possessing a skeleton reminiscent of the old [[wikipedia:Spanish dollar|Spanish dollar]].

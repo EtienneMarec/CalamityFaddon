@@ -7,7 +7,7 @@
 | velocity = 9
 | knockback = 3
 | use = 23
-| tooltip = Slows down when hitting an enemy. Speeds up otherwise<br/>Heals on enemy hits<br/>Stealth strikes spawn homing blood on enemy hits
+| tooltip = {{mode|Slows down when hitting an enemy. Speeds up otherwise<br/>Heals on enemy hits<br/>Stealth strikes spawn homing blood on enemy hits|<br/>Throws a bloody axe that is affected by gravity and can bounce twice<br/>The axe speeds up over time, but will slow down upon hitting an enemy<br/>Spews blood orbs upon enemy hits<br/>Picking up these blood orbs reduces the duration of [[Potion Sickness]]<br/>Stealth strikes spawn homing blood bolts on hit}}
 | rare = 12
 | sell = {{value|0|24}}
 | hardmode = yes
@@ -31,6 +31,7 @@ Performing a [[stealth strike]] with the Bloodsoaked Crasher will cause the next
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{-}}
 {{Bloodstone}}

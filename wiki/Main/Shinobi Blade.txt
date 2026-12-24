@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Weapon
-| tooltip = Throws a fast blade that spawns healing orbs when it kills an enemy<br/>Stealth strikes cause 3 blades to be thrown at once
+| tooltip = {{mode|Throws a fast blade that spawns healing orbs when it kills an enemy<br/>Stealth strikes cause 3 blades to be thrown at once|<br/>Throws a fast blade that spawns healing orbs when it kills an enemy<br/>Stealth strikes repeatedly stab the struck enemy from random directions}}
 | damagetype = Rogue
 | damage = 40
 | knockback = 1
@@ -27,6 +27,9 @@ Performing a [[stealth strike]] with the Shinobi Blade causes three daggers to b
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{-}}
 {{Dungeon}}

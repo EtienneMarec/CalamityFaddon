@@ -13,7 +13,7 @@
 | debufftip = Movement speed is reduced
 | debuffchance = 100%
 | debuffduration = 4 seconds (Sludge ball)<br/> 2 seconds (Sludge split)
-| tooltip = Slows non-boss enemies slightly<br/>Stealth strikes cause the main ball of sludge to split on hit, inflicting more damage
+| tooltip = {{mode|Slows non-boss enemies slightly<br/>Stealth strikes cause the main ball of sludge to split on hit, inflicting more damage|<br/>Stealth strikes cause the main ball of sludge to split on hit, inflicting more damage}}
 | velocity = 10
 | proj = Sludge Ball Large.png
 | projcaption = Large Sludge Ball
@@ -32,6 +32,9 @@ Performing a [[stealth strike]] with a Sludge Splotch causes the resulting ball 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*The slowing effect belongs to the [[Fandom Accuracy|Full Fandom]] mode: enemies other than bosses lose half of their horizontal speed. In Calamity++, the sludge only covers enemies in slime.
 
 {{-}}
 {{Master Template Weapons

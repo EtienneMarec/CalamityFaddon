@@ -10,7 +10,7 @@
 | rare = 7
 | sell = {{value|0|12}}
 | stack = 1
-| tooltip = Throws a sticky bomb that explodes into spikes and poison clouds<br/>Stealth strikes throw three at once
+| tooltip = {{mode|Throws a sticky bomb that explodes into spikes and poison clouds<br/>Stealth strikes throw three at once|<br/>Throws a sticky bomb that explodes into spikes and venomous clouds<br/>Stealth strikes erupt into more clouds with a longer lasting [[Venom]]}}
 | hardmode = yes
 | debuff = Venom
 | debuffduration = 3 seconds (Bomb)<br/>2 seconds (Spike, Cloud)
@@ -43,6 +43,7 @@ Performing a [[stealth strike]] with the Ballistic Poison Bomb will cause three 
 {{-}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The poison clouds deal typeless damage rather than rogue damage. However, boosting the weapon's damage will still increase the damage of the poison clouds.
 **As a result, they cannot inflict critical hits and are unaffected by the [[Adrenaline Mode]] and [[Rage Mode]] [[buffs]].
 *Unlike [[Seafoam Bomb|its predecessor]], it only explodes on impact when hitting an enemy. When impacting a tile, it behaves similarly to a Sticky Bomb.

@@ -7,7 +7,7 @@
 | knockback = 1
 | consumable = yes
 | velocity = 12
-| tooltip = The franciscas do more damage for a short time when initially thrown<br/>Stealth strikes pierce infinitely
+| tooltip = {{mode|The franciscas do more damage for a short time when initially thrown<br/>Stealth strikes pierce infinitely|<br/>The franciscas do more damage for a short time when initially thrown<br/>Stealth strikes pierce up to 6 times}}
 | rare = 0
 | sell = {{value|0|0|0|20}}
 | use = 14
@@ -28,6 +28,7 @@ Performing a [[stealth strike]] with Iron Franciscas causes the resulting franci
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 
 == Trivia ==

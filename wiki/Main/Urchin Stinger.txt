@@ -16,7 +16,7 @@
 | debuffchance = 100%
 | debuffduration = 3 seconds
 | debufftip = Losing life
-| tooltip = Stealth strikes stick to enemies while releasing sulfuric bubbles
+| tooltip = {{mode|Stealth strikes stick to enemies while releasing sulfuric bubbles|<br/>Sticks into enemies and injects an extremely potent poison<br/>Stealth strikes stick into and make enemies [[Poisoned]] for longer<br/>Sticking seven stingers in an enemy with a stealth strike stuck in it spawns an irradiated blast}}
 | proj = Sulphuric Acid Bubble.gif
 | projcaption = Sulphuric Acid Bubble
 | element1 = Water
@@ -39,6 +39,7 @@ Performing a [[stealth strike]] with Urchin Stingers will cause the next stinger
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Despite resembling a [[tgc:Darts|Dart]], the stingers behave more like knives.
 *This weapon does not benefit from the effects of the [[Invisibility Potion]] or the [[Shadow Potion]].
 {{-}}

@@ -5,7 +5,7 @@
 | damage = {{mode|55|64}}
 | knockback = 5
 | velocity = 12
-| tooltip = Explodes into highly flammable black tar<br/>Tar oils enemies and sets them alight<br/>Stealth strikes leak tar as they fly
+| tooltip = {{mode|Explodes into highly flammable black tar<br/>Tar oils enemies and sets them alight<br/>Stealth strikes leak tar as they fly|<br/>Explodes into highly flammable black tar<br/>Black tar makes enemies [[Oiled]] and sets them alight<br/>Stealth strikes leak black tar as they fly<br/>'I need a bigger breaker'}}
 | use = 27
 | rare = 7
 | stack = 1
