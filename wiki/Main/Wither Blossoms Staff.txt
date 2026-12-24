@@ -33,6 +33,10 @@ The '''Wither Blossoms Staff''' is a craftable [[Hardmode]] [[summon weapon]] th
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+
+== Notes ==
+*In Calamity++, as in the Calamity Mod, it does not autoswing.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes

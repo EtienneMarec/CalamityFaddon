@@ -9,7 +9,9 @@ using CalamityMod.CalPlayer;
 using CalamityMod.Items.Mounts;
 using CalamityMod.Items.Potions.Food;
 using CalamityMod.Items.Tools;
+using CalamityMod.Items.Weapons.Rogue;
 using CalamityMod.Projectiles.Melee;
+using CalamityMod.Projectiles.Rogue;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -144,6 +146,27 @@ namespace CalamityFandom.Common.Legacy
         {
             item.healLife = 120;
             item.healMana = 150;
+        }
+    }
+
+    /// <summary>Defective Sphere in Full Fandom: stacks up to 5, "the amount of spheres thrown depends on the amount of stacks" (stealth strikes aside).</summary>
+    public class DefectiveSpherePage : GlobalItem
+    {
+        public override void Load() => SelfTest.ExtraChecks.Add(test =>
+        {
+            Item sphere = new(ModContent.ItemType<DefectiveSphere>());
+            test.Expect(sphere.maxStack == (FandomMode.IsFull ? 5 : 1), $"Defective Sphere : pile de {sphere.maxStack}");
+        });
+
+        public override bool AppliesToEntity(Item entity, bool lateInstantiation) => FandomMode.IsFull && entity.type == ModContent.ItemType<DefectiveSphere>();
+
+        public override void SetDefaults(Item item) => item.maxStack = 5;
+
+        public override bool CanUseItem(Item item, Player player)
+        {
+            int thrown = player.ownedProjectileCounts[ModContent.ProjectileType<SphereSpiked>()] + player.ownedProjectileCounts[ModContent.ProjectileType<SphereBladed>()]
+                + player.ownedProjectileCounts[ModContent.ProjectileType<SphereYellow>()] + player.ownedProjectileCounts[ModContent.ProjectileType<SphereBlue>()];
+            return player.Calamity().StealthStrikeAvailable() || thrown < item.stack;
         }
     }
 }

@@ -32,6 +32,10 @@ This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
 {{Wulfrum}}
+
+== Notes ==
+*In Calamity++, as in the Calamity Mod, it is not consumed on use and does not stack.
+
 {{Master Template Tiles
 |show-main = yes
 |show-furniture = yes

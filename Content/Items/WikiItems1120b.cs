@@ -32,6 +32,7 @@ namespace CalamityFandom.Content.Items.SummonItems
 
         public override void SetDefaults()
         {
+            Item.maxStack = 15; // "15.53" on the page
             Item.width = 22;
             Item.height = 30;
             Item.useAnimation = Item.useTime = 45;

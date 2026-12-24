@@ -24,6 +24,9 @@ This is the item of the [[Fandom Accuracy|Full Fandom]] mode. There, right-click
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*In Calamity++, as in the Calamity Mod, it does not autoswing.
+
 == Trivia ==
 *A death whistle was an instrument historically used by the Aztecs during wars, known for its shrill frightening sound.
 **The sound of the Death Whistle item being used is an unused roar in vanilla Terraria's files. It was chosen due to its resemblance to the sound of a real death whistle.

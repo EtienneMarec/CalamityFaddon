@@ -8450,7 +8450,8 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - DR à paliers de l'Acid Rain (Tier 2 = après l'Aquatic Scourge, Tier 3 = après le Polterghast). Laissées à Calamity : Cryogen, Brimstone Elemental, Yharon (leur IA change la DR
   à chaque phase) et les « Dynamic ».
 - War Arrow : pile de 1, non consommée (page) : flèche infinie. Bloodworm : appât à 2200 % en Full Fandom.
-- Pas faits : piles des armes du mod (Architect Whirlhammer, Kos Fragment 15,53...), immunités à Rancor Burn, On Acid et Fluorescent (aucun debuff de ce nom).
+- Defective Sphere : pile de 5 en Full Fandom, autant de sphères en vol que d'exemplaires (2.0.1.005). **[choix]** Kos Fragment : pile de 15 (« 15.53 »).
+- **[choix]** Pas faits : piles de l'Arkflammator (2) et du Squirrel Baron Staff (4), elles leur feraient perdre leurs modificateurs ; immunités à Rancor Burn, On Acid et Fluorescent (aucun debuff de ce nom).
 
 ### Matériaux « placeable » sans image posée (24/12, `tools/gen_items.py`)
 

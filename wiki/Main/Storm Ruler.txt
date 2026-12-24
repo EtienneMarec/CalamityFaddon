@@ -24,6 +24,7 @@ The '''Storm Ruler''' is a craftable [[Hardmode]] [[broadsword]] that autoswings
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, as in the Calamity Mod, it autoswings.
 *[[Astral Deus]] has a 50% chance to drop this weapon.
 
 == Trivia ==

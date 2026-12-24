@@ -3638,6 +3638,7 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Deux modes : War Arrow jamais consommée ; Reactive Pickaxe mine 10 blocs plus loin.
 - [ ] Full Fandom : un Aero Slime ne s'empoisonne pas (Poisoned) ; un Giant Clam encaisse 30 % de dégâts en moins.
 - [ ] Deux modes : armes du mod à attaque automatique (Hemorr-Rang, Infernum Kris, Snowgrave) : bouton maintenu = elles continuent.
+- [ ] Full Fandom : 3 Defective Sphere empilées = 3 sphères en vol au plus (`/wikigive Defective Sphere`, plusieurs fois).
 
 ## 317. Minerais et barres qui se posent
 

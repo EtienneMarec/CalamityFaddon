@@ -34,6 +34,10 @@ The '''Flowers of Mortality''' is a craftable Godseeker Mode [[summon weapon]] a
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
 {{Elemental}}
+
+== Notes ==
+*In Calamity++, as in the Calamity Mod, it does not autoswing.
+
 {{Master Template Weapons
 | show-main = yes
 | show-summon = yes
