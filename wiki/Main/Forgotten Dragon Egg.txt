@@ -18,6 +18,6 @@
 }}
 
 {{summoned|Akato|type=pet}}
-The '''Forgotten Dragon Egg''' is an item dropped by [[Jungle Dragon, Yharon]]. In Full Fandom, it is a consumable food item that grants the Exquisitely Stuffed buff until the player dies. In Calamity++, it summons [[Akato]] as a [[Pets|pet]], as in current Calamity.
+The '''Forgotten Dragon Egg''' is an item dropped by [[Jungle Dragon, Yharon]]. In Full Fandom, it is a consumable food item that grants the Exquisitely Stuffed buff until the player dies. In Calamity++, it summons Akato, son of Yharon, as a [[Pets|pet]], as in current Calamity.
 
 This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the egg is not eaten: it summons the pet [[Akato]].
