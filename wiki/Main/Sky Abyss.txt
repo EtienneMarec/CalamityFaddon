@@ -7,7 +7,7 @@ The '''Sky Abyss''' is an Epilogue [[Biomes|biome]] added in the Calamity: Tales
 It is divided into 2 layers:
 '''Lower layer''' is the bottom-left/bottom right half of the biome, it consists of structures similar to the [[Sunken Sea]] and is made of [[Skylac Stone]] and [[Skylac Sand]]. It is much safer than the upper layer in all modes.
 
-'''Upper layer'' is the top-right/top left half of the biome, it consists of small islands made out of [[Esseric Ore]], The [[Esserwyrm]] can spawn there after [[Purgatory Arbiter, Umbrus]] is defeated. During April First, 5% of the Esseric Islands are replaced with [[Esseric Cake]]
+'''Upper layer''' is the top-right/top left half of the biome, it consists of small islands made out of [[Esseric Ore]], The [[Esserwyrm]] can spawn there after [[Purgatory Arbiter, Umbrus]] is defeated. During April First, 5% of the Esseric Islands are replaced with [[Esseric Cake]]
 
 
 

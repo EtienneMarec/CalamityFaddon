@@ -85,7 +85,7 @@ Talking to The General in [[Revengeance Mode]] while [[Stamina]] {{fantag|Cataly
 :*“There’s no military genius greater than I am. I bet I could even take on the Tyrant’s forces myself!”
 :*“I’m no braggart! Stop calling me that!”
 
-'''If named Cancer:''
+'''If named Cancer:'''
 :*“Are you well? Not injured? Please stay in good health. This world is doomed without you.”
 :*“You’ll conquer the heavens, and I intend to stand by you every step of the way.”
 :*“An unfortunate name, as I’ve been told. I’ve heard all the jokes.”

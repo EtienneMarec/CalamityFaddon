@@ -21,7 +21,7 @@
 | Mysterious Circuitry | 20-50 | 100%
 | custom| {{item|Schematic|note=(When defeated in the [[Sunken Sea]])|wrap=y}}|100%
 | custom| {{item|Encrypted Schematic (Planetoid)|note=(When defeated in [[Space]] during [[Hardmode]])|wrap=y}}|100%
-| custom| {{item|Encrypted Schematic (Jungle)|note=(When defeated in the [[Jungle]] post-[[Golem]]])|wrap=y}}|100%
+| custom| {{item|Encrypted Schematic (Jungle)|note=(When defeated in the [[Jungle]] post-[[Golem]])|wrap=y}}|100%
 | custom| {{item|Encrypted Schematic (Hell)|note=(When defeated in [[Underworld]] post-[[Providence]])|wrap=y}}|100%
 | custom| {{item|Encrypted Schematic (Ice)|note=(When defeated in [[Ice biome]] post-[[Devourer of Gods]])|wrap=y}}|100%
 | Suspicious Scrap | 1 | 20%

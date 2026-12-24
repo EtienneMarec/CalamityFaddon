@@ -144,7 +144,7 @@ When brought below half health, the player will become enraged, causing them to 
 ***Main Shards: 220 to 110
 ***Shard Ring: 176 to 88
 **The player takes slightly increased damage over time from [[God Slayer Inferno]], -17.5 health per second instead of -15.
-**The damage of the Profaned Guardian minions technically scales from 495 to 570 after [[The Devourer of Gods]] and 570 to to 645 after [[Jungle Dragon, Yharon]] are defeated, just like the base covering, although this is never seen during normal gameplay as the minions do not deal damage until the The Fabricational Quartet and Supreme Calamitas have been defeated.
+**The damage of the Profaned Guardian minions technically scales from 495 to 570 after [[The Devourer of Gods]] and 570 to 645 after [[Jungle Dragon, Yharon]] are defeated, just like the base covering, although this is never seen during normal gameplay as the minions do not deal damage until the The Fabricational Quartet and Supreme Calamitas have been defeated.
 **In [[Death Mode]], the player will be granted hot and cold immunity and they will reduce underground darkness. The darkness reduction is greater during the day or while the player is submerged in [[lava]].
 **If the player's name is "Amber", "Nincity", "IbanPlay", or "Chen", they will emit different particles when they are enraged. These are the names of people who helped create or test the Profaned Soul Crystal.
 **If the player's name is "Nova", holy spears are replaced with The Devourer of Gods' cosmic fireballs.

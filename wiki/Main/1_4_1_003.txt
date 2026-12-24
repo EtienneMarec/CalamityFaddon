@@ -619,7 +619,7 @@ The '''1.4.1.003''' update cleaned up most [[item]] [[rarity|rarities]] and sell
 **[[Mantis Claws]] now uses {{rare|7}} rarity instead of {{rare|8}}.
 **[[Megalodon]] now uses {{rare|7}} rarity instead of {{rare|8}}.
 **[[Meowthrower]] now uses {{rare|4}} rarity instead of {{rare|3}}.
-**[[Night's Ray]]] now uses {{rare|4}} rarity instead of {{rare|5}}.
+**[[Night's Ray]] now uses {{rare|4}} rarity instead of {{rare|5}}.
 **[[Nullification Pistol]] now uses {{rare|8}} rarity instead of {{rare|9}}.
 **[[Oblivion]] now uses {{rare|7}} rarity instead of {{rare|6}}.
 **[[True Biome Blade|Omega Biome Blade]] now uses {{rare|12}} rarity instead of {{rare|9}}.

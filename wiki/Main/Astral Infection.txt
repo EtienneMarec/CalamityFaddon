@@ -85,7 +85,7 @@ Two [[bosses]], [[Astrum Aureus]] and [[Astral Deus]], can be summoned in this b
 
 :'''From [[Nova]]s:'''
 ::{{item|Stellar Cannon|size=27px}}
-::'''When charging into [[Astral Ore]]:
+::'''When charging into [[Astral Ore]]:'''
 :::{{item|Comet Shard|size=20px}}
 
 :'''From [[Stellar Culex]]es:'''
@@ -94,7 +94,7 @@ Two [[bosses]], [[Astrum Aureus]] and [[Astral Deus]], can be summoned in this b
 '''From [[Astral Slime]]s<br/>after defeating [[Astral Deus]]:'''
 :{{item|Astral Ore}}
 
-'''From all enemies after defeating<br/>[[Hydrabots Invasion]]
+'''From all enemies after defeating<br/>[[Hydrabots Invasion]]'''
 :{{item|Lethal Disease Canister}}
 |drop2=
 '''From terrain:'''

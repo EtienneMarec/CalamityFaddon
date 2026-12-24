@@ -62,7 +62,7 @@ The Void Man will join the player as an ally that will attack the enemies with t
 :*"The unholy shall be consigned to the sacred fire."
 :*"I'm neither an artist, and not a sprite artist, simply because i can't draw. All what i did and is still doing is achieved via a ton of references and a minimal amount of luck. Please, don't make my mistakes..."
 
-'''If the player's name is (eq) or (mere eq):
+'''If the player's name is (eq) or (mere eq):'''
 :*"Tryna impersonate me, eh?"
 
 '''While in the [[Snow biome]]:'''

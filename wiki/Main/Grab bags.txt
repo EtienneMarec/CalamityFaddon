@@ -49,7 +49,7 @@
 |-
 | align=center | {{item|Sulphuric Treasure}} || Various typical drops from Pots. || Drops from [[Sulphurous Pots]].
 |-
-| align=center | {{item|Abyssal Crate}} || Various [[potions]], [[crafting material]]s, and money. After defeating [[The Slime God]] or [[Wall of Flesh]]], it contains Abyss [[coverings]] normally found in the Shadow Chests in the [[Abyss]]. After defeating [[Calamitas]], it drops [[Depth Cells]], [[Lumenyl]], [[Planty Mush]], and [[Tenebris]];  drops [[Abyss Bar]]s after [[Golem]] has been defeated, and drops [[Reaper Tooth|Reaper Teeth]] after [[Polterghast]] has been defeated.|| [[Fishing|Fished]] while in the [[Sulphurous Sea]] biome.
+| align=center | {{item|Abyssal Crate}} || Various [[potions]], [[crafting material]]s, and money. After defeating [[The Slime God]] or [[Wall of Flesh]], it contains Abyss [[coverings]] normally found in the Shadow Chests in the [[Abyss]]. After defeating [[Calamitas]], it drops [[Depth Cells]], [[Lumenyl]], [[Planty Mush]], and [[Tenebris]];  drops [[Abyss Bar]]s after [[Golem]] has been defeated, and drops [[Reaper Tooth|Reaper Teeth]] after [[Polterghast]] has been defeated.|| [[Fishing|Fished]] while in the [[Sulphurous Sea]] biome.
 |-
 | align=center | {{item|Astral Crate}} || Various [[potions]], [[crafting material]]s, [[bait]], and money. After defeating [[Astrum Aureus]], it contains Astral [[weapons]] and improved potions, and after [[Astral Deus]], it contains [[Astral Ore]], [[Astral Bar]]s and [[Meld Blob]]s. || [[Fishing|Fished]] while in the [[Astral Infection]] biome
 |-
