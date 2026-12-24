@@ -2,7 +2,7 @@
 | type = Armor
 | defense = 16
 | rare = 2
-| setbonus = Attacking and being attacked by enemies inflicts poison<br/>Grants an additional jump that summons a sulphurous bubble<br/>Provides increased underwater mobility and reduces the severity of the sulphuric waters<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 95<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Attacking and being attacked by enemies inflicts poison<br/>Grants an additional jump that summons a sulphurous bubble<br/>Provides increased underwater mobility and reduces the severity of the sulphuric waters<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 95<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|+65 maximum stealth<br/>Attacking and being attacked by enemies inflicts Poisoned for 1 second<br/>Grants an additional jump that summons a sulphurous bubble<br/>Reduces the severity of the sulphuric waters}}
 | sell = {{value|0|0|63}} (set)
 | proj = Sulphuric Acid Bubble.gif
 | projcaption = Sulphuric Acid Bubble
@@ -43,7 +43,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 5
 | body slot = Helmet
-| tooltip = 4% increased Spy damage<br/>2% increased Spy critical strike chance<br/>Grants underwater breathing
+| tooltip = {{mode|4% increased Spy damage<br/>2% increased Spy critical strike chance<br/>Grants underwater breathing|6% increased spy critical strike chance<br/>Grants underwater breathing}}
 | sell = {{value|0|0|20}}
 }}
 |{{item infobox
@@ -51,7 +51,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 6
 | body slot = Shirt
-| tooltip = 8% increased Spy damage and 5% increased Spy critical strike chance
+| tooltip = {{mode|8% increased Spy damage and 5% increased Spy critical strike chance|6% increased spy damage}}
 | sell = {{value|0|0|23}}
 }}
 |{{item infobox
@@ -59,7 +59,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 5
 | body slot = Pants
-| tooltip = Movement speed increased by 10%<br/>Movement speed increased by 35% while submerged in liquid
+| tooltip = {{mode|Movement speed increased by 10%<br/>Movement speed increased by 35% while submerged in liquid|4% increased spy damage}}
 | sell = {{value|0|0|20}}
 }}
 }}
@@ -69,6 +69,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Sulphurous Helmet/Sulphurous Breastplate/Sulphurous Leggings}}
 	
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *Underwater breathing granted by the armor set does not stack with the [[Gills Potion]].
 *The set bonus' effect of reducing severity of the water in the [[Sulphurous Sea]] stacks with the [[Sulphurskin Potion]] in the following manner:
 **While the full set is equipped without the [[Sulphurskin]] [[buff]], the amount of minimum life regen lost is 3 instead of 8, and further reduced by 1 every 6.67 seconds instead of 4.17 seconds.

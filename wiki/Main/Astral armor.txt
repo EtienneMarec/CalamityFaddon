@@ -9,7 +9,7 @@
 | proj2caption = Fallen Star
 | proj3 = Hallow Star.png
 | proj3caption  = Hallowed Star
-| setbonus = 5% increased movement speed and +3 max minions<br/>35% increased damage and 25% increased critical strike chance<br/>Whenever you crit an enemy fallen, hallowed, and astral stars will rain down<br/>This effect has a 1 second cooldown before it can trigger again
+| setbonus = {{mode|5% increased movement speed and +3 max minions<br/>35% increased damage and 25% increased critical strike chance<br/>Whenever you crit an enemy fallen, hallowed, and astral stars will rain down<br/>This effect has a 1 second cooldown before it can trigger again|Increases your max number of minions by 3<br/>10% increased damage and critical strike chance<br/>Whenever you crit an enemy, a barrage of stars will rain down<br/>This effect has a 1 second cooldown before it can trigger again}}
 | debuff = Astral Infection (debuff)
 | debufftip = Your flesh is melting off
 | debuffchance= 100%
@@ -42,7 +42,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 17
 | body slot = Helmet
-| tooltip = Danger detection
+| tooltip = {{mode|Danger detection|5% increased damage and 15% increased critical strike chance<br/>Detects nearby creatures, enemy projectiles, danger sources, and treasure}}
 | sell = {{value|0|8}}
 }}
 |{{item infobox
@@ -50,7 +50,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 25
 | body slot = Shirt
-| tooltip = +80 max mana and +20 max life<br/>Creature detection
+| tooltip = {{mode|+80 max mana and +20 max life<br/>Creature detection|Increases maximum mana by 80<br/>10% increased damage<br/>25% chance to save ammo}}
 | sell = {{value|0|6|40}}
 }}
 |{{item infobox
@@ -58,7 +58,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 21
 | body slot = Pants
-| tooltip = 10% increased movement speed<br/>Treasure and ore detection
+| tooltip = {{mode|10% increased movement speed<br/>Treasure and ore detection|10% increased damage<br/>15% increased movement speed}}
 | sell = {{value|0|4|80}}
 }}
 }}
@@ -68,6 +68,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Astral Helm/Astral Breastplate/Astral Leggings}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *Stars are only generated from enemies that have a damage stat of 5 or higher, with the exception of enemies spawned from [[statues]].
 
 == Tips ==

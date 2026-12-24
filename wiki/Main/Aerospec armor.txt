@@ -9,7 +9,7 @@
 | buff = Valkyrie (buff) | bufflink = no
 | bufftip = The valkyrie will protect you
 | duration = Infinite (Helmet)
-| setbonus = Taking over 25 damage in one hit will cause a spread of homing feathers to fall<br/>Allows you to fall more quickly and disables fall damage<br/><br/>'''Helm:''' 5% increased movement speed and melee critical strike chance<br/>Enemies are more likely to target you<br/><br/>'''Hood:''' 5% increased movement speed and ranged critical strike chance<br/><br/>'''Hat:''' 5% increased movement speed and magic critical strike chance<br/><br/>'''Helmet:''' 11% increased minion damage and +1 max minion<br/>Summons a valkyrie to protect you<br/><br/>'''Headgear:''' 5% increased movement speed and Spy critical strike chance<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 100<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Taking over 25 damage in one hit will cause a spread of homing feathers to fall<br/>Allows you to fall more quickly and disables fall damage<br/><br/>'''Helm:''' 5% increased movement speed and melee critical strike chance<br/>Enemies are more likely to target you<br/><br/>'''Hood:''' 5% increased movement speed and ranged critical strike chance<br/><br/>'''Hat:''' 5% increased movement speed and magic critical strike chance<br/><br/>'''Helmet:''' 11% increased minion damage and +1 max minion<br/>Summons a valkyrie to protect you<br/><br/>'''Headgear:''' 5% increased movement speed and Spy critical strike chance<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 100<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|Taking over 25 damage in one hit will cause a spread of homing feathers to fall<br/>Allows you to fall more quickly and disables fall damage<br/><br/>'''Helm''': 5% increased movement speed and melee critical strike chance<br/>Enemies are more likely to target you<br/><br/>'''Hood''': 5% increased movement speed and ranged critical strike chance<br/><br/>'''Hat''': 8% reduced mana cost<br/>5% increased movement speed and magic critical strike chance<br/><br/>'''Helmet''': Increases your max number of minions by 1<br/>11% increased summon damage<br/>Summons a valkyrie to protect you<br/><br/>'''Headgear''': +80 maximum stealth<br/>5% increased movement speed and spy critical strike chance}}
 | resistance1 = Unholy
 | resistance2 = Magic
 | vulnerable1 = Water
@@ -41,7 +41,7 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 | type = Armor
 | defense = 7
 | body slot = Shirt
-| tooltip = 3% increased critical strike chance
+| tooltip = {{mode|3% increased critical strike chance|3% increased damage and critical strike chance}}
 | sell = {{value|0|0|80}}
 }}
 |{{item infobox
@@ -69,7 +69,7 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 | type = Armor
 | defense = 7
 | body slot = Helmet
-| tooltip = 8% increased melee damage
+| tooltip = {{mode|8% increased melee damage|10% increased melee damage}}
 | sell = {{value|0|1}}
 }}
 |{{item infobox
@@ -77,7 +77,7 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 | type = Armor
 | defense = 5
 | body slot = Helmet
-| tooltip = 8% increased ranged damage
+| tooltip = {{mode|8% increased ranged damage|10% increased ranged damage}}
 | sell = {{value|0|1}}
 }}
 |{{item infobox
@@ -85,7 +85,7 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 | type = Armor
 | defense = 3
 | body slot = Helmet
-| tooltip = 8% increased magic damage and +20 max mana
+| tooltip = {{mode|8% increased magic damage and +20 max mana|Increases maximum mana by 40<br/>10% increased magic damage}}
 | sell = {{value|0|1}}
 }}
 |{{item infobox
@@ -93,7 +93,7 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 | type = Armor
 | defense = 2
 | body slot = Helmet
-| tooltip = 5% increased movement speed and minion damage
+| tooltip = {{mode|5% increased movement speed and minion damage|10% increased summon damage and 5% increased movement speed}}
 | sell = {{value|0|1}}
 }}
 |{{item infobox
@@ -101,7 +101,7 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 | type = Armor
 | defense = 4
 | body slot = Helmet
-| tooltip = 8% increased Spy damage and 5% increased movement speed
+| tooltip = {{mode|8% increased Spy damage and 5% increased movement speed|10% increased spy damage and 5% increased movement speed}}
 | sell = {{value|0|1}}
 }}
 }}
@@ -109,6 +109,10 @@ A full set will always provide at least 15 defense, 3% increased critical strike
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result=LIKE Aerospec%}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+*The leggings and the boots are a single item in the game, which gives the defense and the movement speed of both.
 
 == Trivia ==
 *The exact meaning behind the word "Aerospec" is unknown, although it is believed to be a combination of "aero", meaning "air" (as in aerodynamics or aeronautics), and "specialization", similarly to the suffix of "[[Shadowspec Bar|Shadowspec]]".

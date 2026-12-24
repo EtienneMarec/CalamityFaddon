@@ -10,7 +10,7 @@
 | projcaption = Bee
 | proj2 = Plaguenade Bee.gif
 | proj2caption = Plague Bee
-| setbonus = Grants a plague dash to ram enemies and afflict them with the plague<br/>Summons a lil’ plaguebringer to protect you and empower nearby minions<br/>+3 max minions
+| setbonus = {{mode|Grants a plague dash to ram enemies and afflict them with the plague<br/>Summons a lil’ plaguebringer to protect you and empower nearby minions<br/>+3 max minions|Grants a plague dash which can slam through enemies without taking damage<br/>Summons a lil' plaguebringer which swarms your foes with little bees<br/>Friendly bees inflict Plague}}
 | hardmode = yes
 | debuff = Plague
 | debufftip = Rotting from the inside
@@ -42,25 +42,25 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Plaguebringer Visor
 | type = Armor
-| defense = 7
+| defense = {{mode|7|9}}
 | body slot = Helmet
-| tooltip = 15% increased minion damage<br/>+20 max life
+| tooltip = {{mode|15% increased minion damage<br/>+20 max life|Increases your max number of minions by 1<br/>20% increased summon damage<br/>- Donor Item -}}
 | sell = {{value|0|16}}
 }}
 |{{item infobox
 | name = Plaguebringer Carapace
 | type = Armor
-| defense = 17
+| defense = {{mode|17|13}}
 | body slot = Shirt
-| tooltip = Reduces the damage caused to you by the plague<br/>12% increased minion damage<br/>Friendly bees inflict the plague
+| tooltip = {{mode|Reduces the damage caused to you by the plague<br/>12% increased minion damage<br/>Friendly bees inflict the plague|Increases your max number of minions by 1<br/>20% increased summon damage<br/>Grants immunity to Plague<br/>Hold LeftControl to see buff information<br/>- Donor Item -}}
 | sell = {{value|0|16}}
 }}
 |{{item infobox
 | name = Plaguebringer Pistons
 | type = Armor
-| defense = 8
+| defense = {{mode|8|10}}
 | body slot = Pants
-| tooltip = 13% increased minion damage and 15% increased movement speed<br/>You grow flowers on the grass beneath you, chance to grow very random dye plants on grassless dirt<br/>You spawn bees while sprinting or dashing
+| tooltip = {{mode|13% increased minion damage and 15% increased movement speed<br/>You grow flowers on the grass beneath you, chance to grow very random dye plants on grassless dirt<br/>You spawn bees while sprinting or dashing|Increases your max number of minions by 1<br/>20% increased summon damage and 15% increased movement speed<br/>Flowers grow on the grass you walk on, and dye plants rarely grow on grassless dirt you walk on<br/>- Donor Item -}}
 | sell = {{value|0|16}}
 }}
 }}
@@ -70,6 +70,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Plaguebringer%}}
 
 {{-}}
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

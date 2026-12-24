@@ -1,7 +1,7 @@
 {{item infobox
 | imagebreak = yes
 | type = Armor
-| defense = 104/96
+| defense = {{mode|104/96|90/84}}
 | rare = 14
 | sell = {{value|0|43|20}} (set)
 | proj = Silva Healing Orb.png
@@ -14,7 +14,7 @@
 | buff2 = Silva Immunity
 | bufftip2 = You are unkillable and immune to most debuffs
 | duration2 = 8 seconds (On first death)
-| setbonus = All projectiles spawn healing leaf orbs on enemy hits<br/>Max run speed and acceleration boosted by 5%<br/>If you are reduced to 1 HP you will not die from any further damage for 8 seconds<br/>This effect has a 5 minute cooldown. The cooldown does not decrement if any bosses or events are active.<br/><br/>'''Masked Cap''': Magic projectiles which cannot pierce will occasionally set off potent blasts of nature energy<br/><br/> '''Horned Hood''': 65% increased minion damage and +5 max minions<br/>Summons an ancient leaf prism to blast your enemies with life energy
+| setbonus = {{mode|All projectiles spawn healing leaf orbs on enemy hits<br/>Max run speed and acceleration boosted by 5%<br/>If you are reduced to 1 HP you will not die from any further damage for 8 seconds<br/>This effect has a 5 minute cooldown. The cooldown does not decrement if any bosses or events are active.<br/><br/>'''Masked Cap''': Magic projectiles which cannot pierce will occasionally set off potent blasts of nature energy<br/><br/> '''Horned Hood''': 65% increased minion damage and +5 max minions<br/>Summons an ancient leaf prism to blast your enemies with life energy|+3 HP/s life regen<br/>5% increased max run speed and acceleration<br/>Taking fatal damage will revive you and make you invulnerable to all damage for 5 seconds<br/>This effect has a 5 minute cooldown, which does not decrement if any bosses or events are active<br/><br/>'''Masked Cap''': Magic projectiles which cannot pierce will occasionally set off potent blasts of nature energy<br/><br/>'''Horned Hood''': Increases your max number of minions by 3<br/>40% increased summon damage<br/>Summons an ancient leaf prism to blast your enemies with life energy}}
 }}
 {{summoned|Silva Crystal (minion)|type=minion}}
 
@@ -53,18 +53,18 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Silva Armor
 | type = Armor
 | type2 = Crafting material
-| defense = 44
+| defense = {{mode|44|38}}
 | body slot = Shirt
-| tooltip = +80 max life<br/>12% increased damage and 8% increased critical strike chance
+| tooltip = {{mode|+80 max life<br/>12% increased damage and 8% increased critical strike chance|15% increased damage and 11% increased critical strike chance}}
 | sell = {{value|0|14|40}}
 }}
 |{{item infobox
 | name = Silva Leggings
 | type = Armor
 | type2 = Crafting material
-| defense = 39
+| defense = {{mode|39|28}}
 | body slot = Pants
-| tooltip = 10% increased movement speed<br/>12% increased damage and critical strike chance
+| tooltip = {{mode|10% increased movement speed<br/>12% increased damage and critical strike chance|11% increased damage and critical strike chance<br/>10% increased movement speed}}
 | sell = {{value|0|10|80}}
 }}
 }}
@@ -75,18 +75,18 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Silva Masked Cap
 | type = Armor
 | type2 = Crafting material
-| defense = 21
+| defense = {{mode|21|24}}
 | body slot = Helmet
-| tooltip = 23% increased magic damage and 13% magic critical strike chance<br/>+100 max mana and 19% reduced mana usage
+| tooltip = {{mode|23% increased magic damage and 13% magic critical strike chance<br/>+100 max mana and 19% reduced mana usage|Increases maximum mana by 100 and 19% reduced mana cost<br/>18% increased magic damage and 10% increased magic critical strike chance}}
 | sell = {{value|0|18}}
 }}
 |{{item infobox
 | name = Silva Horned Hood
 | type = Armor
 | type2 = Crafting material
-| defense = 13
+| defense = {{mode|13|18}}
 | body slot = Helmet
-| tooltip = +10% minion damage
+| tooltip = {{mode|+10% minion damage|Increases your max number of minions by 2<br/>30% increased summon damage}}
 | sell = {{value|0|18}}
 }}
 }}
@@ -99,6 +99,7 @@ In addition to the above, each headpiece provides its own class-specific set bon
 {{recipes|ingredient=Silva Horned Hood/Silva Masked Cap/Silva Armor/Silva Leggings}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *The Silva Immunity 5 minute cooldown can be skipped by re-entering the world. This can be useful for [[Hardcore]] characters.
 
 == Trivia ==

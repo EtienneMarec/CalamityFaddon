@@ -1,9 +1,9 @@
 {{item infobox
 | type = Armor
-| defense = 43
+| defense = {{mode|43|32}}
 | rare = 5
 | sell = {{value|0|4|80}} (set)
-| setbonus = 15% increased Spy damage and knockback<br/>Stealth strikes deal double knockback and cause an astral explosion<br/>Grants immunity to knockback<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 100<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|15% increased Spy damage and knockback<br/>Stealth strikes deal double knockback and cause an astral explosion<br/>Grants immunity to knockback<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 100<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|+100 maximum stealth<br/>Stealth strikes deal 2x knockback and cause an astral explosion<br/>Grants immunity to knockback}}
 | debuff = Astral Infection (debuff)
 | debufftip = Your flesh is melting off
 | debuffchance= 100%
@@ -32,25 +32,25 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Titan Heart Mask
 | type = Armor
-| defense = 12
+| defense = {{mode|12|8}}
 | body slot = Helmet
-| tooltip = 5% increased Spy damage and knockback<br/>Spy weapons inflict the Astral Infection debuff
+| tooltip = {{mode|5% increased Spy damage and knockback<br/>Spy weapons inflict the Astral Infection debuff|7% increased spy damage and 10% increased spy velocity<br/>Spy weapons inflict Astral Infection Debuff<br/>Hold LeftControl to see buff information}}
 | sell = {{value|0|2|40}}
 }}
 |{{item infobox
 | name = Titan Heart Mantle
 | type = Armor
-| defense = 17
+| defense = {{mode|17|14}}
 | body slot = Shirt
-| tooltip = 45% chance to not consume Spy items<br/>5% boosted Spy knockback but 15% lowered Spy attack speed
+| tooltip = {{mode|45% chance to not consume Spy items<br/>5% boosted Spy knockback but 15% lowered Spy attack speed|10% increased spy damage and 50% increased spy knockback}}
 | sell = {{value|0|2|40}}
 }}
 |{{item infobox
 | name = Titan Heart Boots
 | type = Armor
-| defense = 14
+| defense = {{mode|14|10}}
 | body slot = Pants
-| tooltip = 4% increased Spy damage, 10% increased Spy velocity, and 5% increased Spy knockback
+| tooltip = {{mode|4% increased Spy damage, 10% increased Spy velocity, and 5% increased Spy knockback|7% increased spy damage}}
 | sell = {{value|0|2|40}}
 }}
 }}
@@ -58,6 +58,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 == Crafting ==
 === Recipes ===
 {{recipes|view=infobox|result=LIKE Titan Heart%}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Tips ==
 *Because this armor decreases attack speed, it is more useful when utilizing Spy [[stealth]] than when just using normal Spy attacks.

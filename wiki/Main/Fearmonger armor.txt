@@ -1,9 +1,9 @@
 {{item infobox
 | type = Armor
-| defense = 16
+| defense = {{mode|16|125}}
 | rare = 1
 | sell = {{value|0|0|0|28}} (set)
-| setbonus = 20% increased minion damage and +1 max minions<br/>The minion damage nerf while wielding weaponry is reduced<br/>All minion attacks grant regeneration
+| setbonus = {{mode|20% increased minion damage and +1 max minions<br/>The minion damage nerf while wielding weaponry is reduced<br/>All minion attacks grant regeneration|Increases your max number of minions by 2<br/>Minions no longer deal less damage while wielding non-summoner weapons<br/>Immunity to all but the strongest forms of frost and flame<br/>Minion attacks grant +2.5 HP/s life regen and massively accelerate life regen}}
 | resistance1 = Unholy
 | resistance2 = Poison
 | resistance3 = Dark
@@ -29,28 +29,31 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Fearmonger Greathelm
 | type = Armor
-| defense = 2
+| defense = {{mode|2|35}}
 | body slot = Helmet
-| tooltip = Pure terror radiates from your eyes<br/>10% decreased mana usage<br/>10% increased minion damage
+| tooltip = {{mode|Pure terror radiates from your eyes<br/>10% decreased mana usage<br/>10% increased minion damage|Increases maximum mana by 60 and 10% reduced mana cost<br/>20% increased summon damage<br/>Pure terror radiates from your eyes}}
 | sell = {{value|0|0|15}}
 }}
 |{{item infobox
 | name = Fearmonger Plate Mail
 | type = Armor
-| defense = 8
+| defense = {{mode|8|48}}
 | body slot = Shirt
-| tooltip =8% increased damage reduction<br/>5% increased damage and critical strike chance
+| tooltip ={{mode|8% increased damage reduction<br/>5% increased damage and critical strike chance|10% increased damage and 5% increased critical strike chance<br/>+100 max life and 8% increased damage reduction}}
 | sell = {{value|0|0|12}}
 }}
 |{{item infobox
 | name = Fearmonger Greaves
 | type = Armor
-| defense = 6
+| defense = {{mode|6|42}}
 | body slot = Pants
-| tooltip = 6% increased damage<br/>50% increased minion knockback<br/>10% increased movement speed
+| tooltip = {{mode|6% increased damage<br/>50% increased minion knockback<br/>10% increased movement speed|10% increased damage<br/>20% increased movement speed}}
 | sell = {{value|0|0|9}}
 }}
 }}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Tips ==
 *This armor has greater survivability than [[Crimson armor]] due to its boosts to life regen, [[Damage Reduction|damage reduction]], and its immense [[defense]].

@@ -1,7 +1,7 @@
 {{item infobox
 | imagebreak = yes
 | type = Armor
-| defense = 113/98/86/80/92
+| defense = {{mode|113/98/86/80/92|108/94/82/76/90}}
 | proj = Bloodflare Soul.gif
 | projcaption = Bloodflare Soul
 | buff = Blood Frenzy
@@ -19,7 +19,7 @@
 | debufftip3 = Your souls are recharging
 | debuffchance3 = 100%
 | debuffduration3 = 30 seconds (After Bloodflare Soul's usage)
-| setbonus = Greatly increases life regen<br/>Enemies below 50% life drop a heart when struck<br/>This Effect has a 5 second cooldown<br/>Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs<br/><br/> '''Ram Mask''': Enemies are morelikely to target you<br/>True melee strikes will heal you<br/>After striking an enemy 15 times with true melee you will enter a blood frenzy for 5 seconds<br/>During this you will gain 25% increased melee damage, critical strike chance, and contact damage is halved<br/>This effect has a 30 second cooldown<br/><br/> '''Horned Helm''': Press {{key|Armor Set Bonus}} to unleash the lost souls of polterghast <!--Yes, lowercase.--> to destroy your enemies<br/>This effect has a 30 second cooldown<br/>Ranged weapons fire bloodsplosion orbs every 2.5 seconds<br/><br/> '''Hydra Hood''': Magic weapons fire ghostly bolts every 1.67 seconds<br/>Magic critical strikes cause flame explosions every 2 seconds<br/><br/> '''Wyvern Helm''': 50% increased minion damage and +3 max minions<br/>Summons polterghast mines to circle you<br/>At 90% life and above you gain 10% increased minion damage<br/>At 50% life and below you gain 20 defense and 2 life regen<br/><br/> '''Imp Mask''': Being over 80% life boosts your defense by 30 and Spy crit by 5%<br/>Being below 80% life boosts your Spy damage by 10%<br/>Spy critical strikes have a 50% chance to heal you<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 120<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Greatly increases life regen<br/>Enemies below 50% life drop a heart when struck<br/>This Effect has a 5 second cooldown<br/>Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs<br/><br/> '''Ram Mask''': Enemies are morelikely to target you<br/>True melee strikes will heal you<br/>After striking an enemy 15 times with true melee you will enter a blood frenzy for 5 seconds<br/>During this you will gain 25% increased melee damage, critical strike chance, and contact damage is halved<br/>This effect has a 30 second cooldown<br/><br/> '''Horned Helm''': Press {{key|Armor Set Bonus}} to unleash the lost souls of polterghast <!--Yes, lowercase.--> to destroy your enemies<br/>This effect has a 30 second cooldown<br/>Ranged weapons fire bloodsplosion orbs every 2.5 seconds<br/><br/> '''Hydra Hood''': Magic weapons fire ghostly bolts every 1.67 seconds<br/>Magic critical strikes cause flame explosions every 2 seconds<br/><br/> '''Wyvern Helm''': 50% increased minion damage and +3 max minions<br/>Summons polterghast mines to circle you<br/>At 90% life and above you gain 10% increased minion damage<br/>At 50% life and below you gain 20 defense and 2 life regen<br/><br/> '''Imp Mask''': Being over 80% life boosts your defense by 30 and Spy crit by 5%<br/>Being below 80% life boosts your Spy damage by 10%<br/>Spy critical strikes have a 50% chance to heal you<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 120<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|Enemies below 50% life drop a heart when struck<br/>This effect has a 5 second cooldown<br/><br/>'''Ram Mask''': Enemies are more likely to target you<br/>After striking an enemy 15 times with true melee you will enter a blood frenzy for 5 seconds<br/>During this you will gain 25% increased melee damage, critical strike chance, and 50% reduced contact damage<br/>This effect has a 30 second cooldown<br/><br/>'''Horned Helm''': Double tap DOWN to unleash the lost souls of polterghast to destroy your enemies<br/>This effect has a 30 second cooldown<br/>Ranged weapons fire bloodsplosion orbs every 2.5 seconds<br/><br/>'''Hydra Hood''': Magic weapons fire ghostly bolts every 1.67 seconds<br/>Magic critical strikes cause blood explosions every 2 seconds<br/><br/>'''Wyvern Helm''': Increases your max number of minions by 2<br/>30% increased summon damage<br/>Summons polterghast mines to circle you<br/>Grants 20 defense when below 50% life<br/><br/>'''Imp Mask''': +120 maximum stealth}}
 | rare = 13
 | sell = {{value|0|28|80}} (set)
 |boxwidth = 23em
@@ -86,8 +86,8 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Bloodflare Body Armor
 | type = Armor
 | type2 = Crafting material
-| defense = 35
-| tooltip = 12% increased damage and 8% increased critical strike chance<br/>You regenerate life quickly and gain +30 defense while in lava<br/>+40 max life
+| defense = {{mode|35|36}}
+| tooltip = {{mode|12% increased damage and 8% increased critical strike chance<br/>You regenerate life quickly and gain +30 defense while in lava<br/>+40 max life|12% increased damage and 8% increased critical strike chance}}
 | body slot = Shirt
 | hardmode = yes
 | postml = yes
@@ -97,7 +97,7 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Bloodflare Cuisses
 | type = Armor
 | type2 = Crafting material
-| defense = 29
+| defense = {{mode|29|28}}
 | tooltip = 17% increased movement speed, 10% increased damage and 7% increased critical strike chance
 | body slot = Pants
 | hardmode = yes
@@ -112,8 +112,8 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Bloodflare Ram Mask
 | type = Armor
 | type2 = Crafting material
-| defense = 49
-| tooltip = You can move freely through liquids and have temporary immunity to lava<br/>10% increased melee damage and critical strike chance
+| defense = {{mode|49|44}}
+| tooltip = {{mode|You can move freely through liquids and have temporary immunity to lava<br/>10% increased melee damage and critical strike chance|10% increased melee damage and 5% increased melee critical strike chance<br/>18% increased melee speed}}
 | body slot = Helmet
 | hardmode = yes
 | postml = yes
@@ -123,36 +123,36 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Bloodflare Horned Helm
 | type = Armor
 | type2 = Crafting material
-| defense = 34
+| defense = {{mode|34|30}}
 | body slot = Helmet
-| tooltip = You can move freely through liquids and have temporary immunity to lava<br/>10% increased ranged damage and critical strike chance
+| tooltip = {{mode|You can move freely through liquids and have temporary immunity to lava<br/>10% increased ranged damage and critical strike chance|10% increased ranged damage and critical strike chance<br/>25% chance to save ammo}}
 | sell = {{value|0|12}}
 }}
 |{{item infobox
 | name = Bloodflare Hydra Hood
 | type = Armor
 | type2 = Crafting material
-| defense = 22
+| defense = {{mode|22|18}}
 | body slot = Helmet
-| tooltip = You can move freely through liquids and have temporary immunity to lava<br/>10% increased magic damage and critical strike chance, +100 max mana, and 17% reduced mana usage
+| tooltip = {{mode|You can move freely through liquids and have temporary immunity to lava<br/>10% increased magic damage and critical strike chance, +100 max mana, and 17% reduced mana usage|Increases maximum mana by 100 and 17% reduced mana cost<br/>20% increased magic damage and 10% increased magic critical strike chance}}
 | sell = {{value|0|12}}
 }}
 |{{item infobox
 | name = Bloodflare Wyvern Helm
 | type = Armor
 | type2 = Crafting material
-| defense = 16
+| defense = {{mode|16|12}}
 | body slot = Helmet
-| tooltip = You can move freely through liquids and have temporary immunity to lava<br/>5% increased minion damage
+| tooltip = {{mode|You can move freely through liquids and have temporary immunity to lava<br/>5% increased minion damage|Increases your max number of minions by 1<br/>30% increased summon damage}}
 | sell = {{value|0|12}}
 }}
 |{{item infobox
 | name = Bloodflare Imp Mask
 | type = Armor
 | type2 = Crafting material
-| defense = 28
+| defense = {{mode|28|26}}
 | body slot = Helmet
-| tooltip = You can move freely through liquids and have temporary immunity to lava<br/>10% increased Spy damage and critical strike chance<br/>5% increased movement speed
+| tooltip = {{mode|You can move freely through liquids and have temporary immunity to lava<br/>10% increased Spy damage and critical strike chance<br/>5% increased movement speed|15% increased spy damage and 10% increased spy critical strike chance<br/>5% increased movement speed<br/>Increases regeneration by 2 HP/s}}
 | sell = {{value|0|12}}
 }}
 }}
@@ -165,6 +165,7 @@ In addition to the above, each headpiece provides its own class-specific set bon
 {{recipes|ingredient=Bloodflare Ram Mask/Bloodflare Wyvern Helm/Bloodflare Imp Mask/Bloodflare Horned Helm/Bloodflare Hydra Hood/Bloodflare Body Armor/Bloodflare Cuisses}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *[[The Old Duke]] takes only 60% damage from the blood bombs created by the ranged armor's set bonus.
 
 {{Bloodstone}}

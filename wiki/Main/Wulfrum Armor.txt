@@ -1,6 +1,6 @@
 {{item infobox
 | type = Armor
-| defense = 3
+| defense = {{mode|3|4}}
 | setbonus = +1 minion slot<br/>Wulfrum Bastion - Double tap DOWN while dismounted to equip a heavy wulfrum armor<br/>
 | sell = {{value|0|0|30}} (set)
 | resistance1 = Cold
@@ -14,7 +14,7 @@
 
 It consists of a '''Wulfrum Hat  & Goggles''', '''Wulfrum Jacket''', and '''Wulfrum Overalls'''.
 
-The '''Wulfrum Hat & Goggles''' gives 0 defense and 10% increased minion damage. The '''Wulfrum Jacket''' gives 2 defense and 5% increased damage reduction. The '''Wulfrum Overalls''' give 1 defense and 5% increased movement speed.
+The '''Wulfrum Hat & Goggles''' gives {{mode|0 defense and 10% increased minion damage|1 defense and 5% increased summon damage}}. The '''Wulfrum Jacket''' gives 2 defense and {{mode|5% increased damage reduction|one more minion slot}}. The '''Wulfrum Overalls''' give 1 defense and 5% increased {{mode|movement speed|summon damage}}.
 
 Wulfrum armor's set bonus is +1 minion slot. When double tapping the downwards movement key, the armor  set transforms into power armor.
 
@@ -23,7 +23,7 @@ Wulfrum armor's set bonus is +1 minion slot. When double tapping the downwards m
 *The power armor can last up to 30 seconds before falling apart, and 20 seconds to recharge. The time wearing the armor is decreased by roughly 2 seconds per hit.
 
 
-The full set totals to 3 defense.
+The full set totals to {{mode|3|4}} defense.
 
 ==Set==
 {{infobox wrapper|direction=row|float=none
@@ -31,7 +31,7 @@ The full set totals to 3 defense.
 | name = Wulfrum Jacket
 | type = Armor
 | defense = 2
-| tooltip = 5% increased damage reduction
+| tooltip = {{mode|5% increased damage reduction|Increases your max number of minions by 1}}
 | body slot = Shirt
 | sell = {{value|0|0|10}}
 }}
@@ -39,15 +39,15 @@ The full set totals to 3 defense.
 | name = Wulfrum Overalls
 | type = Armor
 | defense = 1
-| tooltip = Movement speed increased by 5%
+| tooltip = {{mode|Movement speed increased by 5%|5% increased summon damage}}
 | body slot = Pants
 | sell = {{value|0|0|5}}
 }}
 |{{item infobox
 | name = Wulfrum Hat & Goggles
 | type = Armor
-| defense = 0
-| tooltip = 10% increased minion damage
+| defense = {{mode|0|1}}
+| tooltip = {{mode|10% increased minion damage|5% increased summon damage}}
 | body slot = Helmet
 | sell = {{value|0|0|15}}
 }}
@@ -68,6 +68,9 @@ The full set totals to 3 defense.
 ==Crafting==
 ===Recipes===
 {{recipes|view=infobox|result=LIKE Wulfrum Armor/Wulfrum Leggings/Wulfrum Helm/Wulfrum Hat & Goggles/Wulfrum Overalls/Wulfrum Jacket}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 ==Trivia==
 *The design of the old Wulfrum Mask is inspired by the [https://riskofrain.fandom.com/wiki/Bandit Bandit] character from the game ''[[wikipedia:Risk of Rain|Risk of Rain]]''.

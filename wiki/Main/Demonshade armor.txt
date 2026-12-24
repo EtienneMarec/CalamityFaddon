@@ -2,7 +2,7 @@
 {{item infobox
 | type = Armor
 | defense = 150
-| setbonus = 100% increased minion damage and +10 max minions<br/>All attacks inflict the [[Demon Flames|demon flame debuff]]<br/>Shadowbeams and demon scythes will fire down when you are hit<br/>A friendly red devil follows you around<br/>Press {{key|Armor Set Bonus}} to enrage nearby enemies with a dark magic spell for 10 seconds<br/>This makes them do 25% more damage but they also take 125% more damage
+| setbonus = {{mode|100% increased minion damage and +10 max minions<br/>All attacks inflict the [[Demon Flames|demon flame debuff]]<br/>Shadowbeams and demon scythes will fire down when you are hit<br/>A friendly red devil follows you around<br/>Press {{key|Armor Set Bonus}} to enrage nearby enemies with a dark magic spell for 10 seconds<br/>This makes them do 25% more damage but they also take 125% more damage|Increases your max number of minions by 8<br/>100% increased summon damage<br/>Shadowbeams and demon scythes will fire down when you are hit<br/>Double tap DOWN to enrage nearby enemies with a dark magic spell for 10 seconds<br/>This makes them take 1.5x total damage, but they will deal 1.25x damage to you}}
 | rare = 16
 | sell = {{value|3}} (set)
 | proj = Unholy Trident (projectile).png
@@ -60,7 +60,7 @@ Pressing the {{key|Armor Set Bonus}} key will inflict the '''Enraged''' debuff t
 | name = Demonshade Helm
 | type = Armor
 | defense = 50
-| tooltip = 30% increased damage and 15% increased critical strike chance
+| tooltip = {{mode|30% increased damage and 15% increased critical strike chance|Increases your max number of minions by 2<br/>30% increased damage and 15% increased critical strike chance}}
 | body slot = Helmet
 | hardmode = yes
 | postml = yes
@@ -70,7 +70,7 @@ Pressing the {{key|Armor Set Bonus}} key will inflict the '''Enraged''' debuff t
 | name = Demonshade Breastplate
 | type = Armor
 | defense = 50
-| tooltip = 20% increased melee speed, 15% increased damage and critical strike chance<br/>Enemies take ungodly damage when they touch you<br/>Increased max life and mana by 200<br/>Standing still lets you absorb the shadows and boost your life regen
+| tooltip = {{mode|20% increased melee speed, 15% increased damage and critical strike chance<br/>Enemies take ungodly damage when they touch you<br/>Increased max life and mana by 200<br/>Standing still lets you absorb the shadows and boost your life regen|Increases maximum mana by 200<br/>15% increased damage and critical strike chance<br/>25% increased melee speed<br/>30% chance to save ammo<br/>Standing still grants exponentially accelerating life regen}}
 | body slot = Shirt
 | hardmode = yes
 | postml = yes
@@ -80,7 +80,7 @@ Pressing the {{key|Armor Set Bonus}} key will inflict the '''Enraged''' debuff t
 | name = Demonshade Greaves
 | type = Armor
 | defense = 50
-| tooltip = Shadow speed
+| tooltip = {{mode|Shadow speed|30% increased movement speed and 50% increased acceleration}}
 | body slot = Pants
 | hardmode = yes
 | postml = yes
@@ -93,6 +93,7 @@ Pressing the {{key|Armor Set Bonus}} key will inflict the '''Enraged''' debuff t
 {{recipes|view=infobox|result=LIKE Demonshade%}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *Pressing {{key|Armor Set Bonus}} while currently Enraged will refresh the duration of the debuff to the player, but it ''does not'' refresh the duration of the debuff to nearby enemies.
 *The boosted life regeneration from the Breastplate is overridden by the effects of the [[Shiny Stone]]. However, it overrides the effects of [[Cosmic Freeze]], [[Draedon's Heart]], and [[Photosynthesis]].
 

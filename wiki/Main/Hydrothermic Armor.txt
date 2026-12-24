@@ -21,7 +21,7 @@
 | debuffchance2 = 100%
 | debuffduration2 = 2 seconds (Inferno)<br/>1.5 seconds (Chaos Flares)
 | hardmode = yes
-| setbonus = Inferno effect when below 50% life<br/>You emit a blazing explosion when you are hit<br/><br/>'''Helm''': 5% increased melee damage<br/>Enemies are more likely to target you<br/>Melee attacks and projectiles cause chaos flames to erupt on enemy hits<br/><br/>'''Headgear''': 5% increased ranged damage<br/>You fire a homing chaos flare when using ranged weapons every 0.33 seconds<br/><br/>'''Mask''': 5% increased magic damage and 15% reduced mana usage<br/>Magic attacks summon damaging and healing flare orbs on hit<br/><br/>'''Helmet''': 40% increased minion damage and +2 max minions<br/>Summons a hydrothermic vent to protect you<br/><br/>'''Hood''': 5% increased Spy damage<br/>Spy weapons unleash a volley of homing flames around the player every 2.5 seconds<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 110<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Inferno effect when below 50% life<br/>You emit a blazing explosion when you are hit<br/><br/>'''Helm''': 5% increased melee damage<br/>Enemies are more likely to target you<br/>Melee attacks and projectiles cause chaos flames to erupt on enemy hits<br/><br/>'''Headgear''': 5% increased ranged damage<br/>You fire a homing chaos flare when using ranged weapons every 0.33 seconds<br/><br/>'''Mask''': 5% increased magic damage and 15% reduced mana usage<br/>Magic attacks summon damaging and healing flare orbs on hit<br/><br/>'''Helmet''': 40% increased minion damage and +2 max minions<br/>Summons a hydrothermic vent to protect you<br/><br/>'''Hood''': 5% increased Spy damage<br/>Spy weapons unleash a volley of homing flames around the player every 2.5 seconds<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 110<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|Inferno effect when below 50% life<br/>You emit a blazing explosion when you are hit<br/><br/>'''Helm''': Enemies are more likely to target you<br/>Melee attacks and projectiles cause chaos flames to erupt on enemy hits<br/><br/>'''Headgear''': You fire a homing chaos flare when using ranged weapons every 0.33 seconds<br/><br/>'''Mask''': Magic attacks summon damaging and healing flare orbs on hit<br/><br/>'''Helmet''': Increases your max number of minions by 1<br/>25% increased summon damage<br/>Summons a hydrothermic vent to protect you<br/><br/>'''Hood''': +110 maximum stealth<br/>Spy weapons unleash a volley of homing chaos flames around the player every 2 seconds}}
 }}
 {{summoned|image=[[File:Hydrothermic Vent.gif]]|type=minion|name=Hydrothermic Vent}}
 
@@ -55,7 +55,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 20
 | body slot = Shirt
-| tooltip = +20 max life<br/>8% increased damage and 4% increased critical strike chance
+| tooltip = {{mode|+20 max life<br/>8% increased damage and 4% increased critical strike chance|13% increased damage<br/>Grants immunity to lava and On Fire<br/>Hold LeftControl to see buff information}}
 | sell = {{value|0|4|80}}
 }}
 |{{item infobox
@@ -63,7 +63,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 14
 | body slot = Pants
-| tooltip = 5% increased critical strike chance<br/>10% increased movement speed
+| tooltip = {{mode|5% increased critical strike chance<br/>10% increased movement speed|9% increased critical strike chance<br/>10% increased movement speed}}
 | sell = {{value|0|3|60}}
 }}
 }}
@@ -75,7 +75,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 33
 | body slot = Helmet
-| tooltip = 12% increased melee damage and 10% increased melee critical strike chance<br/>18% increased melee speed<br/>Melee attacks and melee projectiles inflict on fire<br/>Temporary immunity to lava and immunity to fire damage
+| tooltip = {{mode|12% increased melee damage and 10% increased melee critical strike chance<br/>18% increased melee speed<br/>Melee attacks and melee projectiles inflict on fire<br/>Temporary immunity to lava and immunity to fire damage|12% increased melee damage and 10% increased melee critical strike chance<br/>15% increased melee speed}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
@@ -83,7 +83,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 15
 | body slot = Helmet
-| tooltip = 12% increased ranged damage and 10% increased ranged critical strike chance<br/>Reduces ammo cost by 25%, temporary immunity to lava and immunity to fire damage
+| tooltip = {{mode|12% increased ranged damage and 10% increased ranged critical strike chance<br/>Reduces ammo cost by 25%, temporary immunity to lava and immunity to fire damage|12% increased ranged damage and 10% increased ranged critical strike chance<br/>25% chance to save ammo}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
@@ -91,7 +91,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 9
 | body slot = Helmet
-| tooltip = 12% increased magic damage, +100 max mana, and 10% increased magic critical strike chance<br/>Temporary immunity to lava and immunity to fire damage
+| tooltip = {{mode|12% increased magic damage, +100 max mana, and 10% increased magic critical strike chance<br/>Temporary immunity to lava and immunity to fire damage|Increases maximum mana by 100 and 15% reduced mana cost<br/>12% increased magic damage and 10% increased magic critical strike chance}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
@@ -99,7 +99,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 6
 | body slot = Helmet
-| tooltip = 5% increased minion damage and increased minion knockback<br/>Temporary immunity to lava and immunity to fire damage
+| tooltip = {{mode|5% increased minion damage and increased minion knockback<br/>Temporary immunity to lava and immunity to fire damage|Increases your max number of minions by 1<br/>10% increased summon damage}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
@@ -107,7 +107,7 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 | type = Armor
 | defense = 12
 | body slot = Helmet
-| tooltip = 12% increased Spy damage and 10% increased Spy critical strike chance<br/>50% chance to not consume Spy items and 5% increased movement speed<br/>Temporary immunity to lava and immunity to fire damage
+| tooltip = {{mode|12% increased Spy damage and 10% increased Spy critical strike chance<br/>50% chance to not consume Spy items and 5% increased movement speed<br/>Temporary immunity to lava and immunity to fire damage|12% increased spy damage and 10% increased spy critical strike chance<br/>5% increased movement speed}}
 | sell = {{value|0|6}}
 }}
 }}
@@ -115,6 +115,9 @@ A full set always provides a minimum of 40 defense, +20 max life, 8% increased d
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result=LIKE Hydrothermic%}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Trivia ==
 *Hydrothermic armor used to be known as "Ataxia armor", in reference to the term [[wikipedia:Ataxia|Ataxia]], which is the name given to medical symptoms that consist of diminished control of muscle movements.

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Armor
-| defense = 55
-| setbonus = Two shellfishes aid you in combat<br/>10% increased damage<br/>Your horizontal movement is slowed
+| defense = {{mode|55|45}}
+| setbonus = {{mode|Two shellfishes aid you in combat<br/>10% increased damage<br/>Your horizontal movement is slowed|10% increased damage reduction<br/>Two shellfishes aid you in combat, inflicting Shellfish Claps}}
 | rare = 5
 | buff = Shellfish (buff) | bufflink= no
 | bufftip = The shellfish will protect you
@@ -30,7 +30,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Mollusk Shellmet
 | type = Armor
-| defense = 18
+| defense = {{mode|18|15}}
 | tooltip = 5% increased damage and 4% increased critical strike chance<br/>You can move freely through liquids
 | body slot = Helmet
 | hardmode = yes
@@ -39,8 +39,8 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Mollusk Shellplate
 | type = Armor
-| defense = 22
-| tooltip = 10% increased damage and 6% increased critical strike chance <br/> 15% decreased movement speed
+| defense = {{mode|22|18}}
+| tooltip = {{mode|10% increased damage and 6% increased critical strike chance <br/> 15% decreased movement speed|6% increased damage and 5% increased critical strike chance<br/>Your horizontal movement is slowed}}
 | body slot = Shirt
 | hardmode = yes
 | sell = {{value|0|4}}
@@ -48,8 +48,8 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Mollusk Shelleggings
 | type = Armor
-| defense = 15
-| tooltip = 12% increased damage and 4% increased critical strike chance<br/>7% decreased movement speed
+| defense = {{mode|15|12}}
+| tooltip = {{mode|12% increased damage and 4% increased critical strike chance<br/>7% decreased movement speed|6% increased damage and 4% increased critical strike chance<br/>Your horizontal movement is slowed}}
 | body slot = Pants
 | hardmode = yes
 | sell = {{value|0|3}}
@@ -61,6 +61,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Mollusk%}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *The Shellfish minions deal 70 base damage upon latching onto an enemy and inflict '''Shellfish Claps'''.
 *The Shellfish minions are the same minions summoned by the [[Shellfish Staff]].
 

@@ -3582,6 +3582,17 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] Tuer Signus en mode normal : 2 ou 3 Twisting Nether (Calamity++ : 10 à 12). Ouvrir son sac : 3 ou 4 (Calamity++ : 12 à 16).
 - [ ] Ouvrir quelques sacs de Plantera : 8 à 11 Living Shard par sac (Calamity++ : 40 à 50).
 
+## 310. Armures de Calamity (Full Fandom)
+
+- [ ] `/wikigive Tarragon Horned Helm, Tarragon Breastplate, Tarragon Leggings` : casque à 3 de défense ; l'ensemble donne 3 sbires
+      de plus et moins d'ennemis apparaissent. En Calamity++ : casque à 10 de défense.
+- [ ] `/wikigive God Slayer Horned Greathelm, God Slayer Chestplate, God Slayer Leggings` : un coup de 80 ou moins ne fait que 1 dégât ; le dash
+      se recharge en 35 s.
+- [ ] `/wikigive Bloodflare Imp Mask, Bloodflare Body Armor, Bloodflare Cuisses` : +30 défense au-dessus de 80 % de vie. Dans la lave :
+      encore +30 défense, et la vie remonte vite.
+- [ ] `/wikigive Auric Tesla Royal Helm, Auric Tesla Body Armor, Auric Tesla Cuisses` : rester immobile 2 s augmente les dégâts affichés
+      sur l'arme (+20 %), bouger les fait redescendre.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

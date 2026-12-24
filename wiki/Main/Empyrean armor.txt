@@ -1,11 +1,11 @@
 {| align=right
 |{{item infobox
 | type = Armor
-| defense = 71
+| defense = {{mode|71|60}}
 | rare = 10
 | sell = {{value|0|19|20}} (set)
 | hardmode = yes
-| setbonus = 9% increased Spy damage and velocity<br/>Spy projectiles have special effects on enemy hits<br/>Imbued with cosmic wrath and rage when you are damaged<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 115<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|9% increased Spy damage and velocity<br/>Spy projectiles have special effects on enemy hits<br/>Imbued with cosmic wrath and rage when you are damaged<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 115<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|+115 maximum stealth<br/>Spy projectiles have special effects on enemy hits<br/>Imbued with Empyrean Wrath when you are damaged or while below 50% life}}
 | buff = Empyrean Rage | bufflink = no
 | bufftip = Rage of the Cosmos
 | duration = 4 seconds (when hit)
@@ -72,25 +72,25 @@ With the set bonus active, all [[Spy]] projectiles will be able to spawn a varie
 |{{item infobox
 | name = Empyrean Mask
 | type = Armor
-| defense = 20
+| defense = {{mode|20|16}}
 | body slot = Helmet
-| tooltip = Wrath of the cosmos<br/>11% increased Spy damage and critical strike chance, 5% increased movement speed<br/>Temporary immunity to lava
+| tooltip = {{mode|Wrath of the cosmos<br/>11% increased Spy damage and critical strike chance, 5% increased movement speed<br/>Temporary immunity to lava|12% increased spy damage and 7% increased spy critical strike chance<br/>10% increased spy velocity}}
 | sell = {{value|0|8}}
 }}
 |{{item infobox
 | name = Empyrean Cloak
 | type = Armor
-| defense = 27
+| defense = {{mode|27|24}}
 | body slot = Shirt
-| tooltip = Armor of the cosmos<br/>+20 max life<br/>7% increased Spy damage and critical strike chance
+| tooltip = {{mode|Armor of the cosmos<br/>+20 max life<br/>7% increased Spy damage and critical strike chance|12% increased spy damage and 8% increased spy critical strike chance}}
 | sell = {{value|0|6|40}}
 }}
 |{{item infobox
 | name = Empyrean Cuisses
 | type = Armor
-| defense = 24
+| defense = {{mode|24|20}}
 | body slot = Pants
-| tooltip = Speed of the cosmos<br/>5% increased Spy damage and critical strike chance<br/>15% increased movement speed
+| tooltip = {{mode|Speed of the cosmos<br/>5% increased Spy damage and critical strike chance<br/>15% increased movement speed|8% increased spy damage and critical strike chance<br/>20% increased movement speed}}
 | sell = {{value|0|4|80}}
 }}
 }}
@@ -100,6 +100,7 @@ With the set bonus active, all [[Spy]] projectiles will be able to spawn a varie
 {{recipes|view=infobox|result=LIKE Empyrean%|resultnot=Empyrean Knives}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *This armor set is considered to be the Spy equivalent of the [[Lunar Fragment]]s armors.
 *The additional projectiles spawned by the set bonus do not have any damage types.
 *While the full set is equipped, melee weapons release magenta dust when swung, which emit a decent amount of light.

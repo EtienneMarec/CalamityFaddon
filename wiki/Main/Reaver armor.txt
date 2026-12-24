@@ -1,6 +1,6 @@
 {{item infobox
 | type = Armor
-| defense = 73/46/40
+| defense = {{mode|73/46/40|70/55/48}}
 | rare = 7
 | sell = {{value|0|14|40}} (set)
 | buff = Reaver Rage
@@ -9,7 +9,7 @@
 | buff2 = Reaver Orb (buff)
 | bufftip2 = The reaver orb will light your way
 | hardmode = yes
-| setbonus = ''' Helm''': +10 defense and +3 life regen<br/>Enemies are more likely to target you<br/>Reduces the life regen lost from damage over time debuffs by 20%<br/>All attacks have a small chance to steal life and speed up the rate of life regen<br/>20% decreased movement speed and flight time<br/>Enemy damage is reflected and summons a thorn spike<br/>Reaver Rage has a 25% chance to activate when you are damaged<br/><br/>'''Visage''': Grants immunity to fall damage and allows constant jumping<br/>10% increased flight time and horizontal wing speed<br/>Hooks fly out and retract 10% faster<br/>Reduces the cooldown of dashes<br/><br/>'''Headgear''': Causes nearby treasure to sparkle<br/>Increased item grab range and block placement range<br/>Mining tiles restores breath while underwater<br/>Summons a reaver orb to light up the area around you<br/>Reduces enemy aggression, even in the abyss<br/>Provides a small amount of light in the abyss
+| setbonus = {{mode|''' Helm''': +10 defense and +3 life regen<br/>Enemies are more likely to target you<br/>Reduces the life regen lost from damage over time debuffs by 20%<br/>All attacks have a small chance to steal life and speed up the rate of life regen<br/>20% decreased movement speed and flight time<br/>Enemy damage is reflected and summons a thorn spike<br/>Reaver Rage has a 25% chance to activate when you are damaged<br/><br/>'''Visage''': Grants immunity to fall damage and allows constant jumping<br/>10% increased flight time and horizontal wing speed<br/>Hooks fly out and retract 10% faster<br/>Reduces the cooldown of dashes<br/><br/>'''Headgear''': Causes nearby treasure to sparkle<br/>Increased item grab range and block placement range<br/>Mining tiles restores breath while underwater<br/>Summons a reaver orb to light up the area around you<br/>Reduces enemy aggression, even in the abyss<br/>Provides a small amount of light in the abyss|'''Helm''': Enemies are more likely to target you<br/>Reduces the life regen lost from damage over time debuffs by 50%<br/>30% decreased movement speed and flight time<br/>Grants Reaver Rage for 5 seconds after taking damage<br/><br/>'''Visage''': Grants immunity to fall damage and allows constant jumping<br/>10% increased flight time and horizontal wing speed<br/>Grappling hooks retract and pull the player 50% faster<br/>Reduces the cooldown of dashes by 33.3%<br/><br/>'''Headgear''': Emits light and shows the location of treasure and ore<br/>Enemies are less likely to target you and grants underwater breathing<br/>Greatly enhances visibility in the abyss<br/>Increased block placement & tool range by 7<br/>Increases pickup range for items}}
 }}
 {{summoned|Reaver Orb|type=minion}}
 
@@ -29,17 +29,17 @@ A full set always provides at least 40 defense, +20 max life, 9% increased damag
 |{{item infobox
 | name = Reaver Scale Mail
 | type = Armor
-| defense = 19
+| defense = {{mode|19|24}}
 | body slot = Shirt
-| tooltip = 9% increased damage and 4% increased critical strike chance<br/>+20 max life
+| tooltip = {{mode|9% increased damage and 4% increased critical strike chance<br/>+20 max life|10% increased damage reduction}}
 | sell = {{value|0|4|80}}
 }}
 |{{item infobox
 | name = Reaver Cuisses
 | type = Armor
-| defense = 14
+| defense = {{mode|14|18}}
 | body slot = Pants
-| tooltip = 5% increased critical strike chance<br/>12% increased movement speed
+| tooltip = {{mode|5% increased critical strike chance<br/>12% increased movement speed|12% increased movement speed}}
 | sell = {{value|0|3|60}}
 }}
 }}
@@ -49,9 +49,9 @@ A full set always provides at least 40 defense, +20 max life, 9% increased damag
 |{{item infobox
 | name = Reaver Helm
 | type = Armor
-| defense = 30
+| defense = {{mode|30|28}}
 | body slot = Helmet
-| tooltip = 15% increased damage reduction but 30% decreased damage<br/>+50 max life<br/>Passively regenerates one health point every second
+| tooltip = {{mode|15% increased damage reduction but 30% decreased damage<br/>+50 max life<br/>Passively regenerates one health point every second|+50 max life and +4 HP/s life regen}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
@@ -64,10 +64,10 @@ A full set always provides at least 40 defense, +20 max life, 9% increased damag
 }}
 |{{item infobox
 | body slot = Helmet
-| defense = 7
+| defense = {{mode|7|6}}
 | name = Reaver Headgear
 | type = Armor
-| tooltip = 10% increased pick speed and 20% increased block/wall placement speed<br/>Temporary immunity to lava and can move freely through liquids<br/>{{death|Provides heat protection in Death Mode}}
+| tooltip = {{mode|10% increased pick speed and 20% increased block/wall placement speed<br/>Temporary immunity to lava and can move freely through liquids<br/>{{death|Provides heat protection in Death Mode}}|20% increased mining speed<br/>50% increased block & wall placement speed<br/>Grants immunity to lava and can move freely through liquids}}
 | sell = {{value|0|6}}
 }}
 }}
@@ -75,6 +75,9 @@ A full set always provides at least 40 defense, +20 max life, 9% increased damag
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result=LIKE Reaver%|resultnot=Reaver Dye}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Trivia ==
 *Before being reworked in [[1.5.0.001]], the Reaver armor worked like any other armor with different helmets, each one corresponding to a different class. Unlike the [[Legacy vanity headpieces]], the [[Reaver Helmet]] and the [[Reaver Mask]] were outright removed rather than being converted to vanity items.

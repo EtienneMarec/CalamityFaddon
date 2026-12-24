@@ -1,13 +1,13 @@
 {{item infobox
 | type = Armor
-| defense = 102/90/79/72/84
+| defense = {{mode|102/90/79/72/84|100/88/76/70/84}}
 | rare = 12
 | sell = {{value|0|24}} (set)
 | proj = Leaf (projectile).gif
 | projcaption = Leaf
 | hardmode = yes
 | postml = yes
-| setbonus = Increased heart pickup range<br/>Enemies have a chance to drop extra hearts on death<br/><br/> '''Helm''': Enemies are more likely to target you<br/>You have a 25% chance to regen health quickly when you take damage<br/>Press {{key|Armor Set Bonus}} to cloak yourself in life energy that heavily reduces contact damage for 10 seconds<br/>This has a 30 second cooldown<br/><br/>'''Visage''': Reduces enemy spawn rates<br/>Ranged projectiles split into homing life energy and leaves on death<br/><br/>'''Mask''': Reduces enemy spawn rates<br/>On every 5th critical strike you will fire a leaf storm<br/>Magic projectiles heal you on enemy hits<br/>Amount healed is based on projectile damage<br/><br/>'''Horned Helm''': 50% increased minion damage and +3 max minions<br/>Reduces enemy spawn rates<br/>Summons a life aura around you that damages nearby enemies<br/><br/>'''Helmet''': Reduces enemy spawn rates<br/>After every 25 Spy critical hits you will gain 3 seconds of damage immunity<br/>This effect can only occur once every 30 seconds<br/>While under effects of a debuff you gain 10% increased Spy damage<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 115<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Increased heart pickup range<br/>Enemies have a chance to drop extra hearts on death<br/><br/> '''Helm''': Enemies are more likely to target you<br/>You have a 25% chance to regen health quickly when you take damage<br/>Press {{key|Armor Set Bonus}} to cloak yourself in life energy that heavily reduces contact damage for 10 seconds<br/>This has a 30 second cooldown<br/><br/>'''Visage''': Reduces enemy spawn rates<br/>Ranged projectiles split into homing life energy and leaves on death<br/><br/>'''Mask''': Reduces enemy spawn rates<br/>On every 5th critical strike you will fire a leaf storm<br/>Magic projectiles heal you on enemy hits<br/>Amount healed is based on projectile damage<br/><br/>'''Horned Helm''': 50% increased minion damage and +3 max minions<br/>Reduces enemy spawn rates<br/>Summons a life aura around you that damages nearby enemies<br/><br/>'''Helmet''': Reduces enemy spawn rates<br/>After every 25 Spy critical hits you will gain 3 seconds of damage immunity<br/>This effect can only occur once every 30 seconds<br/>While under effects of a debuff you gain 10% increased Spy damage<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 115<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|Increased heart pickup range<br/>Enemies have a chance to drop extra hearts on death<br/><br/>'''Helm''': Enemies are more likely to target you<br/>Taking damage gives Tarra Life Regen, which grants +1.5 HP/s life regen<br/>Double tap DOWN to cloak yourself in life energy that heavily reduces enemy contact damage for 10 seconds<br/>This has a 30 second cooldown<br/><br/>'''Visage''': Ranged projectiles spawn homing life energy and leaves on enemy hits<br/><br/>'''Mask''': On every 5th critical strike you will fire a leaf storm<br/><br/>'''Horned Helm''': Increases your max number of minions by 2<br/>30% increased summon damage<br/>Summons a life aura around you that damages nearby enemies<br/><br/>'''Helmet''': +115 maximum stealth<br/>After every 50 spy critical hits you will gain 2.5 seconds of damage immunity<br/>This effect has a cooldown of 25 seconds}}
 | buff = Tarra Life
 | bufftip = Rapid healing
 | duration = 2-6 seconds (when hit while wearing Helm)
@@ -84,16 +84,16 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Tarragon Breastplate
 | type = Armor
 | type2 = Crafting material
-| defense = 37
+| defense = {{mode|37|36}}
 | body slot = Shirt
-| tooltip = Breastplate of the exiler<br/>10% increased damage and 5% increased critical strike chance<br/>+2 life regen and +40 max life
+| tooltip = {{mode|Breastplate of the exiler<br/>10% increased damage and 5% increased critical strike chance<br/>+2 life regen and +40 max life|12% increased damage and 8% increased critical strike chance<br/>+2 HP/s life regen and 10% increased damage reduction}}
 | sell = {{value|0|8}}
 }}
 |{{item infobox
 | name = Tarragon Leggings
 | type = Armor
 | type2 = Crafting material
-| defense = 32
+| defense = {{mode|32|24}}
 | body slot = Pants
 | tooltip = Leggings of a fabled explorer<br/>10% increased movement speed<br/>8% increased damage and critical strike chance
 | sell = {{value|0|6}}
@@ -106,45 +106,45 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = Tarragon Helm
 | type = Armor
 | type2 = Crafting material
-| defense = 33
+| defense = {{mode|33|40}}
 | body slot = Helmet
-| tooltip = Helm of the disciple of ancients<br/>Temporary immunity to lava<br/>Can move freely through liquids<br/>5% increased damage reduction<br/>10% increased melee damage and critical strike chance
+| tooltip = {{mode|Helm of the disciple of ancients<br/>Temporary immunity to lava<br/>Can move freely through liquids<br/>5% increased damage reduction<br/>10% increased melee damage and critical strike chance|10% increased melee damage and 5% increased melee critical strike chance<br/>15% increased melee speed}}
 | sell = {{value|0|10}}
 }}
 |{{item infobox
 | name = Tarragon Visage
 | type = Armor
 | type2 = Crafting material
-| defense = 21
+| defense = {{mode|21|28}}
 | body slot = Helmet
-| tooltip = Temporary immunity to lava<br/>Can move freely through liquids<br/>10% increased ranged damage and critical strike chance<br/>5% increased damage reduction
+| tooltip = {{mode|Temporary immunity to lava<br/>Can move freely through liquids<br/>10% increased ranged damage and critical strike chance<br/>5% increased damage reduction|10% increased ranged damage and 7% increased ranged critical strike chance<br/>25% chance to save ammo}}
 | sell = {{value|0|10}}
 }}
 |{{item infobox
 | name = Tarragon Mask
 | type = Armor
 | type2 = Crafting material
-| defense = 10
+| defense = {{mode|10|16}}
 | body slot = Helmet
-| tooltip = Temporary immunity to lava<br/>Can move freely through liquids<br/>20% increased magic damage and 10% increased critical strike chance<br/>5% increased damage reduction, +100 max mana, and 15% reduced mana usage
+| tooltip = {{mode|Temporary immunity to lava<br/>Can move freely through liquids<br/>20% increased magic damage and 10% increased critical strike chance<br/>5% increased damage reduction, +100 max mana, and 15% reduced mana usage|Increases maximum mana by 100 and 15% reduced mana cost<br/>15% increased magic damage and 10% increased magic critical strike chance}}
 | sell = {{value|0|10}}
 }}
 |{{item infobox
 | name = Tarragon Horned Helm
 | type = Armor
 | type2 = Crafting material
-| defense = 3
+| defense = {{mode|3|10}}
 | body slot = Helmet
-| tooltip = Temporary immunity to lava<br/>Can move freely through liquids<br/>5% increased damage reduction and minion damage
+| tooltip = {{mode|Temporary immunity to lava<br/>Can move freely through liquids<br/>5% increased damage reduction and minion damage|Increases your max number of minions by 1<br/>25% increased summon damage}}
 | sell = {{value|0|10}}
 }}
 |{{item infobox
 | name = Tarragon Helmet
 | type = Armor
 | type2 = Crafting material
-| defense = 15
+| defense = {{mode|15|24}}
 | body slot = Helmet
-| tooltip = Temporary immunity to lava<br/>Can move freely through liquids, 5% increased movement speed<br/>10% increased Spy damage and critical strike chance<br/>5% increased damage reduction<
+| tooltip = {{mode|Temporary immunity to lava<br/>Can move freely through liquids, 5% increased movement speed<br/>10% increased Spy damage and critical strike chance<br/>5% increased damage reduction<|10% increased spy damage and 7% increased spy critical strike chance<br/>5% increased movement speed}}
 | sell = {{value|0|10}}
 }}
 }}
@@ -157,6 +157,7 @@ In addition to the above, each headpiece provides its own class-specific set bon
 {{recipes|ingredient=Tarragon Helm/Tarragon Visage/Tarragon Mask/Tarragon Horned Helm/Tarragon Helmet/Tarragon Breastplate/Tarragon Leggings}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *The reduced enemy spawn rates do not stack with the [[Calming Potion]] or [[Cadance Potion]].
 
 ==Trivia ==

@@ -1,7 +1,7 @@
 {{item infobox
 | imagebreak = yes
 | type = Armor
-| defense = 124/111/105
+| defense = {{mode|124/111/105|120/105/100}}
 | rare = 14
 | sell = {{value|0|28}} (set)
 | proj = God Killer Dart.png
@@ -15,7 +15,7 @@
 | debufftip2 = Your flesh is burning off
 | debuffduration2 = 2 seconds (God Killer darts)<br/>5 seconds (God Slayer Dash)
 | debuffchance2 = 100%
-| setbonus = Allows you to dash for an immense distance in 8 directions<br/>Press {{key|God Slayer Dash}} while holding down the movement keys in the direction you want to dash<br/>Enemies you dash through take massive damage<br/>During the dash you are immune to most debuffs<br/>The dash has a 35 second cooldown<br/><br/> '''Horned Greathelm''': Enemies are more likely to target you<br/>Taking over 80 damage in one hit will cause you to release a swarm of high-damage god killer darts<br/>Enemies take a lot of damage when they hit you<br/>An attack that would deal 80 damage or less will have its damage reduced to 1<br/><br/> '''Helmet''': You fire a god killer shrapnel round while firing ranged weapons every 2.5 seconds<br/><br/>'''Mask''': While at full HP all of your Spy stats are boosted by 10%<br/>If you take over 80 damage in one hit you will be given extra immunity frames<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 120<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Allows you to dash for an immense distance in 8 directions<br/>Press {{key|God Slayer Dash}} while holding down the movement keys in the direction you want to dash<br/>Enemies you dash through take massive damage<br/>During the dash you are immune to most debuffs<br/>The dash has a 35 second cooldown<br/><br/> '''Horned Greathelm''': Enemies are more likely to target you<br/>Taking over 80 damage in one hit will cause you to release a swarm of high-damage god killer darts<br/>Enemies take a lot of damage when they hit you<br/>An attack that would deal 80 damage or less will have its damage reduced to 1<br/><br/> '''Helmet''': You fire a god killer shrapnel round while firing ranged weapons every 2.5 seconds<br/><br/>'''Mask''': While at full HP all of your Spy stats are boosted by 10%<br/>If you take over 80 damage in one hit you will be given extra immunity frames<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 120<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|Press {{key|God Slayer Dash}} to Dimensional Drive towards your cursor for 1.25 seconds<br/>Enemies you dash through take massive damage<br/>During Dimensional Drive you are immune to damage and most debuffs<br/>Dimensional Drive has a 45 second cooldown<br/><br/>'''Horned Greathelm''': Enemies are more likely to target you<br/>Releases a swarm of god killer darts when taking over 80 damage in one hit<br/><br/>'''Helmet''': Ranged weapons fire a god killer shrapnel round every 2.5 seconds<br/><br/>'''Mask''': +120 maximum stealth<br/>10% increased spy damage, critical strike chance, and velocity when at full health<br/>Increased length of invincibility when taking over 80 damage in one hit}}
 |boxwidth = 22em
 }}
 
@@ -58,18 +58,18 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = God Slayer Chestplate
 | type = Armor
 | type2 = Crafting material
-| defense = 41
+| defense = {{mode|41|40}}
 | body slot = Shirt
-| tooltip = +60 max life<br/>Enemies take damage when they hit you<br/>11% increased damage and 6% increased critical strike chance
+| tooltip = {{mode|+60 max life<br/>Enemies take damage when they hit you<br/>11% increased damage and 6% increased critical strike chance|15% increased damage and 11% increased critical strike chance}}
 | sell = {{value|0|12}}
 }}
 |{{item infobox
 | name = God Slayer Leggings
 | type = Armor
 | type2 = Crafting material
-| defense = 35
+| defense = {{mode|35|30}}
 | body slot = Pants
-| tooltip = 5% increased movement speed<br/>10% increased damage and critical strike chance
+| tooltip = {{mode|5% increased movement speed<br/>10% increased damage and critical strike chance|11% increased damage and critical strike chance<br/>10% increased movement speed}}
 | sell = {{value|0|9}}
 }}
 }}
@@ -80,9 +80,9 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | name = God Slayer Horned Greathelm
 | type = Armor
 | type2 = Crafting material
-| defense = 48
+| defense = {{mode|48|50}}
 | body slot = Helmet
-| tooltip = 14% increased melee damage and critical strike chance
+| tooltip = {{mode|14% increased melee damage and critical strike chance|10% increased melee damage and 5% increased melee critical strike chance<br/>20% increased melee speed}}
 | sell = {{value|0|15}}
 }}
 |{{item infobox
@@ -91,16 +91,16 @@ In addition to the above, each headpiece provides its own class-specific set bon
 | type2 = Crafting material
 | defense = 35
 | body slot = Helmet
-| tooltip = 14% increased ranged damage and critical strike chance
+| tooltip = {{mode|14% increased ranged damage and critical strike chance|10% increased ranged damage and 12% increased ranged critical strike chance<br/>30% chance to save ammo}}
 | sell = {{value|0|15}}
 }}
 |{{item infobox
 | name = God Slayer Mask
 | type = Armor
 | type2 = Crafting material
-| defense = 29
+| defense = {{mode|29|30}}
 | body slot = Helmet
-| tooltip = 14% increased Spy damage and critical strike chance, 5% increased movement speed
+| tooltip = {{mode|14% increased Spy damage and critical strike chance, 5% increased movement speed|10% increased spy damage and 12% increased spy critical strike chance<br/>5% increased movement speed}}
 | sell = {{value|0|15}}
 }}
 }}
@@ -111,6 +111,9 @@ In addition to the above, each headpiece provides its own class-specific set bon
 
 === Used in ===
 {{recipes|ingredient=God Slayer Chestplate/God Slayer Leggings/God Slayer Horned Greathelm/God Slayer Helmet/God Slayer Mask}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Trivia ==
 *God Slayer armor was implemented based on a community suggestion made by Vladimier on the mod's Terraria Forums post.

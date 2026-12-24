@@ -1,8 +1,8 @@
 {{item infobox
 | type = Armor
-| defense = 69
+| defense = {{mode|69|50}}
 | imageequipped = [[File:Omega Blue armor (Abyssal Madness).png|Omega Blue armor during Abyssal Madness]]
-| setbonus = Increases armor penetration by 15<br/>10% increased damage and critical strike chance and +2 minions<br/>Short-ranged tentacles heal you by sucking enemy life<br/>Press {{key|Armor Set Bonus}} to activate abyssal madness for 5 seconds<br/>Abyssal madness increases damage, critical strike chance, and tentacle aggression/range<br/>This effect has a 25 second cooldown
+| setbonus = {{mode|Increases armor penetration by 15<br/>10% increased damage and critical strike chance and +2 minions<br/>Short-ranged tentacles heal you by sucking enemy life<br/>Press {{key|Armor Set Bonus}} to activate abyssal madness for 5 seconds<br/>Abyssal madness increases damage, critical strike chance, and tentacle aggression/range<br/>This effect has a 25 second cooldown|Increases your max number of minions by 2<br/>Short-ranged tentacles heal you by sucking enemy life<br/>Abyssal Madness - Double tap DOWN to go berserk for 5 seconds<br/>While active, tentacles attack with greater range and aggression, and always critically strike<br/>This also grants 10% increased damage and critical strike chance<br/>This effect has a 25 second cooldown}}
 | rare = 13
 | sell = {{value|1|8|25}} (set)
 | buff = Abyssal Madness
@@ -52,8 +52,8 @@ The tentacles cannot normally perform critical hits. However, tentacles will alw
 |{{item infobox
 | name = Omega Blue Helmet
 | type = Armor
-| defense = 19
-| tooltip = You can move freely through liquids<br/>12% increased damage and 8% increased critical strike chance
+| defense = {{mode|19|15}}
+| tooltip = {{mode|You can move freely through liquids<br/>12% increased damage and 8% increased critical strike chance|12% increased damage and 14% increased critical strike chance<br/>You can move freely through liquids}}
 | body slot = Helmet
 | hardmode = yes
 | postml = yes
@@ -62,8 +62,8 @@ The tentacles cannot normally perform critical hits. However, tentacles will alw
 |{{item infobox
 | name = Omega Blue Chestplate
 | type = Armor
-| defense = 28
-| tooltip = 12% increased damage and 8% increased critical strike chance<br/>Your attacks inflict Crush Depth<br/>No positive life regen
+| defense = {{mode|28|20}}
+| tooltip = {{mode|12% increased damage and 8% increased critical strike chance<br/>Your attacks inflict Crush Depth<br/>No positive life regen|18% increased damage and 12% increased critical strike chance<br/>25% chance to save ammo<br/>Your attacks inflict Hadopelagic Pressure<br/>No positive life regen<br/>Hold LeftControl to see buff information}}
 | body slot = Shirt
 | hardmode = yes
 | postml = yes
@@ -72,8 +72,8 @@ The tentacles cannot normally perform critical hits. However, tentacles will alw
 |{{item infobox
 | name = Omega Blue Tentacles
 | type = Armor
-| defense = 22
-| tooltip = 12% increased movement speed<br/>12% increased damage and critical strike chance
+| defense = {{mode|22|15}}
+| tooltip = {{mode|12% increased movement speed<br/>12% increased damage and critical strike chance|16% increased damage and 12% increased critical strike chance<br/>12% increased movement speed}}
 | body slot = Pants
 | hardmode = yes
 | postml = yes
@@ -86,6 +86,7 @@ The tentacles cannot normally perform critical hits. However, tentacles will alw
 {{recipes|view=infobox|result=LIKE Omega Blue%}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *While the armor does disable positive life regen, instant health restoration such as [[Potion|Recovery Potion]]s and the [[Nurse]] will still heal the player as normal.
 *A pulse of blue light particles emits from the player when Abyssal Madness's cooldown ends, signifying that it is ready to be used again.
 *The tentacles' base damage is 500, which is boosted by the average damage boost of all five classes.

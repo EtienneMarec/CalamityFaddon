@@ -1,11 +1,11 @@
 {{item infobox
 | type = Armor
-| defense = 34
+| defense = {{mode|34|44}}
 | rare = 8
 | sell = {{value|0|36}} (set)
 | proj = Plague Cinder.gif
 | projcaption = Plague Cinder
-| setbonus = 25% reduced ammo usage and 5% increased flight time<br/>Enemies receive 10% more damage from ranged projectiles when afflicted by the Plague<br/>Getting hit causes the plague cinders to rain from above<br/>Press the {{key|Armor Set Bonus}} key to blind yourself for 5 seconds but massively boost your ranged damage<br/>This has a 25 second cooldown.
+| setbonus = {{mode|25% reduced ammo usage and 5% increased flight time<br/>Enemies receive 10% more damage from ranged projectiles when afflicted by the Plague<br/>Getting hit causes the plague cinders to rain from above<br/>Press the {{key|Armor Set Bonus}} key to blind yourself for 5 seconds but massively boost your ranged damage<br/>This has a 25 second cooldown.|5% increased flight time<br/>Enemies afflicted by the Plague take 1.1x damage from ranged projectiles<br/>Plague Blackout - Double tap DOWN to greatly empower your damage but completely blind yourself<br/>60% increased ranged damage and 20% increased ranged critical strike chance while blacked out<br/>This effect lasts 5 seconds and has a cooldown of 25 seconds}}
 | hardmode = yes
 | debuff = Plague
 | debuffchance = 100%
@@ -40,25 +40,25 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Plague Reaper Mask
 | type = Armor
-| defense = 9
+| defense = {{mode|9|11}}
 | body slot = Helmet
-| tooltip = 10% increased ranged damage and 8% increased ranged critical strike chance
+| tooltip = {{mode|10% increased ranged damage and 8% increased ranged critical strike chance|10% increased ranged damage and 8% increased ranged critical strike chance<br/>25% chance to save ammo}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
 | name = Plague Reaper Vest
 | type = Armor
-| defense = 14
+| defense = {{mode|14|19}}
 | body slot = Shirt
-| tooltip = Reduces the damage caused to you by the plague<br/>15% increased ranged damage and 5% increased ranged critical strike chance
+| tooltip = {{mode|Reduces the damage caused to you by the plague<br/>15% increased ranged damage and 5% increased ranged critical strike chance|16% increased ranged damage<br/>Grants immunity to Plague<br/>Hold LeftControl to see buff information}}
 | sell = {{value|0|4|80}}
 }}
 |{{item infobox
 | name = Plague Reaper Striders
 | type = Armor
-| defense = 11
+| defense = {{mode|11|14}}
 | body slot = Pants
-| tooltip = 3% increased critical strike chance<br/>15% increased movement speed
+| tooltip = {{mode|3% increased critical strike chance<br/>15% increased movement speed|8% increased ranged critical strike chance<br/>15% increased movement speed}}
 | sell = {{value|0|3|60}}
 }}
 }}
@@ -66,6 +66,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 == Crafting ==
 === Recipes ===
 {{recipes|view=infobox|result=LIKE Plague Reaper%}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Trivia ==
 *The set is based off of the [[wikipedia:Plague_doctor|plague doctor]]s; physicians who treated [[wikipedia:bubonic plague|the bubonic plague]].

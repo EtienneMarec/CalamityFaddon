@@ -1,6 +1,6 @@
 {{item infobox
 | type = Armor
-| defense = 146/132/116/104/126
+| defense = {{mode|146/132/116/104/126|140/125/110/104/120}}
 | rare = 15
 | buff = Silva Crystal (buff)
 | bufftip = The crystal will protect you
@@ -22,7 +22,7 @@
 | debuff5 = On Fire!
 | debuffduration5 = 5 seconds (Bloodflare fireballs)
 | debuffchance5 = 50%
-| setbonus = [[Tarragon armor|Tarragon]], [[Bloodflare armor|Bloodflare]], [[God Slayer armor|God Slayer]], and [[Silva armor|Silva]] armor effects<br/>All projectiles spawn healing auric orbs on enemy hits<br/>Max run speed and acceleration boosted by 10%<br/><br/>'''Royal Helm''': Enemies are more likely to target you<br/><br/>'''Space Helmet''': +6 max minions and 75% increased minion damage<br/><br/>'''Plumed Helm''': Spy stealth builds while not attacking and slower while moving, up to a max of 130<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|[[Tarragon armor|Tarragon]], [[Bloodflare armor|Bloodflare]], [[God Slayer armor|God Slayer]], and [[Silva armor|Silva]] armor effects<br/>All projectiles spawn healing auric orbs on enemy hits<br/>Max run speed and acceleration boosted by 10%<br/><br/>'''Royal Helm''': Enemies are more likely to target you<br/><br/>'''Space Helmet''': +6 max minions and 75% increased minion damage<br/><br/>'''Plumed Helm''': Spy stealth builds while not attacking and slower while moving, up to a max of 130<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|'''Royal Helm''': Enemies are more likely to target you<br/>Melee Tarragon, Bloodflare and God Slayer effects<br/><br/>'''Hooded Facemask''': Ranged Tarragon, Bloodflare and God Slayer armor effects<br/><br/>'''Wire-Hemmed Visage''': Magic Tarragon, Bloodflare and Silva armor effects<br/><br/>'''Space Helmet''': Increases your max number of minions by 4<br/>55% increased summon damage<br/>Summoner Tarragon, Bloodflare and Silva armor effects<br/><br/>'''Plumed Helm''': +130 maximum stealth<br/>Spy Tarragon, Bloodflare and God Slayer armor effects}}
 | sell = {{value|0|86|40}} (set)
 | hardmode = yes
 | postml = yes
@@ -208,17 +208,17 @@ Effects inherited from God Slayer armor:
 |{{item infobox
 | name = Auric Tesla Body Armor
 | type = Armor
-| defense = 48
+| defense = {{mode|48|44}}
 | body slot = Shirt
-| tooltip = +100 max life<<br/>8% increased damage and 5% increased critical strike chance<br/>You will freeze enemies near you when you are struck
+| tooltip = {{mode|+100 max life<<br/>8% increased damage and 5% increased critical strike chance<br/>You will freeze enemies near you when you are struck|16% increased damage and 10% increased critical strike chance}}
 | sell = {{value|0|28|80}}
 }}
 |{{item infobox
 | name = Auric Tesla Cuisses
 | type = Armor
-| defense = 44
+| defense = {{mode|44|42}}
 | body slot = Pants
-| tooltip = 10% increased movement speed<br/>12% increased damage and 5% increased critical strike chance<br/>Magic carpet effect
+| tooltip = {{mode|10% increased movement speed<br/>12% increased damage and 5% increased critical strike chance<br/>Magic carpet effect|12% increased damage and 10% increased critical strike chance<br/>10% increased movement speed<br/>Provides a magical flying carpet}}
 | sell = {{value|0|21|60}}
 }}
 }}
@@ -230,15 +230,15 @@ Effects inherited from God Slayer armor:
 | type = Armor
 | defense = 54
 | body slot = Helmet
-| tooltip = 20% increased melee damage and critical strike chance<br/>Not moving boosts all damage and critical strike chance
+| tooltip = {{mode|20% increased melee damage and critical strike chance<br/>Not moving boosts all damage and critical strike chance|12% increased melee damage<br/>28% increased melee speed}}
 | sell = {{value|0|36}}
 }}
 |{{item infobox
 | name = Auric Tesla Hooded Facemask
 | type = Armor
-| defense = 40
+| defense = {{mode|40|39}}
 | body slot = Helmet
-| tooltip = 30% increased ranged damage and critical strike chance<br/>Not moving boosts all damage and critical strike chance
+| tooltip = {{mode|30% increased ranged damage and critical strike chance<br/>Not moving boosts all damage and critical strike chance|22% increased ranged damage and 20% increased ranged critical strike chance<br/>30% chance to save ammo}}
 | sell = {{value|0|36}}
 }}
 |{{item infobox
@@ -246,15 +246,15 @@ Effects inherited from God Slayer armor:
 | type = Armor
 | defense = 24
 | body slot = Helmet
-| tooltip = 30% increased magic damage and critical strike chance, +100 max mana, and 20% reduced mana usage<br/>Not moving boosts all damage and critical strike chance
+| tooltip = {{mode|30% increased magic damage and critical strike chance, +100 max mana, and 20% reduced mana usage<br/>Not moving boosts all damage and critical strike chance|Increases maximum mana by 100 and 20% reduced mana cost<br/>22% increased magic damage and 10% increased magic critical strike chance}}
 | sell = {{value|0|36}}
 }}
 |{{item infobox
 | name = Auric Tesla Space Helmet
 | type = Armor
-| defense = 12
+| defense = {{mode|12|18}}
 | body slot = Helmet
-| tooltip = 15% increased minion damage<br/>Not moving boosts all damage and critical strike chance
+| tooltip = {{mode|15% increased minion damage<br/>Not moving boosts all damage and critical strike chance|Increases your max number of minions by 2<br/>32% increased summon damage}}
 | sell = {{value|0|36}}
 }}
 |{{item infobox
@@ -262,7 +262,7 @@ Effects inherited from God Slayer armor:
 | type = Armor
 | defense = 34
 | body slot = Helmet
-| tooltip = 20% increased Spy damage and critical strike chance, 5% increased movement speed<br/>Not moving boosts all damage and critical strike chance
+| tooltip = {{mode|20% increased Spy damage and critical strike chance, 5% increased movement speed<br/>Not moving boosts all damage and critical strike chance|17% increased spy damage and 10% increased spy critical strike chance<br/>5% increased movement speed}}
 | sell = {{value|0|36}}
 }}
 }}
@@ -273,6 +273,7 @@ Effects inherited from God Slayer armor:
 {{recipes|view=infobox|result=LIKE Auric Tesla%|resultnot=Auric Tesla Bar}}
 
 == Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 *Reduced spawn rates do not stack with [[Calming Potion]] or [[Cadance Potion]].
 
 == Trivia ==

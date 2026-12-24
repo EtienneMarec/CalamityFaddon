@@ -1,9 +1,9 @@
 {{item infobox
 | type = Armor
-| defense = 47
+| defense = {{mode|47|41}}
 | rare = 7
 | sell = {{value|0|14|40}} (set)
-| setbonus = 10% increased minion damage and +2 max minions<br/>Grants the ability to climb walls<br/>30% increased minion damage while submerged in liquid<br/>Provides a moderate amount of light and moderately reduces breath loss in the abyss
+| setbonus = {{mode|10% increased minion damage and +2 max minions<br/>Grants the ability to climb walls<br/>30% increased minion damage while submerged in liquid<br/>Provides a moderate amount of light and moderately reduces breath loss in the abyss|Increases your max number of minions by 2<br/>10% increased summon damage<br/>Grants the ability to climb walls<br/>20% increased summon damage, +10 defense and +2.5 HP/s life regen while underwater<br/>Provides a moderate amount of light and moderately reduces breath loss in the abyss}}
 | hardmode = yes
 }}
 
@@ -29,25 +29,25 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Fathom Swarmer Visage
 | type = Armor
-| defense = 10
+| defense = {{mode|10|8}}
 | body slot = Helmet
-| tooltip = 5% increased minion damage<br/>Provides breathing and light underwater
+| tooltip = {{mode|5% increased minion damage<br/>Provides breathing and light underwater|Increases your max number of minions by 1<br/>8% increased summon damage<br/>Provides breathing and light underwater<br/>Greatly enhances visibility in the abyss}}
 | sell = {{value|0|6}}
 }}
 |{{item infobox
 | name = Fathom Swarmer Breastplate
 | type = Armor
-| defense = 22
+| defense = {{mode|22|20}}
 | body slot = Shirt
-| tooltip = 6% increased damage reduction<br/>6% increased minion damage<br/>Boosted defense and regen increased while submerged in liquid<br/>Reduces defense loss within the Abyss
+| tooltip = {{mode|6% increased damage reduction<br/>6% increased minion damage<br/>Boosted defense and regen increased while submerged in liquid<br/>Reduces defense loss within the Abyss|Increases your max number of minions by 1<br/>10% increased summon damage<br/>Reduces defense loss within the Abyss}}
 | sell = {{value|0|4|80}}
 }}
 |{{item infobox
 | name = Fathom Swarmer Greaves
 | type = Armor
-| defense = 15
+| defense = {{mode|15|13}}
 | body slot = Pants
-| tooltip = 4% increased minion damage<br/>Grants the ability to swim<br/>Movement speed increased by 40% while submerged in liquid
+| tooltip = {{mode|4% increased minion damage<br/>Grants the ability to swim<br/>Movement speed increased by 40% while submerged in liquid|8% increased summon damage<br/>Grants the ability to swim<br/>40% increased movement speed while submerged in liquid}}
 | sell = {{value|0|3|60}}
 }}
 }}
@@ -57,6 +57,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Fathom Swarmer%}}
 
 {{-}}
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

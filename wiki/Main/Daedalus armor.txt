@@ -1,7 +1,7 @@
 {{item infobox
 | imagebreak = yes
 | type = Armor
-| defense = 55/43/39/37/41
+| defense = {{mode|55/43/39/37/41|56/48/42/37/44}}
 | rare = 5
 | sell = {{value|0|12}} (set)
 | proj = Crystal Fragment.png
@@ -14,7 +14,7 @@
 | debuffchance = 100%
 | debufftip = It's either really hot or really cold. Either way it REALLY hurts
 | hardmode = yes
-| setbonus = '''Helm''': +5% melee damage<br/>Enemies are more likely to target you<br/>You reflect projectiles back at enemies<br/>Reflected projectiles deal 50% less damage to you<br/>This reflect has a 90 second cooldown which is shared with all other dodges and reflects<br/><br/>'''Headgear''': +5% ranged damage<br/>Getting hit causes you to emit a blast of crystal shards<br/><br/>'''Hood''': +5% magic damage<br/>You have a 10% chance absorb physical attacks and projectiles when hit<br/>If you absorb an attack you are healed for 1/2 of that attack's damage<br/><br/>'''Mask''': +20% increased minion damage and +2 max minions<br/>A daedalus crystal floats above you to protect you<br/><br/>'''Facemask''': +5% increased Spy damage<br/>Spy projectiles throw out crystal shards as they travel<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 105<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|'''Helm''': +5% melee damage<br/>Enemies are more likely to target you<br/>You reflect projectiles back at enemies<br/>Reflected projectiles deal 50% less damage to you<br/>This reflect has a 90 second cooldown which is shared with all other dodges and reflects<br/><br/>'''Headgear''': +5% ranged damage<br/>Getting hit causes you to emit a blast of crystal shards<br/><br/>'''Hood''': +5% magic damage<br/>You have a 10% chance absorb physical attacks and projectiles when hit<br/>If you absorb an attack you are healed for 1/2 of that attack's damage<br/><br/>'''Mask''': +20% increased minion damage and +2 max minions<br/>A daedalus crystal floats above you to protect you<br/><br/>'''Facemask''': +5% increased Spy damage<br/>Spy projectiles throw out crystal shards as they travel<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 105<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|'''Helm''': Enemies are more likely to target you<br/>You reflect projectiles back at enemies, negating their damage<br/>Projectiles that deal less than 5% of your max life in damage will not be reflected<br/>The reflect has a cooldown that ranges between 20 and 90 seconds depending on the reflected projectile's damage<br/>This cooldown is shared with all other dodges and reflects<br/><br/>'''Headgear''': Getting hit causes you to emit a blast of crystal shards<br/><br/>'''Hood''': You have a 10% chance to heal back 50% of taken damage<br/><br/>'''Mask''': Increases your max number of minions by 1<br/>10% increased summon damage<br/>A daedalus crystal floats above you to protect you<br/><br/>'''Facemask''': +105 maximum stealth<br/>Spy projectiles throw out crystal shards as they travel}}
 }}
 {{summoned|Daedalus Crystal|type=minion}}
 
@@ -40,7 +40,7 @@ A full set always provides at least 37 defense, 3% increased damage, 15% increas
 | type = Armor
 | defense = 19
 | body slot = Shirt
-| tooltip = 3% increased damage and critical strike chance
+| tooltip = {{mode|3% increased damage and critical strike chance|8% increased damage}}
 | sell = {{value|0|4}}
 }}
 |{{item infobox
@@ -48,7 +48,7 @@ A full set always provides at least 37 defense, 3% increased damage, 15% increas
 | type = Armor
 | defense = 15
 | body slot = Pants
-| tooltip = 3% increased critical strike chance<br/>10% increased movement speed
+| tooltip = {{mode|3% increased critical strike chance<br/>10% increased movement speed|8% increased critical strike chance<br/>10% increased movement speed}}
 | sell = {{value|0|3}}
 }}
 }}
@@ -58,15 +58,15 @@ A full set always provides at least 37 defense, 3% increased damage, 15% increas
 |{{item infobox
 | name = Daedalus Helm
 | type = Armor
-| defense = 21
+| defense = {{mode|21|22}}
 | body slot = Helmet
-| tooltip = 10% increased melee damage and critical strike chance<br/>15% increased melee speed
+| tooltip = {{mode|10% increased melee damage and critical strike chance<br/>15% increased melee speed|10% increased melee damage and critical strike chance<br/>10% increased melee speed}}
 | sell = {{value|0|5}}
 }}
 |{{item infobox
 | name = Daedalus Headgear
 | type = Armor
-| defense = 9
+| defense = {{mode|9|14}}
 | body slot = Helmet
 | tooltip = 13% increased ranged damage and 7% increased ranged critical strike chance<br/>Reduces ammo cost by 20%
 | sell = {{value|0|5}}
@@ -74,9 +74,9 @@ A full set always provides at least 37 defense, 3% increased damage, 15% increas
 |{{item infobox
 | name = Daedalus Hood
 | type = Armor
-| defense = 5
+| defense = {{mode|5|8}}
 | body slot = Helmet
-| tooltip = 13% increased magic damage and 7% increased mage critical strike chance<br/>10% decreased mana usage and +60 max mana
+| tooltip = {{mode|13% increased magic damage and 7% increased mage critical strike chance<br/>10% decreased mana usage and +60 max mana|Increases maximum mana by 80 and 10% reduced mana cost<br/>13% increased magic damage and 7% increased magic critical strike chance}}
 | sell = {{value|0|5}}
 }}
 |{{item infobox
@@ -84,15 +84,15 @@ A full set always provides at least 37 defense, 3% increased damage, 15% increas
 | type = Armor
 | defense = 3
 | body slot = Helmet
-| tooltip = 5% increased minion damage
+| tooltip = {{mode|5% increased minion damage|Increases your max number of minions by 1<br/>10% increased summon damage}}
 | sell = {{value|0|5}}
 }}
 |{{item infobox
 | name = Daedalus Facemask
 | type = Armor
-| defense = 7
+| defense = {{mode|7|10}}
 | body slot = Helmet
-| tooltip = 13% increased Spy damage and 7% increased Spy critical strike chance, increases Spy velocity by 15%<br/>5% increased movement speed
+| tooltip = {{mode|13% increased Spy damage and 7% increased Spy critical strike chance, increases Spy velocity by 15%<br/>5% increased movement speed|13% increased spy damage and 5% increased spy critical strike chance<br/>15% increased spy velocity and 5% increased movement speed}}
 | sell = {{value|0|5}}
 }}
 }}
@@ -102,6 +102,9 @@ A full set always provides at least 37 defense, 3% increased damage, 15% increas
 {{recipes|view=infobox|result=LIKE Daedalus%|resultnot= Daedalus Golem Staff}}
 
 {{Cryonic}}
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

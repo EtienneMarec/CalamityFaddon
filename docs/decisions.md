@@ -8348,3 +8348,24 @@ En Calamity++, objets de Calamity inchangés ; chaque page dit ce que fait l'aut
 - **Abyss Shell Fossil** : dans l'Abysse, l'Adult Eidolon Wyrm arrive à 100 blocs, fonce sur l'escargot, le mange (buff retiré), puis combat.
   Il ne blesse pas le joueur pendant ce temps (page). **[choix]** 10 s de chasse au plus.
 - Laissé de côté, à trancher : **Profaned Core** (40 Cores dans 40 cases pour appeler Providence, voir le compte rendu de nuit du 24/12).
+
+### Armures de Calamity (24/12, `Common/WikiData/WikiArmor.cs`, Full Fandom seulement)
+
+En Calamity++, armures de Calamity inchangées. En Full Fandom, défense, stats, infobulles et bonus d'ensemble des pages (120 pièces, 65 casques).
+
+- **[technique]** L'auto-test mesure ce que chaque pièce et chaque ensemble donne (`Common/Debug/ArmorDump.cs`) ; `tools/gen_armor.py` écrit la
+  différence avec la page dans `WikiData/armor.json`, ajoutée à ce que donne Calamity. Comparaison : `tools/check_armor.py`.
+- **[choix]** La page écrit la défense de la Fearmonger à 2/8/6 (total 16, écrit aussi 16) : suivie telle quelle.
+- **[choix]** Desert Prowler : cases à 11/22/15 (48), mais total et texte à 6. Le total est suivi : 1/3/2, comme en 2.0.1.005. Page corrigée.
+- **[choix]** Aerospec et Victide : la page coupe les jambières en deux pièces (jambières et bottes). Le jeu n'en a qu'une, qui donne la somme (6 et 4 de défense).
+- **[choix]** Auric Tesla garde les effets Tarragon, Bloodflare et God Slayer listés plus bas ; immobile, jusqu'à +20 % de dégâts, +10 % de critique et
+  +50 % de recul, en 2 s (la page dit « gradually »).
+- Effets conditionnels, valeurs de 2.0.1.005 quand la page ne donne pas de chiffre : Bloodflare Spy (vie > 80 % : +30 défense et +5 % critique, sinon
+  +10 % dégâts ; critique : 1 chance sur 2 de soigner 1), Bloodflare Summoner (vie ≥ 90 % : +10 % dégâts ; ≤ 50 % : +2 régénération), Bloodflare melee
+  (coups directs : soin de 1 ou 2), Tarragon Mage (soin de 10 % des dégâts, 80 au plus, toutes les 1,5 s), Tarragon Spy (+10 % de dégâts par
+  debuff, 25 critiques pour 3 s d'immunité, 30 s de recharge), God Slayer melee (dégâts de 80 ou moins réduits à 1), dash God Slayer
+  (35 s de recharge), Statigel (coup de plus de 100 : +0,5 s d'invincibilité), Silva (8 s), Hydrothermic Spy (volée toutes les 2,5 s).
+- **[choix]** Bloodflare Body Armor dans la lave : +30 défense et +5 points de vie par seconde (« quickly »).
+- **[choix]** Objets de Spy non consommés : Hydrothermic Hood 50 %, Titan Heart Mantle 45 %, Statigel Mask 34 % ; la plus forte chance compte.
+- Laissés comme Calamity : texte de la Gem Tech, pourcentages des dégâts continus d'Omega Blue et de Reaver, 25 % de régénération de la Tarragon
+  melee, détail des flammes Hydrothermic.

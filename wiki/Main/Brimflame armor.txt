@@ -3,7 +3,7 @@
 | defense = 41
 | rare = 7
 | sell = {{value|0|36}} (set)
-| setbonus = Grants an additional 15% increased damage and magic crit<br/>Press {{key|Armor Set Bonus}} to trigger a brimflame frenzy effect<br/>While under this effect, your damage is significantly boosted<br/>However, this comes at the cost of rapid life loss and no mana regeneration<br/>This can be toggled off, however, a brimstone frenzy has a 30 second cooldown
+| setbonus = {{mode|Grants an additional 15% increased damage and magic crit<br/>Press {{key|Armor Set Bonus}} to trigger a brimflame frenzy effect<br/>While under this effect, your damage is significantly boosted<br/>However, this comes at the cost of rapid life loss and no mana regeneration<br/>This can be toggled off, however, a brimstone frenzy has a 30 second cooldown|8% increased magic damage and critical strike chance<br/>Brimflame Frenzy - Double tap DOWN for 10 seconds of 40% increased magic damage<br/>However, this inflicts rapid life loss and disables mana regeneration and mana potions<br/>This effect can be toggled off and has a cooldown of 30 seconds}}
 | buff = Brimflame Frenzy
 | duration = 10 seconds (Upon activation) | bufflink = no
 | bufftip = Dark magic empowers your attacks at the cost of your life
@@ -35,23 +35,23 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Brimflame Cowl
 | type = Armor
-| defense = 11
+| defense = {{mode|11|12}}
 | body slot = Helmet
-| tooltip = 5% increased magic damage and critical strike chance<br/>Increases maximum mana by 70 and reduces mana usage by 10%<br/>Immunity to On Fire!, Brimstone Flames, and Frostburn
+| tooltip = {{mode|5% increased magic damage and critical strike chance<br/>Increases maximum mana by 70 and reduces mana usage by 10%<br/>Immunity to On Fire!, Brimstone Flames, and Frostburn|Increases maximum mana by 80 and 10% reduced mana cost<br/>10% increased magic damage and critical strike chance<br/>Immunity to On Fire, Brimstone Flames and Frostburn<br/>Hold LeftControl to see buff information}}
 | sell = {{value|0|12}}
 }}
 |{{item infobox
 | name = Brimflame Robes
 | type = Armor
-| defense = 15
+| defense = {{mode|15|16}}
 | body slot = Shirt
-| tooltip = 5% increased magic damage and critical strike chance<br/>Grants obsidian rose effects
+| tooltip = {{mode|5% increased magic damage and critical strike chance<br/>Grants obsidian rose effects|7% increased magic damage and critical strike chance}}
 | sell = {{value|0|12}}
 }}
 |{{item infobox
 | name = Brimflame Boots
 | type = Armor
-| defense = 15
+| defense = {{mode|15|13}}
 | body slot = Pants
 | tooltip = 5% increased magic damage<br/>5% increased movement speed
 | sell = {{value|0|12}}
@@ -63,6 +63,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Brimflame%|resultnot=Brimflame Dye}}
 
 {{-}}
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

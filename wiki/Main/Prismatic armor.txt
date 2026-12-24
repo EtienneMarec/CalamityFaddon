@@ -6,7 +6,7 @@
 | sell = {{value|0|72}} (set)
 | proj = Reaver Rocket.gif
 | projcaption = Homing Rocket
-| setbonus = +40 max mana and 15% reduced mana cost<br/>Increased mana regeneration rate<br/>Press {{key|Armor Set Bonus}} to unleash a barrage of death lasers at the cursor for the next 5 seconds<br/>This has a 30 second cooldown
+| setbonus = {{mode|+40 max mana and 15% reduced mana cost<br/>Increased mana regeneration rate<br/>Press {{key|Armor Set Bonus}} to unleash a barrage of death lasers at the cursor for the next 5 seconds<br/>This has a 30 second cooldown|Increased mana regeneration rate<br/>Prismatic Barrage - Double tap DOWN to unleash a laser barrage at the cursor for 5 seconds<br/>This has a 30 second cooldown}}
 | debuff = Prismatic Cooldown | debufflink = no
 | debuffchance = 100%
 | debuffduration = 30 seconds (After usage)
@@ -48,7 +48,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 18
 | body slot = Helmet
-| tooltip = 18% increased magic damage and 12% increased magic crit<br/>20% decreased non-magic damage<br/>Enemies with less than 500 health deal no damage<br/>This does not occur while a boss is alive
+| tooltip = {{mode|18% increased magic damage and 12% increased magic crit<br/>20% decreased non-magic damage<br/>Enemies with less than 500 health deal no damage<br/>This does not occur while a boss is alive|Increases maximum mana by 80 and 15% reduced mana cost<br/>15% increased magic damage and 12% increased magic critical strike chance<br/>20% decreased non-magic damage<br/>Enemies with less than 500 max health deal no contact damage<br/>This does not occur while a boss is alive<br/>- Donor Item -}}
 | sell = {{value|0|24}}
 }}
 |{{item infobox
@@ -56,7 +56,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 | type = Armor
 | defense = 33
 | body slot = Shirt
-| tooltip = 12% increased magic damage and 15% increased magic crit<br/>20% decreased non-magic damage<br/>+20 max life and +40 max mana<br/>Magic attacks occasionally fire a pair of homing rockets
+| tooltip = {{mode|12% increased magic damage and 15% increased magic crit<br/>20% decreased non-magic damage<br/>+20 max life and +40 max mana<br/>Magic attacks occasionally fire a pair of homing rockets|15% increased magic damage and critical strike chance<br/>20% decreased non-magic damage<br/>Magic attacks have a 5% chance to fire a pair of homing rockets<br/>- Donor Item -}}
 | sell = {{value|0|24}}
 }}
 |{{item infobox
@@ -77,6 +77,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|ingredient=Prismatic Greaves}}
 
 {{-}}
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

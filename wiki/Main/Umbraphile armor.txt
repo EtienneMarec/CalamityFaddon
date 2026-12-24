@@ -1,9 +1,9 @@
 {{item infobox
 | type = Armor
-| defense = 36
+| defense = {{mode|36|42}}
 | rare = 7
 | sell = {{value||14|40}} (set)
-| setbonus = Spy weapons have a chance to create explosions on hit<br/>Stealth strikes always create an explosion<br/>Penumbra potions always build stealth at max effectiveness<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 110<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|Spy weapons have a chance to create explosions on hit<br/>Stealth strikes always create an explosion<br/>Penumbra potions always build stealth at max effectiveness<br/>Spy stealth builds while not attacking and slower while moving, up to a max of 110<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|+110 maximum stealth<br/>Spy weapons have a chance to create explosions on hit<br/>Stealth strikes always create an explosion}}
 | debuff = Daybroken
 | debuffchance = 100%
 | debuffduration = 3 seconds (Explosion)
@@ -36,7 +36,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Umbraphile Hood
 | type = Armor
-| defense = 8
+| defense = {{mode|8|10}}
 | body slot = Helmet
 | tooltip = 8% increased Spy damage and 10% increased Spy velocity
 | sell = {{value|0|6}}
@@ -44,7 +44,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Umbraphile Regalia
 | type = Armor
-| defense = 16
+| defense = {{mode|16|18}}
 | body slot = Shirt
 | tooltip = 10% increased Spy damage and 10% increased Spy crit
 | sell = {{value|0|4|80}}
@@ -52,7 +52,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Umbraphile Boots
 | type = Armor
-| defense = 12
+| defense = {{mode|12|14}}
 | body slot = Pants
 | tooltip = 9% increased Spy damage and 6% increased Spy crit<br/>20% increased movement speed
 | sell = {{value|0|3|60}}
@@ -64,6 +64,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Umbraphile%}}
 
 {{-}}
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
+
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

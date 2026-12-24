@@ -6,7 +6,7 @@
 | buff = Baby Slime God (buff) | bufflink = no
 | bufftip = The slime god will protect you
 | duration = Infinite (Hood)
-| setbonus = When you take over 100 damage in one hit you become immune to damage for an extended period of time<br/>Grants an extra jump and increased jump height<br/>12% increased jump speed<br/><br/>'''Helm''': Enemies are more likely to target you<br/><br/>'''Hood''': 18% increased minion damage and +1 max minion. Summons a mini Slime God to fight for you, the type depends on what world evil you have<br/><br/>'''Mask''': Spy stealth builds while not attacking and slower while moving, up to a max of 100<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed
+| setbonus = {{mode|When you take over 100 damage in one hit you become immune to damage for an extended period of time<br/>Grants an extra jump and increased jump height<br/>12% increased jump speed<br/><br/>'''Helm''': Enemies are more likely to target you<br/><br/>'''Hood''': 18% increased minion damage and +1 max minion. Summons a mini Slime God to fight for you, the type depends on what world evil you have<br/><br/>'''Mask''': Spy stealth builds while not attacking and slower while moving, up to a max of 100<br/>Once you have built max stealth, you will be able to perform a Stealth Strike<br/>Spy stealth only reduces when you attack, it does not reduce while moving<br/>The higher your Spy stealth the higher your Spy damage, crit, and movement speed|Grants an extra jump and increased jump height<br/>12% increased jump speed<br/><br/>'''Helm''': Enemies are more likely to target you<br/><br/>'''Hood''': 15% increased summon damage<br/>Summons a mini paladin to fight for you, the type depends on what world evil you have<br/><br/>'''Mask''': +90 maximum stealth}}
 | resistance1 = Dark
 | resistance2 = Water
 | resistance3 = Poison
@@ -76,7 +76,7 @@ A full set will always provide a total of at least 22 defense, 5% increased dama
 | type = Armor
 | defense = 5
 | body slot = Helmet
-| tooltip = 10% increased magic damage and 10% decreased mana cost<br/>7% increased magic critical strike chance and +30 max mana
+| tooltip = {{mode|10% increased magic damage and 10% decreased mana cost<br/>7% increased magic critical strike chance and +30 max mana|Increases maximum mana by 40 and 10% reduced mana cost<br/>10% increased magic damage and 7% increased magic critical strike chance}}
 | sell = {{value|0|1}}
 }}
 |{{item infobox
@@ -84,7 +84,7 @@ A full set will always provide a total of at least 22 defense, 5% increased dama
 | type = Armor
 | defense = 4
 | body slot = Helmet
-| tooltip = Increased minion knockback
+| tooltip = {{mode|Increased minion knockback|Increases your max number of minions by 1<br/>5% increased summon damage}}
 | sell = {{value|0|1}}
 }}
 |{{item infobox
@@ -92,7 +92,7 @@ A full set will always provide a total of at least 22 defense, 5% increased dama
 | type = Armor
 | defense = 6
 | body slot = Helmet
-| tooltip = 10% increased Spy damage and 34% chance to not consume thrown items<br/>7% increased Spy critical strike chance and 5% increased movement speed
+| tooltip = {{mode|10% increased Spy damage and 34% chance to not consume thrown items<br/>7% increased Spy critical strike chance and 5% increased movement speed|10% increased Spy damage<br/>7% increased Spy critical strike chance and 5% increased movement speed}}
 | sell = {{value|0|1}}
 }}
 }}
@@ -103,6 +103,9 @@ A full set will always provide a total of at least 22 defense, 5% increased dama
 
 === Used in ===
 {{recipes|ingredient=Statigel Helm/Statigel Headgear/Statigel Cap/Statigel Hood/Statigel Mask/Statigel Armor/Statigel Greaves}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Tips ==
 *By using the Statigel Mask with the breastplate and greaves from the [[Fossil armor]], the player gains Spy damage and critical chance boosts similar to the [[Empyrean armor]]. The mixed set gives 30% damage versus 32% from Empyrean, and 22% critical chance versus 23% from Empyrean. However, this mixed set abandons Spy [[Stealth]], defense, and the set bonuses of the Statigel armor to accomplish this.

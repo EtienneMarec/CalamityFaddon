@@ -1,9 +1,9 @@
 {{item infobox
 | type = Armor
-| defense = 6
+| defense = {{mode|6|9}}
 | rare = 1
 | sell = {{value|0|6|0}} (set)
-| setbonus = Ranged attacks deal an additional 1 flat damage<br/>Double tap down to activate Sandsmoke Bomb.
+| setbonus = {{mode|Ranged attacks deal an additional 1 flat damage<br/>Double tap down to activate Sandsmoke Bomb.|+50 maximum stealth<br/>Sandsmoke Bomb - Double tap DOWN to shroud yourself in a small cloud of sand<br/>While the sand cloud is active, gain increased mobility but heavily reduced defense<br/>Using a spy weapon instantly dispels the sand cloak, but guarantees a supercrit for 200% damage<br/>The supercrit applies only as long as the resulting hit wouldn't exceed 200 damage<br/>Landing the killing blow on an enemy with this shot shortens the ability's cooldown to 2 seconds}}
 | proj = Desert Tornado.png
 | projcaption = Sandstorm
 | projsize = 50px
@@ -33,25 +33,25 @@ The full set grants the following stats and bonuses (this includes the set bonus
 |{{item infobox
 | name = Desert Prowler Hat
 | type = Armor
-| defense = 11
+| defense = {{mode|1|2}}
 | body slot = Helmet
-| tooltip = 4% increased ranged critical strike chance and 20% chance to not consume ammo
+| tooltip = {{mode|4% increased ranged critical strike chance and 20% chance to not consume ammo|4% increased spy critical strike chance}}
 | sell = {{value|0|0|20}}
 }}
 |{{item infobox
 | name = Desert Prowler Shirt
 | type = Armor
-| defense = 22
+| defense = {{mode|3|4}}
 | body slot = Shirt
-| tooltip = 5% increased ranged critical strike chance
+| tooltip = {{mode|5% increased ranged critical strike chance|5% increased spy damage}}
 | sell = {{value|0|0|20}}
 }}
 |{{item infobox
 | name = Desert Prowler Pants
 | type = Armor
-| defense = 15
+| defense = {{mode|2|3}}
 | body slot = Pants
-| tooltip = 10% increased movement speed and immunity to the Mighty Wind debuff
+| tooltip = {{mode|10% increased movement speed and immunity to the Mighty Wind debuff|4% increased spy critical strike chance<br/>Grants immunity to Wind Pushed}}
 | sell = {{value|0|0|20}}
 }}
 }}
@@ -59,6 +59,9 @@ The full set grants the following stats and bonuses (this includes the set bonus
 == Crafting ==
 === Recipes ===
 {{recipes|view=infobox|result=LIKE Desert Prowler%}}
+
+== Notes ==
+*The text of this page describes the set in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it gives the Calamity++ values shown in the infoboxes.
 
 == Tips ==
 *The additive damage boost from the set bonus of this armor makes it more effective with fast-firing but low damage weapons such as the [[Minishark]], as it will increase the damage by a greater percentage.
