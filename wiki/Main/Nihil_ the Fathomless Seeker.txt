@@ -3,7 +3,7 @@
 {{dv|460|700|815|900}} (Darkshot Glaive, Annihilating Seeker, Coldblaze Anchor)<br/>
 {{dv|610|755|875|1011}} (Hiemalgaze Mortar, Portal explosion)<br/>
 {{dv|750|885|980|1125}} (Frost Arcturus)
-x2 damage (Enraged)|life={{dv|8,000,000|13,600,000|18,330,000|21,660,000}}|defense=145|dr=14|knockback=100|money={{value|0|0|0|0|99}}|hardmode=1|postml=1|debufftip=Your molecules are being torn apart by maleficent shadows|debuffchance=100%|debuff=Shadowrend Affliction|duration=2 seconds (all projectiles)<br/>10 seconds (Frost Arcturus)
+x2 damage (Enraged)|life={{dv|8,000,000|13,600,000|18,330,000|21,660,000}}|defense=145|dr=14|knockback=100|money={{value|0|0|0|0|99}}|hardmode=yes|postml=yes|debufftip=Your molecules are being torn apart by maleficent shadows|debuffchance=100%|debuff=Shadowrend Affliction|duration=2 seconds (all projectiles)<br/>10 seconds (Frost Arcturus)
 | Essence of Nihility| 50〜75| 100%
 | Hyperboreal| 1| 20%
 | Unfathomable| 1| 20%

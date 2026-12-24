@@ -860,6 +860,7 @@ def logo_data_uri():
 
 
 # images d'ennemis du mod sans fichier sur le Fandom : nom -> (texture, images de la planche)
+BUFF_ICONS = {"Evil": "Battle"}  # buff du mod -> icône de Terraria (terraria_sprites/)
 NPC_SPRITES = {
     "Light Cluster": ("Olistene/LightCluster", 1), "Light Floater": ("Olistene/LightFloater", 1),
     "Light Pod": ("Olistene/LightPod", 2), "Light Portal": ("Olistene/LightPortal", 1),
@@ -972,6 +973,10 @@ def mod_sprites(files, titles):
                 img.crop((0, 0, img.width, img.height // frames)).save(path)
         files[f"File:{npc}.png"] = os.path.relpath(path, ROOT).replace("\\", "/")
         added += 1
+    # Buffs du mod dont le jeu affiche une icône de Terraria
+    for name, png in BUFF_ICONS.items():
+        if files.setdefault(f"File:{name}.png", f"terraria_sprites/{png}.png") == f"terraria_sprites/{png}.png":
+            added += 1
     # Objets sans fichier à eux (image de Terraria teintée...) : icône dessinée par le jeu (tools/showcase/icons.py)
     names = os.path.join(GAME_ICONS, "names.json")
     if os.path.exists(names):
