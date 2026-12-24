@@ -21,7 +21,7 @@ The '''2.0.0.003''' (or '''2.0.0.3''') update ported the mod to tModLoader v2022
 
 === Recipes ===
 *Added all vanilla [[tgc:Food and drink potions|Food and drink items]] to the "Any Food Item" recipe group. <!-- No, I will not write this all out, also :borgorpat: - Merkalto -->
-*The following items now craft into each other while at an [[Anvil]] in [[Ecto Mist]]: <!-- or Ecto Mist, whatever you want, it doesn’t matter -->
+*The following items now craft into each other while at an [[Anvil]] in [[tgc:Ecto Mist|Ecto Mist]]: <!-- or Ecto Mist, whatever you want, it doesn’t matter -->
 **The [[Crimson Rod]] and [[Vilethorn]].
 **The [[Ball O' Hurt]] and [[The Rotted Fork]].
 **The [[Musket]] and [[The Undertaker]].
@@ -45,7 +45,7 @@ The '''2.0.0.003''' (or '''2.0.0.3''') update ported the mod to tModLoader v2022
 **Renamed Encrypted Schematic found in the Jungle to [[Encrypted Schematic (Jungle)]].
 **Renamed Encrypted Schematic found in Space to [[Encrypted Schematic (Planetoid)]].
 **Renamed Encrypted Schematic found in the Underworld to [[Encrypted Schematic (Underworld)]].
-**Renamed Schematic to [[Schematic (Sunken Sea)]].
+**Renamed Schematic to [[Schematic|Schematic]].
 *Renamed Treasure Bag (Exo Mechs) to [[Treasure Box (Exo Mechs)]].
 
 === Resprites ===

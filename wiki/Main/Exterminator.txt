@@ -23,7 +23,7 @@
 | element1 = Dark
 | element2 = Unholy
 }}
-The '''Exterminator''' is a craftable Epilogue [[Yoyos|yoyo]] . When held out it creates rings around it that shock enemies with electric arcs, the rings deal 80% of the weapon damage and the arcs deal 50% of it but inflict the [[Noctacrticity]] debuff
+The '''Exterminator''' is a craftable Epilogue [[Yoyos|yoyo]] . When held out it creates rings around it that shock enemies with electric arcs, the rings deal 80% of the weapon damage and the arcs deal 50% of it but inflict the [[Noctactricity|Noctacrticity]] debuff
 
 == Crafting ==
 === Recipe ===

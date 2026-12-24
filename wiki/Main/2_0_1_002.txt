@@ -11,7 +11,7 @@ This update also ported the mod to tModLoader v.2022.9.47, and implemented its n
 {{toc limit|3|right=yes}}
 == Additions ==
 *Added [[Androomba]], [[Androomba Pal]], and [[Nanodroid]].
-*Added [[Androomba (item)|Androomba]], [[Dysfunctional Nanodroid]], [[Nanodroid (item)|Nanodroid]], [[Green Plague Nanodroid]], [[Red Plague Nanodroid]], [[Repair Unit (item)|Repair Unit]] critter items.
+*Added [[Androomba (item)|Androomba]], [[Dysfunctional Nanodroid]], [[Nanodroid (item)|Nanodroid]], [[Green Plague Nanodroid]], [[Red Plague Nanodroid]], [[Repair Unit|Repair Unit]] critter items.
 *Added [[The Anomaly's Nanogun]], [[Atlas Munitions Beacon]], [[Puff Shroom]], and [[Warloks' Moon Fist]].
 *Added [[Eye of the Accursed Banner]], [[Large Ritual Candle]], [[Monolith of the Accursed]], [[Occult Legionnaire Banner]], [[Occult Platform]], [[Ritual Candle]], [[Sacrilegious Bathtub]], [[Sacrilegious Bed]], [[Sacrilegious Bench]], [[Sacrilegious Bookcase]], [[Sacrilegious Candelabra]], [[Sacrilegious Candle]], [[Sacrilegious Chair]], [[Sacrilegious Chandelier]], [[Sacrilegious Chest]], [[Sacrilegious Clock]], [[Sacrilegious Door]], [[Sacrilegious Dresser]], [[Sacrilegious Lamp]], [[Sacrilegious Lantern]], [[Sacrilegious Organ]], [[Sacrilegious Sink]], [[Sacrilegious Table]], and [[Sacrilegious Work Bench]].
 *Added [[Moon Fist (buff)|Moon Fist]] and [[Puff Warrior (buff)|Puff Warrior]] buffs.
@@ -24,7 +24,7 @@ This update also ported the mod to tModLoader v.2022.9.47, and implemented its n
 {{collapse top|Sounds|width=70%}}
 *Tile hit sounds for [[Abyss Gravel]], [[Auric Ore]], and [[Planty Mush]].
 *Placement sounds for [[Advanced Display]], [[Auric Quantum Cooling Cell]], [[Decryption Computer]], [[Long Ranged Sensor Array]], and [[Voltage Regulation System]].
-*Use sounds for [[Blood Orange (calamity)|Blood Orange]], [[Dragonfruit]], [[Elderberry (calamity)|Elderberry]], and [[Miracle Fruit]].
+*Use sounds for [[Blood Orange|Blood Orange]], [[Dragonfruit]], [[Elderberry|Elderberry]], and [[Miracle Fruit]].
 *Boss spawning sounds for [[Ceaseless Void]], [[The Plaguebringer Goliath]], [[Polterghast]], [[Signus, Envoy of the Devourer]], and [[Storm Weaver]].
 *Charge sounds for [[The Hive Mind]].
 *Projectile firing sounds for [[Abyssal Tome]] and [[The Slime God]].
@@ -285,7 +285,7 @@ NEW
 *Buffed [[Ink Bomb]] cooldown from 25 seconds to 20.
 *[[Luxor's Gift]] no longer functions on channeling items.
 *[[Magiluminescence]] now increases running speed by 1.05x.
-*Buffed [[Mining armor]]'s set bonus pickaxe speed boost from 30% to 40% and it now allows extra ores to occasionally drop.
+*Buffed [[tgc:Mining armor|Mining armor]]'s set bonus pickaxe speed boost from 30% to 40% and it now allows extra ores to occasionally drop.
 *[[Nanotech]] and [[Raider's Talisman]] now increases non-stealth strike Spy critical strike chance by 12% after performing a stealth strike which decays over 5 seconds, instead of gradually increasing Spy damage after landing critical strikes which lasts until death.
 *[[Occult Skull Crown]] can no longer be equipped in the helmet slot. <!-- Somewhat a balance change since it technically has an effect. Arguably additional. -->
 *All three minions from [[Profaned Soul Artifact]] now spawn regardless of conditions. The offensive guardian no longer increases summon damage.
@@ -648,11 +648,11 @@ NEW
 **Increased the sell price of [[Tarragon Breastplate]] from {{gc|8}} to {{gc|24}}.
 **Increased the sell price of [[Tarragon Helm]], [[Tarragon Helmet]], [[Tarragon Horned Helm]], [[Tarragon Mask]], and [[Tarragon Visage]] from {{gc|10}} to {{gc|24}}.
 **Increased the sell price of [[Tarragon Leggings]] from {{gc|6}} to {{gc|24}}.
-**Increased the sell price of [[Victide Coral Turban]], [[Victide Headcrab]], [[Victide Hermit Helmet]], [[Victide Mask]], and [[Victide Shellmet]] from {{sc|30}} to {{sc|40}}.
-**Increased the sell price of [[Victide Greaves]] from {{sc|10}} to {{sc|40}}.
-**Increased the sell price of [[Wulfrum Hat & Goggles]] from {{sc|15}} to {{sc|20}}.
-**Increased the sell price of [[Wulfrum Jacket]] from {{sc|10}} to {{sc|20}}.
-**Increased the sell price of [[Wulfrum Overalls]] from {{sc|5}} to {{sc|20}}.
+**Increased the sell price of [[Victide armor|Victide Coral Turban]], [[Victide armor|Victide Headcrab]], [[Victide armor|Victide Hermit Helmet]], [[Victide Mask]], and [[Victide armor|Victide Shellmet]] from {{sc|30}} to {{sc|40}}.
+**Increased the sell price of [[Victide armor|Victide Greaves]] from {{sc|10}} to {{sc|40}}.
+**Increased the sell price of [[Wulfrum armor|Wulfrum Hat & Goggles]] from {{sc|15}} to {{sc|20}}.
+**Increased the sell price of [[Wulfrum armor|Wulfrum Jacket]] from {{sc|10}} to {{sc|20}}.
+**Increased the sell price of [[Wulfrum armor|Wulfrum Overalls]] from {{sc|5}} to {{sc|20}}.
 *Added more description for the [[Spy stealth]] meter.
 *[[Rover Drive]] protective matrix now shows up in the vanity slot.
 *Changed Rover Drive's primary edge color on Green team from {{color|#ADFF2F|#ADFF2F}} to {{color|#7FFF00|#7FFF00}}.
@@ -671,7 +671,7 @@ NEW
 == Fixes ==
 === Gameplay ===
 *Fixed a specific position in the first layer of the [[Abyss]] that does not count as the Abyss.
-*Fixed [[Abyss Torch]] not placing with the [[Auto Select]] cursor option.
+*Fixed [[Abyss Torch]] not placing with the [[tgc:Auto Select|Auto Select]] cursor option.
 *Fixed [[Abyssal Mirror]]'s Lumenyl Fluid spawning with an incorrect source. <!-- Had the Eclipse Mirror IEntitySource, does this even have a gameplay effect? -->
 *Fixed [[Acid Venom]] and [[Cursed Inferno]] using the outdated debuff damage value for the vulnerability system. <!-- 6 DPS to 24 for CI, 6 to 30 for Venom, changed in Vanilla 1.4 -->
 *Fixed [[Art Attack]]'s strike dealing melee damage instead of magic.
@@ -693,7 +693,7 @@ NEW
 *Fixed [[Firecracker]] not dropping from [[Wall of Flesh]]'s Treasure Bag.
 *Fixed fusable particles causing a memory leak crash.
 *Fixed [[Golden Fishing Rod]] not dropping from [[Angler]].
-*Fixed [[Hallowed armor]]'s defense buffs not applying to [[Ancient Hallowed armor]].
+*Fixed [[Hallowed armor]]'s defense buffs not applying to [[tgc:Ancient Hallowed armor|Ancient Hallowed armor]].
 *[[Havoc's Breath]], [[Meowthrower]], and [[Opal Striker]] now correctly mention their ammo consumption chance.
 *Fixed [[Hexxed Branch]] not dropping in Revengeance Mode.
 *Fixed [[Leviathan and Anahita]] not properly counting as being defeated if [[The Leviathan]] is defeated first.

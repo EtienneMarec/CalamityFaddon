@@ -215,7 +215,7 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 **Items with an internal use time value of 30-37 will now be labeled with Very slow 
 **Items with an internal use time value of 38-45 will now be labeled with Extremely slow
 **Items with an internal use time value of 46 and above will now be labeled with Snail
-*The [[Luck]] stat no longer affects damage deviations.
+*The [[tgc:Luck|Luck]] stat no longer affects damage deviations.
 *[[Malice Mode]] no longer increases certain projectile velocities by 25%.
 *[[Point-Blank Damage]] now scales down with distance. Increased the duration a ranged projectile can be alive for it to perform Point-Blank Damage by 50%.
 *Nerfed [[Rolling Cactus]]'s damage from {{dv|76-104|152-280}} to {{dv|45|65}} and spike damage from {{dv|51-69|102-138}} to {{dv|30|36}}.
@@ -261,16 +261,16 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 *[[Statis' Ninja Belt]] now requires the [[Frog Gear]] instead of the [[Frog Leg]] in its recipe. Statis' Ninja Belt now allows the player to swim.
 *True Night's Edge now requires 3 [[Soul of Fright|Souls of Fright]], 3 [[Soul of Might|Souls of Might]], and 3 [[Soul of Sight|Souls of Sight]] instead of 20 of each in its recipe.
 *[[Truffle Worm]]s can no longer be crafted.
-*[[Turtle armor]], [[Shroomite armor]], and [[Spectre armor]] can now be crafted with [[Chlorophyte Armor|Chlorophyte armor]] and their corresponding base material.
+*[[tgc:Turtle armor|Turtle armor]], [[Shroomite armor]], and [[Spectre armor]] can now be crafted with [[Chlorophyte Armor|Chlorophyte armor]] and their corresponding base material.
 *[[Wooden Boomerang]] can now be crafted with 7 of Any Wood at a [[Work Bench]].
 *[[Zenith]] now requires 5 [[Auric Bar]]s in its recipe and is now crafted at a [[Cosmic Anvil]].
 
 === Renames ===
 *Renamed Angry Dog to [[Rimehound]].
 *Renamed Artemis Emblem to [[Deadshot Brooch]].
-*Renamed Blighted Eyes (buff) to [[Entropy's Vigil (buff)]]
+*Renamed Blighted Eyes (buff) to [[Entropy's Vigil|Entropy's Vigil]]
 *Renamed Cadance to [[Cadance's Grace]]
-*Renamed Devourer Cart (buff) to [[The Cart of Gods (buff)]]
+*Renamed Devourer Cart (buff) to [[The Cart of Gods|The Cart of Gods]]
 *Renamed Dragon Fire to [[Dragon Fire|Dragonfire]].
 *Renamed Marked to [[Marked for Death]]
 *Renamed Redtide Sword to [[Urchin Mace]].
@@ -278,14 +278,14 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 *Renamed Seashell Boomerang to [[Fishbone Boomerang]].
 *Renamed Supreme Calamitas (buff) to [[Classic Supreme Calamitas]]
 *Renamed the Calamity Mod variant of Shroomerang to [[Infested Clawmerang]].
-*Renamed Urchin (buff) to [[Sea Snail (buff)]].
+*Renamed Urchin (buff) to [[Sea Snail|Sea Snail]].
 *Renamed Urchin Spear to [[Redtide Spear]].
 *Renamed Victide Bar to [[Sea Remains]].
-*Renamed Victide Headgear to [[Victide Headcrab]].
-*Renamed Victide Helm to [[Victide Shellmet]].
+*Renamed Victide Headgear to [[Victide armor|Victide Headcrab]].
+*Renamed Victide Helm to [[Victide armor|Victide Shellmet]].
 *Renamed Victide Helmet to [[Victide Mask]].
-*Renamed Victide Mask to [[Victide Hermit Helmet]].
-*Renamed Victide Visage to [[Victide Coral Turban]].
+*Renamed Victide Mask to [[Victide armor|Victide Hermit Helmet]].
+*Renamed Victide Visage to [[Victide armor|Victide Coral Turban]].
 
 === Resprites ===
 *Resprited the Mod Icon.
@@ -340,7 +340,7 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 *[[Meteorite]] can now be exploded at any point instead of only once the Wall of Flesh has been defeated.
 *[[Prismatic Breaker]] and [[Sparkling Empress]] lasers now have aim inertia.
 *[[Prismatic Lacewing]] can now spawn at the start of Hardmode.
-*Increased [[Pylons]] interaction range from 2 blocks to 5.
+*Increased [[tgc:Pylons|Pylons]] interaction range from 2 blocks to 5.
 *Removed the [[Sparkle Slime Balloon]] "bathwater" tooltip line.
 *Adjusted several [[Town NPC]] shops:
 **Added New Shop Icon support to the [[Golfer]], [[Princess]], and [[Zoologist]] Town NPCs. <!-- Not fully implemented. -->

@@ -185,7 +185,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *[[Wandering Eye]]s now drop the [[Bouncing Eyeball]] with a {{dv|10%|16.67%}} chance instead of [[Drippler]]s.
 
 === Recipes ===
-*The following items now craft into each other while at an [[Anvil]] in [[Ecto Mist]]:
+*The following items now craft into each other while at an [[Anvil]] in [[tgc:Ecto Mist|Ecto Mist]]:
 **The [[Dart Pistol]] and [[Dart Rifle]].
 **The [[Clinger Staff]] and [[Life Drain]].
 **The [[Chain Guillotines]] and [[Fetid Baghnakhs]].
@@ -216,7 +216,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *[[Ice Boomerang]] now requires a [[Wooden Boomerang]] in its recipe.
 *[[Lava Charm]] now requires 3 [[Lava Bucket]]s instead of 5 in its recipe.
 *[[Lazhar]] now requires a [[Space Gun]] instead of either Zapinator in its recipe.
-*Added [[Blood Orb]] recipes for all three [[Luck Potions]]:
+*Added [[Blood Orb]] recipes for all three [[Luck Potion|Luck Potions]]:
 *[[Lesser Luck Potion]]s require 1 [[Bottled Water]] and 10 [[Blood Orb]]s at an [[Alchemy Table]].
 *[[Luck Potion]]s require 1 Bottled Water and 20 Blood Orbs at an Alchemy Table.
 *[[Greater Luck Potion]]s require 1 Bottled Water and 30 Blood Orbs at an Alchemy Table.
@@ -255,12 +255,12 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *[[Water Walking Boots]] now requires 5 [[Water Walking Potion]]s instead of 8 in its recipe.
 
 === Renames ===
-*Renamed Wulfrum Armor to [[Wulfrum Jacket]].
+*Renamed Wulfrum Armor to [[Wulfrum armor|Wulfrum Jacket]].
 *Renamed the Wulfrum Blade to [[Wulfrum Screwdriver]].
 *Renamed the Wulfrum Bow to [[Wulfrum Blunderbuss]].
 *Renamed the Wulfrum Helm to [[Abandoned Wulfrum Helmet]].
-*Renamed the Wulfrum Helmet to [[Wulfrum Hat & Goggles]] <!-- & is not a substitution -->
-*Renamed Wulfrum Leggings to [[Wulfrum Overalls]].
+*Renamed the Wulfrum Helmet to [[Wulfrum armor|Wulfrum Hat & Goggles]] <!-- & is not a substitution -->
+*Renamed Wulfrum Leggings to [[Wulfrum armor|Wulfrum Overalls]].
 *Renamed the Wulfrum Pickaxe to [[Wulfrum Drill]].
 *Renamed the Wulfrum Staff to [[Wulfrum Prosthesis]].
 *Renamed Victory Shard to Pearl Shard.
@@ -269,11 +269,11 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *Resprited [[Fungal Clump]] and Fungal Clump (minion).
 *Resprited [[Fungal Clump]], [[Spirit Defense]], and [[Spirit Power]] buff icons.
 *Resprited [[Cosmilite Brick]].
-*Resprited [[Baguette]], [[Blood Orange (calamity)|Blood Orange]], [[Dragonfruit]], [[Elderberry (calamity)|Elderberry]], and [[Miracle Fruit]].
+*Resprited [[Baguette]], [[Blood Orange|Blood Orange]], [[Dragonfruit]], [[Elderberry|Elderberry]], and [[Miracle Fruit]].
 *Resprited the heart icons provided by the Blood Orange, Dragonfruit, Elderberry, and Miracle Fruit.
 *Resprited the [[Onyx Excavator Drill]] mount. <!-- The key was not resprited. -->
 *Resprited [[Carnage]], [[Exoblade]], [[Fantasy Talisman]], and [[Ultra Liquidator]].
-*Resprited [[Abandoned Wulfrum Helmet]], [[Wulfrum Hat & Goggles]], [[Wulfrum Jacket]], and [[Wulfrum Overalls]].
+*Resprited [[Abandoned Wulfrum Helmet]], [[Wulfrum armor|Wulfrum Hat & Goggles]], [[Wulfrum armor|Wulfrum Jacket]], and [[Wulfrum armor|Wulfrum Overalls]].
 *Resprited [[Wulfrum Drill]].
 *Resprited [[Wulfrum Blunderbuss]], [[Wulfrum Controller]], [[Wulfrum Knife]], [[Wulfrum Prosthesis]], and [[Wulfrum Screwdriver]].
 <!-- Rover Drive energy shield was not resprited, it was replaced with the matrix -->
@@ -326,13 +326,13 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *Projectiles that restore HP to the player created by the Auric Tesla armor set bonuses, [[Burnt Sienna]], [[Enchantment|Indignant]] Enchantment, [[Grand Gar|Grand Guardian]], and [[Silva armor]] set bonuses can now pass through tiles.
 *Increased the frame rate of the [[Heart of the Elements]] minions.
 *Calamity [[Launchers]] can now use Dry and Liquid Rockets as ammo.
-*Added the [[Luck]] stat to the [[Stat Meter]].
+*Added the [[tgc:Luck|Luck]] stat to the [[Stat Meter]].
 *Reused the Abyss layer 1 map backgrounds to the Sunken Sea, and gave the Brimstone Crag a different map background.
 *The [[Mechanic]] Town NPC now sells the [[Combat Wrench]] for {{gc|10}} at all times.
 *Permanent Life and Mana upgrades now mention in their tooltips whether or not the player has consumed it before.
 *Permanent Rage and Adrenaline Meter upgrades no longer drop if the player has consumed them.
 *[[Planetoids]] generated on the "For the worthy" world seed now spawn with random pockets of [[Lava]] inside of them.
-*Decreased the [[Research]] requirement for the Armored Shell, Dark Plasma, and Twisting Nether from 25 to 5, and all Calamity [[Crates]] from 10 to 5.
+*Decreased the [[tgc:Research|Research]] requirement for the Armored Shell, Dark Plasma, and Twisting Nether from 25 to 5, and all Calamity [[Crates]] from 10 to 5.
 *Improved how Calamity items are sorted in the Journey Mode Research menu.
 *Increased the spread of Providence, the Profaned Goddess's gores by 75%.
 *All [[Schematics]], excluding Encrypted Schematic (Sunken Sea), now have their tooltips dynamically updated when the player has decrypted them. Additionally, all Schematics now display their lore text using the [[Draedon's Logs]] UI.
@@ -348,9 +348,9 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 **Calder for the [[Bandit]].
 **Outlaw for the [[Guide]].
 **Jade, and Nyapano for the [[Princess]].
-**Kendra for the Beagle [[Town Dog]].
+**Kendra for the Beagle [[tgc:Town Dog|Town Dog]].
 **Yoshi for the Husky Town Dog.
-**Bear for the Black [[Town Cat]].
+**Bear for the Black [[tgc:Town Cat|Town Cat]].
 **Felix for the Orange Tabby Town Cat.
 **Katsafaros for any Town Cat.
 **Additionally, the Guide name StreakistYT has been replaced with Streakist.
@@ -418,7 +418,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *Fixed [[Laudanum]] and [[Occult Skull Crown]] mentioning War Cleave in their tooltips despite its removal.
 *Fixed Lavafall sprite colors in the [[Brimstone Crag]] biome.
 *Fixed [[Nuclear Fury]] projectiles not fully spinning.
-*Fixed "Set bonus:" not being written on the [[Snow armor]] set bonus tooltip.
+*Fixed "Set bonus:" not being written on the [[tgc:Snow armor|Snow armor]] set bonus tooltip.
 *Fixed [[Space Gun]]'s tooltip being written twice.
 *Fixed sprite errors on the [[Virid Vanguard]] blade and the alternative [[Sepulcher]] body.
 *Fixed the [[Abombination]] and [[Rune of Kos]] mentioning incorrect boss enrage conditions on their tooltips.

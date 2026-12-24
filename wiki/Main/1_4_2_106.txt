@@ -326,7 +326,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 *Buffed flying [[Corrupt Slime Spawn]]'s contact damage from {{dv|30|60}} to {{dv|40|80}}, and nerfed its defense from 10 to 6.
 *Nerfed grounded Corrupt Slime Spawn's defense from 10 to 4.
 *Buffed [[Crimson Slime Spawn]]'s contact damage from {{dv|30|60}} to {{dv|35|70}}, and nerfed its defense from 10 to 4.
-*Buffed [[Crimson Slime Spawn (spiked)]]'s contact damage from {{dv|30|60}} to {{dv|45|90}}, and nerfed its defense from 10 to 6.
+*Buffed [[Spiked Crimson Slime Spawn|Crimson Slime Spawn]]'s contact damage from {{dv|30|60}} to {{dv|45|90}}, and nerfed its defense from 10 to 6.
 *Renamed Spiked Crimson Slime Spawn to Crimson Slime Spawn.
 *Mines now have randomized slowdown values.
 
