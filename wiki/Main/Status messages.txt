@@ -542,7 +542,7 @@ The following messages will only appear if the [https://forums.terraria.org/inde
 |}
 
 == Notes ==
-* In [[Calamity++]], the messages that the Calamity Mod has rewritten since then keep its current texts: some of the progression messages, the lines of [[Draedon]], [[The Devourer of Gods]] and the [[Boss Rush]], and most death messages, which have more variants.
+* In Calamity++, the messages that the Calamity Mod has rewritten since then keep its current texts: some of the progression messages, the lines of [[Draedon]], [[The Devourer of Gods]] and the [[Boss Rush]], and most death messages, which have more variants.
 * {{item|Revengeance}} and {{item|Death}} announce the change of difficulty with the message of the Calamity Mod instead of the ones above.
 
 == Footnotes ==
