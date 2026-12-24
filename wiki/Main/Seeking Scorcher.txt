@@ -6,7 +6,7 @@
 | damagetype = Melee
 | use = 16
 | velocity = {{mode|14|12}}
-| tooltip = May your enemies burn in hell for the sins they have committed<br/>Throws a holy boomerang that seeks out up to three{{sic}} enemies before returning to the player
+| tooltip = {{mode|May your enemies burn in hell for the sins they have committed<br/>Throws a holy boomerang that seeks out up to three{{sic}} enemies before returning to the player|<br/>Throws a massive crystalline axe which bounces to three additional targets after hitting<br/>Crystallizes in place if all bounces have not been exhausted<br/>Crystallized hatchets can be shattered by another axe<br/>Doing so empowers the hatchet based on the amount shattered but prevents it from crystallizing<br/>'May your enemies burn in hell for the sins they have committed'}}
 | knockback = 8.50
 | rare = 12
 | sell = {{value|0|24}}
@@ -30,6 +30,9 @@ Its best [[modifier]] is '''Godly'''.
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 == Trivia ==
 *The Seeking Scorcher was implemented jokingly based on a community suggestion made by kerfpos on the mod's Discord server.
 

@@ -10,7 +10,7 @@
 | stack = 1
 | auto = yes
 | use = 25
-| tooltip = Fires stars when enemies are near<br/>A very agile yoyo
+| tooltip = {{mode|Fires stars when enemies are near<br/>A very agile yoyo|<br/>Reach: 28 tiles<br/>Speed: 36<br/>Infinite throw duration<br/>Fires stars when enemies are near}}
 | hardmode = yes
 | debuff = Frostburn
 | debuffchance = 100%

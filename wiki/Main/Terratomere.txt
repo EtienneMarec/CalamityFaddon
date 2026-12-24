@@ -8,7 +8,7 @@
 | knockback = 7
 | auto = yes
 | stack = 1
-| tooltip = Linked to the essence of Terraria<br/>Heals the player on true melee hits<br/>Fires a barrage of 4 homing beams that freeze enemies
+| tooltip = {{mode|Linked to the essence of Terraria<br/>Heals the player on true melee hits<br/>Fires a barrage of 4 homing beams that freeze enemies|<br/>Heals the player on true melee hits<br/>Fires several piercing energy bolts that rapidly seek targets<br/>On hit, explodes and repeatedly slashes the target<br/>'Linked to the essence of Terraria'}}
 | rare = 12
 | sell = {{value|0|24}}
 | hardmode = yes
@@ -31,6 +31,9 @@
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

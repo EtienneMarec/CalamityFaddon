@@ -10,7 +10,7 @@
 | sell = {{value|0|7|20}}
 | velocity = 12
 | stack = 1
-| tooltip = Occasionally releases a ring of colored bubbles<br/>The yoyo powers up after touching a green bubble<br/>A very agile yoyo
+| tooltip = {{mode|Occasionally releases a ring of colored bubbles<br/>The yoyo powers up after touching a green bubble<br/>A very agile yoyo|<br/>Reach: 25 tiles<br/>Speed: 32<br/>Infinite throw duration<br/>Occasionally releases a ring of colored bubbles<br/>The yoyo powers up after touching a green bubble}}
 | hardmode = yes
 | reach = 21.875
 | debuff = Irradiated

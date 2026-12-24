@@ -6,7 +6,7 @@
 | auto = yes
 | use = 14
 | knockback = 3
-| tooltip = Throws a flurry of bouncing knives that can heal the user
+| tooltip = {{mode|Throws a flurry of bouncing knives that can heal the user|<br/>Throws a flurry of homing knives that bounce off of tiles and heal the user}}
 | velocity = 15
 | stack = 1
 | rare = 14
@@ -31,6 +31,7 @@ The '''Empyrean Knives''' are a craftable Godseeker Mode [[melee]] weapon that a
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The amount of knives thrown per usage follows the [[tgc:Vampire Knives#Notes|same calculations]] as the Vampire Knives. As such, the average number of knives thrown per use is 4.94.
 
 {{Master Template Weapons

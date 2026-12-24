@@ -6,7 +6,7 @@
 | damagetype = melee
 | damage = 20
 | knockback = 4
-| tooltip = Throws out a whirlpool when released at full charge
+| tooltip = {{mode|Throws out a whirlpool when released at full charge|<br/>Throws out a whirlpool when released<br/>'The people of the sea were adept hunters, but they abhorred unnecessary violence.<br/>Unfortunately, neighboring nations were brutish, so they fashioned their tools for war.'}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | use = 19
@@ -36,4 +36,7 @@ The '''Urchin Mace''' is a craftable [[Pre-Hardmode]] [[flail]]. When used, the 
 | show-main = yes
 | show-melee = yes
 }}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 [[Category:Flails]]

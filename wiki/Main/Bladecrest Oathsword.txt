@@ -11,7 +11,7 @@
 | sell = {{value|0|0|80}}
 | use = 24
 | velocity = 6
-| tooltip = Sword of an ancient demon lord<br/>Fires a blood scythe
+| tooltip = {{mode|Sword of an ancient demon lord<br/>Fires a blood scythe|<br/>Throw a sharp blade that impales and slows enemies<br/>Up to three blades can impale an enemy at a time<br/>Consecutive hits past the first three will launch out the previous impaled blades}}
 | debuff = On Fire!
 | debuffchance = 100%
 | debuffduration = 4 seconds (Blade)<br/>3 seconds (Scythe)
@@ -33,6 +33,9 @@ The '''Bladecrest Oathsword''' is a [[Pre-Hardmode]] [[broadsword]] dropped by [
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *This weapon was previously the only sword in the Calamity Mod to not have autoswing.

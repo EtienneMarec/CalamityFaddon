@@ -5,6 +5,8 @@ using System.Reflection;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Debug;
 using CalamityMod;
+using CalamityMod.Items.Weapons.Melee;
+using CalamityMod.Projectiles.BaseProjectiles;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.DataStructures;
@@ -83,10 +85,30 @@ namespace CalamityFandom.Common.Legacy
             Replace(nameof(ModItem.ModifyShootStats), (Stats _, T _, Player _, ref Vector2 _, ref Vector2 _, ref int _, ref int _, ref float _) => { });
         }
 
-        private static void Replace(string method, Delegate with)
+        protected static void Replace(string method, Delegate with)
         {
             if (typeof(T).GetMethod(method, BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly) is { } current)
                 MonoModHooks.Add(current, with);
+        }
+    }
+
+    /// <summary><see cref="OldGun{T}"/> for a weapon that hits with its blade: what Calamity does on a hit is switched off too.</summary>
+    public abstract class OldSword<T> : OldGun<T> where T : ModItem
+    {
+        private delegate void HitNPC(T self, Player player, NPC target, NPC.HitInfo hit, int damageDone);
+        private delegate void HitPlayer(T self, Player player, Player target, Player.HurtInfo hurtInfo);
+        private delegate void ModifyHit(T self, Player player, NPC target, ref NPC.HitModifiers modifiers);
+        private delegate void Effects(T self, Player player, Rectangle hitbox);
+        private delegate void Hitbox(T self, Player player, ref Rectangle hitbox, ref bool noHitbox);
+
+        public override void Load()
+        {
+            base.Load();
+            Replace(nameof(ModItem.OnHitNPC), (HitNPC _, T _, Player _, NPC _, NPC.HitInfo _, int _) => { });
+            Replace(nameof(ModItem.OnHitPvp), (HitPlayer _, T _, Player _, Player _, Player.HurtInfo _) => { });
+            Replace(nameof(ModItem.ModifyHitNPC), (ModifyHit _, T _, Player _, NPC _, ref NPC.HitModifiers _) => { });
+            Replace(nameof(ModItem.MeleeEffects), (Effects _, T _, Player _, Rectangle _) => { });
+            Replace(nameof(ModItem.UseItemHitbox), (Hitbox _, T _, Player _, ref Rectangle _, ref bool _) => { });
         }
     }
 
@@ -120,8 +142,8 @@ namespace CalamityFandom.Common.Legacy
                 try
                 {
                     int normal = FireOnce(item, start, false), stealth = FireOnce(item, start, true);
-                    // A gun may fire its own ammo
-                    bool legacy = item.useAmmo > 0 || ProjectileLoader.GetProjectile(item.shoot) is { Mod.Name: "CalamityFandom" };
+                    // A gun may fire its own ammo, a sword may only act when its blade hits
+                    bool legacy = item.useAmmo > 0 || item.shoot == ProjectileID.None || ProjectileLoader.GetProjectile(item.shoot) is { Mod.Name: "CalamityFandom" };
                     if (legacy && normal > 0 && (stealth > 0 || !item.CountsAsClass<RogueDamageClass>()))
                         fine++;
                     else
@@ -163,6 +185,7 @@ namespace CalamityFandom.Common.Legacy
             Main.mouseX = Main.mouseY = 0;
             target.immortal = false;
             target.life = target.lifeMax = 10000000;
+            target.damage = 1;
             Vector2 position = player.Center, velocity = new(item.shootSpeed, 0f);
             int type = item.shoot, damage = item.damage;
             float knockback = item.knockBack;
@@ -178,10 +201,19 @@ namespace CalamityFandom.Common.Legacy
             }
             ItemLoader.HoldItem(item, player);
             ItemLoader.ModifyShootStats(item, player, ref position, ref velocity, ref type, ref damage, ref knockback);
-            ItemLoader.Shoot(item, player, new EntitySource_ItemUse_WithAmmo(player, item, 0), position, velocity, type, damage, knockback);
+            if (item.shoot > ProjectileID.None || item.useAmmo > 0)
+                ItemLoader.Shoot(item, player, new EntitySource_ItemUse_WithAmmo(player, item, 0), position, velocity, type, damage, knockback);
+            // The rocks of Roxcalibur rise far above the target: it is put on their way
+            if (item.ModItem is Roxcalibur)
+                target.Center = start + new Vector2(75f, -135f);
+            BaseIdleHoldoutProjectile.CheckForEveryHoldout(player);
+            // The blade itself deals nothing here: only what it causes is counted
+            if (!item.noMelee && ItemLoader.CanHitNPC(item, player, target) != false)
+                ItemLoader.OnHitNPC(item, player, target, new NPC.HitInfo { SourceDamage = damage, Damage = damage, Knockback = knockback, HitDirection = 1 }, damage);
             for (int tick = 0; tick < 240; tick++)
             {
                 player.channel = tick < 120;
+                player.itemAnimation = Math.Max(0, player.itemAnimation - 1);
                 for (int i = 0; i < Main.maxProjectiles; i++)
                     if (Main.projectile[i].active)
                         Main.projectile[i].Update(i);
@@ -190,6 +222,9 @@ namespace CalamityFandom.Common.Legacy
                     target.immune[i] = Math.Max(0, target.immune[i] - 1);
             }
             int dealt = target.lifeMax - target.life;
+            // Grand Dad only changes its target
+            if (target.knockBackResist > 1f)
+                dealt++;
             foreach (Projectile projectile in Main.projectile)
                 projectile.active = false;
             foreach (NPC npc in Main.ActiveNPCs)

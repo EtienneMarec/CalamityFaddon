@@ -8,7 +8,7 @@
 | sell = {{value|0|7|20}}
 | stack = 1
 | auto = yes
-| tooltip = Shoots a sand blade {{sic}} that alters its velocity as it travels
+| tooltip = {{mode|Shoots a sand blade {{sic}} that alters its velocity as it travels|<br/>Shoots two sand blades that alter their velocity as they travel}}
 | use = 17
 | velocity = 15
 | hardmode = yes
@@ -30,6 +30,9 @@ The '''Forsaken Saber''' is a craftable [[Hardmode]] [[broadsword]] that autoswi
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{Forbidden}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

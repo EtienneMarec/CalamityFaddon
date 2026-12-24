@@ -6,7 +6,7 @@
 | use = 25
 | knockback = 7.5
 | auto = yes
-| tooltip = Twirls a baton that causes explosions on enemy hits<br/>Every ten hits will summon a ring of fireballs
+| tooltip = {{mode|Twirls a baton that causes explosions on enemy hits<br/>Every ten hits will summon a ring of fireballs|<br/>Twirls a baton that causes explosions of [[Dragon Fire]] on enemy hits<br/>Once every two seconds, hits summon a ring of fireballs that target the enemy with the most health}}
 | stack = 1
 | rare = 15
 | sell = {{value|0|30}}
@@ -41,6 +41,7 @@ The '''Dragon Rage''' is a Godseeker Mode [[melee weapon]] dropped by [[Jungle D
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The Dragon Rage may be considered an indirect upgrade to the [[Sky Dragon's Fury]].
 *The weapon consists of a singular hitbox on the player instead of several hitboxes near the staff. This causes the damage output to be identical regardless of the player's proximity towards an enemy in contact range, unlike the Sky Dragon's Fury.
 ==Tips==

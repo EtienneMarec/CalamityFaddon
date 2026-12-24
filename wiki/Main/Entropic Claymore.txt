@@ -7,7 +7,7 @@
 | knockback = 5.25
 | auto = yes
 | stack = 1
-| tooltip = Fires a spread of homing plasma balls
+| tooltip = {{mode|Fires a spread of homing plasma balls|<br/>Fires a spread of living plasma that swims though the air<br/>Plasma will track your cursor or enemies near it, prioritizing which is closest<br/>The plasma pierces, but will stop tracking after hitting the first enemy}}
 | rare = 9
 | sell = {{value|0|19}}
 | hardmode = yes
@@ -25,6 +25,9 @@ The '''Entropic Claymore''' is a craftable [[Hardmode]] [[broadsword]] that auto
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *This item was previously known as the "Xeroc Greatsword".

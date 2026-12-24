@@ -8665,6 +8665,46 @@ Projectiles: {
 	LegacyVoidragonTentacle.DisplayName: Voidragon Tentacle
 	LegacyVoidragon.DisplayName: Blast
 	LegacyTitRail.DisplayName: Blast
+	LegacyAstralPikeProj.DisplayName: Astral Pike
+	LegacyAstralPikeStar.DisplayName: Astral Star
+	LegacyIceBombFriendly.DisplayName: Ice Bomb
+	LegacyBalefulHarvesterProjectile.DisplayName: Pumpkin Skull
+	LegacyTinyFlare.DisplayName: Flare
+	LegacyBallOFuguProj.DisplayName: Ball O' Fugu
+	LegacyBladecrestOathswordProj.DisplayName: Bladecrest Oathsword
+	LegacyBloodScythe.DisplayName: Blood Scythe
+	LegacyDarkBeam.DisplayName: Dark Beam
+	LegacyTinyCrystal.DisplayName: Crystal
+	LegacyLightBeam.DisplayName: Light Beam
+	LegacyDragonRageStaff.DisplayName: Dragon Rage
+	LegacyDragonRageExplosion.DisplayName: Explosion
+	LegacyDragonRageFireball.DisplayName: Fire
+	LegacyEmpyreanKnife.DisplayName: Empyrean Knife
+	LegacyEntropicFlechetteSmall.DisplayName: Entropic Flechette
+	LegacyEntropicFlechette.DisplayName: Entropic Flechette
+	LegacyEntropicFlechetteLarge.DisplayName: Entropic Flechette
+	LegacySandBlade.DisplayName: Blade
+	LegacyGelWave.DisplayName: Wave
+	LegacyHolyColliderHolyFire.DisplayName: Fire
+	LegacyMonstrousKnife.DisplayName: Monstrous Knife
+	LegacyPrismaticBeam.DisplayName: Prismatic Beam
+	LegacyPrismaticWave.DisplayName: Wave
+	LegacyPwnagehammerProj.DisplayName: Pwnagehammer
+	LegacyPwnagehammerEcho.DisplayName: Pwnagehammer Echo
+	LegacyRemsRevengeProj.DisplayName: Rem's Revenge
+	LegacyBloodExplosion.DisplayName: Blood
+	LegacyRox1.DisplayName: Rock Shard
+	LegacyRoxSlam.DisplayName: Roxcalibur
+	LegacyRoxShockwave.DisplayName: Shockwave
+	LegacyDivineHatchetBoomerang.DisplayName: Seeking Scorcher
+	LegacyStellarContemptHammer.DisplayName: Stellar Contempt
+	LegacyTerratomereProjectile.DisplayName: Bolt
+	LegacyMourningSkull.DisplayName: Mourning Skull
+	LegacyTrueCausticEdgeProjectile.DisplayName: Edge
+	LegacyUrchinMaceProjectile.DisplayName: Urchin Mace
+	LegacyUrchinMaceWhirlpool.DisplayName: Whirlpool
+	LegacyTriactisHammer.DisplayName: Triactis' True Paladinian Mage-Hammer of Might
+	LegacyMageHammerBoom.DisplayName: Explosion
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb

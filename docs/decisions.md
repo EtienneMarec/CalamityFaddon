@@ -6923,6 +6923,31 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - **[choix]** Laissés : **Profaned Shard** (la page se contredit : « Underground » dans l'infobulle, Hallow ou Underworld dans le texte), **Rift Reeler**
   (trois à cinq lignes, quatre dans le jeu), **Hermit's Box** (Calamity fait déjà réapparaître tout le monde avec toute sa vie), **MOAB**.
 
+### Armes de mêlée de 2022 en Full Fandom (24/12)
+
+- **[choix]** 25 armes de mêlée frappent de nouveau comme sur leur page (`Common/Legacy/FullFandomMeleeWeapons.cs` et
+  `FullFandomMeleeWeapons2.cs`, une classe par arme ; base `OldSword<T>` de `Common/Legacy/OldWeapon.cs`, qui coupe aussi les effets de
+  contact de Calamity), avec leurs projectiles repris de Calamity 2.0.1.005 (`Content/Legacy/Projectiles/Melee/LegacyMelee1224.cs` et
+  `LegacyMelee1224b.cs`). Calamity++ garde les armes de Calamity.
+- **La page passe avant le code de 2022** quand les deux diffèrent (valeur du code entre parenthèses) :
+  - Avalanche : les bombes partent du joueur (de l'ennemi) ; Baleful Harvester : orbes à 50 % (52 %), On Fire! 4 s partout ;
+  - Bladecrest Oathsword : la faux traverse un ennemi (aucun) ; Darklight Greatsword : 3 ou 4 orbes (3), Frostburn pour les deux lames ;
+  - Dragon Rage : Daybroken (Dragonfire), anneau tous les 10 coups exactement, sans délai (plus de 10 coups et 1 s d'attente) ;
+  - Gelitic Blade : l'onde perd la moitié de sa vitesse au premier ennemi (valeur choisie, la page dit « ralentit ») ;
+  - Monstrous Knives : 3 à 6 couteaux (3 à 7) ; Roxcalibur : éclats à 40 % (50 %), onde de choc toutes les 15 s (10 s) ;
+  - Seeking Scorcher : Holy Flames 6 s (3 s) ; Stellar Contempt : Moon Burnt la nuit seulement (toujours) ;
+  - Terratomere : Glacial State 1 s par projectile (0,5 s) ; The Last Mourning : la lame met aussi On Fire! 5 s ;
+  - Triactis' Hammer : explosion sans type de dégâts (mêlée) ; True Caustic Edge : Poisoned et Venom 2,5 s au contact, 2 s par rayon.
+- **[choix]** Grand Dad n'existait plus en 2.0.1.005 : écrit d'après la page et la classe de mai 2022 (un simple coup d'épée).
+- **[choix]** Air Spinner, Riptide et Sulphurous Grabber (`FullFandomYoyoShots.cs`) : seules les valeurs changent, plumes à 50 % (25 %),
+  jets à 22,22 % (100 %), sept bulles à 25 % (trois à 50 %). Dix autres armes de mêlée ne reçoivent que l'infobulle de leur page.
+- **[technique]** Entre joueurs, Avalanche, Baleful Harvester, Holy Collider et The Last Mourning ne créent pas leurs projectiles : ils
+  cherchent un ennemi, et le code de 2022 plantait sans cible.
+- **[technique]** Grand Dad et Starfleet : le joueur de Calamity fait apparaître leur version actuelle dès qu'on les tient ;
+  `OldHeldWeapons.cs` l'en empêche (corrige aussi le Starfleet du lot précédent, qui tirait les deux versions à la fois).
+- **[technique]** Bladecrest Oathsword : la lame suit le joueur dès que l'arme est en main ; elle n'est enregistrée qu'en Full Fandom.
+- Lucrecia n'est pas faite : même question que Elemental Shiv (`docs/TESTS.md`, « Décisions en attente »).
+
 ### Armes à distance de 2022 en Full Fandom (24/12)
 
 - **[choix]** 42 armes à distance tirent de nouveau comme sur leur page (`Common/Legacy/FullFandomRangedWeapons.cs` et

@@ -16,7 +16,7 @@
 | knockback = {{mode|5.75|6}}
 | auto = yes
 | stack = 1
-| tooltip = Fires a bouncing caustic beam<br/>Inflicts poison and venom
+| tooltip = {{mode|Fires a bouncing caustic beam<br/>Inflicts poison and venom|<br/>Fires a bouncing caustic beam<br/>Inflicts [[Venom]] and slows down on enemy hits}}
 | rare = 4
 | sell = {{value|0|2|40}}
 | hardmode = yes
@@ -36,6 +36,9 @@ The '''True Caustic Edge''' is a craftable [[Hardmode]] [[broadsword]] that auto
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *The True Caustic Edge is available shortly after entering Hardmode; as a result, it is particularly useful as a starting weapon before being replaced by stronger weapons.

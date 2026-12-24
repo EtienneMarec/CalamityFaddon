@@ -11,7 +11,7 @@
 | use = 15
 | rare = 14
 | sell = {{value|0|28}}
-| tooltip = Striking an enemy with the whip causes glacial explosions and grants the player the cosmic freeze buff<br/>This buff gives the player increased life regen while standing still and freezes enemies near the player
+| tooltip = {{mode|Striking an enemy with the whip causes glacial explosions and grants the player the cosmic freeze buff<br/>This buff gives the player increased life regen while standing still and freezes enemies near the player|<br/>Striking an enemy with the whip causes glacial explosions that grant the player the Cosmic Freeze buff<br/>Cosmic Freeze gives the player +2 HP/s life regen while standing still and freezes enemies near the player}}
 | buff = Cosmic Freeze | bufflink = no
 | duration = 5 seconds
 | bufftip = You feel as cold as the empty expanse of outer space

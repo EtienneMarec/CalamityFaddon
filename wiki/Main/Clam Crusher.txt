@@ -10,7 +10,7 @@
 | sell = {{value|0|7|20|0}}
 | stack = 1
 | auto = yes
-| tooltip = Launches a huge clam that stuns enemies for a short amount of time<br/>Starts being affected by gravity and does much more damage after being airborne for a while
+| tooltip = {{mode|Launches a huge clam that stuns enemies for a short amount of time<br/>Starts being affected by gravity and does much more damage after being airborne for a while|<br/>Launches a huge clam that inflicts [[Eutrophication]], stunning enemies for a short amount of time<br/>Starts being affected by gravity and does much more damage after being airborne for a while}}
 | debuff = Eutrophication
 | debufftip = Excessive nutrients restrict your movement
 | debuffduration = 1-2 seconds

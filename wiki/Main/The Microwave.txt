@@ -10,7 +10,7 @@
 | stack = 1
 | reach = 28.25
 | attduration = {{infinity}}
-| tooltip = Fries nearby enemies with radiation<br/>A very agile yoyo<br/>Cooking, Astral Infection style
+| tooltip = {{mode|Fries nearby enemies with radiation<br/>A very agile yoyo<br/>Cooking, Astral Infection style|<br/>Reach: 32 tiles<br/>Speed: 54<br/>Infinite throw duration<br/>Fries nearby enemies with radiation and spreads the [[Astral Infection]]<br/>'Cooking, Astral Infection style'}}
 | debuff = Ancient Astral Blight
 | debuffchance = 100%
 | debuffduration = 4 seconds (Yoyo)<br/>3 seconds (Aura)

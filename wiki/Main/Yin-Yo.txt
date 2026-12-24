@@ -10,7 +10,7 @@
 | stack = 1
 | use = 25
 | auto = yes
-| tooltip = Fires light or dark shards when enemies are near<br/>Shards fly back and forth<br/>A very agile yoyo
+| tooltip = {{mode|Fires light or dark shards when enemies are near<br/>Shards fly back and forth<br/>A very agile yoyo|<br/>Reach: 25 tiles<br/>Speed: 32<br/>Infinite throw duration<br/>Fires light or dark shards when enemies are near<br/>Shards fly back and forth}}
 | hardmode = yes
 | proj = Yinyoyo.png
 | projcaption = Yin-Yoyo

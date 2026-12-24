@@ -9,7 +9,7 @@
 | stack = 1
 | use = 13
 | velocity = 13
-| tooltip = Summons astral star swarms on critical hits
+| tooltip = {{mode|Summons astral star swarms on critical hits|<br/>Summons astral star swarms on hit that spread the [[Astral Infection]]}}
 | auto = yes
 | hardmode = yes
 | debuff = Astral Infection (debuff)
@@ -39,6 +39,9 @@ The '''Astral Pike''' is a craftable [[Hardmode]] [[spear]]. It emits dust when 
 
 {{-}}
 {{Astral}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

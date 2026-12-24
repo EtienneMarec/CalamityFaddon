@@ -6,7 +6,7 @@
 | velocity = 12
 | use = 20
 | knockback = 8
-| tooltip = Throws a fish that spews homing spikes
+| tooltip = {{mode|Throws a fish that spews homing spikes|<br/>Throws a flailing abyssal pufferfish<br/>Builds up poisonous spikes as it spins<br/>Spikes blow out of the fish as it retracts}}
 | debuff = Venom
 | debufftip = Losing life
 | debuffchance = 100%
@@ -37,6 +37,7 @@ Like the Flairon, it closely resembles a thrown flail. However, it functions mor
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Because the weapon fires thorns while it is out, it can often be beneficial to miss targets to maximize damage output.
 *The Ball O' Fugu can be considered the indirect upgrade to the [[Urchin Flail]].
 *This weapon can also be obtained from the [[Abyssal Crate]] after either [[The Slime God]] or [[Wall of Flesh]] have been defeated.

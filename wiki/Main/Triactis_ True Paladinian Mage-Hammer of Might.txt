@@ -9,7 +9,7 @@
 | knockback = {{mode|50|14}}
 | velocity = 25
 | rare = 16
-| tooltip = Explodes on enemy hits
+| tooltip = {{mode|Explodes on enemy hits|<br/>Throws a heavy, gravity-affected hammer that will return to you after striking an enemy<br/>Enemy hits release prismatic light flares which orbit around the struck foe<br/>Instead of returning, the fourth hit transforms flares into hardlight hammers<br/>These hammers converge and form a universe-collapsing explosion that always critically strikes}}
 | sell = {{value|0|40}}
 | stack = 1
 | type = Weapon
@@ -31,6 +31,7 @@
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Due to the main projectile not ignoring immunity frames, it will often conflict with and lower the DPS of [[minions]] that also do not ignore immunity frames, such as the Red Devil summoned by [[Demonshade armor]].
 *As the explosions deal typeless damage, they are unable to inflict critical hits and are unaffected by [[Rage]] or [[Adrenaline]].
 

@@ -10,7 +10,7 @@
 | stack = 1
 | use = 25
 | velocity = 8
-| tooltip = Crushes enemy defenses<br/>Sprays fossil shards on use
+| tooltip = {{mode|Crushes enemy defenses<br/>Sprays fossil shards on use|<br/>Sprays fossil shards on swing}}
 | debuff = Armor Crunch
 | debuffchance = 100%
 | debufftip = Your armor is shredded

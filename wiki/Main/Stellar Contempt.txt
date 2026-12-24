@@ -7,7 +7,7 @@
 | knockback = {{mode|9|28}}
 | damagetype = Melee
 | rare = 10
-| tooltip = Lunar flares rain down on enemy hits
+| tooltip = {{mode|Lunar flares rain down on enemy hits|<br/>Throws a heavy, gravity-affected hammer that will return to you after striking an enemy<br/>Consecutive hits call down more and more lunar flares from the sky<br/>After hitting five times, the hammer supercharges with lunar energy to pulverize your target}}
 | sell = {{value|0|20}}
 | velocity = 18
 | stack = 1
@@ -38,6 +38,9 @@ The '''Stellar Contempt''' is a craftable Godseeker Mode [[boomerang]]. It repea
 {{-}}
 
 {{PureLuminite}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

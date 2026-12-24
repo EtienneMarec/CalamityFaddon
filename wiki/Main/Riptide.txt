@@ -10,7 +10,7 @@
 | attduration = 3.75 seconds
 | rare = 2
 | sell = {{value|0|0|40}}
-| tooltip = Sprays a spiral of aqua streams in random directions<br/>A very agile yoyo
+| tooltip = {{mode|Sprays a spiral of aqua streams in random directions<br/>A very agile yoyo|<br/>Reach: 18 tiles<br/>Speed: 25<br/>Duration: 18 seconds<br/>Sprays a spiral of aqua streams}}
 | proj = Riptide Yoyo.png
 | projcaption = Riptide
 | element1 = Water

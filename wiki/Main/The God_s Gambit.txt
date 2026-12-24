@@ -2,7 +2,7 @@
 | type = Weapon
 | damagetype = Melee
 | damage = {{mode|29|28}}
-| tooltip = Fires a stream of slime when enemies are near<br/>A very agile yoyo
+| tooltip = {{mode|Fires a stream of slime when enemies are near<br/>A very agile yoyo|<br/>Reach: 25 tiles<br/>Speed: 32<br/>Infinite throw duration<br/>Fires a stream of damaging slime when enemies are near}}
 | use = 21
 | knockback = 3.5
 | stack = 1

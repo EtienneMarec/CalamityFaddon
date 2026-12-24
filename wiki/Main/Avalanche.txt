@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Weapon
 | type2 = Crafting material
-| tooltip = Spawns ice bombs that explode after 3 seconds into ice shards on hit
+| tooltip = {{mode|Spawns ice bombs that explode after 3 seconds into ice shards on hit|<br/>Hitting enemies spawns orbiting ice bombs<br/>After 2 seconds, ice bombs explode into gravity-affected ice shards}}
 | damage = {{mode|100|75}}
 | damagetype = melee
 | use = 34
@@ -38,6 +38,7 @@ The '''Avalanche''' is a [[Hardmode]] [[melee weapon]] that is dropped by [[Cryo
 {{-}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Despite appearing to be an [[axe]], the Avalanche cannot be used to cut down trees.
 
 == Tips ==

@@ -94,6 +94,14 @@ PAGES = [
     "Norfleet", "Opal Striker", "P90", "Pristine Annihilation", "Realm Ravager", "Rubico Prime", "SDFMG", "Scorched Earth",
     "Scorpio", "Septic Skewer", "Shredder", "Slag Magnum", "Soma Prime", "Spectralstorm Cannon", "Starfleet", "Telluric Glare",
     "The Storm", "Titanium Railgun", "Tyranny's End", "Ultima", "Universal Genesis", "Voidragon",
+    # Armes de mêlée (Common/Legacy/FullFandomMeleeWeapons.cs et FullFandomMeleeWeapons2.cs)
+    "Astral Pike", "Avalanche", "Baleful Harvester", "Ball O' Fugu", "Bladecrest Oathsword", "Darklight Greatsword",
+    "Dragon Rage", "Empyrean Knives", "Entropic Claymore", "Forsaken Saber", "Gelitic Blade", "Grand Dad",
+    "Holy Collider", "Monstrous Knives", "Prismatic Breaker", "Pwnagehammer", "Rem's Revenge", "Roxcalibur",
+    "Seeking Scorcher", "Stellar Contempt", "Terratomere", "The Last Mourning", "Triactis' True Paladinian Mage-Hammer of Might", "True Caustic Edge", "Urchin Mace",
+    # Mêlée : font déjà ce que dit la page (Common/Legacy/FullFandomYoyoShots.cs pour les pourcentages)
+    "Air Spinner", "Aorta", "Clam Crusher", "Cosmic Discharge", "Earthen Pike", "Fault Line", "Nadir", "Riptide",
+    "Shimmerspark", "Sulphurous Grabber", "The God's Gambit", "The Microwave", "Yin-Yo",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

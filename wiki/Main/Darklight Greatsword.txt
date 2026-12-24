@@ -7,7 +7,7 @@
 | sell = {{value|0|7|20}}
 | stack = 1
 | auto = yes
-| tooltip = Fires darklight blades that split on death
+| tooltip = {{mode|Fires darklight blades that split on death|<br/>Fires darklight blades that slice through enemies, creating additional slashes}}
 | use = 35
 | velocity = {{mode|25|2}}
 | hardmode = yes
@@ -35,6 +35,9 @@ The '''Darklight Greatsword''' is a craftable [[Hardmode]] [[broadsword]]. When 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
 {{Cryonic}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

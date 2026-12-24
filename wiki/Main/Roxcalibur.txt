@@ -11,7 +11,7 @@
 | use = 44
 | critical = 12%
 | velocity = {{mode|10|4}}
-| tooltip = You couldn’t get it out of the rock, so you just brought the rock instead<br/>A hellish entity of flesh holds the key to this weapon’s power<br/>Left click to shoot several rock shards<br/>Right click to dive downwards and bounce off enemies<br/>Diving into blocks creates a shockwave
+| tooltip = {{mode|You couldn’t get it out of the rock, so you just brought the rock instead<br/>A hellish entity of flesh holds the key to this weapon’s power<br/>Left click to shoot several rock shards<br/>Right click to dive downwards and bounce off enemies<br/>Diving into blocks creates a shockwave|<br/>The hellish Wall of Flesh holds the key to this weapon's power<br/>Hold Left Click to charge up a strike<br/>Release with the cursor above you to swing normally, releasing rock shards<br/>Release with the cursor below you to dive downwards and bounce off enemies<br/>Diving into blocks creates a shockwave<br/>You couldn't get it out of the rock, so you just brought the rock instead}}
 | hardmode = yes
 | proj = Rox (projectile).png
 | projcaption = Rox
@@ -35,6 +35,9 @@ Roxcalibur can be found naturally in the world, in a random location within the 
 
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *During the generation of the Roxcalibur in world creation, the message reads "I Wanna Rock."

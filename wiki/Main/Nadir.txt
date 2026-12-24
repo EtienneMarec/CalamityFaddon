@@ -10,7 +10,7 @@
 | stack = 1
 | rare = 14
 | sell = {{value|0|28}}
-| tooltip = Fires void essences which flay nearby enemies with tentacles<br/>Ignores immunity frames<br/>’The abyss has stared back at you long enough. It now speaks, and it does not speak softly.’
+| tooltip = {{mode|Fires void essences which flay nearby enemies with tentacles<br/>Ignores immunity frames<br/>’The abyss has stared back at you long enough. It now speaks, and it does not speak softly.’|<br/>Fires void essences which flay nearby enemies with tentacles<br/>'The abyss has stared back at you long enough. It now speaks, and it does not speak softly'}}
 | hardmode = yes
 | postml = yes
 | proj = Nadir Spear.png

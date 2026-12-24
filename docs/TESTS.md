@@ -3443,6 +3443,29 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Ultima : clic tenu, des rayons remplacent peu à peu les traits ; Universal Genesis : étoiles tombées du ciel ;
       Voidragon : une décharge violette un tir sur deux.
 
+## 300. Armes de mêlée de 2022 (Full Fandom)
+
+`/wikigive Astral Pike, Avalanche, Baleful Harvester, Ball O' Fugu, Bladecrest Oathsword, Darklight Greatsword`
+`/wikigive Dragon Rage, Empyrean Knives, Entropic Claymore, Forsaken Saber, Gelitic Blade, Grand Dad, Holy Collider`
+`/wikigive Monstrous Knives, Prismatic Breaker, Pwnagehammer, Rem's Revenge, Roxcalibur, Seeking Scorcher`
+`/wikigive Stellar Contempt, Terratomere, The Last Mourning, True Caustic Edge, Urchin Mace, Sulphurous Grabber`
+`/wikigive Triactis' True Paladinian Mage-Hammer of Might`
+
+- [ ] Astral Pike : un critique fait arriver trois étoiles ; Avalanche : quatre bombes de glace partent du joueur quand la lame touche.
+- [ ] Baleful Harvester et The Last Mourning : citrouilles et crânes arrivent du bord de l'écran, les crânes éclatent en deux orbes.
+- [ ] Ball O' Fugu : le fléau sème des épines ; Bladecrest Oathsword : la lame balaie et lance des faux rouges.
+- [ ] Darklight Greatsword : lame qui éclate en 3 ou 4 orbes ; Entropic Claymore : 4 ou 5 boules de tailles différentes.
+- [ ] Dragon Rage : bâton qui tourne, explosion à chaque coup, anneau de boules de feu tous les dix coups.
+- [ ] Empyrean Knives : couteaux qui rebondissent et soignent ; Monstrous Knives : couteaux qui retombent, soignent une fois sur trois.
+- [ ] Forsaken Saber : trois lames de sable qui s'arrêtent, puis foncent vers le curseur ; Gelitic Blade : onde qui ralentit.
+- [ ] Grand Dad : un ennemi ordinaire est projeté très loin ; Holy Collider : huit flammes autour de l'ennemi touché.
+- [ ] Prismatic Breaker : clic tenu = charge puis grand rayon ; clic droit = coup d'épée et onde arc-en-ciel.
+- [ ] Pwnagehammer : parfois un marteau à tête chercheuse, suivi d'un marteau fantôme ; Rem's Revenge : revient après quatre ennemis.
+- [ ] Roxcalibur (monde Hardmode) : trois éclats vers le haut ; clic droit en l'air = plongeon, rebond et onde de choc (toutes les 15 s).
+- [ ] Seeking Scorcher : passe d'un ennemi à l'autre ; Stellar Contempt : pluie de Lunar Flares ; Terratomere : quatre rayons, soin au contact.
+- [ ] Triactis : le marteau traverse tout et explose sur chaque ennemi ; True Caustic Edge : rayon qui rebondit.
+- [ ] Urchin Mace : tourner deux secondes puis lâcher = tourbillon vers le curseur ; Sulphurous Grabber : anneaux de sept bulles.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

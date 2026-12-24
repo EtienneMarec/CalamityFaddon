@@ -2,7 +2,7 @@
 {{item infobox
 | type = Weapon
 | damagetype = Melee
-| tooltip = Wielded by the most powerful fighter.<br/>Summons blood explosions and lowers enemy defense on hit
+| tooltip = {{mode|Wielded by the most powerful fighter.<br/>Summons blood explosions and lowers enemy defense on hit|<br/>Summons blood explosions and inflicts Wither on hit<br/>'A deadly morning star befitting its demonic owner'}}
 | damage = {{mode|375|188}}
 | use = 15
 | knockback = 10
@@ -36,6 +36,9 @@ The '''Rem's Revenge''' is a craftable Godseeker Mode [[flail]]. It throws out a
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The weapon references the character Rem from ''[[wikipedia:Re:Zero − Starting Life in Another World|Re:Zero]]''.

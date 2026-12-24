@@ -10,7 +10,7 @@
 | use = 24
 | auto = yes
 | knockback = 77
-| tooltip = Lowers enemy defense to 0 when they are struck<br/>Yeets enemies across space and time<br/>7
+| tooltip = {{mode|Lowers enemy defense to 0 when they are struck<br/>Yeets enemies across space and time<br/>7|<br/>An unfathomably heavy blade that rips through enemies using its sheer mass<br/>Provides healing over time to you and all nearby allies on hit<br/>Striking low health enemies will launch them with incredible force<br/>Launched enemies are killed instantly on impact with walls and floors<br/>'How are you swinging something that has half the mass of a star?'}}
 | stack =  1
 | hardmode = yes
 | postml = yes
@@ -26,6 +26,7 @@ The '''Grand Dad''' was a Godseeker Mode [[broadsword]] that dropped from the Mo
 Its best [[modifier]] was '''Legendary'''.
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Grand Dad dealt 75% of its original damage on [[Polterghast]] and [[Signus, Envoy of the Devourer]].
 *The Grand Dad's knockback resistance removal could affect enemies that are immune to knockback.
 *The defense and knockback resistance removal did not affect enemies with no contact damage or most event minibosses.

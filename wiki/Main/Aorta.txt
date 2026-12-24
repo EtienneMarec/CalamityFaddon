@@ -7,7 +7,7 @@
 | damage = {{mode|29|31}}
 | reach = 16.25
 | attduration = 5.5 seconds
-| tooltip = Fires homing blood when enemies are near<br/>An exceptionally agile yoyo
+| tooltip = {{mode|Fires homing blood when enemies are near<br/>An exceptionally agile yoyo|<br/>Reach: 20.625 tiles<br/>Speed: 25<br/>Duration: 24 seconds<br/>Fires homing blood when enemies are near}}
 | use = 22
 | auto = yes
 | knockback = 4.25

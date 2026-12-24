@@ -6,7 +6,7 @@
 | use = 29
 | knockback = 5.25
 | stack = 1
-| tooltip = Fires a gel wave that slows down on enemy hits
+| tooltip = {{mode|Fires a gel wave that slows down on enemy hits|<br/>Fires a fast gel wave that speeds up on enemy hits and covers them with [[Slimed]]}}
 | rare = 4
 | debuff = Slime (debuff)
 | debufftip = You are dripping slime
@@ -28,6 +28,9 @@ The '''Gelitic Blade''' is a craftable [[Pre-Hardmode]] [[broadsword]]. When swu
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
 {{Purified Gel}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

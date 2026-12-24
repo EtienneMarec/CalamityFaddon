@@ -8,7 +8,7 @@
 | use = 22
 | stack = 1
 | auto = yes
-| tooltip = Fires feathers when enemies are near<br/>A very agile yoyo
+| tooltip = {{mode|Fires feathers when enemies are near<br/>A very agile yoyo|<br/>Reach: 20.625 tiles<br/>Speed: 32<br/>Duration: 30 seconds<br/>Fires feathers when enemies are near}}
 | rare = 3
 | sell = {{value|0|0|80}}
 | proj = Air Spinner Yoyo.png

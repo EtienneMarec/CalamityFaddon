@@ -8,7 +8,7 @@
 | knockback = 10
 | damagetype = Melee
 | rare = 6
-| tooltip = Throws a heavy, gravity-affected hammer that creates a loud blast of hallowed energy when it hits something<br/>There is a 20 percent chance for the hammer to home in on a target<br/>Homing hammers summon an additional spectral hammer on hit and are guaranteed to land a critical hit
+| tooltip = {{mode|Throws a heavy, gravity-affected hammer that creates a loud blast of hallowed energy when it hits something<br/>There is a 20 percent chance for the hammer to home in on a target<br/>Homing hammers summon an additional spectral hammer on hit and are guaranteed to land a critical hit|<br/>Throws a heavy, gravity-affected hammer that creates a loud blast of hallowed energy when it hits something<br/>After hitting four times, a spectral hammer will be summoned to strike the enemy}}
 | sell = {{value|0|9|60}}
 | velocity = 12
 | stack = 1
@@ -32,6 +32,7 @@ The '''Pwnagehammer''' is a craftable [[Hardmode]] [[melee weapon]]. It throws a
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Despite using a [[Pwnhammer]] in crafting, it cannot be used as a regular hammer.
 *Its high damage may initially make it seem very powerful, but the speed of the weapon is slow to balance it out.
 *When it explodes, it emits a decent area of light, which the homing hammer doubles.

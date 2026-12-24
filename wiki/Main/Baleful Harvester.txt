@@ -8,7 +8,7 @@
 | use = 21
 | velocity = 6
 | knockback = 8.0
-| tooltip = Summons flaming pumpkins and skulls that split into homing fire orbs on enemy hits
+| tooltip = {{mode|Summons flaming pumpkins and skulls that split into homing fire orbs on enemy hits|<br/>A flaming scythe which is rapidly swung around three times in succession<br/>Enemy hits summon flaming skulls that split into homing fire orbs}}
 | auto = yes
 | debuff = On Fire!
 | debuffchance = 100%
@@ -34,6 +34,9 @@ The '''Baleful Harvester''' is a craftable [[Hardmode]] [[broadsword]]. Upon str
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

@@ -10,7 +10,7 @@
 | auto = yes
 | use = 21
 | velocity = 10
-| tooltip = Striking enemies will cause them to explode into holy fire
+| tooltip = {{mode|Striking enemies will cause them to explode into holy fire|<br/>Swings a holy greatsword that can be charged for higher damage<br/>Charged swings create four lingering flares that float around the point of impact<br/>Striking a flare with an uncharged strike will push it around and extend its lifetime<br/>Charged swings can empower flares, turning them into massive fireballs on hit and launching them to your cursor}}
 | hardmode = yes
 | postml = yes
 | proj = Holy Collider Fire.gif
@@ -28,6 +28,7 @@ The '''Holy Collider''' is a Godseeker Mode [[broadsword]] that autoswings. It i
 {{modifier|melee}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *If the sword strikes a large or slow enemy, the spawned flames will often hit the same enemy immediately and deal several times the sword's damage.
 {{-}}
 {{Master Template Weapons

@@ -6,7 +6,7 @@
 | critical = 12%
 | knockback = 7
 | use = 13
-| tooltip = Seems to belong to a certain magical girl. Radiates with intense cosmic energy.<br/>Fire to charge for a powerful rainbow laser<br/>Right click to instead swing the sword and fire rainbow colored waves<br/>The sword is boosted by both melee and ranged damage
+| tooltip = {{mode|Seems to belong to a certain magical girl. Radiates with intense cosmic energy.<br/>Fire to charge for a powerful rainbow laser<br/>Right click to instead swing the sword and fire rainbow colored waves<br/>The sword is boosted by both melee and ranged damage|<br/>Fires several bursts of magic stars as the weapon charges up<br/>After charging up, a massive rainbow laser is unleashed to devastate your foes<br/>This weapon is boosted by both melee and ranged damage<br/>Seems to belong to a certain magical girl. Radiates with intense cosmic energy}}
 | velocity = 14
 | stack = 1
 | auto = yes
@@ -40,6 +40,9 @@ The '''Prismatic Breaker''' is a craftable Godseeker Mode [[broadsword]] and [[r
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

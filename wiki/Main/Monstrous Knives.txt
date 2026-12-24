@@ -7,7 +7,7 @@
 | auto = yes
 | use = 20
 | knockback = 3
-| tooltip = Throws a spread of knives that can heal the user
+| tooltip = {{mode|Throws a spread of knives that can heal the user|<br/>Throws a spread of short-range knives that heal the user}}
 | velocity = 15
 | stack = 1
 | rare = 2
@@ -27,6 +27,9 @@ The '''Monstrous Knives''' is a craftable [[Pre-Hardmode]] [[melee weapon]] that
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes
