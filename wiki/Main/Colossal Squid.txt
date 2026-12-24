@@ -34,7 +34,7 @@
 | Black Ink| 3-5 | 100%
 | The Food Chain| 1 | 15%
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|26-38|31-45}})|50%
-| Ink Bomb|1|10%
+| Ink Bomb|1|{{mode|10%|33.33%}}
 | custom | {{item|Calamari's Lament|note=(After defeating [[Polterghast]])|wrap=y}}|33.33%
 | hardmode = yes
 | postml = yes

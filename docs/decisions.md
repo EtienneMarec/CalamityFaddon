@@ -8434,3 +8434,9 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - Infobulles reprises : Galileo Gladius, Spore Knife, Submarine Shocker, The Oracle, Graydron, The Community. Les touches de la Normality Relocator et du Plagued Fuel
   Pack s'affichent (avant : « [Normality Relocator] » tel quel).
 - **À trancher** : Supreme Healing Potion, la page dit partout « heals 2 health » (250 dans Calamity). Le jeu garde 250 dans les deux modes.
+
+### Butin de Calamity++ affiché sur les pages (24/12)
+
+- 21 pages donnent maintenant, en Calamity++, les chances et quantités du jeu (Ashen Stalactite, oathswords, jellies, Ink Bomb, Shock Grenade, Giant Clam...). Le jeu ne change pas,
+  sauf une chose : en Calamity++, le Martian Engineer lâche la Shock Grenade à 1 % comme les autres Martiens (avant : 20-25 % d'une ancienne page). **[choix]**
+- Pour une arme de boss tirée dans un groupe, la page affiche 25 % / 33,33 %, comme les autres pages d'armes de Calamity, et non la chance réelle du tirage groupé.

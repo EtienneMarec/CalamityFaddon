@@ -14,7 +14,7 @@
 | hardmode = yes
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|2-4|3-6}}) | 50%
 | custom | {{item|Lumenyl|note=(After defeating<br/>[[Calamitas]])|wrap=y}}|50%
-| Ink Bomb|1|{{dv|2.5%|4%}}
+| Ink Bomb|1|{{mode|{{dv|2.5%|4%}}|{{dv|10%|20%}}}}
 | hurt = NPC_Hit_1.wav
 | killed = NPC_Killed_1.wav
 | vulnerable1 = Poison

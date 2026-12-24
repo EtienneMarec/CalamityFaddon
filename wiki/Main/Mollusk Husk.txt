@@ -9,7 +9,7 @@
 }}
 |{{item drops infobox
 | [[Clam]] (in [[Hardmode]]) | 1 | 50%
-| [[Giant Clam]] (in [[Hardmode]]) | 6-11 | 100%
+| [[Giant Clam]] (in [[Hardmode]]) | {{mode|6-11|25-30}} | 100%
 | [[Clamitas]] {{fantag|Calamity: Community Remix}} (in [[Hardmode]]) | 8-15 | 100%
 }}
 }}

@@ -22,7 +22,7 @@
 | element2 = Slash
 }}
 |{{item drops infobox
-| [[Demon]]<br/>[[Voodoo Demon]] | 1 | {{dv|4%|6.67%}}
+| [[Demon]]<br/>[[Voodoo Demon]] | 1 | {{mode|{{dv|4%|6.67%}}|2%, 6.67%<br/><small>(before and after the third boss)</small>}}
 }}
 }}
 The '''Bladecrest Oathsword''' is a [[Pre-Hardmode]] [[broadsword]] dropped by [[Demon]]s and [[Voodoo Demon]]s in [[The Underworld]]. When swung, it fires a scythe projectile that pierces once, emits a faint red light, and inflicts the [[On Fire!]] [[debuff]] on hit.

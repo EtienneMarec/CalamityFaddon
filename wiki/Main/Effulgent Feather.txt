@@ -10,7 +10,7 @@
 | postml = yes
 }}
 |{{item drops infobox
-| [[Tempest Toddler]]| 2-4 | 100%
+| [[Tempest Toddler]]| {{mode|2-4|5-7}} | 100%
 | [[The Dragonfolly]]| {{mode|{{dv|11-17|15-21}}|{{dv|25-30|30-35}}}} | 100%
 }}
 }}

@@ -9,8 +9,8 @@
 | dr = 30%
 | knockback = 100
 | money = {{gc|1}} (pre-[[Hardmode]]) <br/>{{gc|8}} ([[Hardmode]])
-| Navystone|25-35|100%
-| custom| {{item|Mollusk Husk|note=(In [[Hardmode]])|wrap=y}} (6-11)|100%
+| Navystone|{{mode|25-35|30-40}}|100%
+| custom| {{item|Mollusk Husk|note=(In [[Hardmode]])|wrap=y}} ({{mode|6-11|25-30}})|100%
 | custom| {{item|Clam Chowder|note=([[Hardmode]]-only)|wrap=y}} | 50%
 | group|One of the following four items will be dropped if the player is in [[Hardmode]]|4
 | custom| {{item|Poseidon|note=(In [[Hardmode]] only)|wrap=y}}|25%

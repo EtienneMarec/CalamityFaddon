@@ -69,7 +69,7 @@ Mucormycotic =[[File:The Plaguebringer Goliath (Mucormycotic).png|300px]] {{fant
 | Varroa Hack|999 - 3996|{{dv|25%|33.33%}}
 | Romulus|1|{{dv|2%}}
 | Toxic Heart|1|100%
-| The Syringe|15-30|50%
+| The Syringe|{{mode|15-30|1}}|{{mode|50%|{{dv|25%|33.33%}}}}
 | Flask of Plague|5-15|10%
 | Greater Healing Potion|5-15|100%
 | Bad Apple|1|10%

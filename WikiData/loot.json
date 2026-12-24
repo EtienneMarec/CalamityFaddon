@@ -2032,13 +2032,20 @@
      "item": "Rose Stone",
      "min": 1,
      "max": 1,
-     "chance": 0.2
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Hellborn",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Flame-Licked Shell",
@@ -2101,6 +2108,24 @@
      "chance": 1.0,
      "minExpert": 5,
      "maxExpert": 9,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Rose Stone",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Hellborn",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
      "modes": [
       "fandom"
      ]
@@ -3039,7 +3064,10 @@
      "item": "Ink Bomb",
      "min": 1,
      "max": 1,
-     "chance": 0.1
+     "chance": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Calamari's Lament",
@@ -3053,6 +3081,15 @@
       ]
      },
      "conditionText": "After defeating Polterghast"
+    },
+    {
+     "item": "Ink Bomb",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -3695,8 +3732,21 @@
      "item": "Ink Bomb",
      "min": 1,
      "max": 1,
+     "chance": 0.1,
+     "chanceExpert": 0.2,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Ink Bomb",
+     "min": 1,
+     "max": 1,
      "chance": 0.01,
-     "chanceExpert": 0.02
+     "chanceExpert": 0.02,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Cloaking Gland",
@@ -5998,14 +6048,17 @@
    "drops": [
     {
      "item": "Navystone",
-     "min": 25,
-     "max": 35,
-     "chance": 1.0
+     "min": 30,
+     "max": 40,
+     "chance": 1.0,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Mollusk Husk",
-     "min": 6,
-     "max": 11,
+     "min": 25,
+     "max": 30,
      "chance": 1.0,
      "note": "(In Hardmode)",
      "condition": {
@@ -6013,7 +6066,10 @@
        "wall of flesh"
       ]
      },
-     "conditionText": "In Hardmode"
+     "conditionText": "In Hardmode",
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Clam Chowder",
@@ -6113,6 +6169,31 @@
       ]
      },
      "conditionText": "After defeating Desert Scourge"
+    },
+    {
+     "item": "Navystone",
+     "min": 25,
+     "max": 35,
+     "chance": 1.0,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "Mollusk Husk",
+     "min": 6,
+     "max": 11,
+     "chance": 1.0,
+     "note": "(In Hardmode)",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ]
+     },
+     "conditionText": "In Hardmode",
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -6170,8 +6251,21 @@
      "item": "Ink Bomb",
      "min": 1,
      "max": 1,
+     "chance": 0.1,
+     "chanceExpert": 0.2,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Ink Bomb",
+     "min": 1,
+     "max": 1,
      "chance": 0.025,
-     "chanceExpert": 0.04
+     "chanceExpert": 0.04,
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -11243,10 +11337,23 @@
     },
     {
      "item": "Effulgent Feather",
+     "min": 5,
+     "max": 7,
+     "chance": 1.0,
+     "itemPage": "Effulgent Feather.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Effulgent Feather",
      "min": 2,
      "max": 4,
      "chance": 1.0,
-     "itemPage": "Effulgent Feather.txt"
+     "itemPage": "Effulgent Feather.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ]
   },
@@ -12777,9 +12884,13 @@
     },
     {
      "item": "The Syringe",
-     "min": 15,
-     "max": 30,
-     "chance": 0.5
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
     },
     {
      "item": "Flask of Plague",
@@ -12887,6 +12998,15 @@
      "chance": 1.0,
      "minExpert": 13,
      "maxExpert": 17,
+     "modes": [
+      "fandom"
+     ]
+    },
+    {
+     "item": "The Syringe",
+     "min": 15,
+     "max": 30,
+     "chance": 0.5,
      "modes": [
       "fandom"
      ]
@@ -15188,7 +15308,10 @@
      "max": 1,
      "chance": 0.0833,
      "itemPage": "Old Lord Oathsword.txt",
-     "chanceExpert": 0.1429
+     "chanceExpert": 0.1429,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -15387,7 +15510,10 @@
      "max": 1,
      "chance": 0.1,
      "itemPage": "Ashen Stalactite.txt",
-     "chanceExpert": 0.16
+     "chanceExpert": 0.16,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -15482,8 +15608,22 @@
      "item": "Carnage",
      "min": 1,
      "max": 1,
+     "chance": 0.25,
+     "itemPage": "Carnage.txt",
+     "chanceExpert": 0.3333,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Carnage",
+     "min": 1,
+     "max": 1,
      "chance": 0.1,
-     "itemPage": "Carnage.txt"
+     "itemPage": "Carnage.txt",
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Fancy Flesh Skull",
@@ -15541,7 +15681,10 @@
      "max": 1,
      "chance": 0.04,
      "itemPage": "Bladecrest Oathsword.txt",
-     "chanceExpert": 0.0667
+     "chanceExpert": 0.0667,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Demonic Bone Ash",
@@ -15564,7 +15707,10 @@
      "max": 1,
      "chance": 0.04,
      "itemPage": "Bladecrest Oathsword.txt",
-     "chanceExpert": 0.0667
+     "chanceExpert": 0.0667,
+     "modes": [
+      "fandom"
+     ]
     },
     {
      "item": "Demonic Bone Ash",
@@ -15584,9 +15730,22 @@
     {
      "item": "Blighted Gel",
      "min": 15,
+     "max": 21,
+     "chance": 1.0,
+     "itemPage": "Blighted Gel.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Blighted Gel",
+     "min": 15,
      "max": 16,
      "chance": 1.0,
-     "itemPage": "Blighted Gel.txt"
+     "itemPage": "Blighted Gel.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -15598,9 +15757,22 @@
     {
      "item": "Blighted Gel",
      "min": 15,
+     "max": 21,
+     "chance": 1.0,
+     "itemPage": "Blighted Gel.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Blighted Gel",
+     "min": 15,
      "max": 16,
      "chance": 1.0,
-     "itemPage": "Blighted Gel.txt"
+     "itemPage": "Blighted Gel.txt",
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18288,9 +18460,23 @@
      "item": "Mana Jelly",
      "min": 1,
      "max": 1,
+     "chance": 0.1,
+     "itemPage": "Mana Jelly.txt",
+     "chanceExpert": 0.1429,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Mana Jelly",
+     "min": 1,
+     "max": 1,
      "chance": 0.1429,
      "itemPage": "Mana Jelly.txt",
-     "chanceExpert": 0.2
+     "chanceExpert": 0.2,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18681,10 +18867,23 @@
     {
      "item": "Shock Grenade",
      "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
+     "min": 1,
      "max": 4,
      "chance": 0.2,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
+     "chanceExpert": 0.25,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18696,10 +18895,23 @@
     {
      "item": "Shock Grenade",
      "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
+     "min": 1,
      "max": 4,
      "chance": 0.2,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
+     "chanceExpert": 0.25,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18711,10 +18923,23 @@
     {
      "item": "Shock Grenade",
      "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
+     "min": 1,
      "max": 4,
      "chance": 0.2,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
+     "chanceExpert": 0.25,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18726,10 +18951,23 @@
     {
      "item": "Shock Grenade",
      "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
+     "min": 1,
      "max": 4,
      "chance": 0.2,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
+     "chanceExpert": 0.25,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18741,10 +18979,23 @@
     {
      "item": "Shock Grenade",
      "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
+     "min": 1,
      "max": 4,
      "chance": 0.2,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
+     "chanceExpert": 0.25,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18756,10 +19007,23 @@
     {
      "item": "Shock Grenade",
      "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Shock Grenade.txt",
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Shock Grenade",
+     "min": 1,
      "max": 4,
      "chance": 0.2,
      "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
+     "chanceExpert": 0.25,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true
@@ -18938,9 +19202,23 @@
      "item": "Vital Jelly",
      "min": 1,
      "max": 1,
+     "chance": 0.125,
+     "itemPage": "Vital Jelly.txt",
+     "chanceExpert": 0.2,
+     "modes": [
+      "plus"
+     ]
+    },
+    {
+     "item": "Vital Jelly",
+     "min": 1,
+     "max": 1,
      "chance": 0.1429,
      "itemPage": "Vital Jelly.txt",
-     "chanceExpert": 0.2
+     "chanceExpert": 0.2,
+     "modes": [
+      "fandom"
+     ]
     }
    ],
    "itemPagesOnly": true

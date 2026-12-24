@@ -13,7 +13,7 @@
 }}
 |{{item drops infobox
 | [[Clam]]| 8-12 | 100%
-| [[Giant Clam]]| 25-35 | 100%
+| [[Giant Clam]]| {{mode|25-35|30-40}} | 100%
 }}
 }}
 

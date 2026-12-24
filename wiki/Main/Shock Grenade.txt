@@ -28,7 +28,7 @@
 }}
 |{{item drops infobox
 | [[tgc:Martian Officer|Martian Officer]]|{{mode|3-8|1}}|{{mode|{{dv|25%|33.33%}}|8.33%}}
-| [[tgc:Brain Scrambler|Brain Scrambler]]<br/>[[tgc:Gray Grunt|Gray Grunt]]<br/>[[tgc:Gigazapper|Gigazapper]]<br/>[[tgc:Martian Engineer|Martian Engineer]]<br/>[[tgc:Ray Gunner|Ray Gunner]]<br/>[[tgc:Scutlix Gunner|Scutlix Gunner]]|1-4|{{dv|20%|25%}}
+| [[tgc:Brain Scrambler|Brain Scrambler]]<br/>[[tgc:Gray Grunt|Gray Grunt]]<br/>[[tgc:Gigazapper|Gigazapper]]<br/>[[tgc:Martian Engineer|Martian Engineer]]<br/>[[tgc:Ray Gunner|Ray Gunner]]<br/>[[tgc:Scutlix Gunner|Scutlix Gunner]]|{{mode|1-4|1}}|{{mode|{{dv|20%|25%}}|1%}}
 }}
 }}
 

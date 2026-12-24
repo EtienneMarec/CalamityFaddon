@@ -21,11 +21,11 @@
 | projcaption = Brimstone Fireball
 }}
 |{{item drops infobox
-| [[Brimstone Elemental]]|1|20%
+| [[Brimstone Elemental]]|1|{{mode|20%|100%}}
 }}
 }}
 {{summoned|Brimstone Elemental (minion)|name=Brimstone Elemental|type=minion}}
-The '''Rose Stone''' is a [[Hardmode]] [[covering]] that has a 20% chance to be dropped by the [[Brimstone Elemental]]. It summons a friendly Brimstone Elemental to protect you, which attacks nearby enemies by shooting brimstone fireballs or through contact damage.
+The '''Rose Stone''' is a [[Hardmode]] [[covering]] that has a {{mode|20%|100%}} chance to be dropped by the [[Brimstone Elemental]]. It summons a friendly Brimstone Elemental to protect you, which attacks nearby enemies by shooting brimstone fireballs or through contact damage.
 
 == Crafting ==
 === Used in ===

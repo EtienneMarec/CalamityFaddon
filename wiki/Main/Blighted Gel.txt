@@ -7,7 +7,7 @@
 | sell = {{value|0|0|6}}
 }}
 |{{item drops infobox
-| [[Crimulan Blight Slime]]<br/>[[Ebonian Blight Slime]]| 15-16 | 100%
+| [[Crimulan Blight Slime]]<br/>[[Ebonian Blight Slime]]| {{mode|15-16|15-21}} | 100%
 }}
 }}
 

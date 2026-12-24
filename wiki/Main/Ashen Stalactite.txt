@@ -20,7 +20,7 @@
 | element3 = Stab
 }}
 |{{item drops infobox
-| [[Fire Imp]] | 1 | {{dv|10%|16%}}
+| [[Fire Imp]] | 1 | {{mode|{{dv|10%|16%}}|4%, 8.33%<br/><small>(before and after the third boss)</small>}}
 }}
 }}
 

@@ -25,8 +25,8 @@
 | Gehenna|1|100%
 | custom| {{item|Brimrose|note=(After defeating [[Providence, the Profaned Goddess|Providence]])|wrap=y}}|100%
 | Abaddon|1| {{dv|50%|100%}}
-| Rose Stone|1|20%
-| Hellborn|1|10%
+| Rose Stone|1|{{mode|20%|100%}}
+| Hellborn|1|{{mode|10%|{{dv|25%|33.33%}}}}
 | Flame-Licked Shell|1|{{mode|10%|{{dv|10%|100%}}}}
 | Greater Healing Potion|5-15|100%
 | Brimstone Elemental Mask|1|14.29%

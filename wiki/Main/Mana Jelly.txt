@@ -8,7 +8,8 @@
 | stack = 1
 }}
 |{{item drops infobox
-|[[Blue Jellyfish]] <br/> [[Mirage Jelly]]|1|{{dv|14.29%|20%}}
+|[[Blue Jellyfish]]|1|{{mode|{{dv|14.29%|20%}}|{{dv|10%|14.29%}}}}
+|[[Mirage Jelly]]|1|{{dv|14.29%|20%}}
 }}
 }}
 

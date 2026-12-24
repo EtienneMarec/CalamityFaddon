@@ -16,7 +16,7 @@
 | banner = yes
 | money = {{value|0|0|9|0}}
 | Anechoic Coating| 1 | 50%
-| Ink Bomb| 1 | {{dv|1%|2%}}
+| Ink Bomb| 1 | {{mode|{{dv|1%|2%}}|{{dv|10%|20%}}}}
 | hurt = NPC_Hit_33.wav
 | killed = NPC_Killed_28.wav
 | vulnerable1 = Cold

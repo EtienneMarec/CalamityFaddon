@@ -22,7 +22,7 @@
 | element2 = Dark
 }}
 |{{item drops infobox
-| [[Cuttlefish]]<br/>[[Giant Squid]]<br/>[[Colossal Squid]]|1|{{dv|1%|2%}}<br/>{{dv|2.5%|4%}}<br/>10%
+| [[Cuttlefish]]<br/>[[Giant Squid]]<br/>[[Colossal Squid]]|1|{{mode|{{dv|1%|2%}}|{{dv|10%|20%}}}}<br/>{{mode|{{dv|2.5%|4%}}|{{dv|10%|20%}}}}<br/>{{mode|10%|33.33%}}
 }}
 }}
 

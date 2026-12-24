@@ -12,7 +12,7 @@
 | buffduration = 30 Minutes
 }}
 |{{item drops infobox
-| [[The Plaguebringer Goliath]]|15 - 30|50%
+| [[The Plaguebringer Goliath]]|{{mode|15 - 30|1}}|{{mode|50%|{{dv|25%|33.33%}}}}
 }}
 }}
 
