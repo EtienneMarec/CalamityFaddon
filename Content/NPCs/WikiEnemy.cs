@@ -23,6 +23,8 @@ namespace CalamityFandom.Content.NPCs
     [Autoload(false)]
     public class WikiEnemy : ModNPC
     {
+        public record ContactDebuff(string Name, int Ticks, float Chance);
+
         public class Data
         {
             public string Name { get; set; }
@@ -40,8 +42,7 @@ namespace CalamityFandom.Content.NPCs
             public int Defense { get; set; }
             public float KnockBackResist { get; set; }
             public int Money { get; set; }
-            public string Debuff { get; set; }
-            public int DebuffSeconds { get; set; }
+            public List<ContactDebuff> Debuffs { get; set; } = new();
             public List<string> Zones { get; set; } = new();
             public bool Hardmode { get; set; }
             public bool Postml { get; set; }
@@ -54,7 +55,6 @@ namespace CalamityFandom.Content.NPCs
         }
 
         private readonly Data data;
-        private int debuffType = -1;
 
         public WikiEnemy(Data data) => this.data = data;
 
@@ -240,12 +240,11 @@ namespace CalamityFandom.Content.NPCs
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo)
         {
             // R.OST only inflicts it with its critical hits (WikiEnemyAttacks)
-            if (data.DebuffSeconds <= 0 || string.IsNullOrEmpty(data.Debuff) || data.Name == "ROST")
+            if (data.Name == "ROST")
                 return;
-            if (debuffType < 0)
-                debuffType = FindBuff(data.Debuff);
-            if (debuffType > 0)
-                target.AddBuff(debuffType, data.DebuffSeconds * 60);
+            foreach (ContactDebuff debuff in data.Debuffs)
+                if (FindBuff(debuff.Name) is > 0 and var type && Main.rand.NextFloat(100f) < debuff.Chance)
+                    target.AddBuff(type, debuff.Ticks);
         }
 
         private static readonly Dictionary<string, int> buffsByName = new();

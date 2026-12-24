@@ -6931,6 +6931,22 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - Quatre images écartées à tort comme « illustrations » sont reprises : The Enforcer (tous les modes), Cosmic Immaterializer, Dragon's
   Breath et The Maelstrom (Full Fandom) ; et trois qui manquaient en Full Fandom : Aqueous Hunter Drone, Vigorous Candle, Weightless Candle.
 
+### Debuffs des ennemis au contact : pages contre jeu (24/12)
+
+- **[choix]** En Full Fandom, 56 ennemis et boss de Calamity infligent au contact les debuffs de leur page (table `NPCS` de
+  `tools/gen_debuffs.py` → section `npcs` de `WikiData/debuffs.json`, appliquée par `Common/Legacy/FullFandomDebuffs.cs`). Calamity++ ne change pas.
+- **Règle** : les infobox ne donnent presque jamais de durée, c'est donc celle de Calamity 2.0.1.005 qui sert. Un debuff ajouté depuis et inconnu de
+  la page disparaît (Broken Armor de la Mantis Shrimp, Brain Rot du Hive Mind, Heavy Bleeding et Feral Bite de l'Old Duke...).
+- Durées sans source, choisies : Glacial State de la Cryon 1 s (la page : 33 % de chance), Feral Bite du Reaper Shark 5 s, Weak du Calamity Eye 2 s,
+  Wet du Cnidrion 3 s, Brimstone Flames du Brimling 2 s, Hemorrhaging du Great Sand Shark 3 s, Electrified du Magnificent Lightning Avian 3 s.
+- Bleeding de l'Aquatic Aberration et de l'Oarfish : celui de Terraria (il agit sur les joueurs), 4 s comme en 2022.
+- Non repris, car ils viennent d'un projectile ou d'une aura et non du contact : Eidolist, Flak Crab, Providence, Shockstorm Shuttle, Radiator,
+  Glacial State de Cryogen (Ice Bomb), Abyssal Flames de Supreme Calamitas (déjà sur ses projectiles).
+- **Ennemis générés depuis les pages** (`tools/gen_enemies.py`, `Content/NPCs/WikiEnemy.cs`), tous les modes : tous les debuffs de l'infobox sont
+  infligés (seul le premier l'était), avec leur chance (ignorée jusqu'ici) et leur durée exacte (2,5 s était arrondi à 2 s). Une chance ou une durée
+  notée pour un projectile (« 25% (glacier) ») ne compte pas pour le contact.
+- **[choix]** Suivi à la lettre malgré sa dureté : Blockhound, Glacial State 20 s ; Exoquartz, Vaporfied 1 heure.
+
 ### Debuffs des armes : pages contre jeu (24/12)
 
 - **[choix]** En Full Fandom, les armes de Calamity infligent les debuffs de leur page : 453 projectiles et 28 lames, 445 debuffs rendus, 336

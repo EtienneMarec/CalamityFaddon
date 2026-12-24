@@ -112,12 +112,23 @@ def money_copper(raw):
     return int(total)
 
 
-def seconds(raw):
-    m = re.search(r"([\d.]+)\s*(second|s\b|minute)", clean_text(raw or "").lower())
-    if not m:
-        return 0
-    v = float(m.group(1))
-    return int(v * 60 if m.group(2).startswith("minute") else v)
+def ticks(raw):
+    """Durée en images ; s'il y en a plusieurs, celle du contact, puis celle qui n'a pas de précision."""
+    parts = [clean_text(p).lower() for p in re.split(r"<br ?/?>", raw or "")]
+    parts.sort(key=lambda p: 0 if "contact" in p else 2 if "(" in p else 1)
+    m = re.search(r"([\d.]+)\s*(second|s\b|minute|hour)", parts[0])
+    return int(float(m.group(1)) * {"m": 3600, "h": 216000}.get(m.group(2)[0], 60)) if m else 0
+
+
+def debuffs(f):
+    """Debuffs du contact : nom, durée, chance. Une chance avec une précision (« 25% (glacier) ») est celle d'un projectile."""
+    out = []
+    for n in ("", "2", "3", "4"):
+        name, chance = clean_text(f.get("debuff" + n) or "").replace("(debuff)", "").strip(), f.get("debuffchance" + n) or "100%"
+        time = ticks(f.get("duration" + n))
+        if name and time and ("(" not in chance or "contact" in chance.lower()):
+            out.append({"name": name, "ticks": time, "chance": round(first_number(chance) or 100, 2)})
+    return out
 
 
 def convert(src, dest):
@@ -176,8 +187,7 @@ def main():
             "defense": int(first_number(f.get("defense")) or 0),
             "knockBackResist": round(1.0 - resist, 3),
             "money": money_copper(f.get("money")),
-            "debuff": clean_text(f.get("debuff") or "").replace("(debuff)", "").strip(),
-            "debuffSeconds": seconds(f.get("duration")),
+            "debuffs": debuffs(f),
             "zones": zones_of(f.get("environment") or ""),
             "hardmode": (f.get("hardmode") or "").strip().lower() == "yes",
             "postml": (f.get("postml") or "").strip().lower() == "yes",

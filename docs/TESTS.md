@@ -3523,6 +3523,14 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Mirror Blade : plus de Crush Depth.
 - [ ] Phototerminator, Prism Destroyer, Endentant Bow, Elemental Eruption : pas d'erreur, les ennemis brûlent (deux modes).
 
+## 305. Debuffs des ennemis au contact
+
+Se laisser toucher par chaque ennemi et regarder les icônes de debuff.
+
+- [ ] Full Fandom, `/wikispawn Stormlion`, `Viperfish`, `Cryon` : Electrified ; Crush Depth ; Frostburn (et parfois Glacial State).
+- [ ] Full Fandom, `/wikispawn Mantis Shrimp`, `Aero Slime` : plus aucun debuff.
+- [ ] Deux modes, `/wikispawn Boar Cat`, `Frost Hog`, `Glitch` : Feral Bite et Poisoned ; Frostburn et Frozen ; Vaporfied (et parfois Cursed).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

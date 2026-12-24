@@ -4583,5 +4583,356 @@
         "Plague": 240
       }
     }
+  },
+  "npcs": {
+    "AeroSlime": {
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "AquaticAberration": {
+      "add": {
+        "Bleeding": 240
+      }
+    },
+    "Aries": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "AstralProbe": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "AstralSlime": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "AstralachneaGround": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "AstralachneaWall": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "AstrumAureus": {
+      "add": {
+        "AstralInfectionDebuff": 480
+      }
+    },
+    "AstrumDeusHead": {
+      "add": {
+        "AstralInfectionDebuff": 480
+      }
+    },
+    "AureusSpawn": {
+      "add": {
+        "AstralInfectionDebuff": 180
+      }
+    },
+    "AuroraSpirit": {
+      "add": {
+        "Frostburn": 90
+      }
+    },
+    "BobbitWormHead": {
+      "add": {
+        "CrushDepth": 300
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "Brimling": {
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "CalamitasClone": {
+      "add": {
+        "BrimstoneFlames": 300
+      }
+    },
+    "CalamityEye": {
+      "add": {
+        "Weak": 120
+      }
+    },
+    "CloudElemental": {
+      "add": {
+        "Electrified": 180
+      },
+      "remove": [
+        "WindChilled"
+      ]
+    },
+    "Cnidrion": {
+      "add": {
+        "Wet": 180
+      }
+    },
+    "ColossalSquid": {
+      "add": {
+        "CrushDepth": 300
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "CorruptSlimeSpawn": {
+      "add": {
+        "Weak": 90
+      }
+    },
+    "CrimsonSlimeSpawn": {
+      "add": {
+        "Darkness": 90
+      }
+    },
+    "CryoSlime": {
+      "add": {
+        "Frostburn": 120
+      }
+    },
+    "Cryogen": {
+      "add": {
+        "Frostburn": 240,
+        "Chilled": 120
+      },
+      "remove": [
+        "VulnerabilityHex"
+      ]
+    },
+    "Cryon": {
+      "add": {
+        "Frostburn": 120,
+        "GlacialState": {
+          "time": 60,
+          "chance": 3
+        }
+      },
+      "remove": [
+        "Chilled"
+      ]
+    },
+    "Cuttlefish": {
+      "add": {
+        "Darkness": 120
+      }
+    },
+    "DespairStone": {
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "DevourerofGodsHead": {
+      "add": {
+        "GodSlayerInferno": 300,
+        "WhisperingDeath": 600
+      }
+    },
+    "Dragonfolly": {
+      "add": {
+        "Electrified": 180
+      },
+      "remove": [
+        "VermillionFlux"
+      ]
+    },
+    "EarthElemental": {
+      "add": {
+        "ArmorCrunch": 180
+      }
+    },
+    "EidolonWyrmHead": {
+      "add": {
+        "CrushDepth": 300
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "FusionFeeder": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "GiantSquid": {
+      "add": {
+        "Darkness": 180
+      }
+    },
+    "GreatSandShark": {
+      "add": {
+        "Hemorrhaging": 180
+      },
+      "remove": [
+        "HeavyBleeding"
+      ]
+    },
+    "Hadarian": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "HeatSpirit": {
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "HiveMind": {
+      "remove": [
+        "BrainRot"
+      ]
+    },
+    "IceClasper": {
+      "add": {
+        "Frostburn": 180
+      }
+    },
+    "LuminousCorvina": {
+      "add": {
+        "CrushDepth": 180
+      },
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "Mantis": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "MantisShrimp": {
+      "remove": [
+        "BrokenArmor"
+      ]
+    },
+    "MorayEel": {
+      "add": {
+        "Venom": 90
+      }
+    },
+    "Nova": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "OarfishHead": {
+      "add": {
+        "CrushDepth": 90,
+        "Bleeding": 240
+      }
+    },
+    "OldDuke": {
+      "add": {
+        "Irradiated": 480
+      },
+      "remove": [
+        "HeavyBleeding",
+        "Rabies"
+      ]
+    },
+    "OverloadedSoldier": {
+      "add": {
+        "WarCleave": 120,
+        "ArmorCrunch": 120
+      }
+    },
+    "PlaguebringerGoliath": {
+      "add": {
+        "Plague": 480
+      },
+      "remove": [
+        "SulphuricPoisoning",
+        "Poisoned",
+        "Venom"
+      ]
+    },
+    "ReaperShark": {
+      "add": {
+        "CrushDepth": 300,
+        "Rabies": 300
+      },
+      "remove": [
+        "HadopelagicPressure"
+      ]
+    },
+    "ScryllarRage": {
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "SightseerCollider": {
+      "add": {
+        "AstralInfectionDebuff": 60
+      }
+    },
+    "SightseerSpitter": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "SoulSlurper": {
+      "add": {
+        "BrimstoneFlames": 120
+      }
+    },
+    "StellarCulex": {
+      "add": {
+        "AstralInfectionDebuff": 120
+      }
+    },
+    "Stormlion": {
+      "add": {
+        "Electrified": 120
+      },
+      "remove": [
+        "StaticDischarge"
+      ]
+    },
+    "Sunskater": {
+      "add": {
+        "HolyFlames": 120
+      },
+      "remove": [
+        "OnFire",
+        "OnFire3",
+        "CursedInferno",
+        "Frostburn",
+        "Frostburn2",
+        "Burning",
+        "ShadowFlame",
+        "Daybreak",
+        "BrimstoneFlames",
+        "GodSlayerInferno",
+        "Dragonfire",
+        "VulnerabilityHex",
+        "HolyInferno"
+      ]
+    },
+    "SupremeCalamitas": {
+      "add": {
+        "VulnerabilityHex": 600
+      }
+    },
+    "Viperfish": {
+      "add": {
+        "CrushDepth": 120
+      },
+      "remove": [
+        "RiptideDebuff"
+      ]
+    },
+    "Yharon": {
+      "add": {
+        "Dragonfire": 240
+      }
+    }
   }
 }

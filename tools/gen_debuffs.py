@@ -89,6 +89,39 @@ SWAP.update({q: {"AstralInfectionDebuff": "AncientAstralBlight"} for q in ("Regu
 DROP = {"HolyFlame": ["Dragonfire"]}
 VERBOSE = "-v" in sys.argv
 
+# Contact des ennemis de Calamity : (debuffs infligés, debuffs d'aujourd'hui retirés). Écrit à la main depuis les pages (les infobox ne donnent
+# pas de durée et mêlent contact et projectiles) et 2.0.1.005 ; seuls les ennemis dont le contact a changé y sont.
+ASTRAL = "AstralInfectionDebuff"
+NPCS = {
+    **{n: ({ASTRAL: 120}, []) for n in ("Aries", "AstralSlime", "AstralProbe", "AstralachneaGround", "AstralachneaWall", "FusionFeeder", "Hadarian",
+                                       "Mantis", "Nova", "StellarCulex", "SightseerSpitter")},
+    "SightseerCollider": ({ASTRAL: 60}, []), "AureusSpawn": ({ASTRAL: 180}, []),
+    "AstrumAureus": ({ASTRAL: 480}, []), "AstrumDeusHead": ({ASTRAL: 480}, []),
+    "AeroSlime": ({}, ["WindChilled"]), "CloudElemental": ({"Electrified": 180}, ["WindChilled"]),
+    "AquaticAberration": ({"Bleeding": 240}, []), "MantisShrimp": ({}, ["BrokenArmor"]),
+    "AuroraSpirit": ({"Frostburn": 90}, []), "CryoSlime": ({"Frostburn": 120}, []), "IceClasper": ({"Frostburn": 180}, []),
+    "Cryon": ({"Frostburn": 120, "GlacialState": {"time": 60, "chance": 3}}, ["Chilled"]),
+    "Cryogen": ({"Frostburn": 240, "Chilled": 120}, ["VulnerabilityHex"]),
+    "BobbitWormHead": ({"CrushDepth": 300}, ["HadopelagicPressure"]), "ColossalSquid": ({"CrushDepth": 300}, ["HadopelagicPressure"]),
+    "EidolonWyrmHead": ({"CrushDepth": 300}, ["HadopelagicPressure"]),
+    "ReaperShark": ({"CrushDepth": 300, "Rabies": 300}, ["HadopelagicPressure"]),
+    "LuminousCorvina": ({"CrushDepth": 180}, ["RiptideDebuff"]), "Viperfish": ({"CrushDepth": 120}, ["RiptideDebuff"]),
+    "OarfishHead": ({"CrushDepth": 90, "Bleeding": 240}, []), "MorayEel": ({"Venom": 90}, []),
+    "Cuttlefish": ({"Darkness": 120}, []), "GiantSquid": ({"Darkness": 180}, []),
+    "Brimling": ({"BrimstoneFlames": 120}, []), "HeatSpirit": ({"BrimstoneFlames": 120}, []), "SoulSlurper": ({"BrimstoneFlames": 120}, []),
+    "DespairStone": ({"BrimstoneFlames": 120}, []), "ScryllarRage": ({"BrimstoneFlames": 120}, []), "CalamitasClone": ({"BrimstoneFlames": 300}, []),
+    "CalamityEye": ({"Weak": 120}, []), "Cnidrion": ({"Wet": 180}, []),
+    "CorruptSlimeSpawn": ({"Weak": 90}, []), "CrimsonSlimeSpawn": ({"Darkness": 90}, []),
+    "EarthElemental": ({"ArmorCrunch": 180}, []), "OverloadedSoldier": ({"WarCleave": 120, "ArmorCrunch": 120}, []),
+    "GreatSandShark": ({"Hemorrhaging": 180}, ["HeavyBleeding"]), "Stormlion": ({"Electrified": 120}, ["StaticDischarge"]),
+    "Sunskater": ({"HolyFlames": 120}, "OnFire OnFire3 CursedInferno Frostburn Frostburn2 Burning ShadowFlame Daybreak BrimstoneFlames GodSlayerInferno Dragonfire "
+                                       "VulnerabilityHex HolyInferno".split()),
+    "HiveMind": ({}, ["BrainRot"]), "Dragonfolly": ({"Electrified": 180}, ["VermillionFlux"]), "Yharon": ({"Dragonfire": 240}, []),
+    "PlaguebringerGoliath": ({"Plague": 480}, ["SulphuricPoisoning", "Poisoned", "Venom"]),
+    "OldDuke": ({"Irradiated": 480}, ["HeavyBleeding", "Rabies"]), "SupremeCalamitas": ({"VulnerabilityHex": 600}, []),
+    "DevourerofGodsHead": ({"GodSlayerInferno": 300, "WhisperingDeath": 600}, []),
+}
+
 
 def git(*args):
     return subprocess.run(["git", "-C", CALAMITY, *args], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
@@ -253,18 +286,19 @@ def main():
             if remove:
                 entry["remove"] = remove
             result[kind][q] = entry
+    result["npcs"] = {n: {k: v for k, v in (("add", add), ("remove", remove)) if v} for n, (add, remove) in sorted(NPCS.items())}
     for kind in MANUAL:
         for q in MANUAL[kind]:
             if q not in new:
                 left.append(f"{q} : absent de Calamity")
     if VERBOSE:
         for kind, entries in result.items():
-            for q, e in entries.items():
+            for q, e in entries.items() if kind != "npcs" else []:
                 print(f"{q} ({', '.join(e['pages'][:3])}) + {e.get('add', '')} - {e.get('remove', '')} | 2022 {buffs(old[q][1]) if q in old else 'x'} | now {buffs(new[q][1])}")
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"{len(result['projectiles'])} projectiles, {len(result['items'])} lames ; {sum(len(e.get('add', {})) for k in result.values() for e in k.values())} "
+    print(f"{len(result['projectiles'])} projectiles, {len(result['items'])} lames, {len(result['npcs'])} ennemis ; {sum(len(e.get('add', {})) for k in result.values() for e in k.values())} "
           f"debuffs rendus, {sum(len(e.get('remove', [])) for k in result.values() for e in k.values())} retirés")
     for line in left:
         print("À la main :", line)

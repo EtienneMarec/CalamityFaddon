@@ -51,7 +51,9 @@ namespace CalamityFandom.Common.Debug
 
         private static void PlayerBuff(On_Player.orig_AddBuff orig, Player self, int type, int timeToAdd, bool quiet, bool foodHack)
         {
-            Record(onPlayer, type, timeToAdd);
+            int kept = type;
+            if (Legacy.FullFandomDebuffs.Kept(ref kept))
+                Record(onPlayer, kept, timeToAdd);
             orig(self, type, timeToAdd, quiet, foodHack);
         }
 
@@ -102,7 +104,8 @@ namespace CalamityFandom.Common.Debug
                         npc.Center = start;
                         Player player = Main.player[Main.myPlayer] = new Player { whoAmI = Main.myPlayer, active = true, Center = start };
                         player.statLife = player.statLifeMax2 = 500;
-                        NPCLoader.OnHitPlayer(npc, player, new Player.HurtInfo { Damage = 50, SourceDamage = 50, DamageSource = PlayerDeathReason.ByNPC(0) });
+                        for (int i = 0; i < 40; i++) // some are only inflicted by chance
+                            NPCLoader.OnHitPlayer(npc, player, new Player.HurtInfo { Damage = 50, SourceDamage = 50, DamageSource = PlayerDeathReason.ByNPC(0) });
                     }
                     catch (Exception e)
                     {

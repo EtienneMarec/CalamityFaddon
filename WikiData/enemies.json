@@ -21,8 +21,7 @@
    "defense": 25,
    "knockBackResist": 0.0,
    "money": 4000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": false,
@@ -53,8 +52,13 @@
    "defense": 12,
    "knockBackResist": 0.0,
    "money": 400,
-   "debuff": "Plague",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Plague",
+     "ticks": 150,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "dungeon"
    ],
@@ -82,8 +86,7 @@
    "defense": 5,
    "knockBackResist": 0.4,
    "money": 500,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "astral"
    ],
@@ -116,8 +119,7 @@
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 2000000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "surface"
    ],
@@ -150,8 +152,7 @@
    "defense": 60,
    "knockBackResist": 0.0,
    "money": 0,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "cavern"
    ],
@@ -184,8 +185,7 @@
    "defense": 5,
    "knockBackResist": 0.25,
    "money": 2000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -216,8 +216,7 @@
    "defense": 25,
    "knockBackResist": 0.0,
    "money": 10000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "abyss"
    ],
@@ -250,8 +249,13 @@
    "defense": 8,
    "knockBackResist": 0.6,
    "money": 200,
-   "debuff": "Weak",
-   "debuffSeconds": 3,
+   "debuffs": [
+    {
+     "name": "Weak",
+     "ticks": 180,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "surface"
    ],
@@ -284,8 +288,18 @@
    "defense": 4,
    "knockBackResist": 0.3,
    "money": 200,
-   "debuff": "Sunscreamed",
-   "debuffSeconds": 20,
+   "debuffs": [
+    {
+     "name": "Sunscreamed",
+     "ticks": 1200,
+     "chance": 100.0
+    },
+    {
+     "name": "Glacial State",
+     "ticks": 1200,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -316,8 +330,7 @@
    "defense": 20,
    "knockBackResist": 0.0,
    "money": 62300,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": false,
@@ -348,8 +361,18 @@
    "defense": 8,
    "knockBackResist": 0.9,
    "money": 8500,
-   "debuff": "Feral Bite",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Feral Bite",
+     "ticks": 120,
+     "chance": 100.0
+    },
+    {
+     "name": "Poisoned",
+     "ticks": 30,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "jungle"
    ],
@@ -377,8 +400,7 @@
    "defense": 25,
    "knockBackResist": 0.0,
    "money": 4000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": false,
@@ -409,8 +431,18 @@
    "defense": 45,
    "knockBackResist": 0.0,
    "money": 1000000,
-   "debuff": "Crush Depth",
-   "debuffSeconds": 5,
+   "debuffs": [
+    {
+     "name": "Crush Depth",
+     "ticks": 300,
+     "chance": 100.0
+    },
+    {
+     "name": "Brimstone Flames",
+     "ticks": 150,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": true,
    "postml": false,
@@ -436,8 +468,7 @@
    "defense": 0,
    "knockBackResist": 0.0,
    "money": 4500000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -468,8 +499,13 @@
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 100,
-   "debuff": "Holy Flames",
-   "debuffSeconds": 5,
+   "debuffs": [
+    {
+     "name": "Holy Flames",
+     "ticks": 300,
+     "chance": 33.33
+    }
+   ],
    "zones": [
     "hallow"
    ],
@@ -502,8 +538,7 @@
    "defense": 12,
    "knockBackResist": 0.25,
    "money": 35000,
-   "debuff": "On Fire!",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "frozenhell"
    ],
@@ -536,8 +571,7 @@
    "defense": 20,
    "knockBackResist": 0.0,
    "money": 2000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "cavern"
    ],
@@ -565,8 +599,7 @@
    "defense": 35,
    "knockBackResist": 0.0,
    "money": 305000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": false,
@@ -597,8 +630,7 @@
    "defense": 10,
    "knockBackResist": 0.3,
    "money": 54000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -624,8 +656,7 @@
    "defense": 0,
    "knockBackResist": 0.0,
    "money": 12000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -656,8 +687,13 @@
    "defense": 37,
    "knockBackResist": 0.0,
    "money": 10000,
-   "debuff": "Moon Burnt",
-   "debuffSeconds": 3,
+   "debuffs": [
+    {
+     "name": "Moon Burnt",
+     "ticks": 180,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -688,8 +724,7 @@
    "defense": 25,
    "knockBackResist": 0.3,
    "money": 54000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -715,8 +750,7 @@
    "defense": 20,
    "knockBackResist": 0.0,
    "money": 15000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "space"
    ],
@@ -749,8 +783,7 @@
    "defense": 6,
    "knockBackResist": 0.0,
    "money": 6532,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -776,8 +809,13 @@
    "defense": 55,
    "knockBackResist": 0.0,
    "money": 5000,
-   "debuff": "Holy Flames",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Holy Flames",
+     "ticks": 120,
+     "chance": 50.0
+    }
+   ],
    "zones": [
     "hallow"
    ],
@@ -810,8 +848,13 @@
    "defense": 40,
    "knockBackResist": 0.2,
    "money": 52000,
-   "debuff": "Blackout",
-   "debuffSeconds": 10,
+   "debuffs": [
+    {
+     "name": "Blackout",
+     "ticks": 600,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -842,8 +885,7 @@
    "defense": 40,
    "knockBackResist": 0.0,
    "money": 15300000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -874,8 +916,7 @@
    "defense": 60,
    "knockBackResist": 0.88,
    "money": 0,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -906,8 +947,7 @@
    "defense": 40,
    "knockBackResist": 0.15,
    "money": 15300000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -938,8 +978,7 @@
    "defense": 100,
    "knockBackResist": 0.0,
    "money": 0,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -965,8 +1004,7 @@
    "defense": 65,
    "knockBackResist": 1.0,
    "money": 0,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -997,8 +1035,7 @@
    "defense": 40,
    "knockBackResist": 0.0,
    "money": 15300000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1029,8 +1066,7 @@
    "defense": 50,
    "knockBackResist": 0.6,
    "money": 15300000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1056,8 +1092,13 @@
    "defense": 110,
    "knockBackResist": 0.0,
    "money": 50000000,
-   "debuff": "Vaporfied",
-   "debuffSeconds": 0,
+   "debuffs": [
+    {
+     "name": "Vaporfied",
+     "ticks": 216000,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -1088,8 +1129,13 @@
    "defense": 4,
    "knockBackResist": 0.0,
    "money": 100,
-   "debuff": "Sulphuric Poisoning",
-   "debuffSeconds": 3,
+   "debuffs": [
+    {
+     "name": "Sulphuric Poisoning",
+     "ticks": 180,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "sulphur"
    ],
@@ -1122,8 +1168,7 @@
    "defense": 16,
    "knockBackResist": 0.0,
    "money": 500,
-   "debuff": "",
-   "debuffSeconds": 2,
+   "debuffs": [],
    "zones": [
     "surface"
    ],
@@ -1156,8 +1201,13 @@
    "defense": 16,
    "knockBackResist": 0.0,
    "money": 500,
-   "debuff": "Weak",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Weak",
+     "ticks": 120,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "jungle"
    ],
@@ -1190,8 +1240,13 @@
    "defense": 26,
    "knockBackResist": 0.2,
    "money": 100,
-   "debuff": "Frostburn",
-   "debuffSeconds": 8,
+   "debuffs": [
+    {
+     "name": "Frostburn",
+     "ticks": 480,
+     "chance": 50.0
+    }
+   ],
    "zones": [
     "frozenhell"
    ],
@@ -1224,8 +1279,18 @@
    "defense": 8,
    "knockBackResist": 0.9,
    "money": 8500,
-   "debuff": "Frostburn",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Frostburn",
+     "ticks": 120,
+     "chance": 100.0
+    },
+    {
+     "name": "Frozen",
+     "ticks": 30,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "snow"
    ],
@@ -1258,8 +1323,13 @@
    "defense": 40,
    "knockBackResist": 0.25,
    "money": 200,
-   "debuff": "Frostburn",
-   "debuffSeconds": 12,
+   "debuffs": [
+    {
+     "name": "Frostburn",
+     "ticks": 720,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "frozenhell"
    ],
@@ -1292,8 +1362,7 @@
    "defense": 30,
    "knockBackResist": 0.1,
    "money": 37500,
-   "debuff": "Frozen",
-   "debuffSeconds": 10,
+   "debuffs": [],
    "zones": [
     "frozenhell"
    ],
@@ -1326,8 +1395,18 @@
    "defense": 30,
    "knockBackResist": 0.0,
    "money": 150000,
-   "debuff": "Cursed",
-   "debuffSeconds": 25,
+   "debuffs": [
+    {
+     "name": "Cursed",
+     "ticks": 1500,
+     "chance": 25.0
+    },
+    {
+     "name": "Vaporfied",
+     "ticks": 300,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1353,8 +1432,7 @@
    "defense": 0,
    "knockBackResist": 0.95,
    "money": 0,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -1385,8 +1463,7 @@
    "defense": 4,
    "knockBackResist": 0.6,
    "money": 1000000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": false,
@@ -1417,8 +1494,7 @@
    "defense": 35,
    "knockBackResist": 1.0,
    "money": 200000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -1449,8 +1525,7 @@
    "defense": 23,
    "knockBackResist": 0.25,
    "money": 1000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "dungeon"
    ],
@@ -1483,8 +1558,7 @@
    "defense": 60,
    "knockBackResist": 0.0,
    "money": 10500,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "cavern"
    ],
@@ -1517,8 +1591,7 @@
    "defense": 0,
    "knockBackResist": 0.2,
    "money": 100,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "underground"
    ],
@@ -1551,8 +1624,13 @@
    "defense": 15,
    "knockBackResist": 0.0,
    "money": 500,
-   "debuff": "Electrified",
-   "debuffSeconds": 5,
+   "debuffs": [
+    {
+     "name": "Electrified",
+     "ticks": 300,
+     "chance": 66.67
+    }
+   ],
    "zones": [
     "space"
    ],
@@ -1575,8 +1653,7 @@
    "defense": 0,
    "knockBackResist": 1.0,
    "money": 0,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1602,8 +1679,13 @@
    "defense": 6,
    "knockBackResist": 0.0,
    "money": 5000,
-   "debuff": "Moon Burnt",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Moon Burnt",
+     "ticks": 120,
+     "chance": 50.0
+    }
+   ],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1629,8 +1711,7 @@
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 2,
-   "debuff": "Creative Shock",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "cavern"
    ],
@@ -1663,8 +1744,13 @@
    "defense": 9,
    "knockBackResist": 0.0,
    "money": 600,
-   "debuff": "Bleeding",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Bleeding",
+     "ticks": 120,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "ocean"
    ],
@@ -1697,8 +1783,13 @@
    "defense": 20,
    "knockBackResist": 0.8,
    "money": 1000,
-   "debuff": "Vulnerability Hex",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Vulnerability Hex",
+     "ticks": 120,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "snow"
    ],
@@ -1731,8 +1822,13 @@
    "defense": 150,
    "knockBackResist": 0.0,
    "money": 12050000,
-   "debuff": "Vaporfied",
-   "debuffSeconds": 7,
+   "debuffs": [
+    {
+     "name": "Vaporfied",
+     "ticks": 420,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": true,
    "postml": true,
@@ -1763,8 +1859,13 @@
    "defense": 28,
    "knockBackResist": 0.0,
    "money": 100,
-   "debuff": "Weak Petrification",
-   "debuffSeconds": 25,
+   "debuffs": [
+    {
+     "name": "Weak Petrification",
+     "ticks": 1500,
+     "chance": 100.0
+    }
+   ],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1785,8 +1886,13 @@
    "defense": 0,
    "knockBackResist": 1.0,
    "money": 0,
-   "debuff": "Dazed",
-   "debuffSeconds": 1,
+   "debuffs": [
+    {
+     "name": "Dazed",
+     "ticks": 60,
+     "chance": 10.0
+    }
+   ],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1817,8 +1923,7 @@
    "defense": 15,
    "knockBackResist": 0.5,
    "money": 66600,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -1849,8 +1954,7 @@
    "defense": 30,
    "knockBackResist": 0.2,
    "money": 1500,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "desert"
    ],
@@ -1883,8 +1987,7 @@
    "defense": 80,
    "knockBackResist": 0.0,
    "money": 10000000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "cavern"
    ],
@@ -1917,8 +2020,7 @@
    "defense": 40,
    "knockBackResist": 0.0,
    "money": 50000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "space"
    ],
@@ -1951,8 +2053,13 @@
    "defense": 8,
    "knockBackResist": 0.0,
    "money": 200,
-   "debuff": "Acid Venom",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Acid Venom",
+     "ticks": 150,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "sulphur"
    ],
@@ -1985,8 +2092,7 @@
    "defense": 60,
    "knockBackResist": 0.0,
    "money": 5000000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "cavern"
    ],
@@ -2019,8 +2125,13 @@
    "defense": 10,
    "knockBackResist": 0.65,
    "money": 500,
-   "debuff": "Holy Flames",
-   "debuffSeconds": 2,
+   "debuffs": [
+    {
+     "name": "Holy Flames",
+     "ticks": 120,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "underground"
    ],
@@ -2048,8 +2159,7 @@
    "defense": 12,
    "knockBackResist": 0.0,
    "money": 1050000,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [],
    "hardmode": false,
    "postml": false,
@@ -2075,8 +2185,18 @@
    "defense": 100,
    "knockBackResist": 0.0,
    "money": 220000,
-   "debuff": "Scorinfestation",
-   "debuffSeconds": 180,
+   "debuffs": [
+    {
+     "name": "Scorinfestation",
+     "ticks": 10800,
+     "chance": 100.0
+    },
+    {
+     "name": "Crush Depth",
+     "ticks": 1320,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "abyss"
    ],
@@ -2109,8 +2229,13 @@
    "defense": 18,
    "knockBackResist": 0.0,
    "money": 100,
-   "debuff": "Vulnerability Hex",
-   "debuffSeconds": 3,
+   "debuffs": [
+    {
+     "name": "Vulnerability Hex",
+     "ticks": 180,
+     "chance": 100.0
+    }
+   ],
    "zones": [
     "crags"
    ],
@@ -2143,8 +2268,7 @@
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 5050,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "underground"
    ],
@@ -2177,8 +2301,7 @@
    "defense": 2,
    "knockBackResist": 0.0,
    "money": 30,
-   "debuff": "",
-   "debuffSeconds": 0,
+   "debuffs": [],
    "zones": [
     "surface"
    ],
