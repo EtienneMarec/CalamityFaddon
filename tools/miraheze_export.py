@@ -110,6 +110,22 @@ def near_redirects(out):
     return len(added)
 
 
+def official_names(out):
+    """Nom de Calamity d'un objet ou d'un PNJ que le Fandom a renommé (Radiance = Astral Arcanum) : redirection vers sa page, sans quoi un
+    joueur qui le cherche ne trouve rien. Un titre qui existe déjà, à la casse près, n'est jamais remplacé."""
+    taken = {t.lower() for t in out}
+    n = 0
+    for p in json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8")).values():
+        for name in p.get("renamed_from") or []:
+            if "{" in name or name.lower() in taken or p["title"] not in out:
+                continue
+            m = REDIRECT.match(out[p["title"]])
+            out[name] = f"#REDIRECT [[{norm(m.group(1)) if m else p['title']}]]"
+            taken.add(name.lower())
+            n += 1
+    return n
+
+
 def load_pages():
     index = json.load(open(os.path.join(WIKI, "index.json"), encoding="utf-8"))
     data = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
@@ -543,6 +559,7 @@ def build():
         elif not src.startswith("_") and page not in out and dst not in files and not dst.startswith("tgc:"):
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
+    print(f"Noms de Calamity des objets renommés par le Fandom (redirections) : {official_names(out)}")
     print(f"Noms de Terraria cités sans page (redirections vers son wiki) : {vanilla_redirects(out)}")
     print(f"Pages de catégories utilisées sans page (tools/miraheze/wanted_categories.json) : {category_stubs(out)}")
     print(f"Ensembles « X coverings » (vandalisme de « armor ») : {coverings_redirects(out, files)}")

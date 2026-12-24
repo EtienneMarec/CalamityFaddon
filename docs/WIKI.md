@@ -146,6 +146,8 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   pointillé, couleur distincte de l'orange des liens normaux (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
   du contenu à faire (catégorie « Faddon: partly done »). Pour une partie de texte qui n'est pas un lien :
   `{{Todo|...}}` (à écrire dans `wiki/`).
+- **Noms de Calamity** (24/12) : un objet que le Fandom a renommé se trouve aussi sous son nom officiel (Radiance -> Astral Arcanum),
+  117 redirections faites à l'export (`official_names`, d'après `renamed_from` de `data/wiki_index.json`).
 - **Réparations faites à l'export** (07/12, `wiki/` inchangé) : doubles redirections pointées vers la cible finale ;
   pages vides `X/dpl.default` pour les modèles de lignes DPL (sinon lien rouge dans le tableau pour une page sans
   l'infobox lue) ; image d'un objet du mod sans image sur le Fandom = sa texture dans `Content/` (nom de l'objet si le
