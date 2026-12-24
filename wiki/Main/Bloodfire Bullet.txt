@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Accelerates your life regeneration on hit<br/>Deals bonus damage based on your current life regeneration
+| tooltip = {{mode|Accelerates your life regeneration on hit<br/>Deals bonus damage based on your current life regeneration|<br/>Passes through tiles and accelerates your natural life regen on hit based on how powerful the hit was<br/>Deals bonus damage based on your current natural life regen<br/>This damage caps at 1.1x}}
 | damage = {{mode|26|17}}
 | damagetype = ranged
 | stack = 9999
@@ -24,6 +24,7 @@
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Bloodfire Bullets increase the player's <code>lifeRegenTime</code> variable by 2 frames per enemy hit.
 **The variable represents the number of frames since the last time the player has been hit, with a maximum of 3600 frames, or 60 seconds. The higher the number, the higher the regeneration. An exact formula of the regeneration rate which depends on this variable can be found [[tgc:Health regeneration|here]].
 *The amount of damage boosted by the Bloodfire Bullet is equal to <code>(1 + 0.1 * lifeRegen) * lifeRegenTime / 100</code>

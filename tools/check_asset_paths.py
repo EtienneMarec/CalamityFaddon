@@ -1,6 +1,7 @@
 """Check the sound and picture paths written in the C# code: a missing sound makes the game stop on an error in play.
 
 Looks at every literal "CalamityMod/...", "CalamityFandom/..." and "Terraria/Images|Sounds/..." of Common/ and Content/, and at the
+paths of Mod.Assets.Request (our mod: a port of Calamity code often forgets to change them), and at the
 Calamity files in OtherMods/CalamityModPublic (same version as the mod). Paths built at run time are skipped.
 
 Usage: python tools/check_asset_paths.py
@@ -14,6 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOLDERS = {"CalamityMod": os.path.join(ROOT, "OtherMods", "CalamityModPublic"), "CalamityFandom": ROOT}
 EXTENSIONS = (".png", ".rawimg", ".ogg", ".wav", ".mp3", ".xnb", ".fx", ".fxc")
 LITERAL = re.compile(r'(\$?)"((?:CalamityMod|CalamityFandom)/[^"\r\n]+)"(\s*\+)?')
+OWN = re.compile(r'(?<!\w)(?:Mod\.)?Assets\.Request<\w+>\(\s*"([^"\r\n]+)"\s*[,)]')
 
 
 def exists(path):
@@ -45,6 +47,10 @@ def main():
                             count += 1
                             if not exists(literal) and not variants(literal):
                                 missing.append(f"{os.path.relpath(path, ROOT)}:{number}: {literal}")
+                        for literal in OWN.findall(line.split("///")[0]):
+                            count += 1
+                            if not exists("CalamityFandom/" + literal):
+                                missing.append(f"{os.path.relpath(path, ROOT)}:{number}: Mod.Assets {literal}")
     print(f"{count} paths checked, {len(missing)} missing")
     print("\n".join(missing))
     return 1 if missing else 0

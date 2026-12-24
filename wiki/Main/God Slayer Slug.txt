@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Heavy ammunition with unlimited piercing that tears through spacetime<br/>After a slug lands a hit, if it strikes a wall or runs out of targets to pierce,<br/>it warps backwards through space and supercharges, exploding on impact
+| tooltip = {{mode|Heavy ammunition with unlimited piercing that tears through spacetime<br/>After a slug lands a hit, if it strikes a wall or runs out of targets to pierce,<br/>it warps backwards through space and supercharges, exploding on impact|<br/>Heavy ammunition with unlimited piercing that tears through spacetime<br/>Slugs that strike a target will warp back and supercharge, shattering on hit}}
 | damagetype = ranged
 | damage = {{mode|28|18}}
 | knockback = 3
@@ -25,6 +25,9 @@
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 ==Trivia==
 *A slug is a type of shotgun ammunition that, when fired, shoots one bullet rather than a large spread of bullets.
 {{-}}

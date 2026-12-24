@@ -123,6 +123,9 @@ PAGES = [
     # Draedon's Arsenal : font déjà ce que dit la page
     "Galvanizing Glaive", "Hydraulic Volt Crasher", "Mounted Scanner", "Pulse Dragon", "Pulse Turret Remote",
     "System Bane", "Wave Pounder",
+    # munitions (Common/Legacy/FullFandomAmmo.cs)
+    "Bloodfire Arrow", "Bloodfire Bullet", "Elysian Arrow", "Flash Round", "God Slayer Slug", "Holy Fire Bullet",
+    "Hyperius Bullet", "Icicle Arrow", "Vanquisher Arrow",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

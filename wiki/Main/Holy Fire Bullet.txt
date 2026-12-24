@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Explosive holy bullets
+| tooltip = {{mode|Explosive holy bullets|<br/>Profaned bullets that deal 1.15x damage and explode on impact<br/>The explosion is larger and the bullet deals increased damage if impact occurs immediately after firing<br/>The extra damage bonus caps at 1.15x}}
 | damage = {{mode|22|19}}
 | damagetype = ranged
 | stack = 9999
@@ -30,6 +30,9 @@
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Consumables
 |show-main = yes
 |show-ammo = yes

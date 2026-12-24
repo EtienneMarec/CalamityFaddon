@@ -7,7 +7,7 @@
 | stack = 9999
 | knockback = 3.5
 | rare = 12
-| tooltip = Heals you a small amount on enemy hits
+| tooltip = {{mode|Heals you a small amount on enemy hits|<br/>High-velocity arrows with a blood soaked tip<br/>Firing these arrows will drain your health and boost the arrow damage by 20%<br/>Accelerates your natural life regen and heals you on hit}}
 | debuff = Brimstone Flames
 | debuffchance = 100%
 | debuffduration = 3 seconds
@@ -24,6 +24,9 @@
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
 {{Bloodstone}}
+== Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Consumables
 |show-main = yes
 |show-ammo = yes

@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Your enemies might have a bad time<br/>Spawns additional bullets on enemy hits
+| tooltip = {{mode|Your enemies might have a bad time<br/>Spawns additional bullets on enemy hits|<br/>Dazzling multicolor bullets that split into swirling lights on impact<br/>Damage that would be dealt from the bullets is instead stored on the target<br/>As more damage is stored, it will begin to overflow, slowly releasing and damaging the enemy<br/>Attacks from sources other than Hyperius Bullets will release some of the charge<br/>Releasing charge in this way is 20% more efficient}}
 | damage = {{mode|18|12}}
 | damagetype = ranged
 | stack = 9999
@@ -20,6 +20,9 @@
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The name of this bullet is most likely a reference to the boss enemy in ''[[wikipedia:Borderlands 2|Borderlands 2]]'', named [http://borderlands.fandom.com/wiki/Hyperius_the_Invincible_(enemy) Hyperius the Invincible]. The effect of the bullet is also a reference to the [http://borderlands.fandom.com/wiki/Conference_Call Conference Call] weapon, found in Borderlands 2. Both Hyperius and the Conference Call are affiliated with the manufacturer [http://borderlands.fandom.com/wiki/Hyperion Hyperion].

@@ -6947,6 +6947,20 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
   En Calamity++, la courbe de Calamity (100 % à l'arrêt, 146,5 % à 360°/s) est maintenant écrite sur la page.
 - Laissé : l'Hydraulic Volt Crasher n'électrise que 3 ennemis voisins à la fois (la page : tous ceux à portée).
 
+### Munitions de 2022 en Full Fandom (24/12)
+
+- **[choix]** Neuf munitions se comportent de nouveau comme sur leur page (`Common/Legacy/FullFandomAmmo.cs`, projectiles repris de Calamity
+  2.0.1.005 dans `Content/Legacy/Projectiles/Ranged/LegacyAmmo1224.cs`) : Bloodfire Arrow et Bullet, Elysian Arrow, Flash Round, God Slayer Slug,
+  Holy Fire Bullet, Hyperius Bullet, Icicle Arrow, Vanquisher Arrow. Calamity++ garde celles de Calamity.
+- **La page passe avant le code de 2022** (valeur du code entre parenthèses) :
+  - Bloodfire Bullet : bonus fixe (1 + 0,1 × régénération) × temps sans coup / 100 (0,05), et rien si la régénération est négative ;
+  - Icicle Arrow : éclats à 60 % des dégâts (33 %), aussi pour ceux de l'Eternal Blizzard qui tire la même flèche ;
+  - Vanquisher Arrow : 1,5 s de vol et un seul clone à 0,75 s (0,75 s de vol, clones au départ et au milieu).
+- Même flèche, deux pages : 3 s de debuff tirée comme munition, durée de l'arc pour l'Arterial Assault (6 s) et l'Eternal Blizzard (5 s).
+- **[technique]** Le clone de la Vanquisher Arrow ne fait jamais de critique (page : dégâts sans classe).
+- Laissé : « la Vanquisher Arrow frappe deux fois en fin de vie » (ni le code de 2022 ni celui d'avant ne le font clairement) ; la Flash Round
+  éclate à l'impact ou en fin de vol, comme en 2022 (la page : « après une courte distance », sans chiffre).
+
 ### Debuffs des ennemis au contact : pages contre jeu (24/12)
 
 - **[choix]** En Full Fandom, 56 ennemis et boss de Calamity infligent au contact les debuffs de leur page (table `NPCS` de

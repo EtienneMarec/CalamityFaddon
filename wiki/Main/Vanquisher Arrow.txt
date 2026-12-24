@@ -4,7 +4,7 @@
 | damagetype = Ranged
 | knockback = 3.5
 | stack = 9999
-| tooltip = Pierces through tiles<br/>Spawns extra homing arrows as it travels
+| tooltip = {{mode|Pierces through tiles<br/>Spawns extra homing arrows as it travels|<br/>Pierces through tiles and homes in on enemies<br/>Tears a rift in space on enemy hits}}
 | consumable = True
 | rare = 14
 | sell = {{value|0|0|0|28}}
@@ -25,6 +25,7 @@
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Cloned Vanquisher Arrows deal typeless damage. Therefore, they cannot inflict critical hits and are unaffected by [[Rage Meter|Rage]] or [[Adrenaline]].
 
 {{Cosmilite}}

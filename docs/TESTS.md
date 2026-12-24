@@ -3545,6 +3545,19 @@ Les armes de la seconde ligne doivent d'abord être chargées à la Charging Sta
 - [ ] Plasma Caster : grosse explosion verte, clic droit trois fois plus rapide ; Pulse Pistol et Rifle : le tir rebondit d'un ennemi à l'autre.
 - [ ] Snake Eyes : la sentinelle tourne en carré autour de l'ennemi en tirant des lasers.
 
+## 307. Munitions (Full Fandom)
+
+`/wikigive Bloodfire Arrow, Elysian Arrow, Icicle Arrow, Vanquisher Arrow, Gold Bow`
+`/wikigive Bloodfire Bullet, Flash Round, God Slayer Slug, Holy Fire Bullet, Hyperius Bullet, Handgun`
+
+- [ ] Bloodfire Arrow : ne coûte plus de vie, rend 1 PV environ une fois sur trois.
+- [ ] Elysian Arrow : une météorite tombe du ciel à chaque impact ; Icicle Arrow : vole droit et se brise en trois éclats.
+- [ ] Vanquisher Arrow : traverse les blocs, un clone qui cherche les ennemis apparaît à mi-parcours.
+- [ ] Bloodfire Bullet : plus on est resté longtemps sans être touché, plus elle fait mal.
+- [ ] Flash Round : grand éclair blanc, ennemis confus ; Holy Fire Bullet : petite explosion à chaque impact.
+- [ ] God Slayer Slug : après avoir touché, revient en bleu de derrière le joueur vers le curseur et explose.
+- [ ] Hyperius Bullet : une seconde balle arrive du côté de l'écran et traverse l'ennemi.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

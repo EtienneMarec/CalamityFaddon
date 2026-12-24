@@ -8780,6 +8780,18 @@ Projectiles: {
 	LegacyPlasmaCasterShot.DisplayName: Plasma Bolt
 	LegacyStratusSphereProj.DisplayName: Stratus Sphere
 	LegacyCrescent.DisplayName: Crescent Cutter
+	LegacyBloodfireBulletProj.DisplayName: Bloodfire Bullet
+	LegacyElysianArrowProj.DisplayName: Elysian Arrow
+	LegacySkyFlareFriendly.DisplayName: Elysian Meteor
+	LegacyFlashRoundProj.DisplayName: Flash Round
+	LegacyFlash.DisplayName: Flash
+	LegacyGodSlayerSlugProj.DisplayName: God Slayer Slug
+	LegacyHolyFireBulletProj.DisplayName: Holy Fire Bullet
+	LegacyHolyFireBlast.DisplayName: Holy Explosion
+	LegacyHyperiusBulletProj.DisplayName: Hyperius Bullet
+	LegacyHyperiusSplit.DisplayName: Hyperius Bullet
+	LegacyVanquisherArrowMain.DisplayName: Vanquisher Arrow
+	LegacyVanquisherArrowSplit.DisplayName: Vanquisher Arrow
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb

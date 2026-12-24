@@ -4,7 +4,7 @@
 | damagetype = Ranged
 | knockback = 2.5
 | stack = 9999
-| tooltip = Shatters into shards on impact
+| tooltip = {{mode|Shatters into shards on impact|<br/>Once shot, arrows quickly freeze into falling icicles<br/>Hitting enemies or tiles before the arrow fully freezes causes it to bounce upwards}}
 | consumable = True
 | rare = 6
 | buy = {{value|0|0|0|80}}
@@ -25,6 +25,7 @@
 The [[Eternal Blizzard]] also fires Icicle Arrows in addition to [[Wooden Arrow]]s.
 
 == Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The ice shards will deal 40% less damage to everything. The damage penalty takes the bow's base damage into account.
 {{-}}
 {{Master Template Consumables

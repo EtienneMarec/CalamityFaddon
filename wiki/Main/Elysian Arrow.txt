@@ -4,7 +4,7 @@
 | damagetype = Ranged
 | knockback = 3
 | stack = 9999
-| tooltip = Summons meteors from the sky on death
+| tooltip = {{mode|Summons meteors from the sky on death|<br/>On impact, summons purifying light from above and below at the nearest enemy<br/>Purifying light ignores 15 points of enemy Defense}}
 | consumable = True
 | rare = 11
 | sell = {{value|0|0|4}}
@@ -26,6 +26,9 @@
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Consumables
 |show-main = yes
 |show-ammo = yes

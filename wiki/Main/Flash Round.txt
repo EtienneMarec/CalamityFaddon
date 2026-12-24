@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| tooltip = Gives off a concussive blast that confuses enemies in a large area for a short time
+| tooltip = {{mode|Gives off a concussive blast that confuses enemies in a large area for a short time|<br/>A ricocheting bullet that deals more damage with each bounce<br/>The damage bonus is 1.13x or +2 flat damage per bounce, depending on which is stronger}}
 | damage = 7
 | damagetype = ranged
 | stack = 9999
@@ -24,6 +24,9 @@
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the ammunition works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Consumables
 |show-main=yes
 |show-ammo=yes

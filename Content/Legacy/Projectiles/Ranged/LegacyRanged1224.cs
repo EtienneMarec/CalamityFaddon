@@ -736,9 +736,11 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             }
         }
 
+        protected virtual int FlamesTime => 360;
+
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 360);
+            target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), FlamesTime);
 
             if (!target.canGhostHeal || Main.player[Projectile.owner].moonLeech)
                 return;
@@ -2297,7 +2299,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
                 {
                     float SpeedX = -Projectile.velocity.X * Main.rand.Next(40, 70) * 0.01f + Main.rand.Next(-20, 21) * 0.4f;
                     float SpeedY = -Projectile.velocity.Y * Main.rand.Next(40, 70) * 0.01f + Main.rand.Next(-20, 21) * 0.4f;
-                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center.X + SpeedX, Projectile.Center.Y + SpeedY, SpeedX, SpeedY, ProjectileID.CrystalShard, Projectile.damage / 3, 0f, Projectile.owner);
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center.X + SpeedX, Projectile.Center.Y + SpeedY, SpeedX, SpeedY, ProjectileID.CrystalShard, (int)(Projectile.damage * 0.6f), 0f, Projectile.owner);
                 }
             }
         }
