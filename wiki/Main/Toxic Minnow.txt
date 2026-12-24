@@ -16,7 +16,7 @@
 | immune4 = Kami Flu
 | vulnerable1 = Machine
 | banner = yes
-| money = {{value|0|0|0|1}}
+| money = {{mode|{{value|0|0|0|1}}|{{value|0|0|4}}}}
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|2-3|4-6}}) | 50%
 | hurt = NPC_Hit_1.wav
 | killed = NPC_Killed_1.wav

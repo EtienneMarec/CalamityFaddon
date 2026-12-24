@@ -13,7 +13,7 @@
 | immune3 = Confused
 | immune4 = Pearl Aura
 | immune5 = Poisoned
-| money = {{pc|25}}
+| money = {{mode|{{pc|25}}|{{value|0|50}}}}
 | Stardust|{{mode|{{dv|55-95|65-105}}|{{dv|50-80|60-90}}}}|100%
 | Fallen Star|{{dv|25-40|30-50}}|100%
 | Solar Fragment|{{dv|16-24|20-32}}|100%

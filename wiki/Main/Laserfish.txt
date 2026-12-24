@@ -10,7 +10,7 @@
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{sc|20}}
+| money = {{mode|{{sc|20}}|{{value|0|0|10}}}}
 | custom | {{item|Lumenyl|note=(After defeating [[Calamitas]])|wrap=y}}|50%
 | hurt = NPC_Hit_51.wav
 | killed = NPC_Killed_26.wav

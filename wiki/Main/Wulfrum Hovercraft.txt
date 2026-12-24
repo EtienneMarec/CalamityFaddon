@@ -11,7 +11,7 @@ Supercharged=[[File:Wulfrum Hovercraft (Supercharged).png]]
 | damage = {{dv|15|30}}
 | defense = 4
 | knockback = 90%
-| money = {{value|0|0|1|50}}
+| money = {{mode|{{value|0|0|1|50}}|{{value|0|0|1}}}}
 | Wulfrum Bar | 2-3 | 100%
 | custom | {{item|Energy Core|note=(While supercharged)|wrap=y}} | 100%
 | Wulfrum Battery | 1 | 7%

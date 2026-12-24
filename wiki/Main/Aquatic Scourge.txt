@@ -29,7 +29,7 @@
 | custom| {{item|Aquatic Scourge (Lore)|note=(Always on first kill)|wrap=y}}|100%
 | custom| {{item|Sulphur Sea (Lore)|note=(Always on first kill)|wrap=y}}|100%
 | listexclude = yes
-| money = {{gc|15}}
+| money = {{mode|{{gc|15}}|{{value|0|12}}}}
 | image2 = Aquatic Scourge map.png
 | image2caption = Map Icon
 | boxwidth = 29em

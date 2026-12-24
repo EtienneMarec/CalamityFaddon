@@ -42,7 +42,7 @@ Night Form=[[File:Providence, the Profaned Goddess (night).png|300px]]
 | resistant1 = Holy
 | resistant2 = Fire
 | resistant3 = Dark
-| money = {{pc|3}}
+| money = {{mode|{{pc|3}}|{{value|1|50}}}}
 | custom| {{item|Rune of Kos|note=(Always on first kill)|wrap=y}}|100%
 | Unholy Essence|{{mode|{{dv|20-30|25-35}}|{{dv|30-40|40-50}}}}|100%
 |group|At least one of the following 7/9 {{fantag}} weapons will always drop:|9

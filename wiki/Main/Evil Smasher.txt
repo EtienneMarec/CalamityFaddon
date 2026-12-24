@@ -19,6 +19,9 @@
 
 In Calamity++, it is charged like a heavy hammer: the longer the charge, the greater the damage and the explosion on tiles. Hitting an enemy makes it take more damage for a while, and improves the life regeneration and movement of the player.
 
+== Notes ==
+*In Calamity++, as in the Calamity Mod, its damage benefits from the bonuses of every class.
+
 == Trivia ==
 *This weapon is a reference to the [https://borderlands.fandom.com/wiki/Evil_Smasher weapon of the same name] from ''[[wikipedia:Borderlands 2|Borderlands 2]]''.
 *It was formerly the [[rare variant]] of the [[Ancient Crusher]].

@@ -12,7 +12,7 @@
 | duration =  4 seconds
 | debuffchance = 100%
 | knockback = 100
-| money = {{gc|15}}
+| money = {{mode|{{gc|15}}|{{value|0|5}}}}
 |group|At least one of the following 6 weapons will always drop:|6
 | Duststorm in a Bottle|1|{{dv|25%|33.33%}}
 | Sand Sharknado Staff|1|{{dv|25%|33.33%}}

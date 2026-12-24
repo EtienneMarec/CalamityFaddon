@@ -106,6 +106,9 @@
   "CalamityFandom/HamPie": {
    "stack": 1
   },
+  "CalamityFandom/HeavenPiercer": {
+   "useTime": 3
+  },
   "CalamityFandom/HemorrRang": {
    "auto": true
   },
@@ -209,7 +212,8 @@
    "stack": 1
   },
   "CalamityFandom/SupremeOnyxDrill": {
-   "tileBoost": 20
+   "tileBoost": 20,
+   "useTime": 2
   },
   "CalamityFandom/Tenebris": {
    "minPick": 200
@@ -238,6 +242,9 @@
   "CalamityFandom/WarArrow": {
    "stack": 1,
    "consumable": false
+  },
+  "CalamityFandom/Waraxe": {
+   "useTime": 22
   },
   "CalamityFandom/Windslasher": {
    "tileBoost": 1
@@ -275,6 +282,9 @@
    "healMana": 200,
    "buffTime": 21600
   },
+  "CalamityMod/AxeofPurity": {
+   "useTime": 15
+  },
   "CalamityMod/BloodwormItem": {
    "bait": 2200,
    "stack": 20
@@ -288,8 +298,14 @@
   "CalamityMod/CeaselessHungerPotion": {
    "buffTime": 600
   },
+  "CalamityMod/CrystylCrusher": {
+   "useTime": 2
+  },
   "CalamityMod/DeliciousMeat": {
    "stack": 999
+  },
+  "CalamityMod/DepthCrusher": {
+   "useTime": 22
   },
   "CalamityMod/FaultLine": {
    "reach": 26.25,
@@ -300,6 +316,12 @@
   },
   "CalamityMod/FlowersOfMortality": {
    "auto": true
+  },
+  "CalamityMod/Gelpick": {
+   "useTime": 10
+  },
+  "CalamityMod/MarniteObliterator": {
+   "useTime": 6
   },
   "CalamityMod/MartianDistressRemote": {
    "stack": 1
@@ -331,8 +353,14 @@
    "reach": 21.875,
    "spin": 8.0
   },
+  "CalamityMod/SkyfringePickaxe": {
+   "useTime": 9
+  },
   "CalamityMod/SoaringPotion": {
    "buffTime": 21600
+  },
+  "CalamityMod/Spadefish": {
+   "useTime": 10
   },
   "CalamityMod/StormRuler": {
    "auto": false
@@ -355,6 +383,9 @@
   "CalamityMod/WulfrumDiggingTurtle": {
    "research": 1
   },
+  "CalamityMod/WulfrumDrill": {
+   "useTime": 8
+  },
   "CalamityMod/YinYo": {
    "reach": 21.875,
    "spin": 7.0
@@ -367,6 +398,9 @@
   }
  },
  "npcs": {
+  "CalamityFandom/Acidsighter": {
+   "coins": 200000
+  },
   "CalamityFandom/AquaticParasite": {
    "immune": [
     "Kami Flu"
@@ -426,6 +460,12 @@
     "Venom"
    ]
   },
+  "CalamityFandom/BronzeSerpentHead": {
+   "coins": 200000
+  },
+  "CalamityFandom/Carcinogen": {
+   "coins": 200000
+  },
   "CalamityFandom/CharmGar": {
    "dr": 0.25,
    "immune": [
@@ -449,12 +489,18 @@
     "Poisoned"
    ]
   },
+  "CalamityFandom/Clamitas": {
+   "coins": 250000
+  },
   "CalamityFandom/ClockworkBat": {
    "immune": [
     "Brimstone Flames",
     "Kami Flu",
     "On Fire"
    ]
+  },
+  "CalamityFandom/CosmicGuardianHead": {
+   "coins": 255000
   },
   "CalamityFandom/CosmiliteSlime": {
    "immune": [
@@ -478,6 +524,9 @@
     "Kami Flu"
    ]
   },
+  "CalamityFandom/Cumulomenace": {
+   "coins": 80000
+  },
   "CalamityFandom/CyberDraedon": {
    "dr": 0.1
   },
@@ -497,6 +546,9 @@
    "immune": [
     "Pearl Aura"
    ]
+  },
+  "CalamityFandom/DevilofVehemence": {
+   "coins": 2022222
   },
   "CalamityFandom/DivinerValkyrie": {
    "dr": 0.1
@@ -557,6 +609,9 @@
    "immune": [
     "Kami Flu"
    ]
+  },
+  "CalamityFandom/Exodygen": {
+   "coins": 200407545
   },
   "CalamityFandom/Exoquartz": {
    "dr": 0.15,
@@ -630,7 +685,8 @@
   "CalamityFandom/GrandThunderCnidrion": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 5000
   },
   "CalamityFandom/HeavenlyOgsculite": {
    "dr": 0.3,
@@ -640,15 +696,23 @@
     "Vulnerability Hex"
    ]
   },
+  "CalamityFandom/Hydrogen": {
+   "coins": 200000
+  },
   "CalamityFandom/Hyperfish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 10000
   },
   "CalamityFandom/IlluminalCrystalfish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 10000
+  },
+  "CalamityFandom/Ionogen": {
+   "coins": 200000
   },
   "CalamityFandom/KingOfConstellationsTenryu": {
    "immune": [
@@ -659,7 +723,8 @@
   "CalamityFandom/LavaSquid": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 100500
   },
   "CalamityFandom/LifeSlime": {
    "immune": [
@@ -694,6 +759,9 @@
     "Moon Burnt"
    ]
   },
+  "CalamityFandom/Olistene": {
+   "coins": 250000
+  },
   "CalamityFandom/OnyxKinsman": {
    "dr": 0.9,
    "immune": [
@@ -702,11 +770,26 @@
     "Poisoned"
    ]
   },
+  "CalamityFandom/Oxygen": {
+   "coins": 590000
+  },
+  "CalamityFandom/Pandora": {
+   "coins": 300000
+  },
   "CalamityFandom/Parasea": {
    "immune": [
     "Confused",
     "Kami Flu"
    ]
+  },
+  "CalamityFandom/Pathogen": {
+   "coins": 200000
+  },
+  "CalamityFandom/Phytogen": {
+   "coins": 200000
+  },
+  "CalamityFandom/Polyphemalus": {
+   "coins": 5000000
   },
   "CalamityFandom/PrimalAspid": {
    "dr": 0.15,
@@ -729,6 +812,9 @@
    "immune": [
     "Kami Flu"
    ]
+  },
+  "CalamityFandom/Pyrogen": {
+   "coins": 200000
   },
   "CalamityFandom/RodentTmod": {
    "immune": [
@@ -753,6 +839,9 @@
     "Kami Flu"
    ]
   },
+  "CalamityFandom/Sigmund": {
+   "coins": 350000
+  },
   "CalamityFandom/SilicicSlime": {
    "immune": [
     "Acid Venom",
@@ -762,12 +851,17 @@
   "CalamityFandom/SkyLacian": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 10000
   },
   "CalamityFandom/SkylacDustfish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 10000
+  },
+  "CalamityFandom/SkylineShark": {
+   "coins": 200000
   },
   "CalamityFandom/StiriaticWalkie": {
    "immune": [
@@ -779,7 +873,8 @@
   "CalamityFandom/Stratosoul": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 10000
   },
   "CalamityFandom/SunBat": {
    "immune": [
@@ -798,7 +893,8 @@
     "Celled",
     "Penetrated",
     "Temporal Sadness"
-   ]
+   ],
+   "coins": 14000000
   },
   "CalamityFandom/TheWallofBronze": {
    "immune": [
@@ -821,6 +917,9 @@
     "Moon Burnt"
    ]
   },
+  "CalamityFandom/WulfrumExcavatorHead": {
+   "coins": 100000
+  },
   "CalamityFandom/WulfrumMine": {
    "immune": [
     "Confused",
@@ -833,10 +932,22 @@
     "Poisoned"
    ]
   },
+  "CalamityFandom/XP00Hypnos": {
+   "coins": 14000000
+  },
+  "CalamityFandom/XerocBoss": {
+   "coins": 60407545
+  },
+  "CalamityFandom/Yaldxoroath": {
+   "coins": 100509010
+  },
   "CalamityFandom/YharimWormBody": {
    "immune": [
     "Confused"
    ]
+  },
+  "CalamityFandom/YharimWormHead": {
+   "coins": 90407545
   },
   "CalamityFandom/YharimWormTail": {
    "immune": [
@@ -847,6 +958,7 @@
    "immune": [
     "Kami Flu"
    ],
+   "coins": 100,
    "drAfter": [
     {
      "after": "Polterghast",
@@ -859,12 +971,14 @@
     "Confused",
     "Kami Flu",
     "Poisoned"
-   ]
+   ],
+   "coins": 300
   },
   "CalamityMod/AnthozoanCrab": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 200
   },
   "CalamityMod/AquaticAberration": {
    "immune": [
@@ -884,7 +998,8 @@
   "CalamityMod/AquaticScourgeHead": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 150000
   },
   "CalamityMod/AquaticScourgeTail": {
    "immune": [
@@ -894,34 +1009,40 @@
   "CalamityMod/AquaticUrchin": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/Aries": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 380
   },
   "CalamityMod/AstralProbe": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/AstralSlime": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/AstralachneaGround": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 900
   },
   "CalamityMod/AstralachneaWall": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 900
   },
   "CalamityMod/AstrumAureus": {
    "dr": 0.5,
@@ -939,7 +1060,8 @@
    "immune": [
     "Ancient Astral Blight",
     "Pearl Aura"
-   ]
+   ],
+   "coins": 25000000
   },
   "CalamityMod/AstrumDeusTail": {
    "immune": [
@@ -951,7 +1073,8 @@
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1800
   },
   "CalamityMod/AureusSpawn": {
    "immune": [
@@ -969,7 +1092,8 @@
     "Kami Flu",
     "Pearl Aura",
     "Slow"
-   ]
+   ],
+   "coins": 200
   },
   "CalamityMod/BlindedAngler": {
    "dr": 0.2,
@@ -1009,7 +1133,8 @@
   "CalamityMod/BoxJellyfish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 900
   },
   "CalamityMod/Brimling": {
    "immune": [
@@ -1021,7 +1146,8 @@
    "immune": [
     "Abyssal Flames",
     "Pearl Aura"
-   ]
+   ],
+   "coins": 1100000
   },
   "CalamityMod/CalamitasClone": {
    "dr": 0.15,
@@ -1044,7 +1170,8 @@
   "CalamityMod/ChaoticPuffer": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 5000
   },
   "CalamityMod/Clam": {
    "dr": 0.25,
@@ -1071,26 +1198,30 @@
   "CalamityMod/Crabulon": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 100000
   },
   "CalamityMod/CragmawMire": {
    "immune": [
     "Pearl Aura",
     "Slow"
-   ]
+   ],
+   "coins": 36000
   },
   "CalamityMod/CryoSlime": {
    "immune": [
     "Kami Flu",
     "Poisoned"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/Cryogen": {
    "immune": [
     "Exo Freeze",
     "Glacial State",
     "Pearl Aura"
-   ]
+   ],
+   "coins": 100000
   },
   "CalamityMod/Cryon": {
    "dr": 0.1,
@@ -1098,12 +1229,14 @@
     "Exo Freeze",
     "Glacial State",
     "Kami Flu"
-   ]
+   ],
+   "coins": 800
   },
   "CalamityMod/Cuttlefish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 900
   },
   "CalamityMod/DesertNuisanceBody": {
    "immune": [
@@ -1128,7 +1261,8 @@
   "CalamityMod/DesertScourgeHead": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 300000
   },
   "CalamityMod/DesertScourgeTail": {
    "immune": [
@@ -1145,12 +1279,14 @@
   "CalamityMod/DevilFish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/DevilFishAlt": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/DraconicSwarmer": {
    "immune": [
@@ -1160,7 +1296,8 @@
   "CalamityMod/Dragonfolly": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 300000
   },
   "CalamityMod/EarthElemental": {
    "dr": 0.1,
@@ -1168,6 +1305,9 @@
     "Armor Crunch",
     "Poisoned"
    ]
+  },
+  "CalamityMod/Eidolist": {
+   "coins": 10000
   },
   "CalamityMod/EutrophicRay": {
    "dr": 0.05,
@@ -1184,6 +1324,7 @@
    "immune": [
     "Kami Flu"
    ],
+   "coins": 111,
    "drAfter": [
     {
      "after": "Polterghast",
@@ -1195,19 +1336,22 @@
    "immune": [
     "Crush Depth",
     "Kami Flu"
-   ]
+   ],
+   "coins": 80
   },
   "CalamityMod/FusionFeeder": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 900
   },
   "CalamityMod/GammaSlime": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 600
   },
   "CalamityMod/GhostBell": {
    "immune": [
@@ -1218,20 +1362,24 @@
    "dr": 0.3,
    "immune": [
     "Slow"
-   ]
+   ],
+   "coins": 90000
   },
   "CalamityMod/GiantSquid": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 100500
   },
   "CalamityMod/Gnasher": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1000
   },
   "CalamityMod/GreatSandShark": {
-   "dr": 0.22
+   "dr": 0.22,
+   "coins": 150000
   },
   "CalamityMod/GulperEelBody": {
    "immune": [
@@ -1246,7 +1394,8 @@
   "CalamityMod/GulperEelHead": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 50000
   },
   "CalamityMod/GulperEelTail": {
    "immune": [
@@ -1257,7 +1406,8 @@
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 450
   },
   "CalamityMod/HeatSpirit": {
    "immune": [
@@ -1283,7 +1433,8 @@
     "Exo Freeze",
     "Glacial State",
     "Kami Flu"
-   ]
+   ],
+   "coins": 2500
   },
   "CalamityMod/ImpiousImmolator": {
    "immune": [
@@ -1296,17 +1447,20 @@
     "Abyssal Flames",
     "Kami Flu",
     "Poisoned"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/IrradiatedSlime": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/Laserfish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 2000
   },
   "CalamityMod/LeviathanStart": {
    "immune": [
@@ -1318,13 +1472,15 @@
   "CalamityMod/LuminousCorvina": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/Mantis": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 450
   },
   "CalamityMod/MantisShrimp": {
    "immune": [
@@ -1332,7 +1488,8 @@
    ]
   },
   "CalamityMod/Mauler": {
-   "dr": 0.05
+   "dr": 0.05,
+   "coins": 250000
   },
   "CalamityMod/Melter": {
    "immune": [
@@ -1343,18 +1500,21 @@
   "CalamityMod/MirageJelly": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 850
   },
   "CalamityMod/MorayEel": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1000
   },
   "CalamityMod/Nova": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1100
   },
   "CalamityMod/NuclearTerror": {
    "dr": 0.3
@@ -1372,7 +1532,8 @@
   "CalamityMod/OarfishHead": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 2000
   },
   "CalamityMod/OarfishTail": {
    "immune": [
@@ -1382,7 +1543,8 @@
   "CalamityMod/OldDuke": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 700000
   },
   "CalamityMod/Orthocera": {
    "immune": [
@@ -1409,7 +1571,8 @@
    "immune": [
     "Kami Flu",
     "Poisoned"
-   ]
+   ],
+   "coins": 1000
   },
   "CalamityMod/PerforatorCyst": {
    "immune": [
@@ -1448,13 +1611,15 @@
    "immune": [
     "Kami Flu",
     "Venom"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/PlagueChargerLarge": {
    "immune": [
     "Kami Flu",
     "Venom"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/PlaguebringerGoliath": {
    "immune": [
@@ -1472,7 +1637,8 @@
    "immune": [
     "Kami Flu",
     "Venom"
-   ]
+   ],
+   "coins": 2000
   },
   "CalamityMod/Polterghast": {
    "dr": 0.15,
@@ -1484,7 +1650,8 @@
    "dr": 0.25,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 5500
   },
   "CalamityMod/ProfanedEnergyBody": {
    "dr": 0.1,
@@ -1510,37 +1677,43 @@
     "Embers of Duality",
     "Moon Burnt",
     "Pearl Aura"
-   ]
+   ],
+   "coins": 3000000
   },
   "CalamityMod/Radiator": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1000
   },
   "CalamityMod/RenegadeWarlock": {
    "immune": [
     "Abyssal Flames",
     "Kami Flu"
-   ]
+   ],
+   "coins": 1000
   },
   "CalamityMod/Rimehound": {
    "immune": [
     "Exo Freeze",
     "Glacial State",
     "Kami Flu"
-   ]
+   ],
+   "coins": 300
   },
   "CalamityMod/Rotdog": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 200
   },
   "CalamityMod/ScornEater": {
    "dr": 0.05,
    "immune": [
     "Kami Flu",
     "Moon Burnt"
-   ]
+   ],
+   "coins": 5000
   },
   "CalamityMod/Scryllar": {
    "immune": [
@@ -1596,23 +1769,27 @@
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 600
   },
   "CalamityMod/SightseerSpitter": {
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1000
   },
   "CalamityMod/Signus": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 350000
   },
   "CalamityMod/Skyfin": {
    "immune": [
     "Kami Flu"
    ],
+   "coins": 7300,
    "drAfter": [
     {
      "after": "AquaticScourge",
@@ -1623,7 +1800,8 @@
   "CalamityMod/SlimeGodCore": {
    "immune": [
     "Pearl Aura"
-   ]
+   ],
+   "coins": 120000
   },
   "CalamityMod/SoulSlurper": {
    "dr": 0.15,
@@ -1636,7 +1814,11 @@
    "dr": 0.15,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 700
+  },
+  "CalamityMod/StormWeaverHead": {
+   "coins": 300000
   },
   "CalamityMod/Stormlion": {
    "immune": [
@@ -1647,12 +1829,14 @@
   "CalamityMod/Sulflounder": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/SulphurousSkater": {
    "immune": [
     "Kami Flu"
    ],
+   "coins": 100,
    "drAfter": [
     {
      "after": "Polterghast",
@@ -1663,7 +1847,8 @@
   "CalamityMod/Sunskater": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/SupremeCalamitas": {
    "immune": [
@@ -1671,27 +1856,34 @@
     "Pearl Aura"
    ]
   },
+  "CalamityMod/THELORDE": {
+   "coins": 700000000
+  },
   "CalamityMod/ToxicMinnow": {
    "immune": [
     "Kami Flu",
     "Poisoned"
-   ]
+   ],
+   "coins": 1
   },
   "CalamityMod/Trasher": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 3000
   },
   "CalamityMod/Trilobite": {
    "dr": 0.25,
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 500
   },
   "CalamityMod/Viperfish": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 1500
   },
   "CalamityMod/Viruling": {
    "immune": [
@@ -1709,28 +1901,33 @@
     "Kami Flu",
     "Pearl Aura",
     "Slow"
-   ]
+   ],
+   "coins": 150
   },
   "CalamityMod/WulfrumDrone": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 120
   },
   "CalamityMod/WulfrumGyrator": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 115
   },
   "CalamityMod/WulfrumHovercraft": {
    "immune": [
     "Kami Flu"
-   ]
+   ],
+   "coins": 150
   },
   "CalamityMod/WulfrumRover": {
    "immune": [
     "Confused",
     "Kami Flu"
-   ]
+   ],
+   "coins": 115
   },
   "CalamityMod/Yharon": {
    "immune": [

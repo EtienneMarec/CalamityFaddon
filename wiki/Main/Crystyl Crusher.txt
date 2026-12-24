@@ -11,7 +11,7 @@
 | tooltip = {{mode|Gotta dig faster, gotta go deeper<br/>Right click to swing normally|<br/>Hold Right Click to channel a beam that destroys just about anything<br/>'A primitive weapon from a bygone era...'}}
 | critical = 29%
 | use = 2
-| toolspeed = 2
+| toolspeed = {{mode|2|1}}
 | bonus = +50 range
 | velocity = 14
 | sell = {{value|0|40}}

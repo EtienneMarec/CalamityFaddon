@@ -2,7 +2,7 @@
 | type = Enemy
 | environment = Astral Infection
 | listexclude = yes
-| money = {{value|0|0|9|0}}
+| money = {{mode|{{value|0|0|9|0}}|{{value|0|0|8}}}}
 | Stardust|{{dv|2-3|3-4}}|100%
 | Titan Finger|1|2%
 | custom| {{item|Astralachnea Staff|note=(After defeating [[Astrum Aureus]])|wrap=y}}|14.29%

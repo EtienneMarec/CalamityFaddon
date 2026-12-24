@@ -10,7 +10,7 @@
 | knockback = 100
 | immune1 = Pearl Aura
 | immune2 = Confused
-| money = {{value|0|30}}
+| money = {{mode|{{value|0|30}}|{{value|0|1}}}}
 | Sandy Angling Kit|1|100%
 | Parched Scale|{{dv|7-14|10-16}}|100%
 | Profaned Shard|1|100%

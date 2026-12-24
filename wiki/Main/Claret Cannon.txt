@@ -34,6 +34,7 @@ The '''Claret Cannon''' is a craftable Godseeker Mode [[gun]] that shoots bullet
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, as in the Calamity Mod, it deals the average of the class bonuses instead of ranged damage.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==

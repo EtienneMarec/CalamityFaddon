@@ -7,7 +7,7 @@
 | defense = {{mode|10|25}}
 | dr = 10%
 | knockback = 100
-| money={{value|0|0|8|0}}
+| money={{mode|{{value|0|0|8|0}}|{{value|0|0|3}}}}
 | debuff = Frostburn
 | debuffchance = 100%
 | duration = 5 seconds

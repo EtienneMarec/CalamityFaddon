@@ -7,7 +7,7 @@
 | defense = 12
 | knockback = 100
 | banner = yes
-| money = {{value|0|0|5|0}}
+| money = {{mode|{{value|0|0|5|0}}|{{value|0|0|2}}}}
 | Cryonic Ore|10-26| 100%
 | debuff= Frostburn
 | debuffchance = 100%

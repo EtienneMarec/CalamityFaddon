@@ -9,7 +9,7 @@
 | knockback = 2
 | rare = 1
 | use = 15
-| toolspeed = 8
+| toolspeed = {{mode|8|5}}
 | sell = {{value|0|0|20|0}}
 }}
 

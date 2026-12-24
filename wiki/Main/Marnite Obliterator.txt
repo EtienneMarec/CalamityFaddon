@@ -10,7 +10,7 @@
 | rare = 1
 | stack = 1
 | sell = {{value|0|0|20}}
-| toolspeed = 6
+| toolspeed = {{mode|6|3}}
 }}
 
 The '''Marnite Obliterator''' is a craftable [[Pre-Hardmode]] [[Drill]] and [[Axe]] combination. It can mine blocks up to {{item|Gold Ore}} / {{item|Platinum Ore}}.

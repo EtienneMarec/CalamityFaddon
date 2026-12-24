@@ -14,7 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wiki_index import ROOT, norm, pick_mode  # noqa: E402
-from gen_stats import clean, number  # noqa: E402
+from gen_stats import clean, number, sell_copper  # noqa: E402
 
 MODES = {"fandom": "FullFandom", "plus": "CalamityPlus"}
 NUMBERS = {"stack": "stack", "pickreq": "minPick", "reach": "reach", "bait": "bait", "fish": "fish", "hheal": "heal", "mheal": "healMana", "research": "research"}
@@ -35,7 +35,25 @@ def yes(raw):
     return {"yes": True, "true": True, "no": False, "false": False}.get(text(raw).lower())
 
 
+def coins(raw):
+    """Argent en cuivre : {{value|platine|or|argent|cuivre}}, {{gc|20}}, {{sc|2}}{{cc|50}} ; première valeur d'un {{dv}} (mode normal)."""
+    raw = re.sub(r"^\{\{(?:dv|expert|revengeance)\|([^{}|]*(?:\{\{[^{}]*\}\})?)\|.*$", r"\1", clean(raw or "").strip())
+    parts = re.findall(r"\{\{([pgsc])c\|([\d.]+)\}\}", raw.lower())
+    if parts:
+        return round(sum(float(n) * {"p": 1e6, "g": 1e4, "s": 100, "c": 1}[k] for k, n in parts))
+    return sell_copper(raw)
+
+
+CLASSES = {"spy": "Rogue", "rogue": "Rogue", "melee": "Melee", "ranged": "Ranged", "magic": "Magic", "summon": "Summon", "true melee": "Melee"}
+
+
 def compare_item(f, it):
+    kind = CLASSES.get(text(f.get("damagetype")).lower())
+    if it["damage"] > 0 and kind and kind not in it["type"]:
+        yield "damagetype", kind, it["type"]
+    w = number(f.get("toolspeed"))
+    if w and (it["pick"] or it["axe"] or it["hammer"]) and w != it["useTime"]:
+        yield "toolspeed", w, it["useTime"]
     for field, key in NUMBERS.items():
         w = number(f.get(field))
         if w is not None and abs(w - it[key]) > 0.06:
@@ -63,6 +81,9 @@ def compare_item(f, it):
 
 
 def compare_npc(f, n):
+    w = coins(f.get("money"))
+    if w is not None and n["coins"] and abs(w - n["coins"]) > 1:
+        yield "money", w, n["coins"]
     w = re.fullmatch(r"\s*([\d.]+)\s*%?\s*", clean(f.get("dr") or ""))
     if w and abs(float(w.group(1)) - n["dr"] * 100) > 0.6:
         yield "dr", clean(f["dr"])[:40], round(n["dr"] * 100, 1)

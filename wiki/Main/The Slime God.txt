@@ -7,7 +7,7 @@
 | immune2 = Pearl Aura
 | immune3 = Poisoned
 | knockback = 100
-| money = {{value|0|12}}
+| money = {{mode|{{value|0|12}}|{{value|0|8}}}}
 | Gel|180-250|100%
 |group|At least one of the following 6 weapons will always drop:|6
 | Overloaded Blaster|1|{{dv|25%|33.33%}}

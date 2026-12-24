@@ -8453,6 +8453,16 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - Defective Sphere : pile de 5 en Full Fandom, autant de sphères en vol que d'exemplaires (2.0.1.005). **[choix]** Kos Fragment : pile de 15 (« 15.53 »).
 - **[choix]** Pas faits : piles de l'Arkflammator (2) et du Squirrel Baron Staff (4), elles leur feraient perdre leurs modificateurs ; immunités à Rancor Burn, On Acid et Fluorescent (aucun debuff de ce nom).
 
+### Argent des PNJ, vitesse de minage, Spadefish (24/12, mêmes fichiers)
+
+- Champ `money` : 112 PNJ prennent l'argent de leur page (mod : tous les modes ; Calamity : Full Fandom). Beaucoup de nos boss et ennemis n'en donnaient qu'un cinquième.
+  **[technique]** La page donne la valeur de base ; Calamity la multiplie par 1,5 en Normal et 2,25 en Expert, comme pour tous les PNJ. THE LORDE (2000 platines) est plafonné à 700 :
+  au-delà, le total dépasse un entier et rien ne tombe.
+- Champ `toolspeed` = `useTime` des outils. La cadence de la page (`use`) ne change plus la vitesse de minage (elle la baissait d'un cran sur une dizaine d'outils de Calamity).
+  Gardés : Large Father, The WOBbler, Catastrophe Claybore (« 40 » contredit leur texte), Axe of Purity (14).
+- Spadefish : pioche de mêlée ordinaire en Full Fandom (2.0.1.005) ; en Calamity++ l'arme de Spy lancée de Calamity, à sa cadence (40).
+- `gen_stats.py` plantait depuis le lot des vies de Death Mode (deux fonctions du même nom) : corrigé.
+
 ### Matériaux « placeable » sans image posée (24/12, `tools/gen_items.py`)
 
 - 18 matériaux dont la fiche dit `placeable = yes` se posent dans tous les modes : 4 minerais, 7 barres, les 3 Refined, Strange Matter, Essence of Rend et of Surt (image du

@@ -11,7 +11,7 @@
 | debuffchance = 100%
 | duration = 2 seconds (Contact)
 | debufftip = Your skin is burning off
-| money = {{value|0|0|1}}
+| money = {{mode|{{value|0|0|1}}|{{value|0|0|2}}}}
 | banner = yes
 | Sulphuric Scale | 1-3 | 50%
 | custom| {{item|Slithering Eels|note=(Tiers 2 & 3)|wrap=y}} | 5%

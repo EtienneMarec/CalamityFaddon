@@ -6,7 +6,7 @@
 | life = {{mode|{{dv|100|200}}|{{dv|160|320}}}}
 | defense = 4
 | knockback = {{dv|30%|37%}}
-| money = {{sc|5}}
+| money = {{mode|{{sc|5}}|{{value|0|0|3}}}}
 | debuff = Holy Flames
 | debuffchance = 100%
 | debufftip = Dissolving from holy light

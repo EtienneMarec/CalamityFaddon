@@ -15,7 +15,7 @@ Modicum=[[File:Scramodogen.png]]
 | defense = 12
 | dr = 10%
 | knockback = 100
-| money = {{gc|10}}
+| money = {{mode|{{gc|10}}|{{value|0|6}}}}
 | Frozen Key|1|20%
 | Essence of Eleum|{{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}}| 100%
 |group|At least one of the following 5 weapons will always drop:|5

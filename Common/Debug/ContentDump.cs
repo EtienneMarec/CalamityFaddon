@@ -56,6 +56,7 @@ namespace CalamityFandom.Common.Debug
                     var life = new List<int>();
                     var damage = new List<int>();
                     NPC npc = null;
+                    double coins = 0;
                     // Normal, Expert, Revengeance, Death: the order of {{dv}}
                     for (int level = 0; level < 4; level++)
                     {
@@ -69,11 +70,13 @@ namespace CalamityFandom.Common.Debug
                             playerCountForMultiplayerDifficultyOverride = 1
                         });
                         life.Add(npc.lifeMax);
+                        if (level == 0) // coins set by the class, before the x1.5 Calamity gives to every NPC
+                            coins = Math.Round(npc.value / 1.5);
                         damage.Add(npc.damage);
                     }
                     npcs.Add(new
                     {
-                        mod = mod.Mod.Name, cls = mod.Name, name = npc.TypeName, life, damage, npc.defense, value = npc.value,
+                        mod = mod.Mod.Name, cls = mod.Name, name = npc.TypeName, life, damage, npc.defense, value = npc.value, coins,
                         kbResist = npc.knockBackResist, npc.boss, dr = npc.Calamity().DR,
                         immune = Enumerable.Range(1, BuffLoader.BuffCount - 1).Where(b => npc.buffImmune[b]).Select(Lang.GetBuffName).ToArray()
                     });

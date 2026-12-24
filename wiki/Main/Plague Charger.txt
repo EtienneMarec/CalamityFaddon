@@ -24,7 +24,7 @@
 | custom| {{item|Plague Cell Canister|wrap=y}}
 : • (1-2) <small>(Normal)</small>
 : • (2-3) <small>(Large)</small>|100%
-| money = {{sc|5}} (Normal)<br/> {{sc|10}} (Large)
+| money = {{mode|{{sc|5}} (Normal)<br/> {{sc|10}} (Large)|{{value|0|0|10}}}}
 | vulnerable1 = Fire
 | vulnerable2 = Water
 | vulnerable3 = Magic

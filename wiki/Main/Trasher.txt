@@ -7,7 +7,7 @@
 | defense = 22
 | knockback = 100
 | banner = yes
-| money = {{sc|30}}
+| money = {{mode|{{sc|30}}|{{value|0|0|3}}}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | duration = 3 seconds

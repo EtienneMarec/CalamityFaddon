@@ -22,7 +22,7 @@
 | bufftip = Increased defense and life regen
 | buffduration= Infinite (while passive)
 | damage = 0 (Passive)<br/>{{defense damage}} {{mode|{{dv|40|64|80|88||120}}|{{dv|40|64}}}} (Contact)<br/>{{mode|{{dv|32|48|60|68||90}}|{{dv|18|36}}}} (Mushroom)
-| money = {{value|0|10}}
+| money = {{mode|{{value|0|10}}|{{value|0|5}}}}
 | Glowing Mushroom|{{dv|20-30|25-35}}|100%
 | Mushroom Grass Seeds|{{dv|3-6|5-10}}|100%
 |group|At least one of the following 6 weapons will always drop:|6

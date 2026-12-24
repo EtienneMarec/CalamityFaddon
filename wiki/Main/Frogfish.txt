@@ -14,7 +14,7 @@
 | duration = 3 seconds
 | debuffchance = 100%
 | banner = yes
-| money = {{cc|80}}
+| money = {{mode|{{cc|80}}|{{value|0|0|1}}}}
 | Anechoic Coating | 1 | 50%
 | hurt = NPC_Hit_1.wav
 | killed = NPC_Killed_1.wav

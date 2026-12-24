@@ -11,7 +11,7 @@
 | debufftip = Your skin is burning off
 | debuffchance = 100%
 | duration = 3 seconds
-| money = {{sc|2}}
+| money = {{mode|{{sc|2}}|{{value|0|0|8}}}}
 | Corroded Fossil| 1 | 6.67%
 | immune1 = Confused
 | immune2 = Kami Flu

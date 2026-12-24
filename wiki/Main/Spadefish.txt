@@ -5,12 +5,12 @@
 | auto = yes
 | damage = {{mode|15|30}}
 | knockback = 2
-| use = 19
+| use = {{mode|19|40}}
 | rare = 2
 | stack = 1
 | sell = {{value|0|0|40}}
 | tooltip = How can a fish be used to dig through the ground?<br/>Some questions are best left unanswered.
-| toolspeed = 10
+| toolspeed = {{mode|10|40}}
 | element1 = Water
 }}
 

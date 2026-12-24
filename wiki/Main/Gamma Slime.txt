@@ -17,7 +17,7 @@
 | immune3 = Irradiated
 | immune4 = Sulphuric Poisoning
 | immune5 = Poisoned
-| money = {{sc|6}}
+| money = {{mode|{{sc|6}}|{{value|0|0|10}}}}
 | Lead Core|1| 3.33%
 | hurt = NPC_Hit_1.wav
 | killed = NPC_Killed_1.wav

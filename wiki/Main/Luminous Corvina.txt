@@ -18,7 +18,7 @@
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{value|0|0|15|0}}
+| money = {{mode|{{value|0|0|15|0}}|{{value|0|0|10}}}}
 | Voidstone|8-15|100%
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|1-2|2-3}}) |50%
 | custom | {{item|Lumenyl|note=(After defeating [[Calamitas]])|wrap=y}}|50%

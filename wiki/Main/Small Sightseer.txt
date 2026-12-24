@@ -7,7 +7,7 @@
 | defense = {{mode|16|28}} (pre-[[Astrum Aureus]])<br/>{{mode|26|38}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|42%|47.8%}} (pre-[[Astrum Aureus]])<br/>{{dv|52%|56.8%}} (post-[[Astrum Aureus]])
-| money = {{value|0|0|6|0}}
+| money = {{mode|{{value|0|0|6|0}}|{{value|0|0|5}}}}
 | Stardust|{{dv|1-2|2-3}}|100%
 | Titan Finger|1|2%
 | Astral Pearl|1|5%

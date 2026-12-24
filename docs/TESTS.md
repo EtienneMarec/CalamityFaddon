@@ -3646,6 +3646,11 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 
 - [ ] Deux modes : chacun se pose et se reprend ; les minerais font des blocs, le reste une barre posée. L'Antlion Ore ne se casse pas avec une pioche de moins de 210 %.
 
+## 318. Argent des ennemis et Spadefish
+
+- [ ] Deux modes, `/wikispawn Hyperfish` : tué, il lâche ~1 or 50 (Normal) ou ~2 or 25 (Expert), plus ~2 argents.
+- [ ] Full Fandom, `/wikigive Spadefish` : une pioche qu'on tient et qui creuse, sans rien lancer. Calamity++ : lancée, comme dans Calamity.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

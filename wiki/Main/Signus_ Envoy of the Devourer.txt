@@ -16,7 +16,7 @@
 | resistant2 = Dark
 | resistant3 = Fire
 | listexclude = yes
-| money = {{gc|35}}
+| money = {{mode|{{gc|35}}|{{value|0|50}}}}
 | Twisting Nether|{{mode|{{dv|2-3|3-4}}|{{dv|10-12|12-16}}}}|100%
 | Cosmic Kunai|1|{{dv|25%|33.33%}}
 | Cosmilamp|1|{{dv|25%|33.33%}}

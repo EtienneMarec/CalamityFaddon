@@ -11,7 +11,7 @@
 | rare = 3
 | sell = {{value|0|0|80|0}}
 | tooltip = Able to mine Hellstone
-| toolspeed = 9
+| toolspeed = {{mode|9|12}}
 }}
 
 The '''Skyfringe Pickaxe''' is a [[Pre-Hardmode]] [[pickaxe]] capable of mining {{item|Aerialite Ore}} and {{item|Hellstone}}. It is one of the fastest pickaxes available before [[Hardmode]].

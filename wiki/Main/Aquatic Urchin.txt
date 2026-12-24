@@ -8,7 +8,7 @@
 | defense = 10
 | knockback = {{dv|20%|28%}}
 | banner = yes
-| money = {{sc|5}}
+| money = {{mode|{{sc|5}}|{{value|0|0|3}}}}
 | debuff = Irradiated
 | debuffchance = 100%
 | duration = 2 seconds

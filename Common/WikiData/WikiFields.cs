@@ -31,6 +31,8 @@ namespace CalamityFandom.Common.WikiData
             public int? MinPick { get; set; }
             public int? TileBoost { get; set; }
             public int? BuffTime { get; set; }
+            /// <summary>"Tool speed" of the page.</summary>
+            public int? UseTime { get; set; }
             /// <summary>Maximum distance of a yoyo, in tiles.</summary>
             public float? Reach { get; set; }
             /// <summary>Seconds before a yoyo returns; -1 never does.</summary>
@@ -46,6 +48,8 @@ namespace CalamityFandom.Common.WikiData
         public class NPCFields
         {
             public float? Dr { get; set; }
+            /// <summary>Copper coins of the page, before the multipliers Calamity applies to every NPC.</summary>
+            public int? Coins { get; set; }
             public DrStage[] DrAfter { get; set; }
             public string[] Immune { get; set; }
         }
@@ -131,6 +135,8 @@ namespace CalamityFandom.Common.WikiData
 
         private static string Clean(string name) => name.TrimEnd('!', ' ');
 
+        internal static int? Coins(string key) => Applies(key) && Npcs.TryGetValue(key, out NPCFields fields) ? fields.Coins : null;
+
         internal static float? DamageReduction(string key)
         {
             if (!Applies(key) || !Npcs.TryGetValue(key, out NPCFields fields))
@@ -148,6 +154,9 @@ namespace CalamityFandom.Common.WikiData
             test.Expect(UnknownBuffs.Count == 0, $"fields.json : debuffs inconnus : {string.Join(", ", UnknownBuffs)}");
             NPC clam = new();
             clam.SetDefaults(ModContent.NPCType<CalamityMod.NPCs.SunkenSea.GiantClam>());
+            NPC boss = new();
+            boss.SetDefaults(ModContent.Find<ModNPC>("CalamityFandom/Carcinogen").Type);
+            test.Expect(boss.value == 200000 * (Main.expertMode ? 0.9f * 2.5f : 1.5f), $"Carcinogen : {boss.value} pièces de cuivre");
             test.Expect(Math.Abs(clam.Calamity().DR - (FandomMode.IsFull ? 0.3f : 0f)) < 0.001f, $"Giant Clam : DR {clam.Calamity().DR}");
         }
     }
@@ -168,6 +177,7 @@ namespace CalamityFandom.Common.WikiData
             item.healMana = fields.HealMana ?? item.healMana;
             item.tileBoost = fields.TileBoost ?? item.tileBoost;
             item.buffTime = fields.BuffTime ?? item.buffTime;
+            item.useTime = fields.UseTime ?? item.useTime;
         }
     }
 
@@ -179,6 +189,8 @@ namespace CalamityFandom.Common.WikiData
                 return;
             if (WikiFields.DamageReduction(npc.ModNPC.FullName) is float dr)
                 npc.Calamity().DR = dr;
+            if (WikiFields.Coins(npc.ModNPC.FullName) is int coins)
+                npc.value = coins * (Main.expertMode ? 0.9f : 1.5f); // same factors as CalamityGlobalNPC.EditGlobalCoinDrops, already run; the game then gives x2.5 in Expert
             if (WikiFields.Immunities.TryGetValue(npc.type, out int[] immunities))
                 foreach (int buff in immunities)
                     npc.buffImmune[buff] = true;

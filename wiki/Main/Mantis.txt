@@ -8,7 +8,7 @@
 | dr = 15%
 | knockback = {{dv|10%|19%}} (pre-[[Astrum Aureus]])<br/>{{dv|20%|28%}} (post-[[Astrum Aureus]])
 | banner = yes
-| money = {{value|0|0|4|50}}
+| money = {{mode|{{value|0|0|4|50}}|{{value|0|0|5}}}}
 | Stardust|{{dv|2-3|3-4}}|100%
 | Titan Finger|1|2%
 | custom| {{item|Astral Scythe|note=(After defeating [[Astrum Aureus]])|wrap=y}}|14.29%

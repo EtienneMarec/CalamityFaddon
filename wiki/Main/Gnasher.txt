@@ -7,7 +7,7 @@
 | defense = 30
 | knockback = {{dv|75%|77.5%}}
 | banner = yes
-| money = {{sc|10}}
+| money = {{mode|{{sc|10}}|{{value|0|0|0|60}}}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | debuffchance = 100%

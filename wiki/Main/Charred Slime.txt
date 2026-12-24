@@ -7,7 +7,7 @@
 | defense = {{mode|10|30}} (pre-[[Providence]])<br/>{{mode|20|40}} (post-[[Providence]])
 | knockback = 100
 | banner = yes
-| money = {{value|0|0|15|0}}
+| money = {{mode|{{value|0|0|15|0}}|{{value|0|0|2}}}}
 | Charred Ore|10-26| 100%
 | Essence of Chaos|1|25%
 | custom| {{item|Bloodstone|note=(After defeating [[Providence]])|wrap=y}}|50%

@@ -14,7 +14,7 @@
 | debuffchance = 100%
 | debuffduration = 3 seconds
 | sell = {{value|0|2|40|0}}
-| toolspeed = 10
+| toolspeed = {{mode|10|9}}
 }}
 
 The '''Gelpick''' is a [[Pre-Hardmode]] [[pickaxe]] capable of mining {{item|Cobalt Ore}} and {{item|Palladium Ore}}. Sharing the same pickaxe power with the [[Molten Pickaxe]], it is the fastest pickaxe available before [[Hardmode]].

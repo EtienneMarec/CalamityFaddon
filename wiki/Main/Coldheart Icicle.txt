@@ -23,6 +23,7 @@ Its best [[modifier]] is '''Light''', as the Coldheart Icicle has minimal knockb
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*In Calamity++, as in the Calamity Mod, it deals classless damage.
 *In Calamity++, as in the Calamity Mod, it does not autoswing.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The enemy or boss must be vulnerable to damage for this weapon to be effective. The Coldheart Icicle cannot damage enemies that are completely unable to be hit.

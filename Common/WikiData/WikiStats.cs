@@ -174,7 +174,7 @@ namespace CalamityFandom.Common.WikiData
                 int old = item.useAnimation;
                 if (item.useTime == old || old <= 0)
                     item.useTime = useAnimation;
-                else
+                else if (item.pick + item.axe + item.hammer == 0) // the mining speed of a tool is a field of its own ("toolspeed")
                     item.useTime = Math.Max(1, (int)Math.Round(item.useTime * useAnimation / (float)old));
                 item.useAnimation = useAnimation;
             }

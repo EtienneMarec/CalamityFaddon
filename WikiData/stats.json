@@ -5596,7 +5596,6 @@
   },
   "Spadefish": {
    "page": "Spadefish.txt",
-   "useAnimation": 19,
    "rare": 2,
    "value": 20000
   },
@@ -9310,6 +9309,7 @@
   "Spadefish": {
    "page": "Spadefish.txt",
    "damage": 15,
+   "useAnimation": 19,
    "pick": 34
   },
   "SparkSpreader": {
@@ -10776,7 +10776,8 @@
   "PolterPhantom": [
    35000,
    72000,
-   120000
+   120000,
+   144000
   ],
   "ProfanedGuardianCommander": [
    20000,

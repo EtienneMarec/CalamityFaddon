@@ -32,6 +32,7 @@ Its projectiles emit a significant amount of light particles that fall down thro
 {{-}}
 
 == Notes ==
+*In Calamity++, as in the Calamity Mod, it deals summon damage.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons

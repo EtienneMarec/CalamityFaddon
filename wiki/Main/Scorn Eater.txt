@@ -17,7 +17,7 @@
 | immune3 = Holy Flames
 | immune4 = Moon Burnt
 | banner = yes
-| money = {{value|0|0|50}}
+| money = {{mode|{{value|0|0|50}}|{{value|0|0|75}}}}
 | Unholy Essence|2-4| 100%
 | custom| {{item|Elder Berry|note=(Once the player has used all [[Stamina Meter|Stamina Upgrades]] in [[Revengeance Mode]]|wrap=y}} ({{dv|1}})|5%
 | hardmode = yes

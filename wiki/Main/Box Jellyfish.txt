@@ -15,7 +15,7 @@
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{value|0|0|9|0}}
+| money = {{mode|{{value|0|0|9|0}}|{{value|0|0|1}}}}
 | custom | {{item|Abyss Shocker|note=(After defeating [[Skeletron]])|wrap=y}}|{{dv|2%|2.5%}}
 | Jellyfish Necklace | 1 | 1%
 | hurt = NPC_Hit_25.wav

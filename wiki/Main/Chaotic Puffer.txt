@@ -20,7 +20,7 @@ Puffed=[[File:Chaotic Puffer (Puffed).png]]
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{value|0|0|50|0}}
+| money = {{mode|{{value|0|0|50|0}}|{{value|0|0|30}}}}
 | custom| {{item|Abyss Ore|note=(After defeating<br/>[[Golem]])|wrap=y}} (10-26)| 100%
 | hardmode = yes
 | hurt = NPC_Hit_23.wav

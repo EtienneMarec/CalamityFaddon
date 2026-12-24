@@ -7,7 +7,7 @@
 | defense = 5 (Tier 1)<br/>10 (Tier 2)<br/>20 (Tier 3)
 | knockback = 0% / {{expert|10%}}
 | banner = yes
-| money = {{sc|10}}
+| money = {{mode|{{sc|10}}|{{value|0|0|1}}}}
 | debuff = Irradiated
 | debufftip = Your skin is burning off
 | duration = Infinite

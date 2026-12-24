@@ -14,7 +14,7 @@
 | debuffchance=100%
 | duration = 3 seconds
 | debufftip=You are rotting from the inside
-| money = {{sc|20}}
+| money = {{mode|{{sc|20}}|{{value|0|0|15}}}}
 | Plague Cell Canister|3-4|100%
 | Vacuillium Ore|11-13|33%
 | banner = yes

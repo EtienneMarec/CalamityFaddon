@@ -11,7 +11,7 @@
 | debuffchance = 100%
 | duration = 2 seconds
 | debufftip = Your skin is burning off
-| money = {{value|0|0|73}}
+| money = {{mode|{{value|0|0|73}}|{{value|0|0|2}}}}
 | Sulphuric Scale | 1-3 | 50%
 | custom| {{item|Skyfin Bombers|note=(Tiers 2 & 3)|wrap=y}} | 5%
 | banner = yes

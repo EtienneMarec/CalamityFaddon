@@ -15,7 +15,7 @@
 | debufftip = Rapid health loss
 | debuffchance = 100%
 | duration = 2 seconds(Dart, Hellblast)<br/>3 seconds (Contact, Hellfireball)<br/>5 seconds (Brimstone Ray)
-| money = {{gc|10}} (pre-[[Providence]])<br/>{{pc|1}} (post-[[Providence]])
+| money = {{mode|{{gc|10}} (pre-[[Providence]])<br/>{{pc|1}} (post-[[Providence]])|{{value|0|12}}}}
 | Essence of Chaos|{{mode|{{dv|4-8|5-9}}|{{dv|8-10|10-12}}}}| 100%
 | custom| {{item|Bloodstone|note=(Once [[Providence, the Profaned Goddess|Providence]] is defeated)|wrap=y}} ({{dv|20-30|25-35}})|100%
 | group|One of the following three items will always be dropped:|3

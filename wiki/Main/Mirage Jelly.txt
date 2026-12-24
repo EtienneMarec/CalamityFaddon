@@ -19,7 +19,7 @@
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{value|0|0|8|50}}
+| money = {{mode|{{value|0|0|8|50}}|{{value|0|0|25}}}}
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|5-7|10-14}}) | 50%
 | custom | {{item|Abyss Shocker|note=(After defeating [[Skeletron]])|wrap=y}}|10%
 | Jellyfish Necklace | 1 | 1%

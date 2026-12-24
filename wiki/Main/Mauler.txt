@@ -7,7 +7,7 @@
 | defense = 50
 | dr = 5%
 | knockback = 100
-| money = {{value|0|25}}
+| money = {{mode|{{value|0|25}}|{{value|0|20}}}}
 | Shark Fin|1-5|100%
 | custom|{{item|Sulphuric Acid Cannon}}|33.33%
 | custom|{{item|Fetid Emesis}}|{{dv|25%|33.33%}}

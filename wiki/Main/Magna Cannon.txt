@@ -28,6 +28,9 @@ In Calamity++, it charges up instead, then fires a burst of crystal bolts: the l
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*In Calamity++, as in the Calamity Mod, it deals ranged damage.
+
 {{Master Template Weapons
 | show-main = yes
 | show-magic= yes

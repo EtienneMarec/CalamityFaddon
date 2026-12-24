@@ -7,7 +7,7 @@
 | life = {{mode|{{dv|80|160}}|{{dv|300|600}}}} (pre-[[Providence]])<br/>{{dv|3,000|6,000}} (post-[[Providence]])
 | defense = 16 (pre-[[Providence]])<br/>30 (Post-[[Providence]])
 | knockback = {{dv|75%|77.5%}}
-| money = {{value|0|0|10}}
+| money = {{mode|{{value|0|0|10}}|{{value|0|0|5}}}}
 | hardmode = yes
 | immune1 = Kami Flu
 | immune2 = Abyssal Flames

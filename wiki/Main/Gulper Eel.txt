@@ -11,7 +11,7 @@
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{value|0|5|0|0}}
+| money = {{mode|{{value|0|5|0|0}}|{{value|0|1}}}}
 | custom | {{item|Depth Cells|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|6-8|8-11}}) | 50%
 | custom | {{item|Lumenyl|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|2-3|3-4}}) | 50%
 | boxwidth = 29em

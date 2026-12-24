@@ -16,7 +16,7 @@
 | duration2 = 1 second
 | debufftip2 = Your movement speed has been reduced
 | banner = yes
-| money = {{value|0|0|25|0}}
+| money = {{mode|{{value|0|0|25|0}}|{{value|0|0|5}}}}
 | Essence of Eleum| 1 | 100%
 | Ancient Ice Chunk|1|{{mode|33.33%|20%}}
 | Frost Barrier|1|{{mode|10%|20%}}

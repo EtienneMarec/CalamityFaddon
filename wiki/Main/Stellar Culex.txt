@@ -7,7 +7,7 @@
 | defense = {{mode|18|26}} (pre-[[Astrum Aureus]])<br/>{{mode|28|36}} (post-[[Astrum Aureus]])
 | dr = 15%
 | knockback = {{dv|35%|41.5%}} (pre-[[Astrum Aureus]])<br/>{{dv|45%|50.5%}} (post-[[Astrum Aureus]])
-| money = {{value|0|0|7|0}}
+| money = {{mode|{{value|0|0|7|0}}|{{value|0|0|5}}}}
 | custom | {{item|Stardust}} (1-2) <small>({{expert|+1 extra}})</small>|50%<br/>{{expert|100%}}
 | Titan Finger|1|2%
 | custom| {{item|Starbuster Core|note=(On collision with a [[Unicorn]])|wrap=y}}|{{mode|14.29%|10%}}

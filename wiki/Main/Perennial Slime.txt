@@ -7,7 +7,7 @@
 | defense = {{mode|12|20}}
 | knockback = 100
 | banner = yes
-| money = {{value|0|0|10|0}}
+| money = {{mode|{{value|0|0|10|0}}|{{value|0|0|2}}}}
 | Perennial Ore|10-26| 100%
 | immune1 = Kami Flu
 | immune2 = Poisoned

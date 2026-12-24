@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from check_fields import frames, text, yes  # noqa: E402
+from check_fields import coins, frames, text, yes  # noqa: E402
 from gen_stats import number  # noqa: E402
 from wiki_index import ROOT, norm, pick_mode  # noqa: E402
 
@@ -26,6 +26,7 @@ STAGES = {"2": "AquaticScourge", "2 & 3": "AquaticScourge", "3": "Polterghast"}
 SKIP = {
     ("Supreme Healing Potion", "heal"),  # « 2 » : à trancher avec l'utilisateur
     ("Cnidarian", "reach"), ("Cnidarian", "spin"),  # refaite par Calamity, voir docs/decisions.md
+    ("Large Father", "useTime"), ("The WOBbler", "useTime"), ("Catastrophe Claybore", "useTime"),  # « 40 » contredit leur texte
     ("Unstable Calamity", "dr"),  # invulnérable par son code
 }
 # Leur IA change la DR à chaque phase : la valeur de la page ne tiendrait pas
@@ -33,6 +34,8 @@ DYNAMIC = {"Cryogen", "BrimstoneElemental", "Yharon", "PolterPhantom"}
 
 
 # Cités comme immunités, mais aucun debuff de ce nom n'existe en jeu
+# Au-delà, le total (x 1,5 en Normal, x 2,25 en Expert, plus la chance) dépasse un entier et rien ne tombe
+MAX_COINS = 700_000_000
 NO_DEBUFF = {"Rancor Burn", "On Acid", "Fluorescent"}
 
 
@@ -45,6 +48,9 @@ def item_fields(f, it):
         w = number(f.get(field))
         if w is not None and w != it[key]:
             out[key] = int(w)
+    w = number(f.get("toolspeed"))
+    if w and (it["pick"] or it["axe"] or it["hammer"]) and w != it["useTime"]:
+        out["useTime"] = int(w)
     w = number(f.get("stack"))
     if w and w <= 9999 and w == int(w) and w != it["stack"] and (it["damage"] <= 0 or it["cls"] == "WarArrow"):
         out["stack"] = int(w)
@@ -73,6 +79,9 @@ def item_fields(f, it):
 
 def npc_fields(f, n, buffs):
     out = {}
+    w = coins(f.get("money"))
+    if w and n["coins"] and abs(w - n["coins"]) > 1:  # sans pièces en jeu : corps d'un ver, serviteur
+        out["coins"] = min(w, MAX_COINS)
     raw = str(f.get("dr") or "")
     tiers = re.findall(r"([\d.]+)%? \(Tier (2 & 3|2|3)\)", raw)
     if tiers:

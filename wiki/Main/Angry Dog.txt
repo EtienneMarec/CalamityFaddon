@@ -16,7 +16,7 @@
 | immune2 = Glacial State
 | immune3 = Exo Freeze
 | immune4 = Frostburn
-| money = {{sc|3}}
+| money = {{mode|{{sc|3}}|{{value|0|0|2}}}}
 | Leather| 1-2 | 50%
 | custom| {{item|Essence of Eleum|note=(After defeating<br/>[[Cryogen]])|wrap=y}}|33.33%
 | hurt = AngryDogHit.wav

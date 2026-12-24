@@ -43,6 +43,7 @@ The '''Stratus Sphere''' is a craftable Godseeker Mode [[magic weapon]]. When us
 
 
 == Notes ==
+*In Calamity++, as in the Calamity Mod, it deals the average of the class bonuses instead of magic damage.
 *This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==

@@ -7,7 +7,7 @@
 | defense = 40 (pre-[[Astrum Aureus]])<br/>50 (post-[[Astrum Aureus]])<br/>{{mode|75|50}} (post-[[Lunatic Cultist]])<br/>
 | dr = 15%
 | knockback = {{dv|92%|92.8%}} (pre-[[Astrum Aureus]])<br/>{{dv|96%|96.4%}} (post-[[Astrum Aureus]])<br/>100% (post-[[Lunatic Cultist]])
-| money = {{value|0|0|18|0}}
+| money = {{mode|{{value|0|0|18|0}}|{{value|0|0|50}}}}
 | Stardust|{{dv|6-8|7-9}}|100%
 | Titan Finger|1|15%
 | Titan Heart|1|100%

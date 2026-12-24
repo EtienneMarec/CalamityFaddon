@@ -11,7 +11,7 @@ Supercharged=[[File:Wulfrum Gyrator (Supercharged).png]]
 | damage = {{dv|15|30}}
 | defense = 5
 | knockback = 14%
-| money = {{value|0|0|1|15}}
+| money = {{mode|{{value|0|0|1|15}}|{{value|0|0|0|75}}}}
 | Wulfrum Bar | 1-2 | 100%
 | custom | {{item|Energy Core|note=(While supercharged)|wrap=y}} | 100%
 | Wulfrum Battery | 1 | 7%

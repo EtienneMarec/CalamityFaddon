@@ -7,7 +7,7 @@
 | knockback = 100
 | defense = 0
 | banner = yes
-| money = {{gc|1}}
+| money = {{mode|{{gc|1}}|{{value|0|0|30}}}}
 | custom | {{item|Eidolon Tablet|note=(If the [[Lunar Events]]<br/>are not currently active)|wrap=y}}|25%
 | custom | {{item|Lumenyl|note=(After defeating<br/>[[Calamitas]])|wrap=y}} ({{dv|8-10|10-14}})|100%
 | custom | {{item|Ectoplasm|note=(After defeating<br/>[[Plantera]])|wrap=y}} (3-5)|100%

@@ -8,7 +8,7 @@
 | dr = 25%
 | knockback = {{dv|85%|86.5%}}
 | banner = yes
-| money = {{sc|5}} (in [[Pre-Hardmode]])<br/>{{sc|50}} (in [[Hardmode]])
+| money = {{mode|{{sc|5}} (in [[Pre-Hardmode]])<br/>{{sc|50}} (in [[Hardmode]])|{{value|0|0|2}}}}
 | custom|{{item|Prism Shard|note=(After defeating [[Desert Scourge]])|wrap=y}} (1-3)| 100%
 | immune1 = Confused
 | immune2 = Kami Flu

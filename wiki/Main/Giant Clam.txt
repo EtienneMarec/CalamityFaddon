@@ -8,7 +8,7 @@
 | defense = 9999 (closed)<br/>10 (open in pre-[[Hardmode]])<br/>35 (open in [[Hardmode]])<br/>
 | dr = 30%
 | knockback = 100
-| money = {{gc|1}} (pre-[[Hardmode]]) <br/>{{gc|8}} ([[Hardmode]])
+| money = {{mode|{{gc|1}} (pre-[[Hardmode]]) <br/>{{gc|8}} ([[Hardmode]])|{{value|0|1}}}}
 | Navystone|{{mode|25-35|30-40}}|100%
 | custom| {{item|Mollusk Husk|note=(In [[Hardmode]])|wrap=y}} ({{mode|6-11|25-30}})|100%
 | custom| {{item|Clam Chowder|note=([[Hardmode]]-only)|wrap=y}} | 50%

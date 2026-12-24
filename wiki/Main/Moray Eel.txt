@@ -11,7 +11,7 @@
 | immune2 = Confused
 | immune3 = Kami Flu
 | banner = yes
-| money = {{sc|10}}
+| money = {{mode|{{sc|10}}|{{value|0|0|4}}}}
 | Depth Crusher | 1 | {{dv|6.67%|10%}}
 | Flipper|1| 4%
 | hurt = NPC_Hit_1.wav
