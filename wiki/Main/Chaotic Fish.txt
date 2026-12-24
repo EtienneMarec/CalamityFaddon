@@ -10,6 +10,9 @@
 
 The '''Chaotic Fish''' is a rare [[fishing]] catch caught in [[lava]] in the [[Brimstone Crag]] in [[Hardmode]] at an 8% chance. When opened, the player will receive between 5 to 10 [[Essence of Chaos|Essences of Havoc]].
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it is a [[Angler|quest fish]], only caught when the Angler asks for it.
+
+
 == Drops ==
 {| class="terraria"
 ! colspan="2" | Anytime

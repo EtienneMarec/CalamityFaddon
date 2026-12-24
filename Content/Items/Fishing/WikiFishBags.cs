@@ -137,6 +137,11 @@ namespace CalamityFandom.Content.Items.Fishing
             // Providence, +11% before Hardmode; crates and quest fish keep their turn
             if (attempt.inLava && cal.ZoneCalamity && !attempt.crate && npcSpawn <= 0 && itemDrop != attempt.questFish)
             {
+                if (Common.Legacy.WolfRamPlayer.CatchesChaoticFish(Player))
+                {
+                    itemDrop = ModContent.ItemType<CalamityMod.Items.Fishing.BrimstoneCragCatches.Havocfish>();
+                    return;
+                }
                 int percent = 40 - (Player.cratePotion ? 10 : 0) + (DownedBossSystem.downedProvidence ? 0 : 10) + (Main.hardMode ? 0 : 11);
                 if (Main.rand.Next(100) < percent)
                     itemDrop = ModContent.Find<ModItem>("CalamityFandom/BrimstoneFish").Type;

@@ -15,6 +15,9 @@
 '''Disgusting Meat''' is a Pre-[[Hardmode]] crafting material. It is primarily obtained by killing [[Zombie]]s, but can also be obtained from [[bosses]] like the [[Eater of Worlds]], the [[Dragonfolly]], and [[Boar Cat]], along with the [[Party Girl]] NPC.
 
 It is used to craft all the various [[Tainted Potions]], as well as just being a general nuisance to obtain.
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it is a food which removes the permanent upgrades of the player: left click for the health and mana upgrades, right click for the others.
+
+
 ==Crafting==
 ===Recipe===
 {{recipes|view=infobox|result={{PAGENAME}}}}

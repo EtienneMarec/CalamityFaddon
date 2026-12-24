@@ -15,6 +15,8 @@ from gen_items import clean_text  # noqa: E402
 from wiki_index import ROOT, pick_mode  # noqa: E402
 
 PAGES = [
+    # Objets inventés (Common/Legacy/FullFandomInventions2.cs)
+    "Disgusting Meat", "Wulfrum Lure", "Wulfrum Treasure Pinger", "Chaotic Fish", "Abyss Shell Fossil",
     # Armes refaites le 23/12 (Common/Legacy/FullFandomOldWeapons.cs)
     "Eradicator", "Frequency Manipulator", "Gauss Rifle", "Heavy Laser Rifle", "Matter Modulator", "Taser", "Deep Sea Dumbbell",
     "Death's Ascension",

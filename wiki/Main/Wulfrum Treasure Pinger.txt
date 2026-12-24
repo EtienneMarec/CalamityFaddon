@@ -22,6 +22,11 @@
 
 The '''Wulfrum Treasure Pinger''' is a craftable [[Pre-Hardmode]] [[furniture]] item. When right-clicked while the player has an [[Energy Orb]], radio waves are released every 5 seconds which cause any [[Chest]]s that intersect the wave to have a {{item|Wulfrum Popup|nolink=y}} appear above them. These popups last for as long as the Wulfrum Treasure Pinger is powered. The Wulfrum Treasure Pinger will run out of energy after 30 seconds.
 
+The waves reach the chests within 100 blocks.
+
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it is a tool which locates nearby ores, and breaks after 20 uses.
+
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

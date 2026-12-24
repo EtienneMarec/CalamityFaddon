@@ -3343,6 +3343,16 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Full Fandom, Expert, `/wikispawn Calamitas` : ses projectiles font bien plus mal une fois Providence vaincue (112 puis 232 pour un Hellblast).
 - [ ] Repasser en Calamity++ sans quitter le jeu : les mêmes attaques retrouvent les dégâts de Calamity.
 
+## 294. Cinq objets inventés par le Fandom (Full Fandom)
+
+`/wikigive Wulfrum Lure, Wulfrum Treasure Pinger, Energy Orb, Blood Orb, Abyss Shell Fossil, Chaotic Fish, Disgusting Meat`
+
+- [ ] Wulfrum Lure : se lance comme une canne ; clic droit avec un Energy Orb = puissance 70 et ondes vertes autour du flotteur, finies après 5 lancers.
+- [ ] Wulfrum Treasure Pinger : se pose ; clic droit avec un Energy Orb = une onde toutes les 5 s et une marque au-dessus des coffres, 30 s en tout.
+- [ ] Abyss Shell Fossil : entrer dans l'Abysse avec l'escargot : l'Adult Eidolon Wyrm vient le manger sans blesser le joueur, puis se bat.
+- [ ] Chaotic Fish : s'ouvre au clic droit (5 à 10 essences). Disgusting Meat : ne s'utilise plus.
+- [ ] Calamity++ : ces cinq objets sont ceux de Calamity (l'escargot n'attire rien).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

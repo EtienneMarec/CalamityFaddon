@@ -14,6 +14,9 @@
 
 The '''Abyss Shell Fossil''' is a craftable [[Pets|light pet]] summoning item. It summons a snail to follow the player. When brought into the [[Abyss]], the [[Adult Eidolon Wyrm]] will be summoned, rapidly charging into the snail to eat it then fighting the player.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the snail does not attract the Adult Eidolon Wyrm: it slightly reduces the ability of the creatures of the Abyss to detect the player.
+
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

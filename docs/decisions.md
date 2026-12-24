@@ -8043,3 +8043,18 @@ Normal et par quatre en Expert. Le mod réécrit ces champs (91) quand la diffic
 - **[choix]** Une attaque absente en Normal sur la page (Ice Bomb, Sand Blast, Brimstone Ray) : la moitié de la première valeur donnée.
 - Ravager : les têtes gardent les dégâts de Calamity (la page dit 9999, blague) ; le pilier de pierre et les flammes prennent les valeurs de la page.
 - Fire Orb du Guardian Healer : 32 dans toutes les difficultés, comme la page.
+
+### Cinq objets inventés par le Fandom, suite (24/12, `Common/Legacy/FullFandomInventions2.cs`, Full Fandom seulement)
+
+En Calamity++, objets de Calamity inchangés ; chaque page dit ce que fait l'autre mode. Infobulles : `tools/gen_tooltips.py`.
+
+- **Disgusting Meat** : simple matériau (32 cuivres), il ne retire plus les améliorations. Pas fait : la phrase de *Trivia* sur le vomissement.
+- **Wulfrum Lure** : canne à pêche de puissance 30, 70 une fois chargée pour 5 lancers. **[choix]** La page parle d'un Blood Orb, puis d'un Energy Orb :
+  les deux chargent (l'Energy Orb d'abord), seul l'Energy Orb donne les ondes ; ondes chaque seconde dans l'eau, 20 dégâts, 10 blocs autour du flotteur.
+  Un lancer compte quand le flotteur est ramené. La charge est au joueur, pas à l'objet.
+- **Wulfrum Treasure Pinger** : meuble 2 × 2 ; un Energy Orb = une onde toutes les 5 s pendant 30 s, marque au-dessus de chaque coffre touché.
+  **[choix]** Portée 100 blocs. **[technique]** Sprite de 36 × 38 dessiné entier par-dessus les cases.
+- **Chaotic Fish** : sac de 5 à 10 Essence of Chaos, 8 % en pêchant dans la lave du Brimstone Crag en Hardmode ; l'Angler ne le demande plus.
+- **Abyss Shell Fossil** : dans l'Abysse, l'Adult Eidolon Wyrm arrive à 100 blocs, fonce sur l'escargot, le mange (buff retiré), puis combat.
+  Il ne blesse pas le joueur pendant ce temps (page). **[choix]** 10 s de chasse au plus.
+- Laissé de côté, à trancher : **Profaned Core** (40 Cores dans 40 cases pour appeler Providence, voir le compte rendu de nuit du 24/12).
