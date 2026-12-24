@@ -8484,8 +8484,15 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - Page Status messages : en **Full Fandom**, les textes que Calamity a réécrits depuis reprennent ceux de la page (progression, clone de Calamitas, Providence, Draedon, morts). Calamity++ : textes de Calamity.
 - **[choix]** Une mort qui a aujourd'hui trois ou quatre variantes n'a plus que celles de la page (les autres variantes répètent la première). « The ocean depths are trembling » suit
   le déclencheur actuel de Calamity (Leviathan), pas Calamitas.
-- Devourer of Gods : cinq phrases de la page quand la tête touche ; deux quand la queue touche (texte au-dessus du joueur). Phrases ajoutées à la première mort du Lunatic Cultist et du Moon Lord.
+- Devourer of Gods : la section Quotes de **sa** page l’emporte sur la liste de Status messages (deux jeux de phrases différents sur le wiki) ; liste corrigée. Phrases ajoutées à la première mort du Lunatic Cultist et du Moon Lord.
 - Messages de départ des boss (Boss Checklist) : la page du boss l’emporte sur la liste, alignée le 24/12 ; Ravager reprend celui de la liste en Full Fandom.
 - Boss Rush : les cinq dialogues courts de la page **remplacent** ceux de Calamity (le boss suivant n'attend plus la fin du texte, comme en 2022).
 - **[technique]** Valeur des `LocalizedText` changée dans `OnLocalizationsLoaded`, en anglais seulement. Pas fait : « Something is approaching... » (boss qui apparaît seul en Death Mode),
   refus de l'Astral Beacon de jour, tentative de tuer le Devourer d'un coup, « Death is active » (l'annonce de Calamity ne se coupe pas), Malice.
+
+### Répliques des boss (24/12, `WikiData/boss_quotes.json`, `Common/WikiData/WikiBossQuotes.cs`)
+
+- Sections Quotes que le jeu ne disait pas. Olistene, Umbrus, Garon : dans les deux modes. Yharon, Devourer of Gods, fin de Supreme Calamitas : Full Fandom.
+- **[choix]** Seuils de vie : ceux de la page de chaque boss, chaque phrase une fois par combat ; un gros coup qui passe plusieurs seuils ne dit que la dernière. Rage : 30 s au moins entre deux phrases.
+  Rien pendant la Boss Rush ni quand le boss est apprivoisé. « After the first attack » d'Umbrus : 10 s. Couleurs choisies. Les trois phrases de mort d'Umbrus se suivent à 3 s.
+- Pas fait : voix d'Umbrus (aucun son), phrase de Yharon pour le Yharic Orb, rage du Devourer (Calamity n'a pas cet état), phrases « For the Worthy » de Supreme Calamitas.

@@ -9,7 +9,7 @@
   "Status.Progression.FutureOreText": "A cold and dark energy has materialized in space. And a fish.",
   "Status.Boss.CalamitasBossText2": "The brothers have been reborn!",
   "Status.Boss.ProfanedBossText": "The air is burning...",
-  "Status.Boss.DoGSubphase1": "Don't get cocky, kid!",
+  "Status.Boss.DoGSubphase1": "YOU'ER AN ERROR TO BE CORRECTED!",
   "Status.Boss.DraedonIntroductionText3": "You will battle my creations which have surpassed gods.",
   "Status.Boss.DraedonIntroductionText4": "And you will prove your disposition in battle.",
   "Status.Boss.DraedonExoPhase2Text1": "Your performance falls neatly within the margin of error.",
@@ -50,18 +50,24 @@
   "Status.Death.Nightwither": "{0} was incinerated by lunar rays.",
   "Status.Death.BloodBoiler1": "{0} suffered from severe anemia.",
   "Status.Death.Goldfish": "{0} was once again impaled by a Goldfish.",
-  "BossChecklistIntegration.Ravager.DespawnMessage": "[c/B22222:The automaton of misshapen victims went looking for the true perpetrator.]"
+  "BossChecklistIntegration.Ravager.DespawnMessage": "[c/B22222:The automaton of misshapen victims went looking for the true perpetrator.]",
+  "Status.Boss.DoGSpawn": "BEHOLD! THE POWER OF A WORM!",
+  "Status.Boss.DoGPhase2": "THE LIGHT IS PERFECTION",
+  "Status.Boss.DoGPhase3": "YOUR CRIME IS EXISTENCE!",
+  "Status.Boss.SCalDesparationText2": "What is you're problem?",
+  "Status.Boss.SCalDesparationText3": "Like, just stop.",
+  "Status.Boss.SCalDesparationText4": "This won't get you anywhere."
  },
  "devourerHead": [
-  "A fatal mistake!",
-  "Good luck recovering from that!",
-  "Delicious...",
-  "Did that hurt?",
-  "Nothing personal, kid."
+  "THERE CAN BE ONLY LIGHT!",
+  "AN IMPERFECTION TO BE CLEANSED!",
+  "YOU ARE LESS THAN NOTHING",
+  "YOU DEFY THE LIGHT!",
+  "FOOLISHNESS TERRARIAN, FOOLISSNESS!"
  ],
  "devourerTail": [
-  "Are you honestly that bad at dodging?",
-  "Of all my segments to get hit by..."
+  "A MERE OBJECT!",
+  "NOT EVEN MORTAL"
  ],
  "lunaticCultist": "A star-spawned horror tunnels through the astral infection.",
  "moonLord": "Cosmic terrors are watching...",

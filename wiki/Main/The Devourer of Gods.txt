@@ -434,6 +434,8 @@ If The Devourer of Gods has reached Phase 2 in a world, this phase does not occu
 *If the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod] is installed, his unique despawn message will be "The Devourer of Gods eat the meat."
 
 == Quotes ==
+The Devourer of Gods only says these lines in Full Fandom. In Calamity++, he keeps the lines of the Calamity Mod.
+
 *"BEHOLD! THE POWER OF A WORM!" (When The Devourer of Gods is spawned)
 *"THERE CAN BE ONLY LIGHT!" (When the player gets hit by its head)
 *"AN IMPERFECTION TO BE CLEANSED! (When the player gets hit by its head)

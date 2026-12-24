@@ -3654,8 +3654,10 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 
 ## 319. Messages du wiki (Full Fandom)
 
-- [ ] Se laisser toucher par la tête du Devourer of Gods : « A fatal mistake! », « Delicious... », « Did that hurt? »... ; par sa queue : « Of all my segments to get hit by... ».
+- [ ] Se laisser toucher par la tête du Devourer of Gods : « THERE CAN BE ONLY LIGHT! », « YOU DEFY THE LIGHT! »... ; par sa queue : « A MERE OBJECT! ».
 - [ ] Lancer le Boss Rush : une seule phrase, « Hmm? Ah, another contender. Very well, may the ritual commence! », et le premier boss arrive sans long dialogue.
+- [ ] Yharon et Garon : une phrase à l'arrivée, deux à 55 % de vie, une à la mort ; en sortant de l'arène, « Are you trying to escape? ».
+- [ ] Olistene et Umbrus (les deux modes) : une phrase à l'arrivée et à chaque changement de phase ; Umbrus en dit trois après sa mort.
 - [ ] Mourir de la Plague : « ... didn't vaccinate. » ou « ...'s flesh was melted by the plague. ».
 
 ## Décisions en attente (pas des tests)

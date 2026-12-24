@@ -1,0 +1,339 @@
+{
+ "_doc": "Lines of the Quotes sections of the boss pages that Calamity does not have (Common/WikiData/WikiBossQuotes.cs). on: spawn, time (seconds), life (percent: normal, Expert, Revengeance, Death; 0 = never), enrage, item, death. full: Full Fandom only. Written by hand.",
+ "bosses": {
+  "CalamityMod/Yharon": {
+   "full": true,
+   "color": "FFA500",
+   "lines": [
+    {
+     "on": "spawn",
+     "text": "So you're the one who opposes the master? Then, you shall burn like countless before you."
+    },
+    {
+     "on": "life",
+     "text": "You've lasted longer than most. Not surprising, considering your previous accomplishments",
+     "at": [
+      75,
+      85,
+      90,
+      0
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Still, you persist? I might need to put in my all...",
+     "at": [
+      62.5,
+      70,
+      75,
+      80
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Alright, enough toying with you! It's time I showed you my full power. Take a good look, for it will be your last!",
+     "at": [
+      55,
+      55,
+      55,
+      55
+     ]
+    },
+    {
+     "on": "life",
+     "text": "You will not know victory, child. Not this time.",
+     "at": [
+      55,
+      55,
+      55,
+      55
+     ]
+    },
+    {
+     "on": "life",
+     "text": "How? How do you still stand in this blistering heat?!",
+     "at": [
+      27.5,
+      38.5,
+      44,
+      0
+     ]
+    },
+    {
+     "on": "life",
+     "text": "ENOUGH! You are but a speck in comparison to the master! What hope do you think you'll have when you face him?",
+     "at": [
+      13.8,
+      22,
+      27.5,
+      35.8
+     ]
+    },
+    {
+     "on": "death",
+     "text": "GRRAah! So you have bested me... I suppose I should have expected that. Annihilation waits at the end of this road, but for who?... If you're watching, master. I didn't want this to be the end of our time together, but it seems that it no longer matters. Prepare yourself, for they are getting closer than ever... goodbye."
+    },
+    {
+     "on": "enrage",
+     "text": "Are you trying to escape? Apologies, but I cannot let that happen."
+    },
+    {
+     "on": "item",
+     "text": "Is that the crustacean's product? It baffles me how such a being was capable of creating a business as large as that... Oh, but that's neither here nor there.",
+     "item": "Delicious Meat"
+    },
+    {
+     "on": "item",
+     "text": "I'M GONNA YHAR",
+     "item": "Yharic Delight"
+    }
+   ]
+  },
+  "CalamityFandom/Garon": {
+   "color": "78DC5A",
+   "lines": [
+    {
+     "on": "spawn",
+     "text": "So you're the one who opposes the master? Then, you shall burn like countless before you."
+    },
+    {
+     "on": "life",
+     "text": "You've lasted longer than most. Not surprising, considering your previous accomplishments",
+     "at": [
+      75,
+      85,
+      90,
+      0
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Still, you persist? I might need to put in my all...",
+     "at": [
+      62.5,
+      70,
+      75,
+      80
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Alright, enough toying with you! It's time I showed you my full power. Take a good look, for it will be your last!",
+     "at": [
+      55,
+      55,
+      55,
+      55
+     ]
+    },
+    {
+     "on": "life",
+     "text": "You will not know victory, child. Not this time.",
+     "at": [
+      55,
+      55,
+      55,
+      55
+     ]
+    },
+    {
+     "on": "life",
+     "text": "How? How do you still stand in this blistering heat?!",
+     "at": [
+      27.5,
+      38.5,
+      44,
+      0
+     ]
+    },
+    {
+     "on": "life",
+     "text": "ENOUGH! You are but a speck in comparison to the master! What hope do you think you'll have when you face him?",
+     "at": [
+      13.8,
+      22,
+      27.5,
+      35.8
+     ]
+    },
+    {
+     "on": "death",
+     "text": "GRRAah! So you have bested me... I suppose I should have expected that. Annihilation waits at the end of this road, but for who?... If you're watching, master. I didn't want this to be the end of our time together, but it seems that it no longer matters. Prepare yourself, for they are getting closer than ever... goodbye."
+    },
+    {
+     "on": "enrage",
+     "text": "Are you trying to escape? Apologies, but I cannot let that happen."
+    },
+    {
+     "on": "item",
+     "text": "Is that the crustacean's product? It baffles me how such a being was capable of creating a business as large as that... Oh, but that's neither here nor there.",
+     "item": "Delicious Meat"
+    }
+   ]
+  },
+  "CalamityFandom/Umbrus": {
+   "color": "8A5CD6",
+   "lines": [
+    {
+     "on": "spawn",
+     "text": "Hmm… You have managed to demolish whatever your adversaries made, for they failed to comprehend you."
+    },
+    {
+     "on": "time",
+     "text": "Show me what you can do.",
+     "at": [
+      10,
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "on": "enrage",
+     "text": "Your movement is orderly, uniform. You will face punishment for it."
+    },
+    {
+     "on": "life",
+     "text": "Life’s purpose is to fulfill entropy. I enforce it.",
+     "at": [
+      85,
+      85,
+      85,
+      85
+     ]
+    },
+    {
+     "on": "life",
+     "text": "No entity is out of my reach, disorder always prevails.",
+     "at": [
+      75,
+      75,
+      75,
+      75
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Hmm… contrary to what others think, I now see you have great potential.",
+     "at": [
+      60,
+      60,
+      60,
+      60
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Chaos is ever expanding, permanent. It is in your very nature.",
+     "at": [
+      45,
+      45,
+      45,
+      45
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Only if you embrace entropy shall you become your true self.",
+     "at": [
+      35,
+      35,
+      35,
+      35
+     ]
+    },
+    {
+     "on": "life",
+     "text": "We shall see how it ends now.",
+     "at": [
+      25,
+      25,
+      25,
+      25
+     ]
+    },
+    {
+     "on": "death",
+     "text": "Hmm… your path is clear."
+    },
+    {
+     "on": "death",
+     "text": "The perfect tool of chaos."
+    },
+    {
+     "on": "death",
+     "text": "Go forth and conquer 'til the end of time, my child."
+    }
+   ]
+  },
+  "CalamityFandom/Olistene": {
+   "color": "FFF0B4",
+   "lines": [
+    {
+     "on": "spawn",
+     "text": "How bold of you to challenge me."
+    },
+    {
+     "on": "life",
+     "text": "I have seen what your kind do. Horrible.",
+     "at": [
+      80,
+      80,
+      85,
+      85
+     ]
+    },
+    {
+     "on": "life",
+     "text": "Ngh..impressive.",
+     "at": [
+      60,
+      60,
+      70,
+      70
+     ]
+    },
+    {
+     "on": "life",
+     "text": "What is this? I have killed thousands of you! This isn't possible!",
+     "at": [
+      40,
+      40,
+      55,
+      55
+     ]
+    },
+    {
+     "on": "life",
+     "text": "ENOUGH! I will not let the remains of Caelus be consumed as well!",
+     "at": [
+      15,
+      15,
+      30,
+      30
+     ]
+    },
+    {
+     "on": "life",
+     "text": "NO! I WON'T DIE!",
+     "at": [
+      1.01,
+      1.01,
+      1.01,
+      1.01
+     ]
+    }
+   ]
+  },
+  "CalamityMod/DevourerofGodsHead": {
+   "full": true,
+   "color": "00FFFF",
+   "lines": [
+    {
+     "on": "death",
+     "text": "WHAT? HOW CAN THIS BE? BESTED BY THIS... THIS THING? YOU INSIGNIFICANT WORM -- wait a minute... WHATEVER, THIS IS NOT OVER! YOUR MEAT WILL BE MINE!"
+    }
+   ]
+  }
+ }
+}

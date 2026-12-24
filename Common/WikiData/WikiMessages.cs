@@ -35,7 +35,6 @@ namespace CalamityFandom.Common.WikiData
             public string BossRushEnd { get; set; }
         }
 
-        private const string DevourerHits = "Mods.CalamityMod.DevourerOfGods.Head";
         private static readonly Color BossRushColor = new(240, 128, 128);
         private static MessagesFile texts;
         private static readonly Queue<(string text, int delay)> pending = new();
@@ -50,8 +49,8 @@ namespace CalamityFandom.Common.WikiData
             {
                 string[] wrong = texts.Full.Where(t => Language.GetTextValue("Mods.CalamityMod." + t.Key) != t.Value).Select(t => t.Key).ToArray();
                 test.Expect(wrong.Length == 0, $"messages du wiki : {texts.Full.Count} textes en place ({string.Join(", ", wrong.Take(5))})");
-                DialogueTextData hits = DevourerDialogue();
-                test.Expect(hits != null && hits.Pages[0].Lines[0].Contains("A fatal mistake!"), "messages du wiki : coups du Devourer of Gods");
+                test.Expect(DevourerDialogue("Head")?.Pages[0].Lines[0].Contains(texts.DevourerHead[0]) == true
+                    && DevourerDialogue("Phases")?.Pages[0].Lines[0].Contains("POWER OF A WORM") == true, "messages du wiki : textes du Devourer of Gods");
                 pending.Clear();
                 BossRushDialogueSystem.StartDialogue(BossRushDialoguePhase.TierThreeComplete);
                 test.Expect(pending.Count == 2 && BossRushDialogueSystem.Phase == BossRushDialoguePhase.None, "messages du wiki : dialogue du Boss Rush");
@@ -76,14 +75,21 @@ namespace CalamityFandom.Common.WikiData
             foreach ((string key, string text) in texts.Full)
                 if (Language.Exists("Mods.CalamityMod." + key))
                     setValue.Invoke(Language.GetText("Mods.CalamityMod." + key), new object[] { text });
-            if (DevourerDialogue() is DialogueTextData hits)
-                for (int i = 0; i < hits.Pages.Length; i++)
-                    hits.Pages[i].Lines = new[] { $"[Scale(1.5):[Colors(2, 0.5, 00FFFF, FF00FF):{texts.DevourerHead[i % texts.DevourerHead.Length]}]]" };
+            string[] phases = new[] { "DoGSpawn", "DoGSubphase1", "DoGPhase2", "DoGPhase3" }.Select(k => texts.Full["Status.Boss." + k]).ToArray();
+            Rewrite(DevourerDialogue("Head"), texts.DevourerHead);
+            Rewrite(DevourerDialogue("Phases"), phases);
         }
 
-        private static DialogueTextData DevourerDialogue()
+        /// <summary>The large texts above the Devourer of Gods: every page gets a line of the list, in a loop.</summary>
+        private static void Rewrite(DialogueTextData dialogue, string[] lines)
         {
-            object[] args = { DevourerHits, null };
+            for (int i = 0; i < (dialogue?.Pages.Length ?? 0); i++)
+                dialogue.Pages[i].Lines = new[] { $"[Scale(1.5):[Colors(2, 0.5, 00FFFF, FF00FF):{lines[i % lines.Length]}]]" };
+        }
+
+        private static DialogueTextData DevourerDialogue(string group)
+        {
+            object[] args = { "Mods.CalamityMod.DevourerOfGods." + group, null };
             typeof(DialogueTextData).Assembly.GetTypes().First(t => t.Name == "DialogueLoader").GetMethod("TryGetDialogue").Invoke(null, args);
             return args[1] as DialogueTextData;
         }

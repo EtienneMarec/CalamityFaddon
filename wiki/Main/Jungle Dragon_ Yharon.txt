@@ -217,6 +217,7 @@ Once Yharon is defeated, the following things happen:
 *If the player uses another mod's butcher feature or uses an attack strong enough to deal more than 40% of Yharon's HP, Yharon will kill the player by blowing them up with an explosive middle finger.
 
 == Quotes ==
+Yharon only says these lines in Full Fandom. In Calamity++, he keeps the messages of the Calamity Mod.
 
 * "So you're the one who opposes the master? Then, you shall burn like countless before you.” (When summoned)
 * "You've lasted longer than most. Not surprising, considering your previous accomplishments” (When Jungle Dragon, Yharon reaches its second subphase)
