@@ -25,9 +25,28 @@ SKIP_GAME = re.compile(r"^(elements?:|\[c/\w+:elements|current charge|you don.t 
 SKIP_WIKI = re.compile(r"^(increases life regeneration|equipable|consumable|material|- .* item -|spy weapon)$")
 
 
+def buff_names():
+    """Classe de debuff -> nom affiché, pour les balises [cbuff:Mod/Classe] des infobulles."""
+    names = {}
+    for path in ("OtherMods/CalamityModPublic/Localization/en-US/Mods.CalamityMod.Buffs.hjson",
+                 "Localization/en-US/Mods.CalamityMod.hjson", "Localization/en-US/Mods.CalamityFandom.hjson"):
+        path = os.path.join(ROOT, path)
+        if os.path.exists(path):
+            text = open(path, encoding="utf-8").read()
+            names.update(re.findall(r"^\s*(\w+): \{\s*DisplayName: ([^\n]+)$", text, re.M))
+            names.update(re.findall(r"^\s*(?:Buffs\.)?(\w+)\.DisplayName: ([^\n]+)$", text, re.M))
+    return names
+
+
+BUFFS = buff_names()
+
+
 def plain(text):
     """Texte comparable : sans balises, liens, modèles ni ponctuation."""
     t = html.unescape(text)
+    t = re.sub(r"\[cbuff\w*:(?:\w+/)?(\w+)\]", lambda m: BUFFS.get(m[1], m[1]), t)
+    t = re.sub(r"\[ceffect/\w+:([^\]]*)\]", r"\1", t)
+    t = re.sub(r"\[KEY\]|\{\{\s*key\s*\|\s*(?!open\b)[^{}]*\}\}", "key", t)
     t = re.sub(r"\{\{\s*key\s*\|\s*open\s*\}\}", "right click", t, flags=re.I)
     t = re.sub(r"\{\{\s*color\s*\|([^{}|]*)\|[^{}]*\}\}", r"\1", t, flags=re.I)
     t = re.sub(r"\[c/[0-9a-fA-F]+:([^\]]*)\]", r"\1", t)
