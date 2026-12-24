@@ -18,7 +18,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Hammers}}
-|style="padding: 0.2em 0.5em" colspan = 2 | {{trl|Abyssal Warhammer}}{{•}}{{trl|Astral Hammer}}{{•}}{{trl|Carapace Hammer}}{{•}}{{trl|Depth Crusher}}{{•}}{{trl|Gusthammer}}{{•}}{{trl|Hydraulic Volt Crasher}}{{•}}{{trl|Impact Adjuster}}{{•}}{{trl|Wulfrum Hammer}}
+|style="padding: 0.2em 0.5em" colspan = 2 | {{trl|Abyssal Warhammer}}{{•}}{{trl|Astral Hammer}}{{•}}{{trl|Carapace Hammer}}{{•}}{{trl|Depth Crusher}}{{•}}{{trl|Dialup}}{{•}}{{trl|Gusthammer}}{{•}}{{trl|Hydraulic Volt Crasher}}{{•}}{{trl|Impact Adjuster}}{{•}}{{trl|Wulfrum Hammer}}
 |-
 !style="padding: 0.2em 0.5em" rowspan=3 | Multi-use Tools
 !style="padding: 0.2em 0.5em" | Pickaxe and Axe
@@ -90,7 +90,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Mechanics
-|style="padding: 0.2em 0.5em" | {{trl|Armageddon}}{{•}}{{trl|Death}}{{•}}{{trl|Holographic Chessboard}}{{•}}{{trl|Iron Heart}}{{•}}{{trl|Revengeance}}{{•}}{{trl|Tormented Mind of Malice}}{{•}}{{trl|XO-Tell}}
+|style="padding: 0.2em 0.5em" | {{trl|Armageddon}}{{•}}{{trl|Blueprint}}{{•}}{{trl|Death}}{{•}}{{trl|Defiled Feather}}{{•}}{{trl|Greedy Chest}}{{•}}{{trl|Holographic Chessboard}}{{•}}{{trl|Iron Heart}}{{•}}{{trl|Motherbrain}}{{•}}{{trl|Revengeance}}{{•}}{{trl|Sea-Imbued Key}}{{•}}{{trl|Soul Container}}{{•}}{{trl|Tormented Mind of Malice}}{{•}}{{trl|XO-Tell}}
 |-
 |}
 |}<noinclude>{{i18n-ready}}[[Category:Navigational templates]]

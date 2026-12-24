@@ -13,7 +13,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Food and Drink Potions}}
-|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Baguette}}{{•}}{{trl|Barolegs}}{{•}}{{trl|Bloody Mary}}{{•}}{{trl|Calamitea}}{{•}}{{trl|Caribbean Rum}}{{•}}{{trl|Carnal Corn}}{{•}}{{trl|Cinnamon Roll}}{{•}}{{trl|Clam Chowder}}{{•}}{{trl|Crimtato}}{{•}}{{trl|Delicious Meat}}{{•}}{{trl|Disgusting Meat}}{{•}}{{trl|Everclear}}{{•}}{{trl|Evergreen Gin}}{{•}}{{trl|Fireball}}{{•}}{{trl|Fluorescent Vodka}}{{•}}{{trl|Grape Beer}}{{•}}{{trl|Hadal Stew}}{{•}}{{trl|Margarita}}{{•}}{{trl|Meld Chip Ice Cream}}{{•}}{{trl|Moonshine}}{{•}}{{trl|Moscow Mule}}{{•}}{{trl|Mystery Meat}}{{•}}{{trl|Lacelic Tonic}}{{•}}{{trl|Red Wine}}{{•}}{{trl|Rum}}{{•}}{{trl|Screwdriver}}{{•}}{{trl|Seafood}}{{•}}{{trl|Slagspitter Pauldron}}{{•}}{{trl|Star Beam Rye}}{{•}}{{trl|Stratus Beverage}}{{•}}{{trl|Tequila}}{{•}}{{trl|Tequila Sunrise}}{{•}}{{trl|Titan Finger}}{{•}}{{trl|Vodka}}{{•}}{{trl|Whiskey}}{{•}}{{trl|White Wine}}{{•}}{{trl|Yharic Delight}}{{•}}{{trl|Zumbo Sauce}}
+|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Baguette}}{{•}}{{trl|Barolegs}}{{•}}{{trl|Bloody Mary}}{{•}}{{trl|Calamitea}}{{•}}{{trl|Caribbean Rum}}{{•}}{{trl|Carnal Corn}}{{•}}{{trl|Cinnamon Roll}}{{•}}{{trl|Clam Chowder}}{{•}}{{trl|Complimentary Mint}}{{•}}{{trl|Crimtato}}{{•}}{{trl|Delicious Meat}}{{•}}{{trl|Disgusting Meat}}{{•}}{{trl|Everclear}}{{•}}{{trl|Evergreen Gin}}{{•}}{{trl|Fireball}}{{•}}{{trl|Fluorescent Vodka}}{{•}}{{trl|Grape Beer}}{{•}}{{trl|Hadal Stew}}{{•}}{{trl|Margarita}}{{•}}{{trl|Meld Chip Ice Cream}}{{•}}{{trl|Moonshine}}{{•}}{{trl|Moscow Mule}}{{•}}{{trl|Mystery Meat}}{{•}}{{trl|Lacelic Tonic}}{{•}}{{trl|Red Wine}}{{•}}{{trl|Rum}}{{•}}{{trl|Screwdriver}}{{•}}{{trl|Seafood}}{{•}}{{trl|Slagspitter Pauldron}}{{•}}{{trl|Star Beam Rye}}{{•}}{{trl|Stratus Beverage}}{{•}}{{trl|Tequila}}{{•}}{{trl|Tequila Sunrise}}{{•}}{{trl|Titan Finger}}{{•}}{{trl|Vodka}}{{•}}{{trl|Whiskey}}{{•}}{{trl|White Wine}}{{•}}{{trl|Yharic Delight}}{{•}}{{trl|Zumbo Sauce}}
 |-
 
 !style="padding: 0.2em 0.5em" rowspan=5 | {{trl|Permanent Power-ups}}
@@ -105,7 +105,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Found
-|style="padding: 0.2em 0.5em" | {{trl|Broken Modem}}{{•}}{{trl|Deep Brie}}{{•}}{{trl|Dubious Plating}}{{•}}{{trl|Exoplasm}}{{•}}{{trl|Mysterious Circuitry}}{{•}}{{trl|Prototype Plasma Drive Core}}{{•}}{{trl|Suspicious Scrap}}
+|style="padding: 0.2em 0.5em" | {{trl|Broken Modem}}{{•}}{{trl|Bygone Chassis}}{{•}}{{trl|Char Matter}}{{•}}{{trl|Deep Brie}}{{•}}{{trl|Dubious Plating}}{{•}}{{trl|Exoplasm}}{{•}}{{trl|Mysterious Circuitry}}{{•}}{{trl|Prototype Plasma Drive Core}}{{•}}{{trl|Suspicious Scrap}}
 |-
 
 !style="padding: 0.2em 0.5em" | Flah

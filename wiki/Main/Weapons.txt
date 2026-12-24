@@ -19,6 +19,7 @@ Swords are the player's basic [[melee weapon]].
 |{{item|Corrupted Crusher Blade}}
 |{{item|Crimson Crusher Blade}}
 |{{item|Divine Intervention}}
+|{{item|Gem Sword}}
 |{{item|Mandible Claws}}
 |{{item|Mycelial Claws}}
 |{{item|Old Lord Oathsword}}
@@ -408,6 +409,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 |{{item|Death's Ascension}}
 |{{item|Deicide}}
 |{{item|Devil's Sunrise}}
+|{{item|Dialup}}
 |{{item|Dragon Rage}}
 |{{item|Empyrean Knives}}
 |{{item|Exo Dragonblade}}
@@ -1249,6 +1251,7 @@ Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, b
 |{{item|Quadlens Staff}}
 |{{item|Saros Possession}}
 |{{item|Sirius}}
+|{{item|Skyalcon Spallation}}
 |{{item|Squirrel Duke Staff}}
 |{{item|Squirrel King Staff}}
 |{{item|Squirrel Prince Staff}}
