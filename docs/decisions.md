@@ -6931,6 +6931,26 @@ ceux de Calamity (note et seconde infobulle sur chaque page). Quand la page ne d
 - Quatre images écartées à tort comme « illustrations » sont reprises : The Enforcer (tous les modes), Cosmic Immaterializer, Dragon's
   Breath et The Maelstrom (Full Fandom) ; et trois qui manquaient en Full Fandom : Aqueous Hunter Drone, Vigorous Candle, Weightless Candle.
 
+### Armes magiques de 2022 en Full Fandom (24/12)
+
+- **[choix]** 18 armes magiques se comportent de nouveau comme sur leur page (`Common/Legacy/FullFandomMagicWeapons.cs` et `2`, une classe
+  par arme, base `OldGun<T>`), avec leurs projectiles repris de Calamity 2.0.1.005 (`Content/Legacy/Projectiles/Magic/LegacyMagic1224.cs`
+  et `b`). Calamity++ garde les armes de Calamity.
+- **La page passe avant le code de 2022** quand les deux diffèrent (valeur du code entre parenthèses) :
+  - Acid Gun : éventail centré sur le curseur (décalé d'un côté) ; Plague Staff : 6 à 8 crocs (jusqu'à 9), Plague 5 s (3 s) ;
+  - Anahita's Arpeggio : clés de sol dans un angle de 30° autour du curseur (petit écart), traversent tous les ennemis (5) ;
+  - Eidolic Wail : trois ondes à 17 images d'écart (12), de 2 % à 100 % des dégâts en 0,83 s (0,42 s) ;
+  - SHPC : 50 images entre deux orbes, clic droit 7 fois plus rapide et 30 % du mana (2022) ; plus d'âmes consommées ni de jauge ;
+  - Recitation of the Beast : On Fire! et un seul debuff au hasard parmi trois.
+- **[choix]** Coral Spout : la page décrit l'arme d'avant juin 2022 (commit `2c54714311` de Calamity), c'est celle-là qui est reprise : boules
+  de corail qui s'arrêtent et restent au sol.
+- **[choix]** Buff Molten de Vesuvius : même effet que la Warmth Potion (`resistCold` du jeu de base), comme le dit la page.
+- **[choix]** Vehemence garde l'arme actuelle, presque identique : Demon Flames 30 s au contact du trait (page ; le jeu n'en inflige plus), 2 s par
+  les crânes, qui font 8 % des dégâts (11 %) comme en 2022 (`FullFandomMagicDetails.cs`).
+- **[technique]** Shaderain Staff : le nuage s'arrêtait seulement après avoir dépassé le curseur sur les deux axes ; un tir parfaitement
+  horizontal ou vertical compte maintenant l'axe immobile comme atteint.
+- Alula Australis, Night's Ray, Parasitic Scepter, Tactician's Trump Card et Waywasher font déjà ce que dit leur page : infobulle seulement.
+
 ### Armes d'invocation de 2022 en Full Fandom (24/12)
 
 - **[choix]** 18 armes d'invocation se comportent de nouveau comme sur leur page (`Common/Legacy/FullFandomSummonWeapons.cs`, `2` et `3`,

@@ -6,7 +6,7 @@
 | damagetype = magic
 | damage = 8
 | mana = 10
-| tooltip = Casts a low-damage plasma bolt<br/>Shooting a tile will cause several bolts with increased damage to fire<br/>Shooting an enemy will inflict shadowflame for a long duration
+| tooltip = {{mode|Casts a low-damage plasma bolt<br/>Shooting a tile will cause several bolts with increased damage to fire<br/>Shooting an enemy will inflict shadowflame for a long duration|<br/>Casts a low-damage plasma bolt<br/>Shooting a tile will cause several bolts with increased damage to fire<br/>Shooting an enemy will inflict [[Shadowflame]]}}
 | knockback = 2.5
 | velocity = 11
 | rare = 1
@@ -34,6 +34,7 @@ The direct hit of the wand can inflict [[Shadowflame]] [[debuff]] for 10 seconds
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The smaller beams go through walls and leave residual embers behind, making it useful for lighting up and exploring areas.
 
 {{-}}

@@ -9,7 +9,7 @@
 | velocity = 10
 | knockback = 8.50
 | critical = 24%
-| tooltip = A thousand years sealed in the demon's realm will teach you a thing or two<br/>Summons beast scythes around the player in a small circle, <br/>before firing toward the cursor and home in to nearby enemies
+| tooltip = {{mode|A thousand years sealed in the demon's realm will teach you a thing or two<br/>Summons beast scythes around the player in a small circle, <br/>before firing toward the cursor and home in to nearby enemies|<br/>Summons beast scythes around the player in a small circle<br/>Beast scythes fire toward the cursor and home in to nearby enemies}}
 | rare = 14
 | sell = {{value|0|36}}
 | hardmode = yes
@@ -44,6 +44,9 @@ The '''Recitation of the Beast''' is a craftable Godseeker Mode [[Spell tomes|sp
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The weapon is a reference to the spell card ''Great Magic "Devil's Recitation"'', used by the character [https://en.touhouwiki.net/wiki/Byakuren_Hijiri Byakuren Hijiri] from the ''[[wikipedia:Touhou Project|Touhou Project]]'' series. In turn, the spell card itself is a reference to the Demon God [https://en.touhouwiki.net/wiki/Shinki Shinki] from a much earlier game in the series, as it resembles the final bullet pattern from her boss fight.

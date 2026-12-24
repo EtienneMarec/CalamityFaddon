@@ -6,7 +6,7 @@
 | sell = {{value|0|2|40}}
 | damage = {{mode|24|20}}
 | velocity = 6
-| tooltip = Fires a dark ray<br/> When hitting enemies, they are hit by several new beams from their side
+| tooltip = {{mode|Fires a dark ray<br/> When hitting enemies, they are hit by several new beams from their side|<br/>Fires a ray of pure, concentrated darkness<br/>When hitting enemies, they are hit by several new beams from their sides}}
 | use = 20
 | knockback = 3.25
 | mana = {{mode|10|15}}

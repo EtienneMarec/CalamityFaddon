@@ -10,7 +10,7 @@
 | mana = {{mode|10|90}}
 | velocity = {{mode|8|14}}
 | use = {{mode|36|30}}
-| tooltip = Earrape<br/>Fires a string of bouncing sound waves that become stronger as they travel
+| tooltip = {{mode|Earrape<br/>Fires a string of bouncing sound waves that become stronger as they travel|<br/>Fires a string of bouncing sound waves that slow down on enemy hits<br/>RIP headphone users}}
 | rare = 13
 | sell = {{value|0|28}}
 | hardmode = yes
@@ -40,6 +40,7 @@ The '''Eidolic Wail''' is a Godseeker Mode [[magic gun]] that drops from [[Eidol
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The sound waves are fired 17 ticks apart, with a 30 tick delay between each group of three sound waves.
 
 == Tips ==

@@ -5,7 +5,7 @@
 | auto = yes
 | knockback =  {{mode|5|8}}
 | mana = {{mode|9|38}}
-| tooltip = Casts a large blast of dust
+| tooltip = {{mode|Casts a large blast of dust|<br/>Casts an enchanted blast of sand that passes through enemies and tiles<br/>Casting this spell at max mana while without mana sickness will cause it to give you and any player it hits the Sand's Wind buff}}
 | use = {{mode|25|50}}
 | velocity = {{mode|5|6.5}}
 | rare = 5
@@ -28,6 +28,9 @@ The '''Death Valley Duster''' is a craftable [[Hardmode]] [[Spell tomes|spell to
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *The name is a reference to the real-life desert [[wikipedia:Death Valley|Death Valley]], one of the hottest locations on Earth.

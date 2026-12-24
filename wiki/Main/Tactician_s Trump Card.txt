@@ -7,7 +7,7 @@
 | velocity = 13.5
 | mana = 20
 | knockback = 7
-| tooltip = Faint memories of a Princess from the future cross your mind...<br/>Fires a sword beam that electrifies enemies on hit
+| tooltip = {{mode|Faint memories of a Princess from the future cross your mind...<br/>Fires a sword beam that electrifies enemies on hit|<br/>Fires an [[Electrified]] sword beam<br/>'Faint memories of a Princess from the future cross your mind...'}}
 | stack = 1
 | auto = yes
 | rare = 12

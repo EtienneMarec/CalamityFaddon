@@ -12,7 +12,7 @@
 | stack = 1
 | rare = 11
 | sell = {{value|0|22}}
-| tooltip = Summons liquidation blades that summon more blades on enemy hits<br/>The blades inflict ichor, cursed inferno and brimstone flames
+| tooltip = {{mode|Summons liquidation blades that summon more blades on enemy hits<br/>The blades inflict ichor, cursed inferno and brimstone flames|<br/>Summons liquidation blades that summon more blades on enemy hits}}
 | hardmode = yes
 | postml = yes
 | debuff = Ichor (debuff)
@@ -46,6 +46,9 @@ The Ultra Liquidator also boasts a very high base critical strike chance of 34%,
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *Because of the multitude of debuffs this weapon inflicts, it's a good weapon to weaken opponents with.

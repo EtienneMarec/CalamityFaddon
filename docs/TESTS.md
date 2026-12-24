@@ -3495,6 +3495,24 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] Void Concentration Staff (3 places) : aura et orbes ; clic droit = trou noir qui grossit, attire les ennemis puis explose.
 - [ ] Cosmic Immaterializer : demande 10 places ; Cosmilamp : 2 places ; Flowers of Mortality : 2,5 places.
 
+## 303. Armes magiques de 2022 (Full Fandom)
+
+`/wikigive Acid Gun, Aether's Whisper, Aetherflux Cannon, Anahita's Arpeggio, Coral Spout, Death Valley Duster`
+`/wikigive Eidolic Wail, Flare Bolt, Frigidflash Bolt, Frost Bolt, Plague Staff, Plasma Rod, SHPC, Vehemence`
+`/wikigive Recitation of the Beast, Seething Discharge, Shaderain Staff, Ultra Liquidator, Vesuvius`
+
+- [ ] Acid Gun : trois jets en éventail ; Aether's Whisper : rayon qui se divise sur les blocs ; Plague Staff : 6 à 8 crocs.
+- [ ] Aetherflux Cannon : une demi-seconde de montée en régime, puis paires de rayons qui se croisent et traversent les blocs.
+- [ ] Anahita's Arpeggio : clés de sol lentes qui rebondissent et rendent confus ; plus aucune ne tourne autour du joueur.
+- [ ] Coral Spout : boules de corail qui restent au sol comme des pièges ; Death Valley Duster : gros nuage de poussière.
+- [ ] Eidolic Wail : trois ondes qui rebondissent et grossissent, de plus en plus fortes.
+- [ ] Flare, Frigidflash et Frost Bolt : boules droites, sans chute, qui rebondissent sur les murs.
+- [ ] Plasma Rod : contre un bloc, huit petits rayons plus forts ; sur un ennemi, Shadowflame.
+- [ ] SHPC : orbes qui flottent puis explosent, sans consommer d'âmes et sans jauge sous l'icône ; clic droit = rayons rapides.
+- [ ] Seething Discharge : une grosse boule et deux petits traits ; Shaderain Staff : deux nuages de pluie au plus.
+- [ ] Ultra Liquidator : cinq lames, puis d'autres venues des côtés ; Recitation of the Beast : six faux en cercle.
+- [ ] Vesuvius : pluie d'astéroïdes, clic droit = éventail depuis le bâton ; buff Molten en touchant ; Vehemence : Demon Flames 30 s.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

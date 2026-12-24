@@ -6,7 +6,7 @@
 | auto = yes
 | knockback = 5.5
 | mana = 30
-| tooltip = Inflicts long-lasting shadowflame and splits on tile hits<br/>Projectiles gain damage as they travel
+| tooltip = {{mode|Inflicts long-lasting shadowflame and splits on tile hits<br/>Projectiles gain damage as they travel|<br/>Fires void beams that gain damage as they travel and split on tile hits}}
 | rare = 12
 | use = 24
 | stack = 1
@@ -37,6 +37,7 @@ The projectiles can inflict [[Shadowflame]] for 10 seconds.
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Reforging this weapon resets its stats to the magic alternative, making ranged modifiers impossible.
 *The Resentful [[Enchantment]] synergises very well with the natural ability of the weapon, further increasing the damage it deals over large distances.
 

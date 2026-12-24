@@ -6,7 +6,7 @@
 | knockback = 3
 | use = 17
 | stack = 1
-| tooltip = Fires a beautiful aurora trailed by a star shower
+| tooltip = {{mode|Fires a beautiful aurora trailed by a star shower|<br/>Fires a beautiful aurora that spreads the [[Astral Infection]] and is trailed by a star shower}}
 | mana = {{mode|8|15}}
 | velocity = 13
 | auto = yes

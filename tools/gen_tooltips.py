@@ -111,6 +111,12 @@ PAGES = [
     "Borealis Bomber", "Cosmilamp", "Dragonblood Disgorger", "Endo Hydra Staff", "Entropy's Vigil",
     "Flowers of Mortality", "Hive Pod", "Orthocera Shell", "Shellfish Staff", "Spikecrag Staff",
     "Staff of Necrosteocytes", "Tactical Plague Engine", "Wither Blossoms Staff", "Yharon's Kindle Staff",
+    # Armes magiques (Common/Legacy/FullFandomMagicWeapons.cs et 2)
+    "Acid Gun", "Aether's Whisper", "Aetherflux Cannon", "Anahita's Arpeggio", "Coral Spout", "Death Valley Duster",
+    "Eidolic Wail", "Flare Bolt", "Frigidflash Bolt", "Frost Bolt", "Plague Staff", "Plasma Rod",
+    "Recitation of the Beast", "SHPC", "Seething Discharge", "Shaderain Staff", "Ultra Liquidator", "Vesuvius",
+    # Magiques : font déjà ce que dit la page
+    "Alula Australis", "Night's Ray", "Parasitic Scepter", "Tactician's Trump Card", "Vehemence", "Waywasher",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [

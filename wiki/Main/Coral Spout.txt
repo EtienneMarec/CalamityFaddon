@@ -8,7 +8,7 @@
 | knockback = 2
 | auto = yes
 | stack = 1
-| tooltip = Casts coral water spouts that lay on the ground and damage enemies
+| tooltip = {{mode|Casts coral water spouts that lay on the ground and damage enemies|<br/>Casts a shotgun-like blast of coral shards<br/>Keep the attack button held down to narrow the spread<br/>Coral shards ignore 5 points of enemy defense<br/>Fully charging the attack releases a single, bigger chunk of coral that sticks to enemies<br/>Grabbing the chunk of coral after it falls from the enemy replenishes 150 mana<br/>The mana-charged coral also provides the Coral Symbiosis buff<br/>'Knowledge is important, and the Old Sea Kingdom's many scribes knew it had to be preserved at any cost.<br/>Their libraries were much larger than most, because of the water-proof stone tablets occupying them.'}}
 | rare = 2
 | sell = {{value|0|0|40}}
 | proj = Coral Spike.png
@@ -25,6 +25,9 @@ The '''Coral Spout''' is a craftable [[Pre-Hardmode]] [[Spell tomes|spell tome]]
 {{recipes|view=infobox|result={{PAGENAME}}}}
 {{-}}
 {{Victide}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-magic = yes

@@ -5,7 +5,7 @@
 | damagetype = magic
 | damage = {{mode|78|70}}
 | mana = 22
-| tooltip = Fires a spread of plague fangs
+| tooltip = {{mode|Fires a spread of plague fangs|<br/>Fires a tight spread of 4 [[Plague]] fangs}}
 | knockback = 8
 | rare = 8
 | sell = {{value|0|16}}
@@ -34,6 +34,9 @@ The '''Plague Staff''' is a [[Hardmode]] [[wand]] dropped by [[The Plaguebringer
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *This weapon can be considered a successor to the [[Venom Staff]], as it has a similar method of attack with much better stats and a better debuff.

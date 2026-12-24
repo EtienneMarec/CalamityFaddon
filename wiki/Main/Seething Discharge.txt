@@ -9,7 +9,7 @@
 | velocity = 6
 | mana = {{mode|15|30}}
 | use = {{mode|24|60}}
-| tooltip = Fires a barrage of brimstone blasts
+| tooltip = {{mode|Fires a barrage of brimstone blasts|<br/>Fires an accelerating arc of brimstone hellblasts<br/>Every third attack spawns a brimstone dart ring which chases after foes}}
 | rare = 5
 | stack = 1
 | sell = {{value|0|7|20}}
@@ -34,6 +34,9 @@ The '''Seething Discharge''' is a [[Hardmode]] [[Spell tomes|spell tome]] droppe
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 |show-main = yes
 |show-magic = yes

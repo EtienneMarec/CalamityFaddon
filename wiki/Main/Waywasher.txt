@@ -6,7 +6,7 @@
 | velocity = 12
 | knockback = 2.5
 | use = 15
-| tooltip = Casts inaccurate water bolts
+| tooltip = {{mode|Casts inaccurate water bolts|<br/>Casts a deluge of inaccurate water bolts}}
 | rare = 2
 | stack = 1
 | mana = 4

@@ -1,6 +1,6 @@
 {{item infobox
 | type = Weapon
-| tooltip = Casts a slow-moving ball of frost
+| tooltip = {{mode|Casts a slow-moving ball of frost|<br/>Casts a ball of frost that bounces off tiles<br/>When hitting a tile, a small frost burst is produced<br/>Frost projectiles will fall to the ground after enough time has passed}}
 | damage = {{mode|14|25}}
 | damagetype = magic
 | mana = {{mode|6|8}}
@@ -31,6 +31,9 @@ The '''Frost Bolt''' is a craftable [[Pre-Hardmode]] [[Spell tomes|spell tome]] 
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Tips ==
 *The Frost Bolt is an easily accessible spell tome for a starting player, only requiring a short trip to the [[Snow biome]] to gather the required ingredients.

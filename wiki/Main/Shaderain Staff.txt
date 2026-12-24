@@ -4,7 +4,7 @@
 | damagetype = Magic
 | damage = {{mode|21|19}}
 | mana = {{mode|10|14}}
-| tooltip = Fires a shade storm cloud
+| tooltip = {{mode|Fires a shade storm cloud|<br/>Fires a spray of evil clouds and rain}}
 | knockback = {{mode|0|0.25}}
 | use = 24
 | velocity = {{mode|16|11}}
@@ -37,6 +37,9 @@ The '''Shaderain Staff''' is a craftable [[Pre-Hardmode]] [[wand]] that is also 
 
 {{-}}
 {{Rotten Matter}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-magic = yes

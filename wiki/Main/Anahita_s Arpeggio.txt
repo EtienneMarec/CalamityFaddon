@@ -7,7 +7,7 @@
 | mana = 7
 | auto = yes
 | use = {{mode|18|22}}
-| tooltip = Casts slow-moving treble clefs that confuse enemies
+| tooltip = {{mode|Casts slow-moving treble clefs that confuse enemies|<br/>Holding Left Click casts up to 6 treble clefs that orbit the player<br/>Releasing Left Click causes the treble clefs to converge at the cursor<br/>After converging, treble clefs seek your cursor}}
 | knockback = 6.5
 | velocity = 13
 | rare = 7
@@ -35,6 +35,9 @@ The '''Anahita's Arpeggio''' is a [[Hardmode]] [[magic weapon]] that is dropped 
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 == Trivia ==
 *An [[wikipedia:Arpeggio|arpeggio]] is a musical technique in which the notes of a chord are played in succession in a rising or falling order.

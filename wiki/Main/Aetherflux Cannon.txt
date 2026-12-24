@@ -8,7 +8,7 @@
 | mana = {{mode|8|7}}
 | velocity = 24
 | use = 36
-| tooltip = Fires a barrage of phased god rays that pass through terrain
+| tooltip = {{mode|Fires a barrage of phased god rays that pass through terrain|<br/>Fires a focused photon helix that phases through everything}}
 | rare = 15
 | sell = {{value|0|30}}
 | hardmode = yes
@@ -28,6 +28,7 @@ The '''Aetherflux Cannon''' is a craftable Godseeker Mode [[magic gun]] that is 
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *Unlike the [[Laser Machinegun]] and the Nano Purge, this weapon does not increase in fire rate over time. After the initial non-firing spin-up, it fires its lasers at a constant high speed.
 *This weapon does not consume mana while spinning up, it is only consumed once it has begun firing lasers.
 

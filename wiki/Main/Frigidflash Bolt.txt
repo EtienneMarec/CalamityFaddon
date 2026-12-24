@@ -2,7 +2,7 @@
 | hardmode = yes
 | type = Weapon
 | type2 = Crafting material
-| tooltip = Casts a slow-moving ball of flash-freezing magma
+| tooltip = {{mode|Casts a slow-moving ball of flash-freezing magma|<br/>Casts a fast ball of flash-freezing magma that bounces off tiles<br/>When hitting a tile, a flarefrost burst is produced<br/>Press Right Click to cast an empowered ball that creates a collapsing flarefrost vortex which explodes}}
 | damage = 45
 | damagetype = magic
 | mana = {{mode|13|20}}
@@ -38,6 +38,9 @@ The '''Frigidflash Bolt''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
 {{flarefrost}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 {{Master Template Weapons
 | show-main = yes
 | show-magic = yes

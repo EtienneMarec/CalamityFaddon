@@ -8745,6 +8745,32 @@ Projectiles: {
 	LegacyVoidConcentrationOrb.DisplayName: Void Orb
 	LegacyCausticStaffSummon.DisplayName: Caustic Dragon
 	LegacyCausticStaffProjectile.DisplayName: Caustic Thorn
+	LegacyAcidGunStream.DisplayName: Acid Stream
+	LegacyAetherBeam.DisplayName: Beam
+	LegacyAnahitasArpeggioNote.DisplayName: Song
+	LegacyDustProjectile.DisplayName: Dust
+	LegacyEidolicWailSoundwave.DisplayName: Wail
+	LegacyFlareBoltProjectile.DisplayName: Flare Bolt
+	LegacyFrigidflashBoltProjectile.DisplayName: Frigidflash Bolt
+	LegacyFrostBoltProjectile.DisplayName: Ball
+	LegacyPlagueFang.DisplayName: Plague Fang
+	LegacyPlasmaRay.DisplayName: Ray
+	LegacyPlasmaRay2.DisplayName: Ray
+	LegacySHPB.DisplayName: SHPB
+	LegacySHPExplosion.DisplayName: Explosion
+	LegacySHPL.DisplayName: Laser
+	LegacySeethingDischargeBrimstoneBarrage.DisplayName: Brimstone
+	LegacySeethingDischargeBrimstoneHellblast.DisplayName: Hellblast
+	LegacyShadeNimbus.DisplayName: Nimbus
+	LegacyShaderain.DisplayName: Rain
+	LegacyShadeNimbusCloud.DisplayName: Nimbus
+	LegacyLiquidBlade.DisplayName: Blade
+	LegacyLiquidBlade2.DisplayName: Blade
+	LegacyAsteroidMolten.DisplayName: Asteroid
+	LegacyBeastScythe.DisplayName: Scythe
+	LegacyAetherfluxCannonHoldout.DisplayName: Aetherflux Cannon
+	LegacyPhasedGodRay.DisplayName: Phased God Ray
+	LegacyCoralSpike.DisplayName: Coral Spike
 	LunarFireball.DisplayName: Lunar Fireball
 	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
@@ -9752,6 +9778,11 @@ Buffs: {
 	LegacyCausticStaffSummonBuff: {
 		DisplayName: Caustic Dragon
 		Description: A mini jungle dragon is following you
+	}
+
+	LegacyMoltenBuff: {
+		DisplayName: Molten
+		Description: Resistant to cold effects
 	}
 
 	ReadyChiBuff: {

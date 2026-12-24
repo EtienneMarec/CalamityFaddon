@@ -4,7 +4,7 @@
 | damagetype = Magic
 | damage = 12
 | use = 35
-| tooltip = Fires a spread of water leeches that latch onto enemies, dealing a stacking damage over time
+| tooltip = {{mode|Fires a spread of water leeches that latch onto enemies, dealing a stacking damage over time|<br/>Fires a spread of radioactive water leeches that latch onto enemies<br/>Deals stacking [[Irradiated]] damage over time per leech}}
 | mana = {{mode|10|12}}
 | knockback = 3
 | auto = yes

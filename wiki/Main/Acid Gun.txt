@@ -6,7 +6,7 @@
 | knockback = 1.5
 | use = {{mode|45|20}}
 | velocity = 14
-| tooltip = Releases three streams of acid
+| tooltip = {{mode|Releases three streams of acid|<br/>Releases three streams of irradiated acid}}
 | stack = 1
 | auto = yes
 | rare = 2
@@ -21,6 +21,9 @@ The '''Acid Gun''' is a craftable [[Pre-Hardmode]] [[magic gun]]. It fires an ev
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
+
 == Tips ==
 *The Acid Gun is extremely effective on clusters of enemies and on worm-type enemies that have lots of segments like the [[Eater of Worlds]].
 {{-}}

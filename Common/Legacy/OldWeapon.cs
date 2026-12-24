@@ -174,6 +174,7 @@ namespace CalamityFandom.Common.Legacy
             Player player = Main.player[Main.myPlayer] = new Player { whoAmI = Main.myPlayer, active = true, Center = start, selectedItem = 0 };
             player.inventory[0] = item;
             player.statLife = player.statLifeMax2 = 500;
+            player.statMana = player.statManaMax2 = 400;
             // The staffs that need several minion slots
             player.maxMinions = 10;
             player.maxTurrets = 3;

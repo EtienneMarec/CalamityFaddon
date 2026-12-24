@@ -14,7 +14,7 @@
 | buff = Molten | bufflink = no
 | duration = 6 seconds
 | bufftip = Resistant to cold effects
-| tooltip = Asteroids give the Molten buff on enemy hits<br/>Calls down a swarm of molten asteroids<br/>Right click to fire a spread of molten asteroids from the staff
+| tooltip = {{mode|Asteroids give the Molten buff on enemy hits<br/>Calls down a swarm of molten asteroids<br/>Right click to fire a spread of molten asteroids from the staff|<br/>Calls down a swarm of molten asteroids<br/>Press Right Click to fire a spread of molten asteroids from the staff}}
 | hardmode = yes
 | proj = Asteroid Molten.png
 | projcaption = Molten Asteroids
@@ -32,6 +32,7 @@ Any asteroid that strikes an enemy grants the '''Molten''' [[buff]] to the user 
 {{Modifier|magic}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *The cold resistance granted from the Molten buff does not stack with the [[Frost Flare]] [[covering]] or [[Warmth]] [[buffs|buff]].
 
 == Trivia ==

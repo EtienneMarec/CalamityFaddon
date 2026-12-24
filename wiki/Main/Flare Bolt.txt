@@ -1,6 +1,6 @@
 {{item infobox
 | type = Weapon
-| tooltip = Casts a slow-moving ball of flame
+| tooltip = {{mode|Casts a slow-moving ball of flame|<br/>Casts a ball of flame<br/>Balls of flame collapse into a swirling backdraft which pulls in enemies}}
 | damage = {{mode|42|40}}
 | damagetype = magic
 | mana = {{mode|12|40}}
@@ -31,6 +31,9 @@ The '''Flare Bolt''' is a craftable [[Pre-Hardmode]] [[Spell tomes|spell tome]] 
 
 ===Used in===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 
 {{Master Template Weapons
 | show-main = yes

@@ -10,7 +10,7 @@
 | sell = {{value|0|4|80}}
 | auto = yes
 | use = 50
-| tooltip = Fires plasma orbs that linger and emit massive explosions<br/>Right click to fire powerful energy beams
+| tooltip = {{mode|Fires plasma orbs that linger and emit massive explosions<br/>Right click to fire powerful energy beams|<br/>Consumes Souls as ammo<br/>Ejects orbs of unstable, concentrated soulpower that linger and explode<br/>Orbs emit seeking souls and lingering pickup souls after collapse<br/>Orbs have varying effects depending on Soul type used<br/>There is currently no soul type injected into the weapon<br/>Press Right Click to use the machine as a vacuum, pulling in lingering souls<br/>Once released, a torrent of soul lasers is discharged scaling with the number of souls pulled in<br/>Shift-Right Click this item in your inventory to eject the currently loaded Soul<br/>Tales of legends past radiate around you...}}
 | hardmode = yes
 | proj = SHPB.gif
 | projcaption = SHPB (Super Heated Plasma Ball)
@@ -29,6 +29,7 @@ The '''SHPC''' (or '''Soul-Harnessing Plasma Cannon''') is a craftable [[Hardmod
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*This is how the weapon works in the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works like in the Calamity Mod, as told by its Calamity++ tooltip.
 *[[Aquatic Scourge]] takes only 50% damage from the PPAP's explosions.
 *As its primary fire has a very large radius and gives off a significant amount of light, it can also be used to efficiently light caves and other dark areas.
 *The primary fire is subject to piercing invulnerability, meaning that enemies will take as much damage from standing in one explosion as they would in three. Due to this, its relatively slow rate of fire, and the limited range of its projectiles, the primary fire is often less effective than the secondary fire in open spaces.

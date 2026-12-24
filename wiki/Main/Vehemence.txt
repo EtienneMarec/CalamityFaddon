@@ -5,7 +5,7 @@
 | damage = 5185
 | mana = {{mode|41|120}}
 | velocity = {{mode|16|16.5}}
-| tooltip = Casts intense bolts of hellish power that explode into skulls<br/>Direct hits inflict Demon Flames for an extended period of time
+| tooltip = {{mode|Casts intense bolts of hellish power that explode into skulls<br/>Direct hits inflict Demon Flames for an extended period of time|<br/>Casts intense bolts of hellish power that explode into skulls}}
 | knockback = 5.75
 | rare = 15
 | sell = {{value|0|30}}
