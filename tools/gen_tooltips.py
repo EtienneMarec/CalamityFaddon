@@ -74,6 +74,8 @@ PAGES = [
     "Flesh Totem", "Eye of Desolation", "Necroplasmic Beacon", "Caustic Tear", "Profaned Shard", "Astral Chunk", "Dragoon Drizzlefish",
     "Anechoic Plating", "Chromatic Orb", "Enchanted Butterfly", "Little Light", "Radiating Crystal", "Fish of Eleum", "Sunbeam Fish",
     "Rose Stone", "Cosmic Plushie", "Delicious Meat",
+    # PageControls.cs, FullFandomLegacyWeapons.cs
+    "Crystyl Crusher", "Exo Box", "Hadal Stew", "Galileo Gladius", "Spore Knife", "Submarine Shocker", "The Oracle", "Graydron", "The Community",
     "Exoblade", "Rusty Beacon Prototype", "Star Swallower Containment Unit", "Mutated Truffle", "Wulfrum Digging Turtle",
     "Cosmolight", "Celestial Jewel",
     # Ailes (Common/Legacy/FullFandomWings.cs)

@@ -6,7 +6,7 @@
 | use = 12
 | knockback = 5.75
 | auto = yes
-| tooltip = Enemies release spore clouds on hit<br/>Shortflurry attacks inflict Poisoned and spawn vines
+| tooltip = {{mode|Enemies release spore clouds on hit<br/>Shortflurry attacks inflict Poisoned and spawn vines|<br/>Throws an overgrown dagger that bursts into a cloud of poisonous spores<br/>Stealth strikes erupt into hungry homing buds that stick to enemies and gnaw them}}
 | stack = 1
 | rare = 2
 | sell = {{value|0|0|40}}

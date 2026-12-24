@@ -5,7 +5,7 @@
 | stack = 1
 | auto = yes
 | damagetype = melee
-| tooltip = {{color|There will be blood!|#970000}}<br/>ID and power-level locked<br/>Prove your strength or have the correct user ID to wield this sword
+| tooltip = {{mode|{{color|There will be blood!|#970000}}<br/>ID and power-level locked<br/>Prove your strength or have the correct user ID to wield this sword|<br/>A high-frequency blade that can cleanly slice through even the mightiest foe<br/>Every third swing deals immense damage<br/>Prove your worth by slaying The Devourer of Gods to unsheath this sword<br/>'There will be blood!'}}
 | damage = {{mode|3001|2200}}
 | critical = 50%
 | element1 = Slash

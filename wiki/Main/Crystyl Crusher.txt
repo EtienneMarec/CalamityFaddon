@@ -8,7 +8,7 @@
 | pick = {{mode|300|1000}}
 | knockback = 9
 | rare = 16
-| tooltip = Gotta dig faster, gotta go deeper<br/>Right click to swing normally
+| tooltip = {{mode|Gotta dig faster, gotta go deeper<br/>Right click to swing normally|<br/>Hold Right Click to channel a beam that destroys just about anything<br/>'A primitive weapon from a bygone era...'}}
 | critical = 29%
 | use = 2
 | toolspeed = 2
@@ -36,6 +36,7 @@ Speed modifiers have no effect on this pickaxe, so its best [[modifier]] is '''M
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the controls of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, as in the Calamity Mod, the two buttons are exchanged: left click swings the pickaxe and holding right click fires the beam.
 *The Crystyl Crusher is the only pickaxe in the mod capable of mining the [[Arena Block]]s spawned by Supreme Calamitas.
 
 == Trivia ==

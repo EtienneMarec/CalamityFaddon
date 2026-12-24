@@ -2,7 +2,7 @@
 |{{item infobox
 | image = The Community.gif
 | type = Covering
-| tooltip = The heart of (most of) the Terraria community<br/>Starts off with weak buffs to all of your stats<br/>The stat buffs become more powerful as you progress<br/>Reduces the DoT effects of harmful debuffs inflicted on you<br/>Thank you to all of my supporters that made this mod a reality
+| tooltip = {{mode|The heart of (most of) the Terraria community<br/>Starts off with weak buffs to all of your stats<br/>The stat buffs become more powerful as you progress<br/>Reduces the DoT effects of harmful debuffs inflicted on you<br/>Thank you to all of my supporters that made this mod a reality|<br/>Increases damage by 2.5% and critical strike chance by 1%<br/>Increases max health by 2%, damage reduction by 1.25%, and defense by 2<br/>+0.5 HP/s life regen while suffering from damage over time debuffs<br/>Increases movement speed by 2.5% and flight time by 5.0%<br/>Become more powerful as you defeat bosses (0% Power)<br/>'The heart of (most of) the Terraria community'<br/>Thank you to all of our supporters who made this mod a reality!}}
 | rare = rainbow
 | sell = {{value|0|9|60}}
 | stack = 1

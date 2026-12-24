@@ -3622,6 +3622,14 @@ Full Fandom : `/wikigive Eye of Desolation, Necroplasmic Beacon, Caustic Tear, P
 - [ ] Flesh Totem : le premier contact fait moitié moins mal, puis débuff de 20 s ; pas d'effigie au-dessus de la tête.
 - [ ] Un familier lumineux (Wisp, Radiator) rend les Abysses un peu moins sombres.
 
+## 315. Crystyl Crusher, Exo Box, Hadal Stew
+
+`/wikigive Crystyl Crusher, Exo Box, Hadal Stew`
+
+- [ ] Full Fandom, Crystyl Crusher : clic gauche maintenu = un seul rayon qui casse les blocs ; clic droit = pioche normale. Calamity++ : l'inverse.
+- [ ] Exo Box (deux modes) : Shift gauche double la vitesse du fauteuil, Shift droit la divise par deux.
+- [ ] Full Fandom, Hadal Stew : 120 PV, 150 mana, Well Fed 60 minutes, 50 s de Potion Sickness.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (23/12) **Skyline Wings en Full Fandom** : leur page dit qu'elles ne font que planer (temps de vol 0), la page Wings leur

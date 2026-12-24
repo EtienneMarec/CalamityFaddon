@@ -3,6 +3,7 @@ using System.Text.Json;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Debug;
 using CalamityFandom.Common.Legacy;
+using CalamityMod;
 using Terraria;
 using Terraria.ModLoader;
 
@@ -81,6 +82,10 @@ namespace CalamityFandom.Common.WikiData
                 ShowKey(line, ArcanumKey, ArcanumMenu.Toggle);
                 ShowKey(line, TeleportKey, OldCoveringsPlayer.TeleportKey);
                 ShowKey(line, SandCloakKey, FullFandomCoverings.SandCloakKey);
+                ShowKey(line, "[Normality Relocator]", CalamityKeybinds.NormalityRelocatorHotKey);
+                ShowKey(line, "[Booster Dash]", CalamityKeybinds.DashHotkey);
+                ShowKey(line, "[Exo Chair Speed Up]", Content.Items.Lot1201b.PlagueThroneMount.SpeedUp);
+                ShowKey(line, "[Exo Chair Slow Down]", CalamityKeybinds.ExoChairSlowdownHotkey);
             }
         }
 

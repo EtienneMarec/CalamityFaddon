@@ -9,7 +9,7 @@
 | reach = 50
 | attduration = {{infinity}}
 | knockback = 4
-| tooltip = Gaze into the past, the present, the future... and the circumstances of your inevitable demise<br/>Emits an aura of red lightning which charges up when hitting enemies<br/>Fires auric orbs when supercharged<br/>An exceptionally agile yoyo
+| tooltip = {{mode|Gaze into the past, the present, the future... and the circumstances of your inevitable demise<br/>Emits an aura of red lightning which charges up when hitting enemies<br/>Fires auric orbs when supercharged<br/>An exceptionally agile yoyo|<br/>Reach: 50 tiles<br/>Speed: 60<br/>Infinite throw duration<br/>Emits an aura of auric lightning which charges up when hitting enemies<br/>Fires auric orbs when supercharged<br/>'Gaze into the past, the present, the future... and the circumstances of your inevitable demise'}}
 | auto = yes
 | stack =  1
 | hardmode = yes

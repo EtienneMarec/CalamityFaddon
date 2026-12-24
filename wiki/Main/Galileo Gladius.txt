@@ -7,7 +7,7 @@
 | damage = {{mode|110|600}}
 | knockback = 10
 | use = 10
-| tooltip = Don't underestimate the power of small space swords<br/>Shoots a homing crescent moon<br/>Spawns planetoids on enemy hits<br/>Shortflurry attacks spawn planetoids on projectile hits, increase melee speed by 50%, and give immunity to Moon Burnt
+| tooltip = {{mode|Don't underestimate the power of small space swords<br/>Shoots a homing crescent moon<br/>Spawns planetoids on enemy hits<br/>Shortflurry attacks spawn planetoids on projectile hits, increase melee speed by 50%, and give immunity to Moon Burnt|<br/>Rapidly stabs in front of the player, generating Starbursts on hit<br/>Right Click to throw the gladius on a constellation chain, impaling foes and inflicting Voidfrost<br/>When the blade is impaled, use Left Click or Right Click to free it<br/>Left Click pulls it free and deals high damage, consuming 10 Starbursts<br/>Right Click pulls youself to the blade, allowing you to jump off the foe<br/>Jumping off a foe consumes 20 Starbursts and provides invincibility<br/>'Figaro, magnifico'}}
 | debuff = Moon Burnt| bufflink = yes
 | debuffchance = 100%
 | debuffduration = 5 seconds (Blade and Planets)<br/> 3 seconds (Moons)

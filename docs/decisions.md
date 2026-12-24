@@ -8424,3 +8424,13 @@ Tout ceci en Full Fandom ; Calamity++ garde les objets de Calamity.
 - **[choix]** Familiers lumineux dans les Abysses (page Pets) : +1 = 0,1 d'obscurité en moins, +2 = 0,2, +3 = 0,4 (0,4 = Little Light de Calamity). Ceux que la page
   ne cite pas suivent 2.0.1.005 (Chromatic Orb +1 ; familiers du Pumpking, du Golem et de l'Empress +3).
 - **[technique]** 17 infobulles de pages reprises, l'objet faisant déjà ce qu'elles disent ; la ligne « Consumable », que le jeu affiche seul, est retirée.
+
+### Crystyl Crusher, Exo Box et Hadal Stew (24/12, `Common/Legacy/PageControls.cs`)
+
+- Crystyl Crusher, Full Fandom : clic gauche = rayon, clic droit = pioche (page). Calamity++ garde l'inverse, comme Calamity. **[technique]** le code de Calamity tourne
+  avec les deux boutons échangés.
+- Exo Box, tous les modes : « Exo Chair Speed Up » (déjà la touche de la Plague Station, Shift gauche) double la vitesse ; « Slow Down » la divise par deux, déjà dans Calamity.
+- Hadal Stew, Full Fandom : 120 PV, 150 mana, Well Fed 60 min. Calamity++ : 100 PV, Exquisitely Stuffed 4 min.
+- Infobulles reprises : Galileo Gladius, Spore Knife, Submarine Shocker, The Oracle, Graydron, The Community. Les touches de la Normality Relocator et du Plagued Fuel
+  Pack s'affichent (avant : « [Normality Relocator] » tel quel).
+- **À trancher** : Supreme Healing Potion, la page dit partout « heals 2 health » (250 dans Calamity). Le jeu garde 250 dans les deux modes.

@@ -546,7 +546,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * [[Draedon Power Pie]]
 * [[Edgeterrence]]
 * [[Enchanted Tumor]]
-* [[Flesh Totem Cooldown]]
 * [[Gooz Sayer's Coin]]
 * [[Horseslime armor]]
 * [[Mantis Leg Plate]]
