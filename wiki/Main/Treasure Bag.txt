@@ -86,8 +86,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 !Item!!Chance!!Amount 
 |- class="bottomline"
-|
-{{item|Ocean Crest}}||100%||1
+|{{item|Ocean Crest}}||100%||1
 |- class="bottomline"
 |{{item|Desert Scourge Mask}} ||14.29%||1
 |-
@@ -104,8 +103,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Aero Stone}}||20%||1
 |- class="bottomline"
-|
-{{item|Sand Cloak}}||{{mode|11.11%|33.33%}}||1
+|{{item|Sand Cloak}}||{{mode|11.11%|33.33%}}||1
 |-
 |{{item|Victory Shard}}||100%||{{mode|10-16|30-40}}
 |-
@@ -268,8 +266,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Abyssal Tome}}||33.33%||1
 |-
-|
-{{item|Eldritch Tome}}||33.33%||1
+|{{item|Eldritch Tome}}||33.33%||1
 |-
 |{{item|Crimslime Staff}}||33.33%||1
 |-
@@ -328,8 +325,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Aquatic Scourge Mask}}||14.29%||1
 |-
-|
-{{item|Submarine Shocker}}||33.33%||1
+|{{item|Submarine Shocker}}||33.33%||1
 |-
 |{{item|Barinautical}}||33.33%||1
 |-
@@ -351,15 +347,13 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- style="background:#551518" class="bottomline"
 |{{item|Charred Relic}}||100%||1
 |- class="bottomline"
-|
-{{item|Gehenna}}||100%||1
+|{{item|Gehenna}}||100%||1
 |- class="bottomline"
 |{{item|Brimrose}}||100% <small>(Post-[[File:Providence, the Profaned Goddess.png|30px|link=Providence]])</small>||1
 |- class="bottomline"
 |{{item|Rose Stone}}||20%||1
 |- class="bottomline"
-|
-{{item|Flame-Licked Shell}}||10%
+|{{item|Flame-Licked Shell}}||10%
 |1
 |- class="bottomline"
 |{{item|Hellborn}}||10%||1
@@ -377,8 +371,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Essence of Chaos}}||100%||{{mode|5-9|10-12}}
 |-
-|
-{{item|Bloodstone}}||100% <small>(Post-[[File:Providence, the Profaned Goddess.png|30px|link=Providence]])</small>||25-35
+|{{item|Bloodstone}}||100% <small>(Post-[[File:Providence, the Profaned Goddess.png|30px|link=Providence]])</small>||25-35
 |-
 |}
 |
@@ -431,8 +424,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 !Item!!Chance!!Amount
 |- class="bottomline"
-|
-{{item|Leviathan Ambergris}}||100%||1
+|{{item|Leviathan Ambergris}}||100%||1
 |- class="bottomline"
 |{{item|The Community}}||10%||1
 |- class="bottomline"
@@ -608,15 +600,13 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |-
 |{{item|Ultimus Cleaver}}||33.33%||1
 |-
-|
-{{item|Realm Ravager}}||33.33%||1
+|{{item|Realm Ravager}}||33.33%||1
 |-
 |{{item|Hematemesis}}||33.33%||1
 |-
 |{{item|Spikecrag Staff}}||33.33%||1
 |- class="bottomline"
-|
-{{item|Cranium Smasher}}||33.33%||1
+|{{item|Cranium Smasher}}||33.33%||1
 |-
 |{{item|Blood Pact}}||{{mode|50%|100%}}||1
 |- class="bottomline"
@@ -639,18 +629,15 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Astrum Deus Mask}}||14.29%||1
 |-
-|
-{{item|The Microwave}}||33.33%||1
+|{{item|The Microwave}}||33.33%||1
 |-
-|
-{{item|Star Sputter}}||33.33%||1
+|{{item|Star Sputter}}||33.33%||1
 |-
 |{{item|Godspawn Helix Staff}}||33.33%||1
 |-
 |{{item|Starfall}}||33.33%||1
 |- class="bottomline"
-|
-{{item|Regulus Riot}}||33.33%||1
+|{{item|Regulus Riot}}||33.33%||1
 |-
 |{{item|Stardust}}||100%||{{mode|65-105|60-90}}
 |-
@@ -670,8 +657,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Dynamo Stem Cells}}||100%||1
 |- class="bottomline"
-|
-{{item|Folly Feed}}||33.33%||1
+|{{item|Folly Feed}}||33.33%||1
 |- class="bottomline"
 |{{item|Swordsplosion}}||10%||1
 |- class="bottomline"
@@ -702,8 +688,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Providence Mask}}||14.29%||1
 |-
-|
-{{item|Blissful Bombardier}}||33.33%||1
+|{{item|Blissful Bombardier}}||33.33%||1
 |-
 |{{item|Dazzling Stabber Staff}}||33.33%||1
 |-
@@ -808,8 +793,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- style="background:#551518" class="bottomline"
 |{{item|Ectoheart}}||100%||1
 |- class="bottomline"
-|
-{{item|Affliction}}||100%||1
+|{{item|Affliction}}||100%||1
 |- class="bottomline"
 |{{item|Polterghast Mask}}||14.29%||1
 |-
@@ -830,8 +814,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- class="bottomline"
 |{{item|Terror Blade}}||33.33%||1
 |-
-|
-{{item|Ruinous Soul}}||100%||{{mode|10-20|25-30}}
+|{{item|Ruinous Soul}}||100%||{{mode|10-20|25-30}}
 |-
 |{{item|Phantoplasm}}||100%||40-50
 |- class="bottomline"
@@ -940,8 +923,7 @@ Each Treasure Bag contains the boss's usual drops from normal mode, and some con
 |- 
 |{{item|Refraction Rotor}}||66.67%||1
 |- class="bottomline"
-|
-{{item|Thanatos Mask}}||28.57%||1
+|{{item|Thanatos Mask}}||28.57%||1
 |- class="bottomline"
 | colspan="3" |If [[File:Artemis Phase 2 map.png]] XS-01 Artemis and [[File:Apollo Phase 2 map.png]] XS-03 Apollo have been defeated last
 |-
