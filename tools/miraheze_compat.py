@@ -106,8 +106,17 @@ def _loot_mode_line(line):
 
 def fix_wikitext(text):
     if "\n| {{mode|" in text or "\n|{{mode|" in text:
-        text = "\n".join(_loot_mode_line(l) if re.match(r"\|\s*\{\{mode\|", l) else l
-                          for l in text.split("\n"))
+        # Dans un tableau, « | {{mode|...}} » est une cellule : elle garde ses deux valeurs
+        lines, depth = text.split("\n"), 0
+        for i, l in enumerate(lines):
+            start = l.lstrip(": *")
+            if start.startswith("{|"):
+                depth += 1
+            elif start.startswith("|}") and not start.startswith("|}}"):
+                depth = max(0, depth - 1)
+            elif not depth and re.match(r"\|\s*\{\{mode\|", l):
+                lines[i] = _loot_mode_line(l)
+        text = "\n".join(lines)
     # ParserPower : <esc>...</esc> protège | et = dans un argument ; aucun texte protégé du wiki n'en contient au premier
     # niveau (vérifié le 07/12 : Modifier/l10n, Schematic/l10n), les balises sont donc simplement retirées
     text = text.replace("<esc>", "").replace("</esc>", "")
