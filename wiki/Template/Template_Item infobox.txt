@@ -104,7 +104,7 @@
 			-->{{#if:{{{knockback|}}}|<!-- 
 				--><tr><!-- 
 					--><th>[[Knockback]]</th><!-- 
-					--><td>{{#if:{{#dplreplace:{{{knockback|}}}|/^\s*\d+(\.\d+)?\s*$/|}}|{{{knockback|}}}|{{kb|{{{knockback|}}}}}}}<!-- if input is pure number, wrap it with {{kb}}, or leave it as is. --></td><!--  
+					--><td>{{#if:{{#dplreplace:{{{knockback|}}}|/^\s*\d+(\.\d+)?\s*$/|}}|{{{knockback|}}}{{#invoke:Mode|knockback|1={{{knockback|}}}|before=&#32;<span style="font-size:80%">'''(|after=)'''</span>}}|{{kb|{{{knockback|}}}}}}}<!-- if input is pure number, wrap it with {{kb}}, or leave it as is. --></td><!--  
 				--></tr><!--
 			-->}}<!-- 
 			-->{{#if:{{{defense|}}}|<!-- 
@@ -188,7 +188,7 @@
 			-->{{#if:{{{use|}}}|<!-- 
 				--><tr><!-- 
 					--><th>[[Use time]]</th><!-- 
-                                        --><td>{{#if:{{#dplreplace:{{{use|}}}|/^\s*\d+(\.\d+)?\s*$/|}}|{{{use|}}}|{{{use|}}} <small>{{use time|{{{use}}}}}</small>}}</td><!--
+                                        --><td>{{#if:{{#dplreplace:{{{use|}}}|/^\s*\d+(\.\d+)?\s*$/|}}|{{{use|}}}{{#invoke:Mode|usetime|1={{{use|}}}|before=&#32;<small>|after=</small>}}|{{{use|}}} <small>{{use time|{{{use}}}}}</small>}}</td><!--
 				--></tr><!--
 			-->}}<!--
 			-->{{#if:{{{reach|}}}|<!-- 

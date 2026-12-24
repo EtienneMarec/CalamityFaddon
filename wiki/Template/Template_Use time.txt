@@ -4,7 +4,7 @@
 		-->{{#ifeq:{{#pos:{{{1}}}|(}}|-1|{{#len:{{{1}}}}}|{{#pos:{{{1}}}|(}}}}<!--
 	-->}}<!--
 -->}}<!--
--->{{#iferror:{{#expr:{{#var:usetimenum}}}}||<!-- pas un nombre ({{mode}}...) : rien -->{{#ifexpr:{{#var:usetimenum}} <= 8|Insanely Fast|<!--
+-->{{#iferror:{{#expr:{{#var:usetimenum}}}}|{{#invoke:Mode|usetime|1={{{1|}}}}}|<!-- not a number: words of both modes, or nothing -->{{#ifexpr:{{#var:usetimenum}} <= 8|Insanely Fast|<!--
 -->{{#ifexpr:{{#var:usetimenum}} <= 20|Very Fast|<!--
 -->{{#ifexpr:{{#var:usetimenum}} <= 25|Fast|<!--
 -->{{#ifexpr:{{#var:usetimenum}} <= 30|Average|<!--

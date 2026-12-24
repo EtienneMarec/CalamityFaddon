@@ -1,4 +1,4 @@
-<includeonly>{{#iferror:{{#expr:{{{1}}}}}||<!-- pas un nombre ({{mode}}...) : rien -->{{#ifexpr:{{{1}}} = 0|No Knockback|<!--
+<includeonly>{{#iferror:{{#expr:{{{1}}}}}|{{#invoke:Mode|knockback|1={{{1|}}}}}|<!-- not a number: words of both modes, or nothing -->{{#ifexpr:{{{1}}} = 0|No Knockback|<!--
 -->{{#ifexpr:{{{1}}} <= 1.5|Extremely Weak|<!--
 -->{{#ifexpr:{{{1}}} <= 3|Very Weak|<!--
 -->{{#ifexpr:{{{1}}} <= 4|Weak|<!--

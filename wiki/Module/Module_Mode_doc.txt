@@ -1,0 +1,5 @@
+Reads the two values of {{tl|mode}} (Full Fandom / Calamity++) after the template is expanded, so that tables and shortcut templates can use them. Always give the value as <code>1=</code>, because the expanded template contains equal signs.
+
+* <code><nowiki>{{#invoke:Mode|sort|1={{{damage|0}}}}}</nowiki></code>: the number used to sort a table cell, taken from the Calamity++ value.
+* <code><nowiki>{{#invoke:Mode|usetime|1={{{use|0}}}}}</nowiki></code> and <code>knockback</code>: the word of each value (''Fast / Average''), used by {{tl|use time}} and {{tl|knockback}}.
+* <code><nowiki>{{#invoke:Mode|value|1={{{pick|0}}}|mode=plus}}</nowiki></code>: only one of the two values (<code>fandom</code> or <code>plus</code>).

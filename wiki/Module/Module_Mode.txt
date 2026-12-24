@@ -1,0 +1,71 @@
+-- Reads the values shown by {{mode|Full Fandom|Calamity++}} once the template is expanded.
+local p = {}
+
+local USE_TIME = {
+  { 8, 'Insanely Fast' }, { 20, 'Very Fast' }, { 25, 'Fast' }, { 30, 'Average' }, { 35, 'Slow' },
+  { 45, 'Very Slow' }, { 55, 'Extremely Slow' }, { math.huge, 'Snail' }
+}
+local KNOCKBACK = {
+  { 0, 'No Knockback' }, { 1.5, 'Extremely Weak' }, { 3, 'Very Weak' }, { 4, 'Weak' }, { 6, 'Average' },
+  { 7, 'Strong' }, { 9, 'Very Strong' }, { 11, 'Extremely Strong' }, { math.huge, 'Insane' }
+}
+
+-- Text of the span of a mode ("fandom" or "plus"), up to its first closing tag; nil when there is none.
+local function part( text, mode )
+  return text:match( 'class="mode%-' .. mode .. '[^>]*>(.-)</span>' )
+end
+
+local function word( scale, value )
+  local number = tonumber( value and mw.text.trim( value ) or '' )
+  if not number then
+    return nil
+  end
+  for _, step in ipairs( scale ) do
+    if number <= step[1] then
+      return step[2]
+    end
+  end
+end
+
+-- "Fast", or "Fast / Average" with the classes of Template:Mode when the two modes differ. Empty for anything that is
+-- not a pair of numbers.
+local function words( frame, scale )
+  local text = frame.args[1] or ''
+  local fandom, plus = word( scale, part( text, 'fandom' ) ), word( scale, part( text, 'plus' ) )
+  if not fandom or not plus then
+    return ''
+  end
+  local result = fandom
+  if fandom ~= plus then
+    result = '<span class="mode-fandom" title="Full Fandom">' .. fandom .. '</span><span class="mode-sep"> / </span>'
+      .. '<span class="mode-plus" title="Calamity++">' .. plus .. '</span>'
+  end
+  return ( frame.args.before or '' ) .. result .. ( frame.args.after or '' )
+end
+
+function p.usetime( frame )
+  return words( frame, USE_TIME )
+end
+
+function p.knockback( frame )
+  return words( frame, KNOCKBACK )
+end
+
+-- One value of the pair: {{#invoke:Mode|value|1=...|mode=plus}}; the text itself when it does not use Template:Mode.
+function p.value( frame )
+  local text = frame.args[1] or ''
+  return part( text, frame.args.mode or 'plus' ) or text
+end
+
+-- Number used to sort a table cell: the first number of the Calamity++ value, else of the text; 0 when there is none.
+function p.sort( frame )
+  local text = frame.args[1] or ''
+  local value = part( text, 'plus' )
+  if not value or not value:find( '%d' ) then
+    value = text
+  end
+  value = mw.text.killMarkers( value ):gsub( '<[^>]*>', ' ' ):gsub( '(%d),(%d%d%d)', '%1%2' )
+  return value:match( '%-?%d+%.?%d*' ) or '0'
+end
+
+return p

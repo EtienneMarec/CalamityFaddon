@@ -3,7 +3,7 @@
 {{!}}-
 {{!}} align=center {{!}} {{item|mode=table|{{{name|{{{%PAGE%}}}}}}|link={{{%PAGE%}}}|image={{#if:{{{imagealt|}}}|{{#invoke:String|match|s={{{imagealt|}}}|pattern=File:([^%]{{!}}]+)|nomatch={{{%PAGE%}}}.png}}|{{#if:{{{image}}}|{{{image|}}}|{{{name|{{{%PAGE%}}}}}}.png}} }}|size={{#if:{{{imagealt|}}}|{{#invoke:String|match|s={{{imagealt|}}}|pattern={{!}}(.-px)|nomatch=}} }} }} {{#if:{{{namesub|}}}|<span style="color:slategray; font-size:80%;">({{{namesub}}})</span>}}
 {{!}} align=center {{!}} {{{life|missing}}}
-{{!}} align=center {{!}} {{{damage|missing}}}
+{{!}} align=center data-sort-value={{#invoke:Mode|sort|1={{{damage|missing}}}}} {{!}} {{{damage|missing}}}
 {{!}} align=center {{!}} {{{defense|missing}}} {{#ifeq:{{{dr|}}}|||<small>({{{dr|0%}}})</small>}}
 {{!}} align=center {{!}} {{{knockback|missing}}}{{#if:{{#pos:{{{knockback|}}}|/}}|{{#if:{{#pos:{{{knockback|}}}|%|{{#pos:{{{knockback|}}}|/}}}}||%}}|{{#if:{{#pos:{{{knockback|}}}|%}}||%}}}}
 {{!}} align=center {{!}} {{{ai|missing}}}
